@@ -77,14 +77,14 @@ def test_openai_sends_only_prompt_schema_and_validated_image() -> None:
     assert response.estimated_cost_usd == pytest.approx(0.0001848)
     assert payload["model"] == "gpt-4o-mini"
     assert "reasoning" not in payload
-    assert "temperature" not in payload
+    assert payload["temperature"] == 0.0
     openai_schema = payload["text"]["format"]["schema"]
     assert openai_schema["properties"]["answer"]["anyOf"][1] == {
         "type": "string",
         "enum": ["ABSTAIN"],
     }
     assert '"const"' not in json.dumps(openai_schema)
-    assert adapter.generation_settings == {}
+    assert adapter.generation_settings == {"temperature": 0.0}
     assert "max_output_tokens" not in payload
     assert response.performance["image_preprocessing"].startswith("original validated PNG")
     assert "test-secret-value" not in json.dumps(adapter.metadata)
@@ -115,9 +115,10 @@ def test_gemini_inline_image_and_response_usage() -> None:
     assert parts[0]["inlineData"]["mimeType"] == "image/png"
     assert "inline_data" not in json.dumps(payload)
     assert payload["generationConfig"]["responseMimeType"] == "application/json"
+    assert "responseJsonSchema" not in payload["generationConfig"]
     assert payload["generationConfig"]["thinkingConfig"] == {"thinkingBudget": 128}
     assert "maxOutputTokens" not in payload["generationConfig"]
-    assert "temperature" not in payload["generationConfig"]
+    assert payload["generationConfig"]["temperature"] == 0.0
     assert captured["url"].endswith("/gemini-2.5-flash:generateContent")
     assert captured["headers"]["x-goog-api-key"] == "test-secret-value"
     assert response.status == "abstain"
@@ -125,7 +126,7 @@ def test_gemini_inline_image_and_response_usage() -> None:
     assert response.token_usage == {"input": 900, "output": 6}
     assert response.estimated_cost_usd == pytest.approx(0.000285)
     assert adapter.model == "gemini-2.5-flash"
-    assert adapter.generation_settings == {"thinking_budget": 128}
+    assert adapter.generation_settings == {"temperature": 0.0, "thinking_budget": 128}
     assert adapter.metadata["billable"] is True
     assert "eligible Google projects" in adapter.metadata["billing_tier_note"]
     preflight = preflight_evaluation([], adapter=adapter, max_usd=2.0)

@@ -13,7 +13,8 @@ The Render Studio and cloud adapters are restricted to GPT-4o mini and Gemini
 2.5 Flash, the older models selected for this deployment. Gemini free-tier
 availability depends on Google project eligibility and quota. Model IDs are
 allowlisted, and the adapter assigns model-specific input/output rates for
-reporting.
+reporting. Studio calls use temperature 0 and a $0.25 estimated-cost cap per
+evaluation; the CLI still requires an explicit `--max-usd` to set its own cap.
 
 Both adapters send the original validated PNG, question and strict answer format only. They do not send task IDs, reference answers, graph data or oracle programs. The default older models are GPT-4o mini and Gemini 2.5 Flash; Gemini uses a 128-token thinking budget. No client output-token ceiling is set unless `--max-tokens` is supplied. Requests use separate contexts. `--task-id` and `--pair-id` are optional selectors; omit them to process all main tasks and all declared pairs in the source run. `--total-timeout-seconds` is unset by default. API/provider rate limits and request timeouts still apply.
 

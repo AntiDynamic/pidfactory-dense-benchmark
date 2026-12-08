@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import shutil
 import sys
 import threading
 import uuid
@@ -22,6 +23,7 @@ OPENAI_MODELS = {
 GEMINI_MODELS = {
     "gemini-2.5-flash": (0.30, 2.50),
 }
+MAX_LIVE_EVALUATION_USD = 0.25
 
 JUDGE_CONFIGS: dict[str, dict[str, Any]] = {
     "nested_composition": {
@@ -54,6 +56,7 @@ _jobs: dict[str, dict[str, Any]] = {}
 _jobs_lock = threading.Lock()
 _runs_lock = threading.Lock()
 _request_times: dict[str, list[float]] = {}
+_sample_status = "preparing"
 
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -127,6 +130,19 @@ def _run_summary(path: Path) -> dict[str, Any]:
     }
 
 
+def _run_ready(path: Path) -> bool:
+    """Only expose runs after generation, validation, and report creation finish."""
+    return all(
+        candidate.is_file()
+        for candidate in (
+            path / "manifest.json",
+            path / "tasks.jsonl",
+            path / "validation_report.json",
+            path / "report" / "index.html",
+        )
+    )
+
+
 def _provider_status() -> dict[str, Any]:
     openai_model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip()
     gemini_model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
@@ -137,6 +153,7 @@ def _provider_status() -> dict[str, Any]:
         ),
         "openai_model": openai_model,
         "gemini_model": gemini_model,
+        "sample_status": _sample_status,
         "models": [
             {
                 "provider": "gemini",
@@ -196,11 +213,18 @@ def _job(operation: str, run_name: str, fn: Any) -> str:
 
 def _seed_judge_demo() -> None:
     """Create a validated, varied judge sample after boot if it is not already present."""
+    global _sample_status
     try:
         with _runs_lock:
             run_path = _run_path("judge_compositional_demo")
-            if (run_path / "manifest.json").is_file():
+            if _run_ready(run_path):
+                _sample_status = "ready"
                 return
+            if run_path.exists():
+                # This fixed path is reserved for the generated starter sample. A prior
+                # interrupted boot must not leave a half-run that blocks the next boot.
+                shutil.rmtree(run_path)
+            _sample_status = "running"
             from pidfactory.cli import validate_impl
             from pidfactory.config import load_config
             from pidfactory.report import build_report
@@ -213,8 +237,10 @@ def _seed_judge_demo() -> None:
             if not validation.get("ok", True):
                 raise RuntimeError("Judge sample failed saved-artifact validation.")
             build_report(run_path, eval_dirs=[])
+            _sample_status = "ready"
             print(f"[studio] judge sample ready: {generated.manifest['counts']['accepted']} task")
     except Exception as exc:
+        _sample_status = "failed"
         print(f"[studio] judge sample could not be prepared: {type(exc).__name__}")
 
 
@@ -269,7 +295,7 @@ class Handler(BaseHTTPRequestHandler):
             data = [
                 _run_summary(p)
                 for p in sorted(RUNS.iterdir(), key=lambda item: item.stat().st_mtime, reverse=True)
-                if p.is_dir() and (p / "manifest.json").is_file()
+                if p.is_dir() and _run_ready(p)
             ]
             self._send(200, _json_bytes(data))
             return
@@ -449,7 +475,13 @@ class Handler(BaseHTTPRequestHandler):
                 if output.exists():
                     raise ValueError(f"runs/{run_name} already exists. Choose another run name.")
                 if not _runs_lock.acquire(blocking=False):
-                    raise ValueError("Another generation run is starting. Try again in a moment.")
+                    self._send(
+                        409,
+                        _json_bytes(
+                            {"error": "The starter sample or another run is still generating. Try again shortly."}
+                        ),
+                    )
+                    return
 
                 def generate() -> dict[str, Any]:
                     try:
@@ -561,7 +593,7 @@ class Handler(BaseHTTPRequestHandler):
                                 api_key=api_key,
                                 allow_network=True,
                                 allow_spend=True,
-                                max_usd=None,
+                                max_usd=MAX_LIVE_EVALUATION_USD,
                                 request_timeout=120,
                                 max_tokens=max_tokens,
                                 input_price_per_million=prices[0],
@@ -572,7 +604,7 @@ class Handler(BaseHTTPRequestHandler):
                                 out_dir=eval_path,
                                 adapter=adapter,
                                 run_dir=run_path,
-                                max_usd=None,
+                                max_usd=MAX_LIVE_EVALUATION_USD,
                                 include_pairs=False,
                                 total_timeout_seconds=600,
                             ).metrics
@@ -583,7 +615,7 @@ class Handler(BaseHTTPRequestHandler):
                                 api_key=api_key,
                                 allow_network=True,
                                 allow_spend=True,
-                                max_usd=None,
+                                max_usd=MAX_LIVE_EVALUATION_USD,
                                 request_timeout=120,
                                 max_tokens=max_tokens,
                                 input_price_per_million=prices[0],
@@ -594,7 +626,7 @@ class Handler(BaseHTTPRequestHandler):
                                 out_dir=eval_path,
                                 adapter=adapter,
                                 run_dir=run_path,
-                                max_usd=None,
+                                max_usd=MAX_LIVE_EVALUATION_USD,
                                 include_pairs=False,
                                 total_timeout_seconds=600,
                             ).metrics

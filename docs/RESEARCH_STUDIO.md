@@ -86,7 +86,9 @@ tracing; and a reasoning-variety sampler for crossing/junction, route-counting,
 and constrained-reachability questions. The startup sample contains two nested
 compositional questions and is generated and validated offline. The nested
 profile and three-task variety sampler have explicit per-profile task limits.
-The full-resolution diagram opens from each task card.
+The full-resolution diagram opens from each task card. The seed field starts
+with a fresh random value and advances after a successful run; enter a saved
+seed to reproduce that run.
 Structural metrics describe graph features and are not human-calibrated
 difficulty ratings. The judge sample is generated offline on service startup;
 it does not require an AI provider key. Public cloud evaluation allows at most
@@ -95,7 +97,7 @@ five tasks per request, with one question selected by default.
 OpenAI evaluation supports GPT-4o mini; OpenAI usage is paid.
 Gemini supports Gemini 2.5 Flash. Free-tier availability depends on project and
 quota. Cloud requests send images and questions to the
-provider. Public run views expose questions and generated
+provider. Live evaluations have an estimated $0.25 per-request cap. Public run views expose questions and generated
 diagrams, while answer-bearing reports and private run files are not served.
 
 The free Render plan uses an ephemeral filesystem. Generated runs and metrics

@@ -36,6 +36,12 @@ function showView(name) {
 
 function num(value) { return Number.isFinite(Number(value)) ? Number(value) : 0; }
 function percent(value) { return value == null ? '—' : `${Math.round(num(value) * 100)}%`; }
+function freshSeed() {
+  const values = new Uint32Array(1);
+  if (globalThis.crypto?.getRandomValues) globalThis.crypto.getRandomValues(values);
+  else values[0] = Math.floor(Math.random() * 0x80000000);
+  return values[0] & 0x7fffffff;
+}
 
 async function loadConfigs() {
   state.configs = await api('/api/configs');
@@ -93,7 +99,8 @@ function renderOverview() {
     ['Latest seed', runs.length ? (runs[0].seed ?? '—') : '—', runs.length ? runs[0].name : 'No runs yet', '⌁'],
   ];
   $('#workspace-stats').innerHTML = stats.map(([label, value, note, icon]) => `<article class="metric"><div class="metric-top"><span>${escapeHtml(label)}</span><i class="metric-icon">${icon}</i></div><div class="metric-value">${escapeHtml(value)}</div><div class="metric-note">${escapeHtml(note)}</div></article>`).join('');
-  $('#recent-runs').innerHTML = runs.length ? runs.slice(0, 4).map((run) => `<div class="recent-item" data-open-run="${escapeHtml(run.name)}" role="button" tabindex="0"><span class="run-glyph">◷</span><div><div class="recent-name">${escapeHtml(run.name)}</div><div class="recent-meta">${escapeHtml(run.task_count)} tasks · seed ${escapeHtml(run.seed ?? '—')} · ${escapeHtml(run.created_at)}</div></div><span class="recent-chevron">→</span></div>`).join('') : '<div class="empty-inline">No generated runs yet. Start with a profile and seed.</div>';
+  const emptyRunMessage = state.providers.sample_status === 'failed' ? 'The starter sample could not be prepared. You can still start a new generation.' : 'Preparing the validated judge sample…';
+  $('#recent-runs').innerHTML = runs.length ? runs.slice(0, 4).map((run) => `<div class="recent-item" data-open-run="${escapeHtml(run.name)}" role="button" tabindex="0"><span class="run-glyph">◷</span><div><div class="recent-name">${escapeHtml(run.name)}</div><div class="recent-meta">${escapeHtml(run.task_count)} tasks · seed ${escapeHtml(run.seed ?? '—')} · ${escapeHtml(run.created_at)}</div></div><span class="recent-chevron">→</span></div>`).join('') : `<div class="empty-inline">${emptyRunMessage}</div>`;
   document.querySelectorAll('[data-open-run]').forEach((item) => {
     const open = () => { state.selectedRun = item.dataset.openRun; showView('runs'); renderRuns(); };
     item.addEventListener('click', open);
@@ -120,7 +127,8 @@ function renderRuns() {
   const runs = state.runs;
   if (!state.selectedRun && runs.length) state.selectedRun = runs[0].name;
   $('#run-count').textContent = runs.length;
-  $('#run-list').innerHTML = runs.length ? runs.map((run) => `<button class="run-option ${run.name === state.selectedRun ? 'selected' : ''}" data-select-run="${escapeHtml(run.name)}"><strong>${escapeHtml(run.name)}</strong><small>${escapeHtml(run.task_count)} tasks · seed ${escapeHtml(run.seed ?? '—')} · ${escapeHtml(run.created_at)}</small><span class="run-tags"><i class="tiny-tag">${escapeHtml(run.profile)}</i><i class="tiny-tag ${run.validation_status === 'passed' ? 'ok' : run.validation_status === 'failed' ? 'failed' : ''}">${run.validation_status === 'passed' ? 'validated' : run.validation_status === 'failed' ? 'validation failed' : 'not validated'}</i><i class="tiny-tag">${(run.evaluations || []).length} evaluations</i></span></button>`).join('') : '<div class="empty-inline">Preparing the public sample benchmark. This usually takes a short while after a fresh Render restart.</div>';
+  const emptyRunMessage = state.providers.sample_status === 'failed' ? 'The starter sample could not be prepared. Try creating a new run.' : 'Preparing the validated judge sample. This can take a short while after a fresh restart.';
+  $('#run-list').innerHTML = runs.length ? runs.map((run) => `<button class="run-option ${run.name === state.selectedRun ? 'selected' : ''}" data-select-run="${escapeHtml(run.name)}"><strong>${escapeHtml(run.name)}</strong><small>${escapeHtml(run.task_count)} tasks · seed ${escapeHtml(run.seed ?? '—')} · ${escapeHtml(run.created_at)}</small><span class="run-tags"><i class="tiny-tag">${escapeHtml(run.profile)}</i><i class="tiny-tag ${run.validation_status === 'passed' ? 'ok' : run.validation_status === 'failed' ? 'failed' : ''}">${run.validation_status === 'passed' ? 'validated' : run.validation_status === 'failed' ? 'validation failed' : 'not validated'}</i><i class="tiny-tag">${(run.evaluations || []).length} evaluations</i></span></button>`).join('') : `<div class="empty-inline">${emptyRunMessage}</div>`;
   document.querySelectorAll('[data-select-run]').forEach((button) => button.addEventListener('click', () => { state.selectedRun = button.dataset.selectRun; renderRuns(); renderRunDetail(); }));
   renderRunDetail();
 }
@@ -136,7 +144,7 @@ async function renderRunDetail() {
   const alternatives = models.filter((model) => model !== preferred);
   const option = (model) => `<option value="${escapeHtml(model.provider)}|${escapeHtml(model.id)}">${escapeHtml(model.label)}${model.available || state.apiKeys[model.provider] ? ' · key available' : ' · add key'}</option>`;
   const options = `${preferred ? `<optgroup label="Recommended · lower-cost Gemini">${option(preferred)}</optgroup>` : ''}<optgroup label="Other available models">${alternatives.map(option).join('')}</optgroup>`;
-  $('#run-detail').innerHTML = `<div class="detail-top"><div><div class="eyebrow">GENERATION RUN · ${escapeHtml(run.profile)}</div><h2>${escapeHtml(run.name)}</h2><p>Created ${escapeHtml(run.created_at)} · configured seed ${escapeHtml(run.seed ?? '—')}</p></div><div class="detail-actions"><button class="small-button" data-action="validate">✓ Validate saved run</button><select id="model-choice" aria-label="Select AI model">${options}</select><select id="eval-count" aria-label="Evaluation task count"><option value="1">1 question · recommended</option><option value="3">3 questions</option><option value="5">5 questions</option></select><button class="small-button cloud-action" data-action="live">Run AI evaluation</button></div></div><div class="provider-note"><strong>Recommended first:</strong> Gemini 2.5 Flash is available on eligible Google projects; quota and billing eligibility vary. GPT-4o mini is the supported OpenAI option. Choose one question for a quick first check. Keys entered above stay in this page and take precedence over server keys; blank fields use a configured server key. Results are real provider outputs.</div><div class="detail-stats"><div class="detail-stat"><span>Accepted tasks</span><strong>${escapeHtml(run.task_count)}</strong></div><div class="detail-stat"><span>Saved validation</span><strong>${run.validation_status === 'passed' ? 'Passed' : run.validation_status === 'failed' ? 'Failed' : 'Not run'}</strong></div><div class="detail-stat"><span>Evaluation runs</span><strong>${(run.evaluations || []).length}</strong></div></div><div class="eval-heading">Evaluation comparison</div><div id="detail-evaluations"></div><div class="task-browser-title"><strong>Questions, diagrams &amp; per-question results</strong><span>Reveal reference answer when ready</span></div><div id="run-tasks" class="task-grid compact"><div class="empty-inline">Loading saved tasks…</div></div>`;
+  $('#run-detail').innerHTML = `<div class="detail-top"><div><div class="eyebrow">GENERATION RUN · ${escapeHtml(run.profile)}</div><h2>${escapeHtml(run.name)}</h2><p>Created ${escapeHtml(run.created_at)} · configured seed ${escapeHtml(run.seed ?? '—')}</p></div><div class="detail-actions"><button class="small-button" data-action="validate">✓ Validate saved run</button><select id="model-choice" aria-label="Select AI model">${options}</select><select id="eval-count" aria-label="Evaluation task count"><option value="1">1 question · recommended</option><option value="3">3 questions</option><option value="5">5 questions</option></select><button class="small-button cloud-action" data-action="live">Run AI evaluation</button></div></div><div class="provider-note"><strong>Recommended first:</strong> Gemini 2.5 Flash is available on eligible Google projects; quota and billing eligibility vary. GPT-4o mini is the supported OpenAI option. Choose one question for a quick first check. Each live evaluation has a $0.25 estimated-cost cap. Keys entered above stay in this page and take precedence over server keys; blank fields use a configured server key. Results are real provider outputs.</div><div class="detail-stats"><div class="detail-stat"><span>Accepted tasks</span><strong>${escapeHtml(run.task_count)}</strong></div><div class="detail-stat"><span>Saved validation</span><strong>${run.validation_status === 'passed' ? 'Passed' : run.validation_status === 'failed' ? 'Failed' : 'Not run'}</strong></div><div class="detail-stat"><span>Evaluation runs</span><strong>${(run.evaluations || []).length}</strong></div></div><div class="eval-heading">Evaluation comparison</div><div id="detail-evaluations"></div><div class="task-browser-title"><strong>Questions, diagrams &amp; per-question results</strong><span>Reveal reference answer when ready</span></div><div id="run-tasks" class="task-grid compact"><div class="empty-inline">Loading saved tasks…</div></div>`;
   if (preferred) $('#model-choice').value = `${preferred.provider}|${preferred.id}`;
   renderEvaluationRows(run);
   document.querySelectorAll('[data-action]').forEach((button) => button.addEventListener('click', () => runAction(button.dataset.action, run.name, button)));
@@ -157,7 +165,7 @@ async function renderRunDetail() {
 
 function renderEvaluationRows(run) {
   const evaluations = run.evaluations || [];
-  $('#detail-evaluations').innerHTML = evaluations.length ? evaluations.map((item) => { const errors = num(item.state_counts?.request_error); const scored = num(item.denominators?.scored); const value = item.accuracy_scored == null ? `${scored} scored · ${errors} errors` : percent(item.accuracy_scored); return `<div class="eval-row"><span title="${escapeHtml(item.model || item.label || item.name)}">${escapeHtml(item.model || item.label || item.name)}</span><div class="eval-track"><i style="width:${Math.max(0, Math.min(100, num(item.accuracy_scored) * 100))}%"></i></div><span class="chart-value">${escapeHtml(value)}</span></div>`; }).join('') : '<div class="empty-inline">No evaluation metrics saved yet.</div>';
+  $('#detail-evaluations').innerHTML = evaluations.length ? evaluations.map((item) => { const errors = num(item.state_counts?.request_error); const invalid = num(item.state_counts?.invalid_response); const scored = num(item.denominators?.scored); const detail = [invalid ? `${invalid} malformed` : '', errors ? `${errors} errors` : ''].filter(Boolean).join(' · '); const value = item.accuracy_scored == null ? `${scored} scored${detail ? ` · ${detail}` : ''}` : `${percent(item.accuracy_scored)}${detail ? ` · ${detail}` : ''}`; return `<div class="eval-row"><span title="${escapeHtml(item.model || item.label || item.name)}">${escapeHtml(item.model || item.label || item.name)}</span><div class="eval-track"><i style="width:${Math.max(0, Math.min(100, num(item.accuracy_scored) * 100))}%"></i></div><span class="chart-value">${escapeHtml(value)}</span></div>`; }).join('') : '<div class="empty-inline">No evaluation metrics saved yet.</div>';
 }
 
 function renderTaskCard(task) {
@@ -207,12 +215,14 @@ function attachTaskCardBehaviors(runName) {
 }
 
 async function watchJob(jobId, onComplete) {
-  for (;;) {
+  const deadline = Date.now() + 15 * 60 * 1000;
+  while (Date.now() < deadline) {
     const job = await api(`/api/jobs/${jobId}`);
     if (job.state === 'complete') { onComplete(job); return; }
     if (job.state === 'failed') throw new Error(job.message || 'The operation failed.');
-    await new Promise((resolve) => setTimeout(resolve, 800));
+    await new Promise((resolve) => setTimeout(resolve, 1200));
   }
+  throw new Error('This operation is taking longer than expected. Refresh the run list before trying again.');
 }
 
 async function runAction(action, runName, button) {
@@ -226,7 +236,7 @@ async function runAction(action, runName, button) {
     if (live && !state.apiKeys[provider] && !state.providers[`${provider}_configured`]) throw new Error(`No ${provider.toUpperCase()} key is configured. Add your optional key above or ask the owner to configure the server.`);
     if (live && location.protocol !== 'https:') throw new Error('AI evaluation requires HTTPS.');
     const { job_id } = await api(endpoint, { method: 'POST', body: JSON.stringify({ run: runName, ...(live ? { provider, model, count: Number($('#eval-count').value), api_key: state.apiKeys[provider] } : {}) }) });
-    await watchJob(job_id, async (job) => { await loadRuns(); const metrics = job.result?.result; const failures = num(metrics?.state_counts?.request_error); const scored = num(metrics?.denominators?.scored); if (action === 'validate') toast('Saved artifact validation completed.'); else if (failures && !scored) toast(`${provider.toUpperCase()} evaluation failed. Check key, model access, or quota.`); else toast(`${model} evaluation finished · ${scored} scored · ${failures} request errors.`); });
+    await watchJob(job_id, async (job) => { await loadRuns(); const metrics = job.result?.result; const failures = num(metrics?.state_counts?.request_error); const invalid = num(metrics?.state_counts?.invalid_response); const scored = num(metrics?.denominators?.scored); if (action === 'validate') toast('Saved artifact validation completed.'); else if (failures && !scored) toast(`${provider.toUpperCase()} evaluation failed. Check key, model access, or quota.`); else toast(`${model} evaluation finished · ${scored} scored · ${invalid} malformed · ${failures} request errors.`); });
   } catch (error) { toast(error.message); }
   finally { button.disabled = false; button.textContent = original; }
 }
@@ -253,6 +263,7 @@ async function generate(event) {
       $('#new-task-gallery').innerHTML = tasks.slice(0, 8).map(renderTaskCard).join('');
       attachTaskCardBehaviors(result.run);
       toast(`Generation complete: ${result.accepted ?? payload.count} tasks saved and validated.`);
+      $('#seed').value = String(freshSeed());
     });
   } catch (error) {
     $('#generation-result').hidden = false;
@@ -273,4 +284,5 @@ $('#refresh').addEventListener('click', loadRuns);
 $('#run-refresh').addEventListener('click', loadRuns);
 loadStatus().catch((error) => toast(error.message)).finally(loadRuns);
 loadConfigs().catch((error) => { $('#config').innerHTML = '<option value="">Could not load profiles</option>'; toast(error.message); });
-setInterval(() => { if (!state.runs.length) loadRuns(); }, 12000);
+$('#seed').value = String(freshSeed());
+setInterval(() => { if (!state.runs.length) { loadStatus(); loadRuns(); } }, 12000);

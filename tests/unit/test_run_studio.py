@@ -17,6 +17,24 @@ def test_judge_profiles_are_curated_and_have_explicit_limits() -> None:
         assert profile["description"]
 
 
+def test_public_runs_are_hidden_until_all_artifacts_are_ready(tmp_path) -> None:
+    assert run_studio._run_ready(tmp_path) is False
+    for relative in (
+        "manifest.json",
+        "tasks.jsonl",
+        "validation_report.json",
+        "report/index.html",
+    ):
+        path = tmp_path / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("{}", encoding="utf-8")
+    assert run_studio._run_ready(tmp_path) is True
+
+
+def test_live_evaluations_have_an_estimated_cost_ceiling() -> None:
+    assert run_studio.MAX_LIVE_EVALUATION_USD == 0.25
+
+
 def test_run_summary_uses_validation_result_instead_of_report_presence(tmp_path) -> None:
     (tmp_path / "manifest.json").write_text(
         json.dumps(

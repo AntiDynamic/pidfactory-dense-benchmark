@@ -252,7 +252,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
             )
         self.reasoning_effort = reasoning_effort
         super().__init__(**kwargs)
-        self.generation_settings = {}
+        self.generation_settings = {"temperature": self.temperature}
         if self.max_tokens is not None:
             self.generation_settings["max_output_tokens"] = self.max_tokens
 
@@ -285,6 +285,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
                 }
             },
             "store": False,
+            "temperature": self.temperature,
         }
         if self.max_tokens is not None:
             body["max_output_tokens"] = self.max_tokens
@@ -328,7 +329,7 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)
         self.endpoint = self.endpoint.format(model=self.model)
-        self.generation_settings = {"thinking_budget": 128}
+        self.generation_settings = {"temperature": self.temperature, "thinking_budget": 128}
         if self.max_tokens is not None:
             self.generation_settings["max_output_tokens"] = self.max_tokens
 
@@ -347,7 +348,7 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
         ]
         generation_config: dict[str, Any] = {
             "responseMimeType": "application/json",
-            "responseJsonSchema": request.response_schema,
+            "temperature": self.temperature,
         }
         generation_config["thinkingConfig"] = {"thinkingBudget": 128}
         if self.max_tokens is not None:
