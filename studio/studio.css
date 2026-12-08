@@ -264,7 +264,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .api-key-fields { grid-template-columns: 1fr; gap: 9px; }
   .metric { padding: 13px; }
   .metric-value { font-size: 23px; }
-  .dashboard-grid, .generation-layout, .runs-layout { grid-template-columns: 1fr; }
+  .dashboard-grid, .generation-layout { grid-template-columns: minmax(0, 1fr); }
+  .runs-layout { grid-template-columns: minmax(0, 1fr); }
+  .run-list-card, .run-detail { min-width: 0; }
   .comparison-card, .recent-card, .form-card, .profile-card { padding: 17px; }
   .how-card { display: block; padding: 19px; }
   .workflow { min-width: 0; gap: 8px; margin-top: 19px; }
@@ -277,6 +279,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .empty-state { padding: 55px 15px; }
   .detail-top { display: block; }
   .detail-actions { justify-content: flex-start; margin-top: 12px; }
+  .detail-actions select { min-width: 0; max-width: 100%; }
   .task-grid.compact { grid-template-columns: 1fr; }
   .chart-row { grid-template-columns: minmax(90px, 125px) minmax(35px, 1fr) 38px; gap: 7px; }
 }
