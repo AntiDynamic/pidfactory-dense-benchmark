@@ -1,0 +1,7 @@
+{
+  "schema_version": "pidfactory-seed-request-1",
+  "request_id": "seed-00d8be4b21a1",
+  "question": "How many pump symbols are shown in this drawing?",
+  "image": "diagram.png",
+  "response_type": "integer"
+}

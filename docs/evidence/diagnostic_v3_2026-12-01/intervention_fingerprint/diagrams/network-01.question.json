@@ -1,0 +1,23 @@
+{
+  "family": "path",
+  "prompt": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+  "answer": false,
+  "answer_type": "boolean",
+  "accepted_answers": [
+    false
+  ],
+  "solution": "A directed process-piping route does not exist in the depicted graph.",
+  "program": "reachable_process",
+  "arguments": {
+    "source_id": "IN4123",
+    "target_id": "OUT5030"
+  },
+  "component_ids": [
+    "IN4123",
+    "OUT5030"
+  ],
+  "edge_ids": [],
+  "difficulty": {
+    "intervention_variables": 3
+  }
+}

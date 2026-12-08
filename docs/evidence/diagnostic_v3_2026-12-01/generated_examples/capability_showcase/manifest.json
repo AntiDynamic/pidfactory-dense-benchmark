@@ -1,0 +1,577 @@
+{
+  "canonical": {
+    "content_includes_timestamps": false,
+    "render_hash": "5d19ad21698ed914a912d572d1726617d882f6d07e9d554f42c08748267d1e2d",
+    "semantic_hash": "423077994b0ca6ff9220b29aec17d22b5c5f8687c60f4ff54fd43d0f763da376"
+  },
+  "config": {
+    "balance_families": false,
+    "count": 12,
+    "debug_overlays": false,
+    "families": [
+      "path",
+      "bypass",
+      "crossing",
+      "instrument",
+      "control"
+    ],
+    "font_size": 14,
+    "grammar_profile": "diagnostic_v3",
+    "image_height": 1000,
+    "image_profile": "benchmark_clean",
+    "image_width": 1600,
+    "max_attempts": 240,
+    "max_components": 40,
+    "output_dir": "runs/capability_image_showcase_verified_20261201",
+    "patterns": [
+      "transfer",
+      "split_merge",
+      "bypass",
+      "measurement_control",
+      "exchanger_bypass",
+      "crossing",
+      "multi_stage",
+      "parallel_equipment",
+      "serial_chain"
+    ],
+    "rewrite_operators": [
+      "insert_inline_isolation_valve",
+      "insert_measurement_association",
+      "insert_inline_control_valve",
+      "attach_control_loop",
+      "insert_valve_bypass",
+      "insert_equipment_stage"
+    ],
+    "rewrite_steps_max": 3,
+    "rewrite_steps_min": 0,
+    "schema_version": "1.0",
+    "seed": 91207,
+    "svg_height": 750,
+    "svg_width": 1200,
+    "target_capabilities": [
+      "crossing_junction_discrimination",
+      "multi_hop_connectivity",
+      "constrained_reachability",
+      "instrument_control_tracing"
+    ],
+    "target_path_lengths": []
+  },
+  "counterfactual_changed_edge_ids": [],
+  "counts": {
+    "accepted": 12,
+    "attempts": 14,
+    "boolean_answer_counts": {
+      "bypass": {
+        "false": 2,
+        "true": 1
+      },
+      "crossing": {
+        "false": 2,
+        "true": 1
+      }
+    },
+    "boolean_quota_misses": {
+      "bypass": 0,
+      "crossing": 0
+    },
+    "boolean_quota_relaxed": {},
+    "capability_counts": {
+      "constrained_reachability": 3,
+      "crossing_junction_discrimination": 3,
+      "instrument_control_tracing": 3,
+      "multi_hop_connectivity": 3
+    },
+    "complexity_bands": {
+      "hard": 2,
+      "moderate": 10
+    },
+    "crossing_reconciliations": {
+      "unchanged": 12
+    },
+    "family_counts": {
+      "bypass": 3,
+      "crossing": 3,
+      "instrument": 3,
+      "path": 3
+    },
+    "layout_keys": {
+      "base": 12
+    },
+    "max_attempts": 240,
+    "pattern_counts": {
+      "bypass": 2,
+      "crossing": 2,
+      "exchanger_bypass": 1,
+      "measurement_control": 3,
+      "multi_stage": 1,
+      "serial_chain": 2,
+      "split_merge": 1
+    },
+    "reject_reason_counts": {
+      "layout_infeasible": 2
+    },
+    "rejected": 2,
+    "rewrite_operator_counts": {
+      "insert_equipment_stage": 1,
+      "insert_inline_control_valve": 2,
+      "insert_inline_isolation_valve": 1,
+      "insert_valve_bypass": 2
+    },
+    "rewrite_step_counts": {
+      "0": 7,
+      "1": 1,
+      "2": 2,
+      "3": 2
+    }
+  },
+  "diversity": {
+    "distinct_graphs": 12,
+    "distinct_patterns": 7,
+    "distinct_question_families": 4,
+    "hard_negative_examples": [
+      {
+        "first": "t-d677205abd05b14f",
+        "second": "t-767d8ff526a91479",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-d677205abd05b14f",
+        "second": "t-96f056572073a5ee",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-d677205abd05b14f",
+        "second": "t-7b4a68b73798b242",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-767d8ff526a91479",
+        "second": "t-7b4a68b73798b242",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-96f056572073a5ee",
+        "second": "t-7b4a68b73798b242",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      }
+    ],
+    "hard_negative_pairs": 5,
+    "layout_class_sizes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "layout_distinct_graph_count": 12,
+    "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+    "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+    "structural_distributions": {
+      "branch_node_count_histogram": {
+        "0": 3,
+        "1": 9
+      },
+      "cycle_node_count_histogram": {
+        "0": 12
+      },
+      "declared_crossing_count_histogram": {
+        "0": 9,
+        "1": 2,
+        "2": 1
+      },
+      "degree_histogram": {
+        "1": 25,
+        "2": 42,
+        "3": 15
+      },
+      "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+      "longest_path_depth_histogram": {
+        "2": 2,
+        "4": 4,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "10": 1
+      }
+    },
+    "tag_distinct_graph_count": 12,
+    "tag_distinct_is_topology_distinct": false,
+    "tag_regularity": {
+      "arithmetic_sequences": [],
+      "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+      "numeric_suffix_fraction": 0.939024,
+      "tags_total": 82,
+      "tags_with_numeric_suffix": 77
+    },
+    "topology_and_layout_distinct_count": 12,
+    "topology_class_sizes": [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "topology_classes": [
+      {
+        "member_ids": [
+          "t-d677205abd05b14f"
+        ],
+        "representative_id": "t-d677205abd05b14f",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-3bc59359006b1e24"
+        ],
+        "representative_id": "t-3bc59359006b1e24",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-767d8ff526a91479",
+          "t-96f056572073a5ee"
+        ],
+        "representative_id": "t-767d8ff526a91479",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-87c65ec2f24247c7"
+        ],
+        "representative_id": "t-87c65ec2f24247c7",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-3d86378fb4de4945",
+          "t-45d5c653e04d48d3"
+        ],
+        "representative_id": "t-3d86378fb4de4945",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-ae5522a118ec9c20"
+        ],
+        "representative_id": "t-ae5522a118ec9c20",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-70b72772b90f3346",
+          "t-c998403e1a1a5ce4"
+        ],
+        "representative_id": "t-70b72772b90f3346",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-e64f9bfbc47a0fc5"
+        ],
+        "representative_id": "t-e64f9bfbc47a0fc5",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-7b4a68b73798b242"
+        ],
+        "representative_id": "t-7b4a68b73798b242",
+        "size": 1
+      }
+    ],
+    "topology_distinct_graph_count": 9
+  },
+  "environment": {
+    "cairosvg": "2.9.1",
+    "generator_version": "0.1.0",
+    "networkx": "3.7",
+    "pillow": "13.0.0",
+    "platform": "Linux-7.2.15-4-omarchy-x86_64-with-glibc2.44",
+    "pydantic": "2.14.4",
+    "python": "3.13.15",
+    "pyyaml": "6.0.4",
+    "rich": "14.3.4",
+    "svgwrite": "1.4.3",
+    "typer": "0.29.2"
+  },
+  "family_quota": {
+    "achieved": {
+      "bypass": 3,
+      "crossing": 3,
+      "instrument": 3,
+      "path": 3
+    },
+    "enabled": false,
+    "families_met": 0,
+    "targets": {}
+  },
+  "generator_version": "0.1.0",
+  "layout_diagnostics": {
+    "astar_expansions": 528,
+    "astar_fallbacks_count": 1,
+    "candidate_evaluations": 3241,
+    "candidate_rejections": 7,
+    "hard_conflict_edges_count": 0,
+    "label_conflicts_count": 0,
+    "label_retries": 229,
+    "routing_work_units": 3769,
+    "stale_waypoints_discarded_count": 3
+  },
+  "manifest_sha256": "05fa320336df161b0cee7c309a37ae76face189f62f2e40b40d8597d8c7480b1",
+  "pairs": [
+    {
+      "answer_equal": true,
+      "base_answer": true,
+      "base_graph_hash": "477db201896d91aeeabfbe18b66c1d1ea2ecfb069886ed695a8606ebc96e2157",
+      "base_image_ref": "diagrams/split_merge-5391.png",
+      "base_png_hash": "001d3ad1141325f774db6654a536eb6d3fc8d938ecae14a40a572ffdb078623a",
+      "base_svg_hash": "e6dd442876ea72a045da009def9b8b1e7e5a99c167c6d657b4d1bcf0f2ef08b1",
+      "base_task_id": "t-d677205abd05b14f",
+      "base_view_box": [
+        34.98,
+        37.882,
+        979.577,
+        612.235
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-001",
+      "pair_type": "layout_invariant",
+      "variant_answer": true,
+      "variant_graph_hash": "477db201896d91aeeabfbe18b66c1d1ea2ecfb069886ed695a8606ebc96e2157",
+      "variant_image_ref": "pairs/split_merge-5391-mirror.png",
+      "variant_png_hash": "001b9558be6148d64532e93b6ca19e5db44c64bbce583f25f008113bb9eb4b75",
+      "variant_svg_hash": "86c5d701201253c40345d3f029567196061fa13903d1e8e0ebe624a3c3daa5f1",
+      "variant_task_id": "t-d677205abd05b14f-mirror",
+      "variant_view_box": [
+        34.98,
+        111.882,
+        979.577,
+        612.235
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": 7,
+      "base_graph_hash": "a024e55cfdf723e704656ee03fd073a6bc601271de86428e74fdb823581c55a2",
+      "base_image_ref": "diagrams/serial_chain-6902-rw5959f3c3.png",
+      "base_png_hash": "714045b0c9078ae92ff3dbc3a62173704e9727011b928a7c42aed7caac471644",
+      "base_svg_hash": "e26550315d93e5008389bea4f0838ce4f806b77577abe25361ce4a90ac35adce",
+      "base_task_id": "t-3bc59359006b1e24",
+      "base_view_box": [
+        0.0,
+        0.0,
+        1200.0,
+        750.0
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-002",
+      "pair_type": "layout_invariant",
+      "variant_answer": 7,
+      "variant_graph_hash": "a024e55cfdf723e704656ee03fd073a6bc601271de86428e74fdb823581c55a2",
+      "variant_image_ref": "pairs/serial_chain-6902-rw5959f3c3-mirror.png",
+      "variant_png_hash": "a398182f98f0a2fec0ce2ac50aa3583591cb6c727380f745e4ea5c5b74556542",
+      "variant_svg_hash": "d9328b797d5ebfda598b4e268350bd94561e6105a4a65b65281e4e40506eea4f",
+      "variant_task_id": "t-3bc59359006b1e24-mirror",
+      "variant_view_box": [
+        0.0,
+        0.0,
+        1200.0,
+        750.0
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": "PT-6714",
+      "base_graph_hash": "6b1bb3922c8155b33d37d1265f558bc00b52d258d18967415ad0efec7068ec6e",
+      "base_image_ref": "diagrams/measurement_control-6710-rwc0f23d3d.png",
+      "base_png_hash": "6c5d3917276b150e93d1842b7266f3a7f2a2d60fd835a348562353487adc3e32",
+      "base_svg_hash": "aa581ec57477c17a30f1c1911054e025ba5a0b35afce4c48f7cd62226a300c85",
+      "base_task_id": "t-87c65ec2f24247c7",
+      "base_view_box": [
+        51.0,
+        39.264,
+        893.556,
+        558.473
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-003",
+      "pair_type": "layout_invariant",
+      "variant_answer": "PT-6714",
+      "variant_graph_hash": "6b1bb3922c8155b33d37d1265f558bc00b52d258d18967415ad0efec7068ec6e",
+      "variant_image_ref": "pairs/measurement_control-6710-rwc0f23d3d-mirror.png",
+      "variant_png_hash": "c068e7d6f6d9471b532e93d3996fdfc908a4224ec851a50d08f95368d5128eb7",
+      "variant_svg_hash": "3bb288d9190304a7c61ad119f5a93a007bc4eac00d937263e46502ae61f53a22",
+      "variant_task_id": "t-87c65ec2f24247c7-mirror",
+      "variant_view_box": [
+        51.0,
+        191.527,
+        893.556,
+        558.473
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": false,
+      "base_graph_hash": "d1a0010b2d102f59b130b0bcd49175c077dc713ebc9773e3457867960eb562c7",
+      "base_image_ref": "diagrams/crossing-2069.png",
+      "base_png_hash": "edf96cd99f31ce5d0185fe7f411019dcb062142ef07e4f3aafda0efc249d25fa",
+      "base_svg_hash": "afea982857ad98971af677842cb1909d4f88f71ee0795c2c7176b06093236207",
+      "base_task_id": "t-3d86378fb4de4945",
+      "base_view_box": [
+        24.98,
+        44.757,
+        1029.577,
+        643.485
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-004",
+      "pair_type": "layout_invariant",
+      "variant_answer": false,
+      "variant_graph_hash": "d1a0010b2d102f59b130b0bcd49175c077dc713ebc9773e3457867960eb562c7",
+      "variant_image_ref": "pairs/crossing-2069-mirror.png",
+      "variant_png_hash": "31cd91793881687b3900f7c4a01cb041390c85aac736d87647809d4cbef5b406",
+      "variant_svg_hash": "25f0d94e4ed422fdb4b669ae9aacd9b859ca35a59326afa2d5bf48acea97b12e",
+      "variant_task_id": "t-3d86378fb4de4945-mirror",
+      "variant_view_box": [
+        24.98,
+        94.757,
+        1029.577,
+        643.485
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": "PT-7930",
+      "base_graph_hash": "15cb56845edfbace238319b1c3bd679e8d1371fbf0c971a396364734c647e460",
+      "base_image_ref": "diagrams/measurement_control-7926.png",
+      "base_png_hash": "bc133b14a576ea04a5fca24f82ebda5351e9bf304102ecbc140247d0abf6af0b",
+      "base_svg_hash": "9451fefb3ba250155709522ca6cf9649389ed40dd5fd9b82f45b40de87888fb0",
+      "base_task_id": "t-70b72772b90f3346",
+      "base_view_box": [
+        51.0,
+        39.264,
+        893.556,
+        558.473
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-005",
+      "pair_type": "layout_invariant",
+      "variant_answer": "PT-7930",
+      "variant_graph_hash": "15cb56845edfbace238319b1c3bd679e8d1371fbf0c971a396364734c647e460",
+      "variant_image_ref": "pairs/measurement_control-7926-mirror.png",
+      "variant_png_hash": "991a48330e0348aabcb3d31701cf7bec097209b238c7b203c385ef31d75a0f3e",
+      "variant_svg_hash": "1cc0fb024179002a42659f9707cca228e97a3cb3e015531b4ca2f53997785d83",
+      "variant_task_id": "t-70b72772b90f3346-mirror",
+      "variant_view_box": [
+        51.0,
+        191.527,
+        893.556,
+        558.473
+      ]
+    }
+  ],
+  "rewrites": {
+    "complexity_bands": {
+      "hard": 2,
+      "moderate": 10
+    },
+    "operator_counts": {
+      "insert_equipment_stage": 1,
+      "insert_inline_control_valve": 2,
+      "insert_inline_isolation_valve": 1,
+      "insert_valve_bypass": 2
+    },
+    "rule_profile": "educational_synthetic_v1",
+    "steps_histogram": {
+      "0": 7,
+      "1": 1,
+      "2": 2,
+      "3": 2
+    }
+  },
+  "schema_version": "1.0",
+  "visual_quality": {
+    "authorized_port_contacts": 170,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 17,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  }
+}

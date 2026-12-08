@@ -1,0 +1,11 @@
+{
+  "accepted_tasks": 96,
+  "attempts": 244,
+  "generator_source_commit": "e9c6c8f7616a4e9d6d5a4243b9d0a3613acf9a20",
+  "graph_groups": 96,
+  "saved_artifact_validation": "passed for 96 tasks and 5 pair variants",
+  "seed": 20261204,
+  "shortcut_audit_source_commit": "17b32813c1ddd90bac6e0bf34a41d40154ad7738",
+  "shortcut_screen_schema": "2.0; no flags; see shortcuts.json",
+  "topology_classes": 45
+}

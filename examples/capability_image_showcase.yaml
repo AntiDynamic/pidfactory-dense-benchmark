@@ -1,0 +1,19 @@
+schema_version: "1.0"
+seed: 91207
+count: 12
+max_attempts: 240
+grammar_profile: diagnostic_v3
+families:
+  - path
+  - bypass
+  - crossing
+  - instrument
+  - control
+target_capabilities:
+  - crossing_junction_discrimination
+  - multi_hop_connectivity
+  - constrained_reachability
+  - instrument_control_tracing
+rewrite_steps_min: 0
+rewrite_steps_max: 3
+max_components: 40

@@ -1,0 +1,3948 @@
+{
+  "schema_version": "pid2graph-seed-1",
+  "source_path": "pid2graph_open100_03_medium.graphml",
+  "source_sha256": "2da92f64aaf3dbd611e14585ba23c948307ba1770c4ed945be4adb33f11f67ae",
+  "source_graph_semantics": "undirected_symbol_and_connector_annotations",
+  "direction_policy": "unknown; no flow direction imported",
+  "width": 1588.12,
+  "height": 1028.54,
+  "class_counts": {
+    "arrow": 15,
+    "background": 4,
+    "connector": 152,
+    "crossing": 36,
+    "general": 20,
+    "inlet/outlet": 3,
+    "instrumentation": 31,
+    "pump": 2,
+    "tank": 2,
+    "valve": 15
+  },
+  "physical_class_counts": {
+    "general": 20,
+    "inlet/outlet": 3,
+    "instrumentation": 31,
+    "pump": 2,
+    "tank": 2,
+    "valve": 15
+  },
+  "nodes": [
+    {
+      "id": "arrow1",
+      "label": "arrow",
+      "xmin": 435.2,
+      "ymin": 1133.9,
+      "xmax": 443.81,
+      "ymax": 1145.2,
+      "degree": 2
+    },
+    {
+      "id": "arrow2",
+      "label": "arrow",
+      "xmin": 938.16,
+      "ymin": 1141.49,
+      "xmax": 950.2,
+      "ymax": 1151.6,
+      "degree": 2
+    },
+    {
+      "id": "arrow36",
+      "label": "arrow",
+      "xmin": 937.79,
+      "ymin": 814.05,
+      "xmax": 949.8,
+      "ymax": 822.4,
+      "degree": 2
+    },
+    {
+      "id": "arrow4",
+      "label": "arrow",
+      "xmin": 947.02,
+      "ymin": 974.77,
+      "xmax": 956.5,
+      "ymax": 987.7,
+      "degree": 2
+    },
+    {
+      "id": "arrow47",
+      "label": "arrow",
+      "xmin": 1157.81,
+      "ymin": 961.31,
+      "xmax": 1170.8,
+      "ymax": 971.42,
+      "degree": 2
+    },
+    {
+      "id": "arrow5",
+      "label": "arrow",
+      "xmin": 1050.04,
+      "ymin": 326.4,
+      "xmax": 1060.16,
+      "ymax": 338.08,
+      "degree": 2
+    },
+    {
+      "id": "arrow56",
+      "label": "arrow",
+      "xmin": 1225.8,
+      "ymin": 800.83,
+      "xmax": 1237.9,
+      "ymax": 810.93,
+      "degree": 2
+    },
+    {
+      "id": "arrow58",
+      "label": "arrow",
+      "xmin": 644.8,
+      "ymin": 1148.25,
+      "xmax": 652.31,
+      "ymax": 1159.3,
+      "degree": 2
+    },
+    {
+      "id": "arrow63",
+      "label": "arrow",
+      "xmin": 643.04,
+      "ymin": 820.4,
+      "xmax": 653.16,
+      "ymax": 831.4,
+      "degree": 2
+    },
+    {
+      "id": "arrow65",
+      "label": "arrow",
+      "xmin": 997.79,
+      "ymin": 494.86,
+      "xmax": 1007.92,
+      "ymax": 510.68,
+      "degree": 2
+    },
+    {
+      "id": "arrow7",
+      "label": "arrow",
+      "xmin": 1132.0,
+      "ymin": 807.19,
+      "xmax": 1140.19,
+      "ymax": 819.4,
+      "degree": 2
+    },
+    {
+      "id": "arrow70",
+      "label": "arrow",
+      "xmin": 1081.97,
+      "ymin": 509.91,
+      "xmax": 1092.1,
+      "ymax": 525.72,
+      "degree": 2
+    },
+    {
+      "id": "arrow72",
+      "label": "arrow",
+      "xmin": 1240.9,
+      "ymin": 929.46,
+      "xmax": 1253.98,
+      "ymax": 939.57,
+      "degree": 2
+    },
+    {
+      "id": "arrow84",
+      "label": "arrow",
+      "xmin": 602.1,
+      "ymin": 1142.3,
+      "xmax": 613.79,
+      "ymax": 1151.2,
+      "degree": 2
+    },
+    {
+      "id": "arrow92",
+      "label": "arrow",
+      "xmin": 601.32,
+      "ymin": 813.07,
+      "xmax": 613.4,
+      "ymax": 823.18,
+      "degree": 2
+    },
+    {
+      "id": "background6",
+      "label": "background",
+      "xmin": 0.0,
+      "ymin": 0.0,
+      "xmax": 2290.0,
+      "ymax": 42.19,
+      "degree": 0
+    },
+    {
+      "id": "background64",
+      "label": "background",
+      "xmin": 1945.53,
+      "ymin": 0.0,
+      "xmax": 2290.0,
+      "ymax": 1536.0,
+      "degree": 0
+    },
+    {
+      "id": "background80",
+      "label": "background",
+      "xmin": 0.0,
+      "ymin": 1494.1,
+      "xmax": 2285.51,
+      "ymax": 1536.0,
+      "degree": 0
+    },
+    {
+      "id": "background81",
+      "label": "background",
+      "xmin": 0.0,
+      "ymin": 0.0,
+      "xmax": 33.65,
+      "ymax": 1536.0,
+      "degree": 0
+    },
+    {
+      "id": "connector100",
+      "label": "connector",
+      "xmin": 563.0,
+      "ymin": 784.0,
+      "xmax": 571.0,
+      "ymax": 792.0,
+      "degree": 2
+    },
+    {
+      "id": "connector102",
+      "label": "connector",
+      "xmin": 675.0,
+      "ymin": 493.0,
+      "xmax": 683.0,
+      "ymax": 501.0,
+      "degree": 2
+    },
+    {
+      "id": "connector103",
+      "label": "connector",
+      "xmin": 676.0,
+      "ymin": 480.0,
+      "xmax": 684.0,
+      "ymax": 488.0,
+      "degree": 2
+    },
+    {
+      "id": "connector104",
+      "label": "connector",
+      "xmin": 500.0,
+      "ymin": 1143.0,
+      "xmax": 508.0,
+      "ymax": 1151.0,
+      "degree": 2
+    },
+    {
+      "id": "connector106",
+      "label": "connector",
+      "xmin": 523.0,
+      "ymin": 349.0,
+      "xmax": 531.0,
+      "ymax": 357.0,
+      "degree": 2
+    },
+    {
+      "id": "connector107",
+      "label": "connector",
+      "xmin": 524.0,
+      "ymin": 340.0,
+      "xmax": 532.0,
+      "ymax": 348.0,
+      "degree": 2
+    },
+    {
+      "id": "connector108",
+      "label": "connector",
+      "xmin": 1260.0,
+      "ymin": 963.0,
+      "xmax": 1268.0,
+      "ymax": 971.0,
+      "degree": 2
+    },
+    {
+      "id": "connector110",
+      "label": "connector",
+      "xmin": 796.0,
+      "ymin": 814.0,
+      "xmax": 804.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "connector111",
+      "label": "connector",
+      "xmin": 834.0,
+      "ymin": 813.0,
+      "xmax": 842.0,
+      "ymax": 821.0,
+      "degree": 2
+    },
+    {
+      "id": "connector112",
+      "label": "connector",
+      "xmin": 597.0,
+      "ymin": 814.0,
+      "xmax": 605.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "connector113",
+      "label": "connector",
+      "xmin": 611.0,
+      "ymin": 493.0,
+      "xmax": 619.0,
+      "ymax": 501.0,
+      "degree": 2
+    },
+    {
+      "id": "connector114",
+      "label": "connector",
+      "xmin": 612.0,
+      "ymin": 432.0,
+      "xmax": 620.0,
+      "ymax": 440.0,
+      "degree": 2
+    },
+    {
+      "id": "connector115",
+      "label": "connector",
+      "xmin": 1133.0,
+      "ymin": 803.0,
+      "xmax": 1141.0,
+      "ymax": 811.0,
+      "degree": 2
+    },
+    {
+      "id": "connector118",
+      "label": "connector",
+      "xmin": 644.0,
+      "ymin": 1144.0,
+      "xmax": 652.0,
+      "ymax": 1152.0,
+      "degree": 2
+    },
+    {
+      "id": "connector123",
+      "label": "connector",
+      "xmin": 1051.0,
+      "ymin": 322.0,
+      "xmax": 1059.0,
+      "ymax": 330.0,
+      "degree": 2
+    },
+    {
+      "id": "connector124",
+      "label": "connector",
+      "xmin": 1746.0,
+      "ymin": 319.0,
+      "xmax": 1754.0,
+      "ymax": 327.0,
+      "degree": 2
+    },
+    {
+      "id": "connector126",
+      "label": "connector",
+      "xmin": 816.0,
+      "ymin": 479.0,
+      "xmax": 824.0,
+      "ymax": 487.0,
+      "degree": 2
+    },
+    {
+      "id": "connector128",
+      "label": "connector",
+      "xmin": 1052.0,
+      "ymin": 334.0,
+      "xmax": 1060.0,
+      "ymax": 342.0,
+      "degree": 2
+    },
+    {
+      "id": "connector129",
+      "label": "connector",
+      "xmin": 1051.0,
+      "ymin": 913.0,
+      "xmax": 1059.0,
+      "ymax": 921.0,
+      "degree": 2
+    },
+    {
+      "id": "connector130",
+      "label": "connector",
+      "xmin": 1164.0,
+      "ymin": 775.0,
+      "xmax": 1172.0,
+      "ymax": 783.0,
+      "degree": 2
+    },
+    {
+      "id": "connector131",
+      "label": "connector",
+      "xmin": 746.0,
+      "ymin": 623.0,
+      "xmax": 754.0,
+      "ymax": 631.0,
+      "degree": 2
+    },
+    {
+      "id": "connector133",
+      "label": "connector",
+      "xmin": 1297.0,
+      "ymin": 962.0,
+      "xmax": 1305.0,
+      "ymax": 970.0,
+      "degree": 2
+    },
+    {
+      "id": "connector134",
+      "label": "connector",
+      "xmin": 1279.0,
+      "ymin": 962.0,
+      "xmax": 1287.0,
+      "ymax": 970.0,
+      "degree": 2
+    },
+    {
+      "id": "connector135",
+      "label": "connector",
+      "xmin": 524.0,
+      "ymin": 440.0,
+      "xmax": 532.0,
+      "ymax": 448.0,
+      "degree": 2
+    },
+    {
+      "id": "connector136",
+      "label": "connector",
+      "xmin": 523.0,
+      "ymin": 432.0,
+      "xmax": 531.0,
+      "ymax": 440.0,
+      "degree": 2
+    },
+    {
+      "id": "connector137",
+      "label": "connector",
+      "xmin": 1508.0,
+      "ymin": 980.0,
+      "xmax": 1516.0,
+      "ymax": 988.0,
+      "degree": 2
+    },
+    {
+      "id": "connector138",
+      "label": "connector",
+      "xmin": 1509.0,
+      "ymin": 982.0,
+      "xmax": 1517.0,
+      "ymax": 990.0,
+      "degree": 2
+    },
+    {
+      "id": "connector139",
+      "label": "connector",
+      "xmin": 1123.0,
+      "ymin": 895.0,
+      "xmax": 1131.0,
+      "ymax": 903.0,
+      "degree": 2
+    },
+    {
+      "id": "connector140",
+      "label": "connector",
+      "xmin": 1126.0,
+      "ymin": 892.0,
+      "xmax": 1134.0,
+      "ymax": 900.0,
+      "degree": 2
+    },
+    {
+      "id": "connector141",
+      "label": "connector",
+      "xmin": 1204.0,
+      "ymin": 948.0,
+      "xmax": 1212.0,
+      "ymax": 956.0,
+      "degree": 2
+    },
+    {
+      "id": "connector142",
+      "label": "connector",
+      "xmin": 734.0,
+      "ymin": 622.0,
+      "xmax": 742.0,
+      "ymax": 630.0,
+      "degree": 2
+    },
+    {
+      "id": "connector143",
+      "label": "connector",
+      "xmin": 733.0,
+      "ymin": 622.0,
+      "xmax": 741.0,
+      "ymax": 630.0,
+      "degree": 2
+    },
+    {
+      "id": "connector144",
+      "label": "connector",
+      "xmin": 1250.0,
+      "ymin": 931.0,
+      "xmax": 1258.0,
+      "ymax": 939.0,
+      "degree": 2
+    },
+    {
+      "id": "connector145",
+      "label": "connector",
+      "xmin": 1260.0,
+      "ymin": 931.0,
+      "xmax": 1268.0,
+      "ymax": 939.0,
+      "degree": 2
+    },
+    {
+      "id": "connector146",
+      "label": "connector",
+      "xmin": 946.0,
+      "ymin": 814.0,
+      "xmax": 954.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "connector148",
+      "label": "connector",
+      "xmin": 1222.0,
+      "ymin": 802.0,
+      "xmax": 1230.0,
+      "ymax": 810.0,
+      "degree": 2
+    },
+    {
+      "id": "connector149",
+      "label": "connector",
+      "xmin": 855.0,
+      "ymin": 815.0,
+      "xmax": 863.0,
+      "ymax": 823.0,
+      "degree": 2
+    },
+    {
+      "id": "connector150",
+      "label": "connector",
+      "xmin": 934.0,
+      "ymin": 814.0,
+      "xmax": 942.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "connector151",
+      "label": "connector",
+      "xmin": 829.0,
+      "ymin": 1142.0,
+      "xmax": 837.0,
+      "ymax": 1150.0,
+      "degree": 2
+    },
+    {
+      "id": "connector152",
+      "label": "connector",
+      "xmin": 934.0,
+      "ymin": 1143.0,
+      "xmax": 942.0,
+      "ymax": 1151.0,
+      "degree": 2
+    },
+    {
+      "id": "connector153",
+      "label": "connector",
+      "xmin": 1363.0,
+      "ymin": 910.0,
+      "xmax": 1371.0,
+      "ymax": 918.0,
+      "degree": 2
+    },
+    {
+      "id": "connector154",
+      "label": "connector",
+      "xmin": 1363.0,
+      "ymin": 912.0,
+      "xmax": 1371.0,
+      "ymax": 920.0,
+      "degree": 2
+    },
+    {
+      "id": "connector155",
+      "label": "connector",
+      "xmin": 645.0,
+      "ymin": 862.0,
+      "xmax": 653.0,
+      "ymax": 870.0,
+      "degree": 2
+    },
+    {
+      "id": "connector156",
+      "label": "connector",
+      "xmin": 644.0,
+      "ymin": 827.0,
+      "xmax": 652.0,
+      "ymax": 835.0,
+      "degree": 2
+    },
+    {
+      "id": "connector157",
+      "label": "connector",
+      "xmin": 436.0,
+      "ymin": 1130.0,
+      "xmax": 444.0,
+      "ymax": 1138.0,
+      "degree": 2
+    },
+    {
+      "id": "connector159",
+      "label": "connector",
+      "xmin": 524.0,
+      "ymin": 493.0,
+      "xmax": 532.0,
+      "ymax": 501.0,
+      "degree": 2
+    },
+    {
+      "id": "connector160",
+      "label": "connector",
+      "xmin": 524.0,
+      "ymin": 484.0,
+      "xmax": 532.0,
+      "ymax": 492.0,
+      "degree": 2
+    },
+    {
+      "id": "connector161",
+      "label": "connector",
+      "xmin": 1082.0,
+      "ymin": 506.0,
+      "xmax": 1090.0,
+      "ymax": 514.0,
+      "degree": 2
+    },
+    {
+      "id": "connector162",
+      "label": "connector",
+      "xmin": 1745.0,
+      "ymin": 465.0,
+      "xmax": 1753.0,
+      "ymax": 473.0,
+      "degree": 2
+    },
+    {
+      "id": "connector164",
+      "label": "connector",
+      "xmin": 1405.0,
+      "ymin": 610.0,
+      "xmax": 1413.0,
+      "ymax": 618.0,
+      "degree": 2
+    },
+    {
+      "id": "connector166",
+      "label": "connector",
+      "xmin": 435.0,
+      "ymin": 672.0,
+      "xmax": 443.0,
+      "ymax": 680.0,
+      "degree": 2
+    },
+    {
+      "id": "connector168",
+      "label": "connector",
+      "xmin": 1132.0,
+      "ymin": 815.0,
+      "xmax": 1140.0,
+      "ymax": 823.0,
+      "degree": 2
+    },
+    {
+      "id": "connector169",
+      "label": "connector",
+      "xmin": 1133.0,
+      "ymin": 873.0,
+      "xmax": 1141.0,
+      "ymax": 881.0,
+      "degree": 2
+    },
+    {
+      "id": "connector171",
+      "label": "connector",
+      "xmin": 1745.0,
+      "ymin": 610.0,
+      "xmax": 1753.0,
+      "ymax": 618.0,
+      "degree": 2
+    },
+    {
+      "id": "connector172",
+      "label": "connector",
+      "xmin": 1475.0,
+      "ymin": 584.0,
+      "xmax": 1483.0,
+      "ymax": 592.0,
+      "degree": 2
+    },
+    {
+      "id": "connector173",
+      "label": "connector",
+      "xmin": 329.0,
+      "ymin": 526.0,
+      "xmax": 337.0,
+      "ymax": 534.0,
+      "degree": 2
+    },
+    {
+      "id": "connector174",
+      "label": "connector",
+      "xmin": 330.0,
+      "ymin": 526.0,
+      "xmax": 338.0,
+      "ymax": 534.0,
+      "degree": 2
+    },
+    {
+      "id": "connector175",
+      "label": "connector",
+      "xmin": 644.0,
+      "ymin": 816.0,
+      "xmax": 652.0,
+      "ymax": 824.0,
+      "degree": 2
+    },
+    {
+      "id": "connector178",
+      "label": "connector",
+      "xmin": 809.0,
+      "ymin": 1143.0,
+      "xmax": 817.0,
+      "ymax": 1151.0,
+      "degree": 2
+    },
+    {
+      "id": "connector179",
+      "label": "connector",
+      "xmin": 781.0,
+      "ymin": 1142.0,
+      "xmax": 789.0,
+      "ymax": 1150.0,
+      "degree": 2
+    },
+    {
+      "id": "connector180",
+      "label": "connector",
+      "xmin": 999.0,
+      "ymin": 491.0,
+      "xmax": 1007.0,
+      "ymax": 499.0,
+      "degree": 2
+    },
+    {
+      "id": "connector181",
+      "label": "connector",
+      "xmin": 890.0,
+      "ymin": 379.0,
+      "xmax": 898.0,
+      "ymax": 387.0,
+      "degree": 2
+    },
+    {
+      "id": "connector183",
+      "label": "connector",
+      "xmin": 1083.0,
+      "ymin": 932.0,
+      "xmax": 1091.0,
+      "ymax": 940.0,
+      "degree": 2
+    },
+    {
+      "id": "connector184",
+      "label": "connector",
+      "xmin": 1154.0,
+      "ymin": 963.0,
+      "xmax": 1162.0,
+      "ymax": 971.0,
+      "degree": 2
+    },
+    {
+      "id": "connector185",
+      "label": "connector",
+      "xmin": 562.0,
+      "ymin": 325.0,
+      "xmax": 570.0,
+      "ymax": 333.0,
+      "degree": 2
+    },
+    {
+      "id": "connector186",
+      "label": "connector",
+      "xmin": 562.0,
+      "ymin": 349.0,
+      "xmax": 570.0,
+      "ymax": 357.0,
+      "degree": 2
+    },
+    {
+      "id": "connector189",
+      "label": "connector",
+      "xmin": 818.0,
+      "ymin": 591.0,
+      "xmax": 826.0,
+      "ymax": 599.0,
+      "degree": 2
+    },
+    {
+      "id": "connector191",
+      "label": "connector",
+      "xmin": 691.0,
+      "ymin": 783.0,
+      "xmax": 699.0,
+      "ymax": 791.0,
+      "degree": 2
+    },
+    {
+      "id": "connector192",
+      "label": "connector",
+      "xmin": 509.0,
+      "ymin": 814.0,
+      "xmax": 517.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "connector193",
+      "label": "connector",
+      "xmin": 691.0,
+      "ymin": 1111.0,
+      "xmax": 699.0,
+      "ymax": 1119.0,
+      "degree": 2
+    },
+    {
+      "id": "connector194",
+      "label": "connector",
+      "xmin": 564.0,
+      "ymin": 1112.0,
+      "xmax": 572.0,
+      "ymax": 1120.0,
+      "degree": 2
+    },
+    {
+      "id": "connector195",
+      "label": "connector",
+      "xmin": 1305.0,
+      "ymin": 930.0,
+      "xmax": 1313.0,
+      "ymax": 938.0,
+      "degree": 2
+    },
+    {
+      "id": "connector196",
+      "label": "connector",
+      "xmin": 1313.0,
+      "ymin": 931.0,
+      "xmax": 1321.0,
+      "ymax": 939.0,
+      "degree": 2
+    },
+    {
+      "id": "connector197",
+      "label": "connector",
+      "xmin": 890.0,
+      "ymin": 366.0,
+      "xmax": 898.0,
+      "ymax": 374.0,
+      "degree": 2
+    },
+    {
+      "id": "connector198",
+      "label": "connector",
+      "xmin": 894.0,
+      "ymin": 360.0,
+      "xmax": 902.0,
+      "ymax": 368.0,
+      "degree": 2
+    },
+    {
+      "id": "connector199",
+      "label": "connector",
+      "xmin": 1279.0,
+      "ymin": 930.0,
+      "xmax": 1287.0,
+      "ymax": 938.0,
+      "degree": 2
+    },
+    {
+      "id": "connector200",
+      "label": "connector",
+      "xmin": 1298.0,
+      "ymin": 931.0,
+      "xmax": 1306.0,
+      "ymax": 939.0,
+      "degree": 2
+    },
+    {
+      "id": "connector201",
+      "label": "connector",
+      "xmin": 436.0,
+      "ymin": 663.0,
+      "xmax": 444.0,
+      "ymax": 671.0,
+      "degree": 2
+    },
+    {
+      "id": "connector202",
+      "label": "connector",
+      "xmin": 435.0,
+      "ymin": 657.0,
+      "xmax": 443.0,
+      "ymax": 665.0,
+      "degree": 2
+    },
+    {
+      "id": "connector203",
+      "label": "connector",
+      "xmin": 490.0,
+      "ymin": 815.0,
+      "xmax": 498.0,
+      "ymax": 823.0,
+      "degree": 2
+    },
+    {
+      "id": "connector204",
+      "label": "connector",
+      "xmin": 329.0,
+      "ymin": 623.0,
+      "xmax": 337.0,
+      "ymax": 631.0,
+      "degree": 2
+    },
+    {
+      "id": "connector205",
+      "label": "connector",
+      "xmin": 330.0,
+      "ymin": 622.0,
+      "xmax": 338.0,
+      "ymax": 630.0,
+      "degree": 2
+    },
+    {
+      "id": "connector206",
+      "label": "connector",
+      "xmin": 609.0,
+      "ymin": 814.0,
+      "xmax": 617.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "connector207",
+      "label": "connector",
+      "xmin": 612.0,
+      "ymin": 862.0,
+      "xmax": 620.0,
+      "ymax": 870.0,
+      "degree": 2
+    },
+    {
+      "id": "connector209",
+      "label": "connector",
+      "xmin": 1167.0,
+      "ymin": 962.0,
+      "xmax": 1175.0,
+      "ymax": 970.0,
+      "degree": 2
+    },
+    {
+      "id": "connector210",
+      "label": "connector",
+      "xmin": 1050.0,
+      "ymin": 932.0,
+      "xmax": 1058.0,
+      "ymax": 940.0,
+      "degree": 2
+    },
+    {
+      "id": "connector211",
+      "label": "connector",
+      "xmin": 452.0,
+      "ymin": 432.0,
+      "xmax": 460.0,
+      "ymax": 440.0,
+      "degree": 2
+    },
+    {
+      "id": "connector212",
+      "label": "connector",
+      "xmin": 451.0,
+      "ymin": 493.0,
+      "xmax": 459.0,
+      "ymax": 501.0,
+      "degree": 2
+    },
+    {
+      "id": "connector213",
+      "label": "connector",
+      "xmin": 1234.0,
+      "ymin": 802.0,
+      "xmax": 1242.0,
+      "ymax": 810.0,
+      "degree": 2
+    },
+    {
+      "id": "connector214",
+      "label": "connector",
+      "xmin": 523.0,
+      "ymin": 475.0,
+      "xmax": 531.0,
+      "ymax": 483.0,
+      "degree": 2
+    },
+    {
+      "id": "connector215",
+      "label": "connector",
+      "xmin": 524.0,
+      "ymin": 449.0,
+      "xmax": 532.0,
+      "ymax": 457.0,
+      "degree": 2
+    },
+    {
+      "id": "connector216",
+      "label": "connector",
+      "xmin": 777.0,
+      "ymin": 816.0,
+      "xmax": 785.0,
+      "ymax": 824.0,
+      "degree": 2
+    },
+    {
+      "id": "connector217",
+      "label": "connector",
+      "xmin": 765.0,
+      "ymin": 622.0,
+      "xmax": 773.0,
+      "ymax": 630.0,
+      "degree": 2
+    },
+    {
+      "id": "connector219",
+      "label": "connector",
+      "xmin": 490.0,
+      "ymin": 804.0,
+      "xmax": 498.0,
+      "ymax": 812.0,
+      "degree": 2
+    },
+    {
+      "id": "connector220",
+      "label": "connector",
+      "xmin": 490.0,
+      "ymin": 804.0,
+      "xmax": 498.0,
+      "ymax": 812.0,
+      "degree": 2
+    },
+    {
+      "id": "connector221",
+      "label": "connector",
+      "xmin": 598.0,
+      "ymin": 1143.0,
+      "xmax": 606.0,
+      "ymax": 1151.0,
+      "degree": 2
+    },
+    {
+      "id": "connector222",
+      "label": "connector",
+      "xmin": 665.0,
+      "ymin": 414.0,
+      "xmax": 673.0,
+      "ymax": 422.0,
+      "degree": 2
+    },
+    {
+      "id": "connector223",
+      "label": "connector",
+      "xmin": 670.0,
+      "ymin": 414.0,
+      "xmax": 678.0,
+      "ymax": 422.0,
+      "degree": 2
+    },
+    {
+      "id": "connector224",
+      "label": "connector",
+      "xmin": 985.0,
+      "ymin": 963.0,
+      "xmax": 993.0,
+      "ymax": 971.0,
+      "degree": 2
+    },
+    {
+      "id": "connector226",
+      "label": "connector",
+      "xmin": 1132.0,
+      "ymin": 892.0,
+      "xmax": 1140.0,
+      "ymax": 900.0,
+      "degree": 2
+    },
+    {
+      "id": "connector227",
+      "label": "connector",
+      "xmin": 701.0,
+      "ymin": 414.0,
+      "xmax": 709.0,
+      "ymax": 422.0,
+      "degree": 2
+    },
+    {
+      "id": "connector229",
+      "label": "connector",
+      "xmin": 763.0,
+      "ymin": 1143.0,
+      "xmax": 771.0,
+      "ymax": 1151.0,
+      "degree": 2
+    },
+    {
+      "id": "connector230",
+      "label": "connector",
+      "xmin": 1405.0,
+      "ymin": 597.0,
+      "xmax": 1413.0,
+      "ymax": 605.0,
+      "degree": 2
+    },
+    {
+      "id": "connector231",
+      "label": "connector",
+      "xmin": 1408.0,
+      "ymin": 591.0,
+      "xmax": 1416.0,
+      "ymax": 599.0,
+      "degree": 2
+    },
+    {
+      "id": "connector232",
+      "label": "connector",
+      "xmin": 972.0,
+      "ymin": 1067.0,
+      "xmax": 980.0,
+      "ymax": 1075.0,
+      "degree": 2
+    },
+    {
+      "id": "connector234",
+      "label": "connector",
+      "xmin": 631.0,
+      "ymin": 349.0,
+      "xmax": 639.0,
+      "ymax": 357.0,
+      "degree": 2
+    },
+    {
+      "id": "connector235",
+      "label": "connector",
+      "xmin": 631.0,
+      "ymin": 326.0,
+      "xmax": 639.0,
+      "ymax": 334.0,
+      "degree": 2
+    },
+    {
+      "id": "connector236",
+      "label": "connector",
+      "xmin": 435.0,
+      "ymin": 493.0,
+      "xmax": 443.0,
+      "ymax": 501.0,
+      "degree": 2
+    },
+    {
+      "id": "connector237",
+      "label": "connector",
+      "xmin": 435.0,
+      "ymin": 432.0,
+      "xmax": 443.0,
+      "ymax": 440.0,
+      "degree": 2
+    },
+    {
+      "id": "connector238",
+      "label": "connector",
+      "xmin": 948.0,
+      "ymin": 984.0,
+      "xmax": 956.0,
+      "ymax": 992.0,
+      "degree": 2
+    },
+    {
+      "id": "connector239",
+      "label": "connector",
+      "xmin": 482.0,
+      "ymin": 1133.0,
+      "xmax": 490.0,
+      "ymax": 1141.0,
+      "degree": 2
+    },
+    {
+      "id": "connector240",
+      "label": "connector",
+      "xmin": 482.0,
+      "ymin": 1133.0,
+      "xmax": 490.0,
+      "ymax": 1141.0,
+      "degree": 2
+    },
+    {
+      "id": "connector241",
+      "label": "connector",
+      "xmin": 419.0,
+      "ymin": 349.0,
+      "xmax": 427.0,
+      "ymax": 357.0,
+      "degree": 2
+    },
+    {
+      "id": "connector242",
+      "label": "connector",
+      "xmin": 420.0,
+      "ymin": 340.0,
+      "xmax": 428.0,
+      "ymax": 348.0,
+      "degree": 2
+    },
+    {
+      "id": "connector243",
+      "label": "connector",
+      "xmin": 777.0,
+      "ymin": 803.0,
+      "xmax": 785.0,
+      "ymax": 811.0,
+      "degree": 2
+    },
+    {
+      "id": "connector244",
+      "label": "connector",
+      "xmin": 779.0,
+      "ymin": 805.0,
+      "xmax": 787.0,
+      "ymax": 813.0,
+      "degree": 2
+    },
+    {
+      "id": "connector245",
+      "label": "connector",
+      "xmin": 763.0,
+      "ymin": 1133.0,
+      "xmax": 771.0,
+      "ymax": 1141.0,
+      "degree": 2
+    },
+    {
+      "id": "connector246",
+      "label": "connector",
+      "xmin": 763.0,
+      "ymin": 1133.0,
+      "xmax": 771.0,
+      "ymax": 1141.0,
+      "degree": 2
+    },
+    {
+      "id": "connector247",
+      "label": "connector",
+      "xmin": 1005.0,
+      "ymin": 946.0,
+      "xmax": 1013.0,
+      "ymax": 954.0,
+      "degree": 2
+    },
+    {
+      "id": "connector248",
+      "label": "connector",
+      "xmin": 1007.0,
+      "ymin": 944.0,
+      "xmax": 1015.0,
+      "ymax": 952.0,
+      "degree": 2
+    },
+    {
+      "id": "connector249",
+      "label": "connector",
+      "xmin": 677.0,
+      "ymin": 414.0,
+      "xmax": 685.0,
+      "ymax": 422.0,
+      "degree": 2
+    },
+    {
+      "id": "connector250",
+      "label": "connector",
+      "xmin": 683.0,
+      "ymin": 414.0,
+      "xmax": 691.0,
+      "ymax": 422.0,
+      "degree": 2
+    },
+    {
+      "id": "connector251",
+      "label": "connector",
+      "xmin": 946.0,
+      "ymin": 1142.0,
+      "xmax": 954.0,
+      "ymax": 1150.0,
+      "degree": 2
+    },
+    {
+      "id": "connector253",
+      "label": "connector",
+      "xmin": 436.0,
+      "ymin": 1141.0,
+      "xmax": 444.0,
+      "ymax": 1149.0,
+      "degree": 2
+    },
+    {
+      "id": "connector254",
+      "label": "connector",
+      "xmin": 482.0,
+      "ymin": 1143.0,
+      "xmax": 490.0,
+      "ymax": 1151.0,
+      "degree": 2
+    },
+    {
+      "id": "connector256",
+      "label": "connector",
+      "xmin": 587.0,
+      "ymin": 349.0,
+      "xmax": 595.0,
+      "ymax": 357.0,
+      "degree": 2
+    },
+    {
+      "id": "connector257",
+      "label": "connector",
+      "xmin": 588.0,
+      "ymin": 340.0,
+      "xmax": 596.0,
+      "ymax": 348.0,
+      "degree": 2
+    },
+    {
+      "id": "connector258",
+      "label": "connector",
+      "xmin": 1386.0,
+      "ymin": 609.0,
+      "xmax": 1394.0,
+      "ymax": 617.0,
+      "degree": 2
+    },
+    {
+      "id": "connector260",
+      "label": "connector",
+      "xmin": 1265.0,
+      "ymin": 675.0,
+      "xmax": 1273.0,
+      "ymax": 683.0,
+      "degree": 2
+    },
+    {
+      "id": "connector261",
+      "label": "connector",
+      "xmin": 595.0,
+      "ymin": 432.0,
+      "xmax": 603.0,
+      "ymax": 440.0,
+      "degree": 2
+    },
+    {
+      "id": "connector262",
+      "label": "connector",
+      "xmin": 595.0,
+      "ymin": 493.0,
+      "xmax": 603.0,
+      "ymax": 501.0,
+      "degree": 2
+    },
+    {
+      "id": "connector263",
+      "label": "connector",
+      "xmin": 1005.0,
+      "ymin": 963.0,
+      "xmax": 1013.0,
+      "ymax": 971.0,
+      "degree": 2
+    },
+    {
+      "id": "connector264",
+      "label": "connector",
+      "xmin": 466.0,
+      "ymin": 702.0,
+      "xmax": 474.0,
+      "ymax": 710.0,
+      "degree": 2
+    },
+    {
+      "id": "connector265",
+      "label": "connector",
+      "xmin": 1237.0,
+      "ymin": 930.0,
+      "xmax": 1245.0,
+      "ymax": 938.0,
+      "degree": 2
+    },
+    {
+      "id": "connector267",
+      "label": "connector",
+      "xmin": 948.0,
+      "ymin": 971.0,
+      "xmax": 956.0,
+      "ymax": 979.0,
+      "degree": 2
+    },
+    {
+      "id": "connector268",
+      "label": "connector",
+      "xmin": 1305.0,
+      "ymin": 963.0,
+      "xmax": 1313.0,
+      "ymax": 971.0,
+      "degree": 2
+    },
+    {
+      "id": "connector269",
+      "label": "connector",
+      "xmin": 1313.0,
+      "ymin": 962.0,
+      "xmax": 1321.0,
+      "ymax": 970.0,
+      "degree": 2
+    },
+    {
+      "id": "connector270",
+      "label": "connector",
+      "xmin": 644.0,
+      "ymin": 1155.0,
+      "xmax": 652.0,
+      "ymax": 1163.0,
+      "degree": 2
+    },
+    {
+      "id": "connector271",
+      "label": "connector",
+      "xmin": 645.0,
+      "ymin": 1195.0,
+      "xmax": 653.0,
+      "ymax": 1203.0,
+      "degree": 2
+    },
+    {
+      "id": "connector272",
+      "label": "connector",
+      "xmin": 870.0,
+      "ymin": 379.0,
+      "xmax": 878.0,
+      "ymax": 387.0,
+      "degree": 2
+    },
+    {
+      "id": "connector273",
+      "label": "connector",
+      "xmin": 681.0,
+      "ymin": 380.0,
+      "xmax": 689.0,
+      "ymax": 388.0,
+      "degree": 2
+    },
+    {
+      "id": "connector274",
+      "label": "connector",
+      "xmin": 612.0,
+      "ymin": 1195.0,
+      "xmax": 620.0,
+      "ymax": 1203.0,
+      "degree": 2
+    },
+    {
+      "id": "connector275",
+      "label": "connector",
+      "xmin": 610.0,
+      "ymin": 1142.0,
+      "xmax": 618.0,
+      "ymax": 1150.0,
+      "degree": 2
+    },
+    {
+      "id": "connector277",
+      "label": "connector",
+      "xmin": 1483.0,
+      "ymin": 911.0,
+      "xmax": 1491.0,
+      "ymax": 919.0,
+      "degree": 2
+    },
+    {
+      "id": "connector278",
+      "label": "connector",
+      "xmin": 1483.0,
+      "ymin": 912.0,
+      "xmax": 1491.0,
+      "ymax": 920.0,
+      "degree": 2
+    },
+    {
+      "id": "connector279",
+      "label": "connector",
+      "xmin": 673.0,
+      "ymin": 379.0,
+      "xmax": 681.0,
+      "ymax": 387.0,
+      "degree": 2
+    },
+    {
+      "id": "connector280",
+      "label": "connector",
+      "xmin": 665.0,
+      "ymin": 380.0,
+      "xmax": 673.0,
+      "ymax": 388.0,
+      "degree": 2
+    },
+    {
+      "id": "connector93",
+      "label": "connector",
+      "xmin": 1001.0,
+      "ymin": 507.0,
+      "xmax": 1009.0,
+      "ymax": 515.0,
+      "degree": 2
+    },
+    {
+      "id": "connector96",
+      "label": "connector",
+      "xmin": 1084.0,
+      "ymin": 913.0,
+      "xmax": 1092.0,
+      "ymax": 921.0,
+      "degree": 2
+    },
+    {
+      "id": "connector97",
+      "label": "connector",
+      "xmin": 1084.0,
+      "ymin": 522.0,
+      "xmax": 1092.0,
+      "ymax": 530.0,
+      "degree": 2
+    },
+    {
+      "id": "connector98",
+      "label": "connector",
+      "xmin": 665.0,
+      "ymin": 357.0,
+      "xmax": 673.0,
+      "ymax": 365.0,
+      "degree": 2
+    },
+    {
+      "id": "connector99",
+      "label": "connector",
+      "xmin": 671.0,
+      "ymin": 357.0,
+      "xmax": 679.0,
+      "ymax": 365.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing101",
+      "label": "crossing",
+      "xmin": 564.0,
+      "ymin": 815.0,
+      "xmax": 572.0,
+      "ymax": 823.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing105",
+      "label": "crossing",
+      "xmin": 564.0,
+      "ymin": 1142.0,
+      "xmax": 572.0,
+      "ymax": 1150.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing109",
+      "label": "crossing",
+      "xmin": 1202.0,
+      "ymin": 962.0,
+      "xmax": 1210.0,
+      "ymax": 970.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing116",
+      "label": "crossing",
+      "xmin": 1164.0,
+      "ymin": 802.0,
+      "xmax": 1172.0,
+      "ymax": 810.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing117",
+      "label": "crossing",
+      "xmin": 1133.0,
+      "ymin": 802.0,
+      "xmax": 1141.0,
+      "ymax": 810.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing119",
+      "label": "crossing",
+      "xmin": 692.0,
+      "ymin": 1143.0,
+      "xmax": 700.0,
+      "ymax": 1151.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing120",
+      "label": "crossing",
+      "xmin": 645.0,
+      "ymin": 1143.0,
+      "xmax": 653.0,
+      "ymax": 1151.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing121",
+      "label": "crossing",
+      "xmin": 1083.0,
+      "ymin": 963.0,
+      "xmax": 1091.0,
+      "ymax": 971.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing122",
+      "label": "crossing",
+      "xmin": 1133.0,
+      "ymin": 963.0,
+      "xmax": 1141.0,
+      "ymax": 971.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing125",
+      "label": "crossing",
+      "xmin": 1051.0,
+      "ymin": 319.0,
+      "xmax": 1059.0,
+      "ymax": 327.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing127",
+      "label": "crossing",
+      "xmin": 788.0,
+      "ymin": 479.0,
+      "xmax": 796.0,
+      "ymax": 487.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing132",
+      "label": "crossing",
+      "xmin": 741.0,
+      "ymin": 622.0,
+      "xmax": 749.0,
+      "ymax": 630.0,
+      "degree": 1
+    },
+    {
+      "id": "crossing147",
+      "label": "crossing",
+      "xmin": 948.0,
+      "ymin": 814.0,
+      "xmax": 956.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing158",
+      "label": "crossing",
+      "xmin": 436.0,
+      "ymin": 815.0,
+      "xmax": 444.0,
+      "ymax": 823.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing163",
+      "label": "crossing",
+      "xmin": 1083.0,
+      "ymin": 467.0,
+      "xmax": 1091.0,
+      "ymax": 475.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing165",
+      "label": "crossing",
+      "xmin": 1475.0,
+      "ymin": 611.0,
+      "xmax": 1483.0,
+      "ymax": 619.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing167",
+      "label": "crossing",
+      "xmin": 436.0,
+      "ymin": 702.0,
+      "xmax": 444.0,
+      "ymax": 710.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing170",
+      "label": "crossing",
+      "xmin": 1052.0,
+      "ymin": 963.0,
+      "xmax": 1060.0,
+      "ymax": 971.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing176",
+      "label": "crossing",
+      "xmin": 691.0,
+      "ymin": 814.0,
+      "xmax": 699.0,
+      "ymax": 822.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing177",
+      "label": "crossing",
+      "xmin": 643.0,
+      "ymin": 814.0,
+      "xmax": 651.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing182",
+      "label": "crossing",
+      "xmin": 999.0,
+      "ymin": 380.0,
+      "xmax": 1007.0,
+      "ymax": 388.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing187",
+      "label": "crossing",
+      "xmin": 1235.0,
+      "ymin": 673.0,
+      "xmax": 1243.0,
+      "ymax": 681.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing188",
+      "label": "crossing",
+      "xmin": 1236.0,
+      "ymin": 802.0,
+      "xmax": 1244.0,
+      "ymax": 810.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing190",
+      "label": "crossing",
+      "xmin": 788.0,
+      "ymin": 591.0,
+      "xmax": 796.0,
+      "ymax": 599.0,
+      "degree": 1
+    },
+    {
+      "id": "crossing208",
+      "label": "crossing",
+      "xmin": 612.0,
+      "ymin": 814.0,
+      "xmax": 620.0,
+      "ymax": 822.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing218",
+      "label": "crossing",
+      "xmin": 787.0,
+      "ymin": 622.0,
+      "xmax": 795.0,
+      "ymax": 630.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing225",
+      "label": "crossing",
+      "xmin": 948.0,
+      "ymin": 963.0,
+      "xmax": 956.0,
+      "ymax": 971.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing228",
+      "label": "crossing",
+      "xmin": 788.0,
+      "ymin": 414.0,
+      "xmax": 796.0,
+      "ymax": 422.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing233",
+      "label": "crossing",
+      "xmin": 948.0,
+      "ymin": 1066.0,
+      "xmax": 956.0,
+      "ymax": 1074.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing252",
+      "label": "crossing",
+      "xmin": 948.0,
+      "ymin": 1142.0,
+      "xmax": 956.0,
+      "ymax": 1150.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing255",
+      "label": "crossing",
+      "xmin": 436.0,
+      "ymin": 1142.0,
+      "xmax": 444.0,
+      "ymax": 1150.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing259",
+      "label": "crossing",
+      "xmin": 1236.0,
+      "ymin": 609.0,
+      "xmax": 1244.0,
+      "ymax": 617.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing266",
+      "label": "crossing",
+      "xmin": 1236.0,
+      "ymin": 931.0,
+      "xmax": 1244.0,
+      "ymax": 939.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing276",
+      "label": "crossing",
+      "xmin": 611.0,
+      "ymin": 1142.0,
+      "xmax": 619.0,
+      "ymax": 1150.0,
+      "degree": 2
+    },
+    {
+      "id": "crossing94",
+      "label": "crossing",
+      "xmin": 947.0,
+      "ymin": 871.0,
+      "xmax": 955.0,
+      "ymax": 879.0,
+      "degree": 3
+    },
+    {
+      "id": "crossing95",
+      "label": "crossing",
+      "xmin": 1001.0,
+      "ymin": 871.0,
+      "xmax": 1009.0,
+      "ymax": 879.0,
+      "degree": 2
+    },
+    {
+      "id": "general13",
+      "label": "general",
+      "xmin": 326.69,
+      "ymin": 620.8,
+      "xmax": 333.49,
+      "ymax": 632.1,
+      "degree": 1
+    },
+    {
+      "id": "general15",
+      "label": "general",
+      "xmin": 416.18,
+      "ymin": 335.68,
+      "xmax": 430.91,
+      "ymax": 344.36,
+      "degree": 1
+    },
+    {
+      "id": "general25",
+      "label": "general",
+      "xmin": 520.6,
+      "ymin": 335.8,
+      "xmax": 535.32,
+      "ymax": 344.48,
+      "degree": 1
+    },
+    {
+      "id": "general31",
+      "label": "general",
+      "xmin": 585.29,
+      "ymin": 335.8,
+      "xmax": 600.02,
+      "ymax": 344.48,
+      "degree": 1
+    },
+    {
+      "id": "general33",
+      "label": "general",
+      "xmin": 519.81,
+      "ymin": 444.15,
+      "xmax": 534.53,
+      "ymax": 452.83,
+      "degree": 2
+    },
+    {
+      "id": "general37",
+      "label": "general",
+      "xmin": 1480.56,
+      "ymin": 907.16,
+      "xmax": 1493.46,
+      "ymax": 914.66,
+      "degree": 1
+    },
+    {
+      "id": "general39",
+      "label": "general",
+      "xmin": 1360.8,
+      "ymin": 906.9,
+      "xmax": 1372.7,
+      "ymax": 913.8,
+      "degree": 1
+    },
+    {
+      "id": "general40",
+      "label": "general",
+      "xmin": 1506.12,
+      "ymin": 986.19,
+      "xmax": 1517.72,
+      "ymax": 993.69,
+      "degree": 1
+    },
+    {
+      "id": "general42",
+      "label": "general",
+      "xmin": 520.86,
+      "ymin": 479.13,
+      "xmax": 535.58,
+      "ymax": 487.8,
+      "degree": 2
+    },
+    {
+      "id": "general43",
+      "label": "general",
+      "xmin": 1300.56,
+      "ymin": 959.44,
+      "xmax": 1308.92,
+      "ymax": 972.26,
+      "degree": 2
+    },
+    {
+      "id": "general44",
+      "label": "general",
+      "xmin": 1301.57,
+      "ymin": 927.62,
+      "xmax": 1308.92,
+      "ymax": 941.3,
+      "degree": 2
+    },
+    {
+      "id": "general46",
+      "label": "general",
+      "xmin": 1263.7,
+      "ymin": 928.63,
+      "xmax": 1282.85,
+      "ymax": 940.9,
+      "degree": 2
+    },
+    {
+      "id": "general48",
+      "label": "general",
+      "xmin": 673.52,
+      "ymin": 412.05,
+      "xmax": 680.92,
+      "ymax": 423.85,
+      "degree": 2
+    },
+    {
+      "id": "general49",
+      "label": "general",
+      "xmin": 676.62,
+      "ymin": 377.15,
+      "xmax": 684.82,
+      "ymax": 390.05,
+      "degree": 2
+    },
+    {
+      "id": "general50",
+      "label": "general",
+      "xmin": 737.8,
+      "ymin": 620.6,
+      "xmax": 744.6,
+      "ymax": 631.9,
+      "degree": 1
+    },
+    {
+      "id": "general52",
+      "label": "general",
+      "xmin": 726.63,
+      "ymin": 915.62,
+      "xmax": 768.7,
+      "ymax": 955.0,
+      "degree": 0
+    },
+    {
+      "id": "general54",
+      "label": "general",
+      "xmin": 432.43,
+      "ymin": 667.14,
+      "xmax": 447.16,
+      "ymax": 675.82,
+      "degree": 2
+    },
+    {
+      "id": "general55",
+      "label": "general",
+      "xmin": 1316.55,
+      "ymin": 916.39,
+      "xmax": 1563.88,
+      "ymax": 983.79,
+      "degree": 5
+    },
+    {
+      "id": "general75",
+      "label": "general",
+      "xmin": 724.4,
+      "ymin": 1250.74,
+      "xmax": 768.0,
+      "ymax": 1290.8,
+      "degree": 0
+    },
+    {
+      "id": "general9",
+      "label": "general",
+      "xmin": 326.69,
+      "ymin": 524.17,
+      "xmax": 333.49,
+      "ymax": 535.47,
+      "degree": 1
+    },
+    {
+      "id": "inlet/outlet16",
+      "label": "inlet/outlet",
+      "xmin": 1749.4,
+      "ymin": 595.9,
+      "xmax": 1912.0,
+      "ymax": 632.0,
+      "degree": 1
+    },
+    {
+      "id": "inlet/outlet82",
+      "label": "inlet/outlet",
+      "xmin": 1749.6,
+      "ymin": 306.0,
+      "xmax": 1914.81,
+      "ymax": 341.1,
+      "degree": 1
+    },
+    {
+      "id": "inlet/outlet89",
+      "label": "inlet/outlet",
+      "xmin": 1749.2,
+      "ymin": 451.62,
+      "xmax": 1913.19,
+      "ymax": 488.6,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation11",
+      "label": "instrumentation",
+      "xmin": 895.0,
+      "ymin": 328.63,
+      "xmax": 931.05,
+      "ymax": 364.32,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation20",
+      "label": "instrumentation",
+      "xmin": 661.06,
+      "ymin": 448.36,
+      "xmax": 698.13,
+      "ymax": 484.05,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation28",
+      "label": "instrumentation",
+      "xmin": 1312.48,
+      "ymin": 661.02,
+      "xmax": 1349.55,
+      "ymax": 696.71,
+      "degree": 0
+    },
+    {
+      "id": "instrumentation3",
+      "label": "instrumentation",
+      "xmin": 548.81,
+      "ymin": 752.27,
+      "xmax": 585.88,
+      "ymax": 787.96,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation30",
+      "label": "instrumentation",
+      "xmin": 676.84,
+      "ymin": 751.63,
+      "xmax": 713.91,
+      "ymax": 787.32,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation32",
+      "label": "instrumentation",
+      "xmin": 863.03,
+      "ymin": 465.28,
+      "xmax": 900.1,
+      "ymax": 500.97,
+      "degree": 0
+    },
+    {
+      "id": "instrumentation34",
+      "label": "instrumentation",
+      "xmin": 822.41,
+      "ymin": 576.3,
+      "xmax": 859.48,
+      "ymax": 611.99,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation35",
+      "label": "instrumentation",
+      "xmin": 862.82,
+      "ymin": 576.93,
+      "xmax": 899.89,
+      "ymax": 612.63,
+      "degree": 0
+    },
+    {
+      "id": "instrumentation38",
+      "label": "instrumentation",
+      "xmin": 749.0,
+      "ymin": 774.18,
+      "xmax": 783.67,
+      "ymax": 809.0,
+      "degree": 2
+    },
+    {
+      "id": "instrumentation41",
+      "label": "instrumentation",
+      "xmin": 1269.09,
+      "ymin": 660.81,
+      "xmax": 1306.16,
+      "ymax": 696.5,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation51",
+      "label": "instrumentation",
+      "xmin": 1004.17,
+      "ymin": 913.3,
+      "xmax": 1039.2,
+      "ymax": 947.57,
+      "degree": 2
+    },
+    {
+      "id": "instrumentation53",
+      "label": "instrumentation",
+      "xmin": 1097.43,
+      "ymin": 898.94,
+      "xmax": 1132.0,
+      "ymax": 934.0,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation57",
+      "label": "instrumentation",
+      "xmin": 452.9,
+      "ymin": 1102.1,
+      "xmax": 486.42,
+      "ymax": 1136.95,
+      "degree": 2
+    },
+    {
+      "id": "instrumentation59",
+      "label": "instrumentation",
+      "xmin": 678.44,
+      "ymin": 1081.1,
+      "xmax": 713.1,
+      "ymax": 1115.15,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation61",
+      "label": "instrumentation",
+      "xmin": 461.3,
+      "ymin": 774.7,
+      "xmax": 494.7,
+      "ymax": 808.04,
+      "degree": 2
+    },
+    {
+      "id": "instrumentation62",
+      "label": "instrumentation",
+      "xmin": 1149.56,
+      "ymin": 745.03,
+      "xmax": 1185.4,
+      "ymax": 778.9,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation66",
+      "label": "instrumentation",
+      "xmin": 1406.6,
+      "ymin": 560.3,
+      "xmax": 1441.43,
+      "ymax": 594.62,
+      "degree": 2
+    },
+    {
+      "id": "instrumentation68",
+      "label": "instrumentation",
+      "xmin": 976.16,
+      "ymin": 1052.18,
+      "xmax": 1013.23,
+      "ymax": 1087.88,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation69",
+      "label": "instrumentation",
+      "xmin": 1188.44,
+      "ymin": 916.47,
+      "xmax": 1225.51,
+      "ymax": 952.16,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation71",
+      "label": "instrumentation",
+      "xmin": 1020.83,
+      "ymin": 1052.61,
+      "xmax": 1057.9,
+      "ymax": 1088.3,
+      "degree": 0
+    },
+    {
+      "id": "instrumentation73",
+      "label": "instrumentation",
+      "xmin": 549.39,
+      "ymin": 1080.33,
+      "xmax": 586.47,
+      "ymax": 1116.02,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation74",
+      "label": "instrumentation",
+      "xmin": 715.51,
+      "ymin": 343.29,
+      "xmax": 752.58,
+      "ymax": 378.98,
+      "degree": 0
+    },
+    {
+      "id": "instrumentation76",
+      "label": "instrumentation",
+      "xmin": 731.62,
+      "ymin": 1101.51,
+      "xmax": 768.69,
+      "ymax": 1137.2,
+      "degree": 2
+    },
+    {
+      "id": "instrumentation78",
+      "label": "instrumentation",
+      "xmin": 820.28,
+      "ymin": 465.06,
+      "xmax": 857.35,
+      "ymax": 500.76,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation79",
+      "label": "instrumentation",
+      "xmin": 1460.82,
+      "ymin": 552.04,
+      "xmax": 1497.89,
+      "ymax": 587.73,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation83",
+      "label": "instrumentation",
+      "xmin": 470.33,
+      "ymin": 688.47,
+      "xmax": 507.4,
+      "ymax": 724.16,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation85",
+      "label": "instrumentation",
+      "xmin": 514.56,
+      "ymin": 688.47,
+      "xmax": 551.64,
+      "ymax": 724.16,
+      "degree": 0
+    },
+    {
+      "id": "instrumentation87",
+      "label": "instrumentation",
+      "xmin": 674.88,
+      "ymin": 344.1,
+      "xmax": 710.7,
+      "ymax": 376.64,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation88",
+      "label": "instrumentation",
+      "xmin": 616.18,
+      "ymin": 262.26,
+      "xmax": 653.26,
+      "ymax": 297.95,
+      "degree": 1
+    },
+    {
+      "id": "instrumentation90",
+      "label": "instrumentation",
+      "xmin": 617.25,
+      "ymin": 294.38,
+      "xmax": 654.32,
+      "ymax": 330.07,
+      "degree": 2
+    },
+    {
+      "id": "instrumentation91",
+      "label": "instrumentation",
+      "xmin": 547.27,
+      "ymin": 292.89,
+      "xmax": 584.35,
+      "ymax": 328.58,
+      "degree": 1
+    },
+    {
+      "id": "pump21",
+      "label": "pump",
+      "xmin": 596.74,
+      "ymin": 1199.17,
+      "xmax": 722.31,
+      "ymax": 1250.5,
+      "degree": 2
+    },
+    {
+      "id": "pump45",
+      "label": "pump",
+      "xmin": 597.23,
+      "ymin": 865.6,
+      "xmax": 721.6,
+      "ymax": 913.39,
+      "degree": 2
+    },
+    {
+      "id": "tank14",
+      "label": "tank",
+      "xmin": 385.98,
+      "ymin": 352.8,
+      "xmax": 668.68,
+      "ymax": 435.92,
+      "degree": 13
+    },
+    {
+      "id": "tank18",
+      "label": "tank",
+      "xmin": 334.14,
+      "ymin": 496.71,
+      "xmax": 736.83,
+      "ymax": 660.73,
+      "degree": 10
+    },
+    {
+      "id": "valve10",
+      "label": "valve",
+      "xmin": 1389.74,
+      "ymin": 588.82,
+      "xmax": 1408.61,
+      "ymax": 620.35,
+      "degree": 4
+    },
+    {
+      "id": "valve12",
+      "label": "valve",
+      "xmin": 1263.56,
+      "ymin": 959.3,
+      "xmax": 1282.56,
+      "ymax": 973.12,
+      "degree": 2
+    },
+    {
+      "id": "valve17",
+      "label": "valve",
+      "xmin": 749.65,
+      "ymin": 620.17,
+      "xmax": 768.85,
+      "ymax": 632.57,
+      "degree": 2
+    },
+    {
+      "id": "valve19",
+      "label": "valve",
+      "xmin": 485.86,
+      "ymin": 1115.7,
+      "xmax": 504.05,
+      "ymax": 1153.58,
+      "degree": 4
+    },
+    {
+      "id": "valve22",
+      "label": "valve",
+      "xmin": 781.09,
+      "ymin": 789.01,
+      "xmax": 800.43,
+      "ymax": 824.64,
+      "degree": 4
+    },
+    {
+      "id": "valve23",
+      "label": "valve",
+      "xmin": 874.46,
+      "ymin": 357.62,
+      "xmax": 894.18,
+      "ymax": 389.8,
+      "degree": 3
+    },
+    {
+      "id": "valve24",
+      "label": "valve",
+      "xmin": 989.34,
+      "ymin": 941.32,
+      "xmax": 1009.12,
+      "ymax": 973.28,
+      "degree": 4
+    },
+    {
+      "id": "valve26",
+      "label": "valve",
+      "xmin": 1049.6,
+      "ymin": 917.12,
+      "xmax": 1061.17,
+      "ymax": 936.15,
+      "degree": 2
+    },
+    {
+      "id": "valve27",
+      "label": "valve",
+      "xmin": 1081.87,
+      "ymin": 917.2,
+      "xmax": 1093.44,
+      "ymax": 936.22,
+      "degree": 2
+    },
+    {
+      "id": "valve29",
+      "label": "valve",
+      "xmin": 1106.2,
+      "ymin": 876.76,
+      "xmax": 1142.39,
+      "ymax": 895.78,
+      "degree": 3
+    },
+    {
+      "id": "valve60",
+      "label": "valve",
+      "xmin": 766.7,
+      "ymin": 1116.45,
+      "xmax": 784.6,
+      "ymax": 1151.9,
+      "degree": 4
+    },
+    {
+      "id": "valve67",
+      "label": "valve",
+      "xmin": 494.01,
+      "ymin": 788.4,
+      "xmax": 513.32,
+      "ymax": 823.99,
+      "degree": 4
+    },
+    {
+      "id": "valve77",
+      "label": "valve",
+      "xmin": 813.5,
+      "ymin": 1137.38,
+      "xmax": 832.94,
+      "ymax": 1152.83,
+      "degree": 2
+    },
+    {
+      "id": "valve8",
+      "label": "valve",
+      "xmin": 686.6,
+      "ymin": 412.24,
+      "xmax": 705.0,
+      "ymax": 423.8,
+      "degree": 2
+    },
+    {
+      "id": "valve86",
+      "label": "valve",
+      "xmin": 837.79,
+      "ymin": 809.46,
+      "xmax": 858.84,
+      "ymax": 824.31,
+      "degree": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "arrow1",
+      "target": "connector157",
+      "label": "solid"
+    },
+    {
+      "source": "arrow1",
+      "target": "connector253",
+      "label": "solid"
+    },
+    {
+      "source": "arrow2",
+      "target": "connector152",
+      "label": "solid"
+    },
+    {
+      "source": "arrow2",
+      "target": "connector251",
+      "label": "solid"
+    },
+    {
+      "source": "arrow36",
+      "target": "connector146",
+      "label": "solid"
+    },
+    {
+      "source": "arrow36",
+      "target": "connector150",
+      "label": "solid"
+    },
+    {
+      "source": "arrow4",
+      "target": "connector238",
+      "label": "solid"
+    },
+    {
+      "source": "arrow4",
+      "target": "connector267",
+      "label": "solid"
+    },
+    {
+      "source": "arrow47",
+      "target": "connector184",
+      "label": "solid"
+    },
+    {
+      "source": "arrow47",
+      "target": "connector209",
+      "label": "solid"
+    },
+    {
+      "source": "arrow5",
+      "target": "connector123",
+      "label": "solid"
+    },
+    {
+      "source": "arrow5",
+      "target": "connector128",
+      "label": "solid"
+    },
+    {
+      "source": "arrow56",
+      "target": "connector148",
+      "label": "solid"
+    },
+    {
+      "source": "arrow56",
+      "target": "connector213",
+      "label": "solid"
+    },
+    {
+      "source": "arrow58",
+      "target": "connector118",
+      "label": "solid"
+    },
+    {
+      "source": "arrow58",
+      "target": "connector270",
+      "label": "solid"
+    },
+    {
+      "source": "arrow63",
+      "target": "connector156",
+      "label": "solid"
+    },
+    {
+      "source": "arrow63",
+      "target": "connector175",
+      "label": "solid"
+    },
+    {
+      "source": "arrow65",
+      "target": "connector180",
+      "label": "solid"
+    },
+    {
+      "source": "arrow65",
+      "target": "connector93",
+      "label": "solid"
+    },
+    {
+      "source": "arrow7",
+      "target": "connector115",
+      "label": "solid"
+    },
+    {
+      "source": "arrow7",
+      "target": "connector168",
+      "label": "solid"
+    },
+    {
+      "source": "arrow70",
+      "target": "connector161",
+      "label": "solid"
+    },
+    {
+      "source": "arrow70",
+      "target": "connector97",
+      "label": "solid"
+    },
+    {
+      "source": "arrow72",
+      "target": "connector144",
+      "label": "solid"
+    },
+    {
+      "source": "arrow72",
+      "target": "connector265",
+      "label": "solid"
+    },
+    {
+      "source": "arrow84",
+      "target": "connector221",
+      "label": "solid"
+    },
+    {
+      "source": "arrow84",
+      "target": "connector275",
+      "label": "solid"
+    },
+    {
+      "source": "arrow92",
+      "target": "connector112",
+      "label": "solid"
+    },
+    {
+      "source": "arrow92",
+      "target": "connector206",
+      "label": "solid"
+    },
+    {
+      "source": "connector100",
+      "target": "crossing101",
+      "label": "solid"
+    },
+    {
+      "source": "connector102",
+      "target": "connector103",
+      "label": "solid"
+    },
+    {
+      "source": "connector104",
+      "target": "crossing105",
+      "label": "solid"
+    },
+    {
+      "source": "connector106",
+      "target": "connector107",
+      "label": "solid"
+    },
+    {
+      "source": "connector108",
+      "target": "crossing109",
+      "label": "solid"
+    },
+    {
+      "source": "connector110",
+      "target": "connector111",
+      "label": "solid"
+    },
+    {
+      "source": "connector113",
+      "target": "connector114",
+      "label": "solid"
+    },
+    {
+      "source": "connector115",
+      "target": "crossing117",
+      "label": "solid"
+    },
+    {
+      "source": "connector118",
+      "target": "crossing120",
+      "label": "solid"
+    },
+    {
+      "source": "connector123",
+      "target": "crossing125",
+      "label": "solid"
+    },
+    {
+      "source": "connector124",
+      "target": "crossing125",
+      "label": "solid"
+    },
+    {
+      "source": "connector126",
+      "target": "crossing127",
+      "label": "solid"
+    },
+    {
+      "source": "connector128",
+      "target": "connector129",
+      "label": "solid"
+    },
+    {
+      "source": "connector131",
+      "target": "crossing132",
+      "label": "solid"
+    },
+    {
+      "source": "connector133",
+      "target": "connector134",
+      "label": "solid"
+    },
+    {
+      "source": "connector135",
+      "target": "connector136",
+      "label": "solid"
+    },
+    {
+      "source": "connector137",
+      "target": "connector138",
+      "label": "solid"
+    },
+    {
+      "source": "connector139",
+      "target": "connector140",
+      "label": "solid"
+    },
+    {
+      "source": "connector142",
+      "target": "connector143",
+      "label": "solid"
+    },
+    {
+      "source": "connector144",
+      "target": "connector145",
+      "label": "solid"
+    },
+    {
+      "source": "connector146",
+      "target": "crossing147",
+      "label": "solid"
+    },
+    {
+      "source": "connector149",
+      "target": "connector150",
+      "label": "solid"
+    },
+    {
+      "source": "connector151",
+      "target": "connector152",
+      "label": "solid"
+    },
+    {
+      "source": "connector153",
+      "target": "connector154",
+      "label": "solid"
+    },
+    {
+      "source": "connector155",
+      "target": "connector156",
+      "label": "solid"
+    },
+    {
+      "source": "connector157",
+      "target": "crossing158",
+      "label": "solid"
+    },
+    {
+      "source": "connector159",
+      "target": "connector160",
+      "label": "solid"
+    },
+    {
+      "source": "connector161",
+      "target": "crossing163",
+      "label": "solid"
+    },
+    {
+      "source": "connector162",
+      "target": "crossing163",
+      "label": "solid"
+    },
+    {
+      "source": "connector164",
+      "target": "crossing165",
+      "label": "solid"
+    },
+    {
+      "source": "connector166",
+      "target": "crossing167",
+      "label": "solid"
+    },
+    {
+      "source": "connector168",
+      "target": "connector169",
+      "label": "solid"
+    },
+    {
+      "source": "connector173",
+      "target": "connector174",
+      "label": "solid"
+    },
+    {
+      "source": "connector175",
+      "target": "crossing177",
+      "label": "solid"
+    },
+    {
+      "source": "connector178",
+      "target": "connector179",
+      "label": "solid"
+    },
+    {
+      "source": "connector180",
+      "target": "crossing182",
+      "label": "solid"
+    },
+    {
+      "source": "connector181",
+      "target": "crossing182",
+      "label": "solid"
+    },
+    {
+      "source": "connector185",
+      "target": "connector186",
+      "label": "solid"
+    },
+    {
+      "source": "connector189",
+      "target": "crossing190",
+      "label": "solid"
+    },
+    {
+      "source": "connector195",
+      "target": "connector196",
+      "label": "solid"
+    },
+    {
+      "source": "connector197",
+      "target": "connector198",
+      "label": "solid"
+    },
+    {
+      "source": "connector199",
+      "target": "connector200",
+      "label": "solid"
+    },
+    {
+      "source": "connector201",
+      "target": "connector202",
+      "label": "solid"
+    },
+    {
+      "source": "connector204",
+      "target": "connector205",
+      "label": "solid"
+    },
+    {
+      "source": "connector206",
+      "target": "crossing208",
+      "label": "solid"
+    },
+    {
+      "source": "connector207",
+      "target": "crossing208",
+      "label": "solid"
+    },
+    {
+      "source": "connector211",
+      "target": "connector212",
+      "label": "solid"
+    },
+    {
+      "source": "connector214",
+      "target": "connector215",
+      "label": "solid"
+    },
+    {
+      "source": "connector217",
+      "target": "crossing218",
+      "label": "solid"
+    },
+    {
+      "source": "connector219",
+      "target": "connector220",
+      "label": "solid"
+    },
+    {
+      "source": "connector222",
+      "target": "connector223",
+      "label": "solid"
+    },
+    {
+      "source": "connector224",
+      "target": "crossing225",
+      "label": "solid"
+    },
+    {
+      "source": "connector227",
+      "target": "crossing228",
+      "label": "solid"
+    },
+    {
+      "source": "connector230",
+      "target": "connector231",
+      "label": "solid"
+    },
+    {
+      "source": "connector232",
+      "target": "crossing233",
+      "label": "solid"
+    },
+    {
+      "source": "connector234",
+      "target": "connector235",
+      "label": "solid"
+    },
+    {
+      "source": "connector236",
+      "target": "connector237",
+      "label": "solid"
+    },
+    {
+      "source": "connector239",
+      "target": "connector240",
+      "label": "solid"
+    },
+    {
+      "source": "connector241",
+      "target": "connector242",
+      "label": "solid"
+    },
+    {
+      "source": "connector243",
+      "target": "connector244",
+      "label": "solid"
+    },
+    {
+      "source": "connector245",
+      "target": "connector246",
+      "label": "solid"
+    },
+    {
+      "source": "connector247",
+      "target": "connector248",
+      "label": "solid"
+    },
+    {
+      "source": "connector249",
+      "target": "connector250",
+      "label": "solid"
+    },
+    {
+      "source": "connector251",
+      "target": "crossing252",
+      "label": "solid"
+    },
+    {
+      "source": "connector253",
+      "target": "crossing255",
+      "label": "solid"
+    },
+    {
+      "source": "connector254",
+      "target": "crossing255",
+      "label": "solid"
+    },
+    {
+      "source": "connector256",
+      "target": "connector257",
+      "label": "solid"
+    },
+    {
+      "source": "connector258",
+      "target": "crossing259",
+      "label": "solid"
+    },
+    {
+      "source": "connector261",
+      "target": "connector262",
+      "label": "solid"
+    },
+    {
+      "source": "connector265",
+      "target": "crossing266",
+      "label": "solid"
+    },
+    {
+      "source": "connector268",
+      "target": "connector269",
+      "label": "solid"
+    },
+    {
+      "source": "connector270",
+      "target": "connector271",
+      "label": "solid"
+    },
+    {
+      "source": "connector272",
+      "target": "connector273",
+      "label": "solid"
+    },
+    {
+      "source": "connector274",
+      "target": "crossing276",
+      "label": "solid"
+    },
+    {
+      "source": "connector275",
+      "target": "crossing276",
+      "label": "solid"
+    },
+    {
+      "source": "connector277",
+      "target": "connector278",
+      "label": "solid"
+    },
+    {
+      "source": "connector279",
+      "target": "connector280",
+      "label": "solid"
+    },
+    {
+      "source": "connector93",
+      "target": "crossing95",
+      "label": "solid"
+    },
+    {
+      "source": "connector96",
+      "target": "connector97",
+      "label": "solid"
+    },
+    {
+      "source": "connector98",
+      "target": "connector99",
+      "label": "solid"
+    },
+    {
+      "source": "crossing101",
+      "target": "connector112",
+      "label": "solid"
+    },
+    {
+      "source": "crossing101",
+      "target": "connector192",
+      "label": "solid"
+    },
+    {
+      "source": "crossing105",
+      "target": "connector194",
+      "label": "solid"
+    },
+    {
+      "source": "crossing105",
+      "target": "connector221",
+      "label": "solid"
+    },
+    {
+      "source": "crossing109",
+      "target": "connector141",
+      "label": "solid"
+    },
+    {
+      "source": "crossing109",
+      "target": "connector209",
+      "label": "solid"
+    },
+    {
+      "source": "crossing116",
+      "target": "connector130",
+      "label": "solid"
+    },
+    {
+      "source": "crossing116",
+      "target": "connector148",
+      "label": "solid"
+    },
+    {
+      "source": "crossing116",
+      "target": "crossing117",
+      "label": "solid"
+    },
+    {
+      "source": "crossing119",
+      "target": "connector193",
+      "label": "solid"
+    },
+    {
+      "source": "crossing119",
+      "target": "connector229",
+      "label": "solid"
+    },
+    {
+      "source": "crossing119",
+      "target": "crossing120",
+      "label": "solid"
+    },
+    {
+      "source": "crossing121",
+      "target": "connector183",
+      "label": "solid"
+    },
+    {
+      "source": "crossing121",
+      "target": "crossing122",
+      "label": "solid"
+    },
+    {
+      "source": "crossing121",
+      "target": "crossing170",
+      "label": "solid"
+    },
+    {
+      "source": "crossing122",
+      "target": "connector184",
+      "label": "solid"
+    },
+    {
+      "source": "crossing122",
+      "target": "connector226",
+      "label": "solid"
+    },
+    {
+      "source": "crossing127",
+      "target": "crossing218",
+      "label": "solid"
+    },
+    {
+      "source": "crossing127",
+      "target": "crossing228",
+      "label": "solid"
+    },
+    {
+      "source": "crossing158",
+      "target": "connector203",
+      "label": "solid"
+    },
+    {
+      "source": "crossing158",
+      "target": "crossing167",
+      "label": "solid"
+    },
+    {
+      "source": "crossing165",
+      "target": "connector171",
+      "label": "solid"
+    },
+    {
+      "source": "crossing165",
+      "target": "connector172",
+      "label": "solid"
+    },
+    {
+      "source": "crossing167",
+      "target": "connector264",
+      "label": "solid"
+    },
+    {
+      "source": "crossing170",
+      "target": "connector210",
+      "label": "solid"
+    },
+    {
+      "source": "crossing170",
+      "target": "connector263",
+      "label": "solid"
+    },
+    {
+      "source": "crossing176",
+      "target": "connector191",
+      "label": "solid"
+    },
+    {
+      "source": "crossing176",
+      "target": "connector216",
+      "label": "solid"
+    },
+    {
+      "source": "crossing176",
+      "target": "crossing177",
+      "label": "solid"
+    },
+    {
+      "source": "crossing187",
+      "target": "connector260",
+      "label": "solid"
+    },
+    {
+      "source": "crossing187",
+      "target": "crossing188",
+      "label": "solid"
+    },
+    {
+      "source": "crossing187",
+      "target": "crossing259",
+      "label": "solid"
+    },
+    {
+      "source": "crossing188",
+      "target": "connector213",
+      "label": "solid"
+    },
+    {
+      "source": "crossing188",
+      "target": "crossing266",
+      "label": "solid"
+    },
+    {
+      "source": "crossing225",
+      "target": "connector267",
+      "label": "solid"
+    },
+    {
+      "source": "crossing233",
+      "target": "connector238",
+      "label": "solid"
+    },
+    {
+      "source": "crossing233",
+      "target": "crossing252",
+      "label": "solid"
+    },
+    {
+      "source": "crossing94",
+      "target": "crossing147",
+      "label": "solid"
+    },
+    {
+      "source": "crossing94",
+      "target": "crossing225",
+      "label": "solid"
+    },
+    {
+      "source": "crossing94",
+      "target": "crossing95",
+      "label": "solid"
+    },
+    {
+      "source": "general13",
+      "target": "connector204",
+      "label": "solid"
+    },
+    {
+      "source": "general15",
+      "target": "connector242",
+      "label": "solid"
+    },
+    {
+      "source": "general25",
+      "target": "connector107",
+      "label": "solid"
+    },
+    {
+      "source": "general31",
+      "target": "connector257",
+      "label": "solid"
+    },
+    {
+      "source": "general33",
+      "target": "connector135",
+      "label": "solid"
+    },
+    {
+      "source": "general33",
+      "target": "connector215",
+      "label": "solid"
+    },
+    {
+      "source": "general37",
+      "target": "connector277",
+      "label": "solid"
+    },
+    {
+      "source": "general39",
+      "target": "connector153",
+      "label": "solid"
+    },
+    {
+      "source": "general40",
+      "target": "connector138",
+      "label": "solid"
+    },
+    {
+      "source": "general42",
+      "target": "connector160",
+      "label": "solid"
+    },
+    {
+      "source": "general42",
+      "target": "connector214",
+      "label": "solid"
+    },
+    {
+      "source": "general43",
+      "target": "connector133",
+      "label": "solid"
+    },
+    {
+      "source": "general43",
+      "target": "connector268",
+      "label": "solid"
+    },
+    {
+      "source": "general44",
+      "target": "connector195",
+      "label": "solid"
+    },
+    {
+      "source": "general44",
+      "target": "connector200",
+      "label": "solid"
+    },
+    {
+      "source": "general46",
+      "target": "connector145",
+      "label": "solid"
+    },
+    {
+      "source": "general46",
+      "target": "connector199",
+      "label": "solid"
+    },
+    {
+      "source": "general48",
+      "target": "connector223",
+      "label": "solid"
+    },
+    {
+      "source": "general48",
+      "target": "connector249",
+      "label": "solid"
+    },
+    {
+      "source": "general49",
+      "target": "connector273",
+      "label": "solid"
+    },
+    {
+      "source": "general49",
+      "target": "connector279",
+      "label": "solid"
+    },
+    {
+      "source": "general50",
+      "target": "connector142",
+      "label": "solid"
+    },
+    {
+      "source": "general54",
+      "target": "connector166",
+      "label": "solid"
+    },
+    {
+      "source": "general54",
+      "target": "connector201",
+      "label": "solid"
+    },
+    {
+      "source": "general55",
+      "target": "connector137",
+      "label": "solid"
+    },
+    {
+      "source": "general55",
+      "target": "connector154",
+      "label": "solid"
+    },
+    {
+      "source": "general55",
+      "target": "connector196",
+      "label": "solid"
+    },
+    {
+      "source": "general55",
+      "target": "connector269",
+      "label": "solid"
+    },
+    {
+      "source": "general55",
+      "target": "connector278",
+      "label": "solid"
+    },
+    {
+      "source": "general9",
+      "target": "connector173",
+      "label": "solid"
+    },
+    {
+      "source": "inlet/outlet16",
+      "target": "connector171",
+      "label": "solid"
+    },
+    {
+      "source": "inlet/outlet82",
+      "target": "connector124",
+      "label": "solid"
+    },
+    {
+      "source": "inlet/outlet89",
+      "target": "connector162",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation11",
+      "target": "connector198",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation20",
+      "target": "connector103",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation3",
+      "target": "connector100",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation30",
+      "target": "connector191",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation34",
+      "target": "connector189",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation38",
+      "target": "connector244",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation41",
+      "target": "connector260",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation51",
+      "target": "connector248",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation53",
+      "target": "connector139",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation57",
+      "target": "connector239",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation59",
+      "target": "connector193",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation61",
+      "target": "connector219",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation61",
+      "target": "valve67",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation62",
+      "target": "connector130",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation66",
+      "target": "connector231",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation68",
+      "target": "connector232",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation69",
+      "target": "connector141",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation73",
+      "target": "connector194",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation76",
+      "target": "connector246",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation78",
+      "target": "connector126",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation79",
+      "target": "connector172",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation83",
+      "target": "connector264",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation87",
+      "target": "connector99",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation88",
+      "target": "instrumentation90",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation90",
+      "target": "connector235",
+      "label": "solid"
+    },
+    {
+      "source": "instrumentation91",
+      "target": "connector185",
+      "label": "solid"
+    },
+    {
+      "source": "pump21",
+      "target": "connector271",
+      "label": "solid"
+    },
+    {
+      "source": "pump21",
+      "target": "connector274",
+      "label": "solid"
+    },
+    {
+      "source": "pump45",
+      "target": "connector155",
+      "label": "solid"
+    },
+    {
+      "source": "pump45",
+      "target": "connector207",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector106",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector114",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector136",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector186",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector211",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector222",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector234",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector237",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector241",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector256",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector261",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector280",
+      "label": "solid"
+    },
+    {
+      "source": "tank14",
+      "target": "connector98",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector102",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector113",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector143",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector159",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector174",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector202",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector205",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector212",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector236",
+      "label": "solid"
+    },
+    {
+      "source": "tank18",
+      "target": "connector262",
+      "label": "solid"
+    },
+    {
+      "source": "valve10",
+      "target": "connector164",
+      "label": "solid"
+    },
+    {
+      "source": "valve10",
+      "target": "connector230",
+      "label": "solid"
+    },
+    {
+      "source": "valve10",
+      "target": "connector258",
+      "label": "solid"
+    },
+    {
+      "source": "valve10",
+      "target": "instrumentation66",
+      "label": "solid"
+    },
+    {
+      "source": "valve12",
+      "target": "connector108",
+      "label": "solid"
+    },
+    {
+      "source": "valve12",
+      "target": "connector134",
+      "label": "solid"
+    },
+    {
+      "source": "valve17",
+      "target": "connector131",
+      "label": "solid"
+    },
+    {
+      "source": "valve17",
+      "target": "connector217",
+      "label": "solid"
+    },
+    {
+      "source": "valve19",
+      "target": "connector104",
+      "label": "solid"
+    },
+    {
+      "source": "valve19",
+      "target": "connector240",
+      "label": "solid"
+    },
+    {
+      "source": "valve19",
+      "target": "connector254",
+      "label": "solid"
+    },
+    {
+      "source": "valve19",
+      "target": "instrumentation57",
+      "label": "solid"
+    },
+    {
+      "source": "valve22",
+      "target": "connector110",
+      "label": "solid"
+    },
+    {
+      "source": "valve22",
+      "target": "connector216",
+      "label": "solid"
+    },
+    {
+      "source": "valve22",
+      "target": "connector243",
+      "label": "solid"
+    },
+    {
+      "source": "valve22",
+      "target": "instrumentation38",
+      "label": "solid"
+    },
+    {
+      "source": "valve23",
+      "target": "connector181",
+      "label": "solid"
+    },
+    {
+      "source": "valve23",
+      "target": "connector197",
+      "label": "solid"
+    },
+    {
+      "source": "valve23",
+      "target": "connector272",
+      "label": "solid"
+    },
+    {
+      "source": "valve24",
+      "target": "connector224",
+      "label": "solid"
+    },
+    {
+      "source": "valve24",
+      "target": "connector247",
+      "label": "solid"
+    },
+    {
+      "source": "valve24",
+      "target": "connector263",
+      "label": "solid"
+    },
+    {
+      "source": "valve24",
+      "target": "instrumentation51",
+      "label": "solid"
+    },
+    {
+      "source": "valve26",
+      "target": "connector129",
+      "label": "solid"
+    },
+    {
+      "source": "valve26",
+      "target": "connector210",
+      "label": "solid"
+    },
+    {
+      "source": "valve27",
+      "target": "connector183",
+      "label": "solid"
+    },
+    {
+      "source": "valve27",
+      "target": "connector96",
+      "label": "solid"
+    },
+    {
+      "source": "valve29",
+      "target": "connector140",
+      "label": "solid"
+    },
+    {
+      "source": "valve29",
+      "target": "connector169",
+      "label": "solid"
+    },
+    {
+      "source": "valve29",
+      "target": "connector226",
+      "label": "solid"
+    },
+    {
+      "source": "valve60",
+      "target": "connector179",
+      "label": "solid"
+    },
+    {
+      "source": "valve60",
+      "target": "connector229",
+      "label": "solid"
+    },
+    {
+      "source": "valve60",
+      "target": "connector245",
+      "label": "solid"
+    },
+    {
+      "source": "valve60",
+      "target": "instrumentation76",
+      "label": "solid"
+    },
+    {
+      "source": "valve67",
+      "target": "connector192",
+      "label": "solid"
+    },
+    {
+      "source": "valve67",
+      "target": "connector203",
+      "label": "solid"
+    },
+    {
+      "source": "valve67",
+      "target": "connector220",
+      "label": "solid"
+    },
+    {
+      "source": "valve77",
+      "target": "connector151",
+      "label": "solid"
+    },
+    {
+      "source": "valve77",
+      "target": "connector178",
+      "label": "solid"
+    },
+    {
+      "source": "valve8",
+      "target": "connector227",
+      "label": "solid"
+    },
+    {
+      "source": "valve8",
+      "target": "connector250",
+      "label": "solid"
+    },
+    {
+      "source": "valve86",
+      "target": "connector111",
+      "label": "solid"
+    },
+    {
+      "source": "valve86",
+      "target": "connector149",
+      "label": "solid"
+    }
+  ]
+}

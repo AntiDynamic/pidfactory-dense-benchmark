@@ -1,0 +1,259 @@
+{
+  "annotation_class_counts": {
+    "arrow": 59,
+    "background": 4,
+    "connector": 157,
+    "crossing": 59,
+    "general": 14,
+    "inlet/outlet": 6,
+    "instrumentation": 9,
+    "pump": 3,
+    "valve": 9
+  },
+  "annotation_edge_count": 308,
+  "annotation_node_count": 320,
+  "arrow_annotation_count": 59,
+  "class_counts": {
+    "general": 14,
+    "inlet/outlet": 6,
+    "instrumentation": 9,
+    "pump": 3,
+    "valve": 9
+  },
+  "component_count": 41,
+  "crossing_policy": "crossing nodes are barriers and are removed",
+  "direction_policy": "unknown; no flow direction imported or added",
+  "elapsed_seconds": 1.936,
+  "generated_tags": {
+    "general37": "CB-1277",
+    "general42": "2E-2135",
+    "general44": "7N-880",
+    "general45": "2F-2801",
+    "general46": "JW-2062",
+    "general51": "K7-8161",
+    "general52": "F6-325",
+    "general71": "48-7846",
+    "general72": "4B-4991",
+    "general91": "GB-7193",
+    "general93": "NJ-1751",
+    "general94": "N7-2014",
+    "general95": "Y5-9146",
+    "general96": "ST-9665",
+    "inlet/outlet22": "X9-2474",
+    "inlet/outlet24": "37-6006",
+    "inlet/outlet3": "CT-3407",
+    "inlet/outlet47": "5P-1838",
+    "inlet/outlet5": "CM-4224",
+    "inlet/outlet73": "QG-4109",
+    "instrumentation100": "D4-7804",
+    "instrumentation103": "49-7958",
+    "instrumentation104": "B6-635",
+    "instrumentation11": "7M-7232",
+    "instrumentation25": "N5-9495",
+    "instrumentation4": "25-909",
+    "instrumentation50": "FG-9648",
+    "instrumentation55": "48-5579",
+    "instrumentation9": "2W-5286",
+    "pump74": "W7-1109",
+    "pump75": "QC-2796",
+    "pump76": "BV-975",
+    "valve12": "TW-5747",
+    "valve26": "D8-5760",
+    "valve28": "N8-3099",
+    "valve29": "UC-4410",
+    "valve31": "LP-8379",
+    "valve32": "TF-7196",
+    "valve33": "QA-2801",
+    "valve34": "9J-6397",
+    "valve7": "SS-9357"
+  },
+  "generated_topology_semantics": "undirected physical-object graph after connector contraction",
+  "output_directory": "pid2graph_open100_01_small",
+  "physical_edge_count": 15,
+  "png_dimensions": [
+    2400,
+    1880
+  ],
+  "png_sha256": "a6be35642e04fe0d39b67121a755a49e9e4e478e5d93202e2c5c0af11b7aca86",
+  "position_jitter_source_units": 3.0,
+  "profile": "pid2graph_seed_redraw_v1",
+  "question": "How many pump symbols are shown in this drawing?",
+  "question_class": "pump",
+  "rendered_height": 1327,
+  "rendered_positions": {
+    "general37": [
+      1486.4379656038386,
+      661.3917866569694
+    ],
+    "general42": [
+      1055.928766076891,
+      428.84181610820315
+    ],
+    "general44": [
+      1545.9246396142064,
+      1024.875184345763
+    ],
+    "general45": [
+      1135.0833973039862,
+      1336.2292946079397
+    ],
+    "general46": [
+      561.0285928857165,
+      429.6146744206536
+    ],
+    "general51": [
+      1345.8575721992333,
+      657.6942377040596
+    ],
+    "general52": [
+      1587.6730181402531,
+      474.16962277557946
+    ],
+    "general71": [
+      685.2134743321759,
+      621.0977815173717
+    ],
+    "general72": [
+      548.0221923774891,
+      369.0423470516291
+    ],
+    "general91": [
+      844.5865806469214,
+      119.5880521150826
+    ],
+    "general93": [
+      804.6190664569946,
+      371.4595990687283
+    ],
+    "general94": [
+      1148.550541650456,
+      1159.9013176313247
+    ],
+    "general95": [
+      565.9619983469642,
+      542.7045032555571
+    ],
+    "general96": [
+      564.4981082210913,
+      304.6609401510442
+    ],
+    "inlet/outlet22": [
+      164.86427081447718,
+      497.7060465882023
+    ],
+    "inlet/outlet24": [
+      165.77962414838316,
+      930.1946219447132
+    ],
+    "inlet/outlet3": [
+      163.10466248404924,
+      578.7710378715806
+    ],
+    "inlet/outlet47": [
+      161.3707586206438,
+      672.3312618158859
+    ],
+    "inlet/outlet5": [
+      877.4224873068642,
+      1318.5576724034936
+    ],
+    "inlet/outlet73": [
+      162.2226743432152,
+      768.4571887810745
+    ],
+    "instrumentation100": [
+      1221.6924927151208,
+      1259.103156296603
+    ],
+    "instrumentation103": [
+      1185.2100237776522,
+      1255.8018002518459
+    ],
+    "instrumentation104": [
+      1172.393632538441,
+      772.894430672693
+    ],
+    "instrumentation11": [
+      1055.3335394265864,
+      1285.1529818985377
+    ],
+    "instrumentation25": [
+      1554.1804537322005,
+      772.7549536681536
+    ],
+    "instrumentation4": [
+      516.6235591894597,
+      721.2523879289249
+    ],
+    "instrumentation50": [
+      1365.5356629617581,
+      769.4389287421257
+    ],
+    "instrumentation55": [
+      551.9383697697316,
+      721.1260654429341
+    ],
+    "instrumentation9": [
+      374.03507379636085,
+      737.4358083569743
+    ],
+    "pump74": [
+      1393.937291718159,
+      724.5830778985662
+    ],
+    "pump75": [
+      1200.9905493423262,
+      722.9465454107481
+    ],
+    "pump76": [
+      1590.1674027143044,
+      725.3552596744796
+    ],
+    "valve12": [
+      1574.5315087890604,
+      801.2994285187974
+    ],
+    "valve26": [
+      1409.2275148199947,
+      1114.1767559230261
+    ],
+    "valve28": [
+      1492.5226529071583,
+      1115.9365618650959
+    ],
+    "valve29": [
+      1573.108369172699,
+      1114.4968386477726
+    ],
+    "valve31": [
+      1652.2396685149442,
+      1116.6758575693557
+    ],
+    "valve32": [
+      1193.2549133900716,
+      804.7976618980213
+    ],
+    "valve33": [
+      1378.2865169365798,
+      804.7576251411313
+    ],
+    "valve34": [
+      405.29961387966233,
+      760.0347407336388
+    ],
+    "valve7": [
+      1086.7733489390762,
+      1306.8090164010534
+    ]
+  },
+  "rendered_width": 1694,
+  "saved_png_decoded": true,
+  "saved_svg_annotation_match": true,
+  "seed": 8310,
+  "source_file_sha256": "00d8be4b21a1bed6ad2ced86504d945995d942c35dc356986e904d42c535933e",
+  "source_filename": "pid2graph_open100_01_small.graphml",
+  "source_graph_semantics": "undirected_symbol_and_connector_annotations",
+  "source_graph_sha256": "00d8be4b21a1bed6ad2ced86504d945995d942c35dc356986e904d42c535933e",
+  "svg_sha256": "5e6cd5304ee2429771173836e61b49286b71031bb38842c162f612a943821593",
+  "tag_policy": "generated neutral tags, independent of source node IDs and classes"
+}

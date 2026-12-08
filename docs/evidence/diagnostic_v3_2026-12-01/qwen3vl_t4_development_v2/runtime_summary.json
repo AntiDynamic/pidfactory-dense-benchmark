@@ -1,0 +1,106 @@
+{
+  "accelerate": "1.10.1",
+  "bundle_sha256": "95cc8fc60d9ad5892b62003a942ada9ecf7a0e568d50d2e0cef14a47e456548e",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "gpu_total_memory_bytes": 15637086208,
+  "models": {
+    "2b": {
+      "conditions": {
+        "graph_question": {
+          "max_cuda_memory_bytes": 4409605632,
+          "mean_latency_ms": 874.42,
+          "records": 24,
+          "statuses": {
+            "abstain": 0,
+            "invalid_response": 0,
+            "ok": 24,
+            "request_error": 0
+          }
+        },
+        "image_question": {
+          "max_cuda_memory_bytes": 4497687552,
+          "mean_latency_ms": 1356.17,
+          "records": 24,
+          "statuses": {
+            "abstain": 0,
+            "invalid_response": 24,
+            "ok": 0,
+            "request_error": 0
+          }
+        },
+        "question_only": {
+          "max_cuda_memory_bytes": 4283104256,
+          "mean_latency_ms": 663.12,
+          "records": 24,
+          "statuses": {
+            "abstain": 0,
+            "invalid_response": 24,
+            "ok": 0,
+            "request_error": 0
+          }
+        }
+      },
+      "returncode": 0,
+      "wall_seconds": 96.901
+    },
+    "4b": {
+      "conditions": {
+        "graph_question": {
+          "max_cuda_memory_bytes": 9123033600,
+          "mean_latency_ms": 1298.67,
+          "records": 24,
+          "statuses": {
+            "abstain": 0,
+            "invalid_response": 0,
+            "ok": 24,
+            "request_error": 0
+          }
+        },
+        "image_question": {
+          "max_cuda_memory_bytes": 9201358848,
+          "mean_latency_ms": 2065.33,
+          "records": 24,
+          "statuses": {
+            "abstain": 0,
+            "invalid_response": 0,
+            "ok": 24,
+            "request_error": 0
+          }
+        },
+        "question_only": {
+          "max_cuda_memory_bytes": 8913129472,
+          "mean_latency_ms": 996.96,
+          "records": 24,
+          "statuses": {
+            "abstain": 24,
+            "invalid_response": 0,
+            "ok": 0,
+            "request_error": 0
+          }
+        }
+      },
+      "returncode": 0,
+      "wall_seconds": 156.034
+    }
+  },
+  "packages": {
+    "graph_question": {
+      "request_count": 24,
+      "request_order_sha256": "7c52a1637d5b979d6014dc6de48888b2c0f5e11188b23299ebb125a76d90bb1c"
+    },
+    "image_question": {
+      "request_count": 24,
+      "request_order_sha256": "890ec65ecceb7daf142f57568e27a980bc77806db00477bbd1fa0b9ba4633f2f"
+    },
+    "question_only": {
+      "request_count": 24,
+      "request_order_sha256": "51c974f2ecff77d1ba34ee04303efe3a94887e6eff43aa3fc7f68aebd8fe4a3b"
+    }
+  },
+  "phase": "full_development_v2",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "safetensors": "0.6.2",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.1"
+}

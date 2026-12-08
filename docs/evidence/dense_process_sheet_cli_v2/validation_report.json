@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "12ba2a81d40c870723ba91a171fd49886d2fc557862abaa2dbca5a46f437695f",
+    "semantic_hash_recomputed": "12ba2a81d40c870723ba91a171fd49886d2fc557862abaa2dbca5a46f437695f"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 1,
+  "run_dir_name": "dense_process_sheet_cli_v2",
+  "tasks_checked": 1
+}

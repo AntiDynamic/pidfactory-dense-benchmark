@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "correct_answer": "CV-2537",
+  "nearest_disagrees": true,
+  "predictions": {
+    "correct_typed_solver": "CV-2537",
+    "ignored_route_constraints": [
+      "CV-1464",
+      "CV-2537",
+      "CV-4439",
+      "CV-8993"
+    ],
+    "nearest_control_valve": "CV-4439",
+    "process_only": [
+      "CV-2537",
+      "CV-4439"
+    ],
+    "same_route_valve_set": [
+      "CV-2537",
+      "CV-4439"
+    ],
+    "typed_edges_used": [
+      "measurement_link"
+    ],
+    "unconstrained_candidate_count": 4,
+    "vessel_suffix_plus_one": null
+  },
+  "process_only_is_ambiguous": true,
+  "tag_arithmetic_disagrees": true
+}

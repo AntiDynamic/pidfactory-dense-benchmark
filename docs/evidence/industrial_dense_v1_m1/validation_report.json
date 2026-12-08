@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "15d857307a4be31a8aadd04f22a72119938a938314523521915fc9c77b8b5e4b",
+    "semantic_hash_recomputed": "15d857307a4be31a8aadd04f22a72119938a938314523521915fc9c77b8b5e4b"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 0,
+  "run_dir_name": "industrial-dense-v1-final",
+  "tasks_checked": 3
+}

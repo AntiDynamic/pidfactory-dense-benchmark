@@ -1,0 +1,23 @@
+{
+  "family": "path",
+  "prompt": "Is there a directed process-piping route from IN-1124 to OUT-2024?",
+  "answer": false,
+  "answer_type": "boolean",
+  "accepted_answers": [
+    false
+  ],
+  "solution": "A directed process-piping route does not exist in the depicted graph.",
+  "program": "reachable_process",
+  "arguments": {
+    "source_id": "IN1124",
+    "target_id": "OUT2024"
+  },
+  "component_ids": [
+    "IN1124",
+    "OUT2024"
+  ],
+  "edge_ids": [],
+  "difficulty": {
+    "intervention_variables": 2
+  }
+}

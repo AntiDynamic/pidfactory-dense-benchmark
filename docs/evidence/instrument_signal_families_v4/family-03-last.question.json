@@ -1,0 +1,58 @@
+{
+  "accepted_answers": [
+    "CV-5085"
+  ],
+  "answer": "CV-5085",
+  "answer_type": "tag",
+  "arguments": {
+    "excluded_ids": [
+      "V1849"
+    ],
+    "required_ids": [
+      "CV7238"
+    ],
+    "source_id": "IN6874",
+    "target_id": "OUT8628"
+  },
+  "component_ids": [
+    "CV2670",
+    "CV5085",
+    "CV7238",
+    "CV9908",
+    "IN6874",
+    "J1475",
+    "J9684",
+    "OUT8628",
+    "P5080",
+    "PIC5579",
+    "PT4550",
+    "V3569"
+  ],
+  "difficulty": {
+    "crossings": 0,
+    "hops": 4,
+    "instrument_steps": 4,
+    "label_density": 19,
+    "number_of_candidate_answers": 17,
+    "relevant_branches": 0,
+    "structural_complexity": 5
+  },
+  "edge_ids": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "L005",
+    "L006",
+    "L007",
+    "L014",
+    "L015",
+    "M001",
+    "S001",
+    "S002"
+  ],
+  "family": "instrument",
+  "program": "route_instrument_control_valve_v2",
+  "prompt": "On a directed process route from IN-6874 to OUT-8628 that passes through CV-7238 and avoids V-1849, which control valve is connected through the measurement and control-signal lines to the vessel on that route?",
+  "solution": "Follow the visible measurement and control-signal relationships to identify the associated valve."
+}

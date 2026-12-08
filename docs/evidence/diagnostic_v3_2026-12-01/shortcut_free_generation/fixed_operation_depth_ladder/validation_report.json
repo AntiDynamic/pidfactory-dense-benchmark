@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "734a8270da1a0555d8edca05d86a1aa2caac46510db1d134bf19093430476372",
+    "semantic_hash_recomputed": "734a8270da1a0555d8edca05d86a1aa2caac46510db1d134bf19093430476372"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 4,
+  "run_dir_name": "diagnostic_depth_ladder_random_tags_20261201",
+  "tasks_checked": 4
+}

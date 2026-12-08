@@ -1,0 +1,40 @@
+{
+  "experiment": "internvl35_8b_colab_t4_fp16_smoke_v1",
+  "model_id": "OpenGVLab/InternVL3_5-8B-Instruct",
+  "revision": "27506812aa9914804018996329e895977ee2d0c8",
+  "bundle_sha256": "d50131e31f54219fbcff7ac0fed0ad183aaa9b980444f1754d1036ceb6ae8b9f",
+  "conditions": {
+    "image_question": {
+      "requests": 1,
+      "status_counts": {
+        "ok": 1
+      },
+      "correct": 1,
+      "scored_accuracy_on_smoke_subset": 1.0,
+      "mean_latency_ms": 29526,
+      "image_tile_counts": [
+        3
+      ]
+    },
+    "question_only": {
+      "requests": 1,
+      "status_counts": {
+        "ok": 1
+      },
+      "correct": 0,
+      "scored_accuracy_on_smoke_subset": 0.0,
+      "mean_latency_ms": 21162,
+      "image_tile_counts": []
+    },
+    "graph_question": {
+      "requests": 1,
+      "status_counts": {
+        "ok": 1
+      },
+      "correct": 1,
+      "scored_accuracy_on_smoke_subset": 1.0,
+      "mean_latency_ms": 22880,
+      "image_tile_counts": []
+    }
+  }
+}

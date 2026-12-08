@@ -1,0 +1,163 @@
+{
+  "colab_smoke": {
+    "device_map": "auto; language model layers 28-35 plus norm, lm_head, and mlp1 offloaded to CPU",
+    "hardware": "1 x Tesla T4 (14.56 GiB)",
+    "precision": "float16",
+    "quantization": null,
+    "requests": {
+      "graph_question": 1,
+      "image_question": 1,
+      "question_only": 1
+    },
+    "status": "three genuine responses; adapter parsed all three; runtime stopped after smoke",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1"
+  },
+  "created_utc_date": "2026-12-02",
+  "files": [
+    {
+      "bytes": 1908,
+      "path": "README.md",
+      "sha256": "697feeb17b13c7e8fa2f5fa87e4446cbc0a99979fb1ba2d903b71f136cc768b0"
+    },
+    {
+      "bytes": 983,
+      "path": "colab_smoke/colab_smoke_scoring.json",
+      "sha256": "8bec4c71196beea0d60d550bf313b999caf8c67f774f339941850ac12690817e"
+    },
+    {
+      "bytes": 562,
+      "path": "colab_smoke/graph_question.jsonl",
+      "sha256": "d2f5cb92148f1c3cd75fade2306a91e389158dc6ff7b436f9b8655f3076f6734"
+    },
+    {
+      "bytes": 3233,
+      "path": "colab_smoke/graph_question.metadata.json",
+      "sha256": "210b2c478a98b72c490607ca68a1912a88d14ac47eeea64a26e23df6af4a1cf8"
+    },
+    {
+      "bytes": 573,
+      "path": "colab_smoke/image_question.jsonl",
+      "sha256": "a49c1908c63dcdb2b32ff55874aae288cf9035863170f36d700a6e38b6aa64d8"
+    },
+    {
+      "bytes": 3233,
+      "path": "colab_smoke/image_question.metadata.json",
+      "sha256": "c35a0fdfe451439797c36abb3da896a41ca9c9427e0af056182147f37ae2736c"
+    },
+    {
+      "bytes": 570,
+      "path": "colab_smoke/question_only.jsonl",
+      "sha256": "3c1abfb588b0f2f18102ed6720360ab7698c5f9dca5311f3ff120fd5cf77b69a"
+    },
+    {
+      "bytes": 3232,
+      "path": "colab_smoke/question_only.metadata.json",
+      "sha256": "1e0d0c6a7198cf9d0a956e416b8d76a93dacd4e1285c5fde717424f7811388ec"
+    },
+    {
+      "bytes": 7621,
+      "path": "colab_smoke/raw_output_archive.zip",
+      "sha256": "57dfdd5f63fb65c908ffca86dd5f0b0081e343c3229eb6c16ed36fe8739aadbd"
+    },
+    {
+      "bytes": 3419,
+      "path": "colab_smoke/run_summary.json",
+      "sha256": "8630abf081ed20c8c2347901896d9c5dcc8095eef7e2235e6e2f0499509a5d06"
+    },
+    {
+      "bytes": 5537,
+      "path": "colab_smoke/runner.log",
+      "sha256": "9d6d1e5e99e111fb66de0c6bf186822d32cef94d1de337c4874bcc66d1562457"
+    },
+    {
+      "bytes": 0,
+      "path": "kaggle_full/dependency_install.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 13470,
+      "path": "kaggle_full/graph_question.jsonl",
+      "sha256": "cacf0e6e46ac5affb75c4edff87249cf4c9cd06bafd2ea61a0fb184c5473882a"
+    },
+    {
+      "bytes": 3272,
+      "path": "kaggle_full/graph_question.metadata.json",
+      "sha256": "89592fafd745ff8fd94baee2d36b8bc9037b29f2649aec587ca203d112a0789a"
+    },
+    {
+      "bytes": 13728,
+      "path": "kaggle_full/image_question.jsonl",
+      "sha256": "126702cf10dbfad3105ed76df1aa2c13bce93b9edea20c9d19ea5928ab41f527"
+    },
+    {
+      "bytes": 3272,
+      "path": "kaggle_full/image_question.metadata.json",
+      "sha256": "dcb7c46cce17b83f14a034af7ef113c7dd60dfcea9ac00f9c42221531f589d3c"
+    },
+    {
+      "bytes": 13215,
+      "path": "kaggle_full/inference.log",
+      "sha256": "443ac34b403526d69a5634f6e776a3f482ff5e67de6ad448e430ca0effc424bd"
+    },
+    {
+      "bytes": 13608,
+      "path": "kaggle_full/question_only.jsonl",
+      "sha256": "8e748d5ef59c72ca45364104bd52170c5321ffc34e3a6126c94f9dc1f3a0636f"
+    },
+    {
+      "bytes": 3271,
+      "path": "kaggle_full/question_only.metadata.json",
+      "sha256": "bb53ce34848365b6dcaf1ffcbd965f7759bcefbd1b96e369ee3707d9384b2070"
+    },
+    {
+      "bytes": 3449,
+      "path": "kaggle_full/run_summary.json",
+      "sha256": "4990634f799b59fea5223db066d9deb14958e5fba59995ac4426b92b3a2a96cf"
+    },
+    {
+      "bytes": 815,
+      "path": "kaggle_full/runtime.json",
+      "sha256": "8fc1eca0d9e3f8735304e6b606428a11b2fa4f04cf2a9fb7f699134a9f0bd693"
+    },
+    {
+      "bytes": 4904,
+      "path": "kaggle_full/score_relaxed.json",
+      "sha256": "69f65b7bfb85e048f4593be6899dbd2828b0758d2acfe17a44cc3f8ddb682a6c"
+    },
+    {
+      "bytes": 4886,
+      "path": "kaggle_full/score_strict.json",
+      "sha256": "08afef5a63e9e4f4c8be06a3a41cb47a3b9f15321c65f45198c10530534129f2"
+    },
+    {
+      "bytes": 9403,
+      "path": "kaggle_full/smoke_summary.json",
+      "sha256": "8270f932d0f6f321cc5f7dd613241a95d9fc167b481f3b5ead1bb1b25f7da808"
+    }
+  ],
+  "kaggle_full_run": {
+    "kernel": "adityagayal/pidfactory-internvl3-5-full-development-v1",
+    "precision": "float16",
+    "quantization": null,
+    "requests": {
+      "graph_question": 24,
+      "image_question": 24,
+      "question_only": 24
+    },
+    "source_hardware": "2 x Tesla T4",
+    "status": "complete",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.1"
+  },
+  "limitations": [
+    "The benchmark package contains four underlying graph families and 24 variants; results are exploratory.",
+    "Colab smoke uses one request per condition and is not a full benchmark score."
+  ],
+  "model_id": "OpenGVLab/InternVL3_5-8B-Instruct",
+  "model_revision": "27506812aa9914804018996329e895977ee2d0c8",
+  "private_owner_key_included": false,
+  "request_bundle_sha256": "d50131e31f54219fbcff7ac0fed0ad183aaa9b980444f1754d1036ceb6ae8b9f",
+  "schema_version": 1,
+  "title": "InternVL3.5-8B exploratory development evaluation with Colab smoke"
+}

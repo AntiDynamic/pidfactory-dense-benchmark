@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "75714c44cd7ff42a03c374ccbd76db67dec5a2c941e332e6c16cc4d8eae7f756",
+    "semantic_hash_recomputed": "75714c44cd7ff42a03c374ccbd76db67dec5a2c941e332e6c16cc4d8eae7f756"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 2,
+  "run_dir_name": "diagnostic_all_routes_shared_20261201",
+  "tasks_checked": 2
+}

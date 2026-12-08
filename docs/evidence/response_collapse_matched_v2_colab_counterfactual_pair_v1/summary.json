@@ -1,0 +1,29 @@
+{
+  "execution_device": "CPU",
+  "experiment": "response_collapse_matched_v2_colab_counterfactual_pair_v1",
+  "image_requests": 2,
+  "intervention_sensitivity_correct": false,
+  "latency_ms": [
+    133012,
+    172638
+  ],
+  "limitations": [
+    "One graph family and one intervention pair only.",
+    "CPU FP32 execution; not representative of GPU throughput.",
+    "Same prediction across one answer-changing pair is an observed behavior, not evidence of internal reasoning strategy."
+  ],
+  "matched_pair_count": 1,
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "precision": "float32",
+  "predictions_by_state": [
+    true,
+    true
+  ],
+  "processor_max_pixels": 1048576,
+  "raw_consistency_across_answer_changing_intervention": true,
+  "semantic_accuracy": 0.5,
+  "semantic_correct": 1,
+  "strict_correct": 1,
+  "strict_valid": 2
+}

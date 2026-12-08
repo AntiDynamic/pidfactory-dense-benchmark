@@ -1,0 +1,140 @@
+{
+  "phase": "smoke",
+  "started_unix": 1796188159.95776,
+  "models": {
+    "smol2": {
+      "returncode": 0,
+      "conditions": {
+        "image_question": [
+          {
+            "answer": null,
+            "cuda_peak_memory_allocated_bytes": 2490413056,
+            "error": null,
+            "input_condition": "image_question",
+            "latency_ms": 11562,
+            "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+            "model_revision": "be92141c8d0ceb98596a923c308ac2bbb4a7c466",
+            "native_image_size": [
+              1800,
+              1100
+            ],
+            "parsed_json": null,
+            "processor_pixel_values_shape": [
+              1,
+              13,
+              3,
+              384,
+              384
+            ],
+            "raw_response": "yes",
+            "request_id": "item-0a021fe58b7decb29eb5",
+            "request_sha256": "a2752861e32cf751716cd7778e50b9040cfe5666ec15069cdc830e93b3ed672e",
+            "status": "invalid_response"
+          }
+        ],
+        "question_only": [
+          {
+            "answer": null,
+            "cuda_peak_memory_allocated_bytes": 2167221760,
+            "error": null,
+            "input_condition": "question_only",
+            "latency_ms": 672,
+            "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+            "model_revision": "be92141c8d0ceb98596a923c308ac2bbb4a7c466",
+            "native_image_size": null,
+            "parsed_json": {
+              "answer": "ABSTAIN",
+              "confidence": null
+            },
+            "processor_pixel_values_shape": null,
+            "raw_response": "{\n  \"answer\": \"ABSTAIN\",\n  \"confidence\": null\n}",
+            "request_id": "item-ef320516bb0d6e6ed71c",
+            "request_sha256": "3a3fe7866ab9361a8a51c51f0e2dd02b6caaf543feb7c1f8ae87da65a4586de0",
+            "status": "abstain"
+          }
+        ],
+        "graph_question": [
+          {
+            "answer": null,
+            "cuda_peak_memory_allocated_bytes": 2288249344,
+            "error": null,
+            "input_condition": "graph_question",
+            "latency_ms": 285,
+            "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+            "model_revision": "be92141c8d0ceb98596a923c308ac2bbb4a7c466",
+            "native_image_size": null,
+            "parsed_json": null,
+            "processor_pixel_values_shape": null,
+            "raw_response": "Answer: true",
+            "request_id": "item-30140a69efc1c3daca76",
+            "request_sha256": "6c38e6d861c72ae7c453debaaa55d824dc09d4ddf1f9d49f7d3fef099c85e6c7",
+            "status": "invalid_response"
+          }
+        ]
+      }
+    },
+    "phi35": {
+      "returncode": 0,
+      "conditions": {
+        "image_question": [
+          {
+            "answer": null,
+            "error": "AttributeError: 'DynamicCache' object has no attribute 'seen_tokens'",
+            "input_condition": "image_question",
+            "latency_ms": 337,
+            "model_id": "microsoft/Phi-3.5-vision-instruct",
+            "model_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+            "native_image_size": [
+              1800,
+              1100
+            ],
+            "processor_pixel_values_shape": [
+              1,
+              2,
+              3,
+              336,
+              336
+            ],
+            "raw_response": "",
+            "request_id": "item-0a021fe58b7decb29eb5",
+            "request_sha256": "a2752861e32cf751716cd7778e50b9040cfe5666ec15069cdc830e93b3ed672e",
+            "status": "request_error"
+          }
+        ],
+        "question_only": [
+          {
+            "answer": null,
+            "error": "AttributeError: 'DynamicCache' object has no attribute 'seen_tokens'",
+            "input_condition": "question_only",
+            "latency_ms": 3,
+            "model_id": "microsoft/Phi-3.5-vision-instruct",
+            "model_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+            "native_image_size": null,
+            "processor_pixel_values_shape": null,
+            "raw_response": "",
+            "request_id": "item-ef320516bb0d6e6ed71c",
+            "request_sha256": "3a3fe7866ab9361a8a51c51f0e2dd02b6caaf543feb7c1f8ae87da65a4586de0",
+            "status": "request_error"
+          }
+        ],
+        "graph_question": [
+          {
+            "answer": null,
+            "error": "AttributeError: 'DynamicCache' object has no attribute 'seen_tokens'",
+            "input_condition": "graph_question",
+            "latency_ms": 4,
+            "model_id": "microsoft/Phi-3.5-vision-instruct",
+            "model_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+            "native_image_size": null,
+            "processor_pixel_values_shape": null,
+            "raw_response": "",
+            "request_id": "item-30140a69efc1c3daca76",
+            "request_sha256": "6c38e6d861c72ae7c453debaaa55d824dc09d4ddf1f9d49f7d3fef099c85e6c7",
+            "status": "request_error"
+          }
+        ]
+      }
+    }
+  },
+  "finished_unix": 1796188355.6054308
+}

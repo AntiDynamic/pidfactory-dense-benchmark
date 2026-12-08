@@ -1,0 +1,321 @@
+{
+  "claim": "structural classification; not human visual sign-off",
+  "classified_fatal_violations": 9,
+  "fatal_counts_by_code": {
+    "false_junction": 6,
+    "illegal_collinear_overlap": 3
+  },
+  "images": [
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "bypass-471",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-dccb517fa4976737"
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "crossing-941-rw0f4b6ea5",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-dce3dd425097f520"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "exchanger_bypass-841",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-921b60f32699e108"
+    },
+    {
+      "authorized_port_contacts": 16,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 1,
+      "diagram_id": "measurement_control-371-rwc5bec7eb",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "task_id": "t-b3896ac15d37d000"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "split_merge-611",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-b61b7488fb6bc433"
+    },
+    {
+      "authorized_port_contacts": 18,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 2,
+      "diagram_id": "transfer-941-rw6de5551b",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 2,
+      "task_id": "t-c6398f3298536440"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "bypass-121",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-906a6b21f681d395"
+    },
+    {
+      "authorized_port_contacts": 16,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 1,
+      "diagram_id": "crossing-441-rw6830ca7c",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "task_id": "t-4640caf53a7349c9"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "exchanger_bypass-151",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-5933f07886bfb1ba"
+    },
+    {
+      "authorized_port_contacts": 16,
+      "classified_fatal_count": 5,
+      "codes": [
+        "false_junction",
+        "illegal_collinear_overlap"
+      ],
+      "declared_crossings": 3,
+      "diagram_id": "measurement_control-481-rw65d738a0",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 3,
+      "task_id": "t-972f129fc0f51a6a"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "split_merge-161",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-d19c9d659a01f8d6"
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 3,
+      "diagram_id": "transfer-191-rwf7c3191b",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 3,
+      "task_id": "t-db3c6ef9fc1f8121"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "bypass-381",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-6011a826baa81bb1"
+    },
+    {
+      "authorized_port_contacts": 10,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "crossing-891-rwc48d4bed",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-08684f5da8bed654"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "exchanger_bypass-801",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-4d391aa74351205a"
+    },
+    {
+      "authorized_port_contacts": 18,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 1,
+      "diagram_id": "measurement_control-421-rw57f05f19",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "task_id": "t-2448636b4779c174"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "split_merge-701",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-a6bce2ff53f5d6df"
+    },
+    {
+      "authorized_port_contacts": 8,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "transfer-861-rw28074812",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-c54a322e908f0feb"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "bypass-551",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-49ea226f7420b47b"
+    },
+    {
+      "authorized_port_contacts": 14,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "crossing-951-rw8a24cb6f",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-f7f864e7a8d65a15"
+    },
+    {
+      "authorized_port_contacts": 20,
+      "classified_fatal_count": 4,
+      "codes": [
+        "false_junction",
+        "illegal_collinear_overlap"
+      ],
+      "declared_crossings": 6,
+      "diagram_id": "measurement_control-501-rwf33e2bad",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 6,
+      "task_id": "t-cb1c63bf5bfdaa54"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "split_merge-281",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-eb676df9f46b73d0"
+    },
+    {
+      "authorized_port_contacts": 14,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 1,
+      "diagram_id": "transfer-911-rwdf4d16af",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "task_id": "t-b456acda7267ad1f"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "bypass-131",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-316ce6cb6cd16272"
+    },
+    {
+      "authorized_port_contacts": 18,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 1,
+      "diagram_id": "measurement_control-211-rw4e0255ce",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "task_id": "t-06a26bba41819620"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "split_merge-321",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-1ced43df06f50f3f"
+    },
+    {
+      "authorized_port_contacts": 14,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "transfer-691-rw0983826c",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-9321ebd299a5970b"
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "bypass-581",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-02dca420af416b1d"
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 0,
+      "diagram_id": "crossing-921-rwa58bdfca",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "task_id": "t-97292df4846c2dd5"
+    },
+    {
+      "authorized_port_contacts": 18,
+      "classified_fatal_count": 0,
+      "codes": [],
+      "declared_crossings": 1,
+      "diagram_id": "measurement_control-161-rw35056254",
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "task_id": "t-ecbf07170446ddfe"
+    }
+  ],
+  "images_audited": 30,
+  "mode": "regenerate",
+  "run": "m3_42",
+  "schema_version": "1.0",
+  "warning_counts_by_code": {}
+}

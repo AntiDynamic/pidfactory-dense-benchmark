@@ -1,0 +1,57 @@
+{
+  "graph_count": 5,
+  "graph_instances": [
+    {
+      "artifact": "docs/evidence/advanced_composition_v1/graphs/network-01.json",
+      "artifact_sha256": "968b59336883093c8e5714ba27cb72cc339a9051fe95cf85c133ba4900d8ab02",
+      "canonical_graph_hash": "6c4a917bfa36c84a6f6f99b023e84da7c37c7590d496e95b775753388e353df2",
+      "component_count": 20,
+      "connection_count": 31,
+      "route_count": 6,
+      "typed_topology_class": 0
+    },
+    {
+      "artifact": "docs/evidence/advanced_composition_v1/graphs/network-02.json",
+      "artifact_sha256": "15ec837e9ef2a2a6de858fd7b49d16e8c8617066f7c14276b41808f2c0b4afb9",
+      "canonical_graph_hash": "f50bd5c5b30e7d28b7e2b2ca1cf7d76277fa39adad4cc0c02e69469b14257c59",
+      "component_count": 20,
+      "connection_count": 31,
+      "route_count": 6,
+      "typed_topology_class": 1
+    },
+    {
+      "artifact": "docs/evidence/advanced_composition_v1/graphs/network-03.json",
+      "artifact_sha256": "1ac9f9386cb0f63420745e2e769d0c7ec619c1265ff379edf874f0169af74324",
+      "canonical_graph_hash": "eadfb1154fc6509b342de4c8900feaf537a0ed5e5a07ae664831093d8e1b7ad4",
+      "component_count": 20,
+      "connection_count": 29,
+      "route_count": 6,
+      "typed_topology_class": 2
+    },
+    {
+      "artifact": "docs/evidence/advanced_composition_v1/graphs/network-04.json",
+      "artifact_sha256": "d23473cc0f994ae8aeb7257e60c6b07716596a93625da358bc7321dbaa152123",
+      "canonical_graph_hash": "6719ccfb5967b4e16a82dd025e7a76787519a21663284f1254ebf495f9d0a401",
+      "component_count": 20,
+      "connection_count": 31,
+      "route_count": 6,
+      "typed_topology_class": 3
+    },
+    {
+      "artifact": "docs/evidence/advanced_composition_v2/graphs/network-01.json",
+      "artifact_sha256": "24965b9b3077e63b933e350ccdadea08628d20b98588d0dcee0400779b0285a0",
+      "canonical_graph_hash": "3fd843b3757aec88bf82fbb4afe3d1c3ac1ab1b80fd54c91797370eb051de0b5",
+      "component_count": 22,
+      "connection_count": 36,
+      "route_count": 8,
+      "typed_topology_class": 4
+    }
+  ],
+  "isomorphism_method": "Weisfeiler-Lehman candidate grouping + exact NetworkX typed multigraph isomorphism",
+  "limitations": [
+    "This is a small development showcase, not a representative dataset coverage estimate.",
+    "Graph topology diversity does not establish visual-layout diversity or empirical difficulty."
+  ],
+  "schema_version": 1,
+  "typed_topology_class_count": 5
+}

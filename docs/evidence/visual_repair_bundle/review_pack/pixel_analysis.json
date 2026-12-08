@@ -1,0 +1,1617 @@
+{
+  "aggregate": {
+    "clipped_labels": 0,
+    "images": 25,
+    "labels_measured": 170,
+    "low_contrast_labels": 0,
+    "pair_question_records": 7,
+    "question_records": 25
+  },
+  "claim": "objective offline raster measurements; no human approval asserted",
+  "contact_sheet": {
+    "height": 2687,
+    "path": "contact_sheet.png",
+    "sha256": "d7aed5b0ad51163b02b6168aa6ac8432ff32f2f0399939c0cba08c0f8ef9a438",
+    "width": 1178
+  },
+  "human_signoff": "PENDING",
+  "images": [
+    {
+      "diagram_id": "split_merge-6670",
+      "image_ref": "diagrams/split_merge-6670.png",
+      "image_sha256": "29e1c390cbb24278b3db8d88c03cccc19bb9bd07ef8890f3c2e59d1055f5b62b",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.233593,
+            "local_stddev": 91.6208,
+            "owner_id": "IN6670"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.21716,
+            "local_stddev": 87.7796,
+            "owner_id": "J6671"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.218565,
+            "local_stddev": 89.2453,
+            "owner_id": "J6674"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.230318,
+            "local_stddev": 90.2422,
+            "owner_id": "OUT6675"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.217512,
+            "local_stddev": 88.4608,
+            "owner_id": "P6673"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.223725,
+            "local_stddev": 88.8075,
+            "owner_id": "XV6672"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 87.7796
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5362,
+        "dark_ink_fraction": 0.018408,
+        "dark_vertical_runs": 5523,
+        "height": 1000,
+        "near_white_fraction": 0.973731,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-013932a50b22350d"
+    },
+    {
+      "diagram_id": "split_merge-6670-mirror",
+      "image_ref": "pairs/split_merge-6670-mirror.png",
+      "image_sha256": "65b72316257941d38832d7513607f25229d3af1025f925ae23f8e91b15ecd92e",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.233593,
+            "local_stddev": 91.6208,
+            "owner_id": "IN6670"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.224144,
+            "local_stddev": 87.3881,
+            "owner_id": "J6671"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.218565,
+            "local_stddev": 89.2453,
+            "owner_id": "J6674"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.230318,
+            "local_stddev": 90.2422,
+            "owner_id": "OUT6675"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.22212,
+            "local_stddev": 88.0141,
+            "owner_id": "P6673"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.223465,
+            "local_stddev": 88.6232,
+            "owner_id": "XV6672"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 87.3881
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5372,
+        "dark_ink_fraction": 0.018427,
+        "dark_vertical_runs": 5521,
+        "height": 1000,
+        "near_white_fraction": 0.973725,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-013932a50b22350d-mirror"
+    },
+    {
+      "diagram_id": "crossing-3761-rwaee8d1f1",
+      "image_ref": "diagrams/crossing-3761-rwaee8d1f1.png",
+      "image_sha256": "0c8d6b84e89f79df33dff1dbb8677c7f2dbe628f14d75a5c3eb639942c3f87ab",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.244375,
+            "local_stddev": 89.6588,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.240733,
+            "local_stddev": 90.7333,
+            "owner_id": "CVVW02"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.22274,
+            "local_stddev": 87.5024,
+            "owner_id": "IN3761"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.20845,
+            "local_stddev": 85.8598,
+            "owner_id": "IN3771"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.220842,
+            "local_stddev": 88.4423,
+            "owner_id": "OUT3763"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.209686,
+            "local_stddev": 86.9648,
+            "owner_id": "OUT3773"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.196996,
+            "local_stddev": 83.9239,
+            "owner_id": "P3772"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.20453,
+            "local_stddev": 86.9931,
+            "owner_id": "V3762"
+          }
+        ],
+        "labels_measured": 8,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 83.9239
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5902,
+        "dark_ink_fraction": 0.01857,
+        "dark_vertical_runs": 6524,
+        "height": 1000,
+        "near_white_fraction": 0.972002,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-249fc2f8bc3fe524"
+    },
+    {
+      "diagram_id": "bypass-4891-counterfactual",
+      "image_ref": "pairs/bypass-4891-counterfactual.png",
+      "image_sha256": "7731b8f288a9199942e68f0746dfe720479f7add36504b05600d7bb1cce3e5a4",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.239766,
+            "local_stddev": 91.895,
+            "owner_id": "IN4891"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.242807,
+            "local_stddev": 91.4776,
+            "owner_id": "J4892"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.254386,
+            "local_stddev": 91.0699,
+            "owner_id": "J4894"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.244048,
+            "local_stddev": 92.097,
+            "owner_id": "OUT4895"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.229508,
+            "local_stddev": 90.1721,
+            "owner_id": "XV4893"
+          }
+        ],
+        "labels_measured": 5,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 90.1721
+      },
+      "pixels": {
+        "dark_horizontal_runs": 4373,
+        "dark_ink_fraction": 0.012627,
+        "dark_vertical_runs": 4481,
+        "height": 1000,
+        "near_white_fraction": 0.980983,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-3348fb7ab51ef9a3-counterfactual"
+    },
+    {
+      "diagram_id": "crossing-4461-rwbdd861c2",
+      "image_ref": "diagrams/crossing-4461-rwbdd861c2.png",
+      "image_sha256": "282562644648672d7545b49254741a98afa628d20ac61853b0ddaf7f05e1074c",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.248536,
+            "local_stddev": 91.5675,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.240841,
+            "local_stddev": 87.2712,
+            "owner_id": "IN4461"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.221808,
+            "local_stddev": 87.0463,
+            "owner_id": "IN4471"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.265524,
+            "local_stddev": 93.5177,
+            "owner_id": "JWRWM01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.271073,
+            "local_stddev": 92.9021,
+            "owner_id": "JWRWT01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.232598,
+            "local_stddev": 88.247,
+            "owner_id": "OUT4463"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.217799,
+            "local_stddev": 88.3684,
+            "owner_id": "OUT4473"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.209286,
+            "local_stddev": 85.5237,
+            "owner_id": "P4472"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.207921,
+            "local_stddev": 87.3552,
+            "owner_id": "V4462"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.241595,
+            "local_stddev": 90.4132,
+            "owner_id": "XVRW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.262735,
+            "local_stddev": 93.2631,
+            "owner_id": "XVRWB01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.255247,
+            "local_stddev": 92.8382,
+            "owner_id": "XVRWM01"
+          }
+        ],
+        "labels_measured": 12,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 85.5237
+      },
+      "pixels": {
+        "dark_horizontal_runs": 8296,
+        "dark_ink_fraction": 0.027642,
+        "dark_vertical_runs": 7671,
+        "height": 1000,
+        "near_white_fraction": 0.96318,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-68fbd0ef2d3c03db"
+    },
+    {
+      "diagram_id": "exchanger_bypass-8177",
+      "image_ref": "diagrams/exchanger_bypass-8177.png",
+      "image_sha256": "d1cd5dd5468795c4b0d9e5355784b7f73a8e96e4aa6efd9233e09d36436f7528",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.223762,
+            "local_stddev": 88.5935,
+            "owner_id": "E8179"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.216519,
+            "local_stddev": 88.8599,
+            "owner_id": "IN8177"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.224468,
+            "local_stddev": 89.9058,
+            "owner_id": "J8178"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.244681,
+            "local_stddev": 92.7314,
+            "owner_id": "J8180"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.234053,
+            "local_stddev": 90.5842,
+            "owner_id": "OUT8181"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.23168,
+            "local_stddev": 91.4216,
+            "owner_id": "XV8182"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 88.5935
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5354,
+        "dark_ink_fraction": 0.018044,
+        "dark_vertical_runs": 5645,
+        "height": 1000,
+        "near_white_fraction": 0.973416,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-6f1d495d60a52764"
+    },
+    {
+      "diagram_id": "bypass-4891",
+      "image_ref": "diagrams/bypass-4891.png",
+      "image_sha256": "8b77603a6ba530ef6f9ae21d916ffa87f416649ca9f6e968b600af98b6f6941c",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.239766,
+            "local_stddev": 91.895,
+            "owner_id": "IN4891"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.229542,
+            "local_stddev": 90.7878,
+            "owner_id": "J4892"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.245614,
+            "local_stddev": 93.0742,
+            "owner_id": "J4894"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.244048,
+            "local_stddev": 92.097,
+            "owner_id": "OUT4895"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.229508,
+            "local_stddev": 90.1721,
+            "owner_id": "XV4893"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.245902,
+            "local_stddev": 92.7044,
+            "owner_id": "XV4896"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 90.1721
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5259,
+        "dark_ink_fraction": 0.017538,
+        "dark_vertical_runs": 5508,
+        "height": 1000,
+        "near_white_fraction": 0.974962,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-7856c1ce4b41432c"
+    },
+    {
+      "diagram_id": "exchanger_bypass-8177-counterfactual",
+      "image_ref": "pairs/exchanger_bypass-8177-counterfactual.png",
+      "image_sha256": "a737347ef5c611f70e1f62f2e3de1a5f1ae33b59cccc33387931ac9badcdbf5b",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.223762,
+            "local_stddev": 88.5935,
+            "owner_id": "E8179"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.216519,
+            "local_stddev": 88.8599,
+            "owner_id": "IN8177"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.228723,
+            "local_stddev": 89.7427,
+            "owner_id": "J8178"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.247872,
+            "local_stddev": 91.3496,
+            "owner_id": "J8180"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.234053,
+            "local_stddev": 90.5842,
+            "owner_id": "OUT8181"
+          }
+        ],
+        "labels_measured": 5,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 88.5935
+      },
+      "pixels": {
+        "dark_horizontal_runs": 4454,
+        "dark_ink_fraction": 0.013012,
+        "dark_vertical_runs": 4593,
+        "height": 1000,
+        "near_white_fraction": 0.979474,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-7a19002ad824042d-counterfactual"
+    },
+    {
+      "diagram_id": "measurement_control-7070-rw6977a349",
+      "image_ref": "diagrams/measurement_control-7070-rw6977a349.png",
+      "image_sha256": "d4becb4c77338533fbba215375122a4729ed7f79bf8efc069bf962a514407e27",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.191721,
+            "local_stddev": 84.6986,
+            "owner_id": "CV7071"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.239278,
+            "local_stddev": 92.3181,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.233713,
+            "local_stddev": 91.1527,
+            "owner_id": "CVVW02"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.207579,
+            "local_stddev": 88.059,
+            "owner_id": "OUT7073"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.197187,
+            "local_stddev": 86.4913,
+            "owner_id": "P7072"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.217207,
+            "local_stddev": 88.4397,
+            "owner_id": "PIC7075"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.219697,
+            "local_stddev": 87.8126,
+            "owner_id": "PT7074"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.200304,
+            "local_stddev": 86.9481,
+            "owner_id": "V7070"
+          }
+        ],
+        "labels_measured": 8,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 84.6986
+      },
+      "pixels": {
+        "dark_horizontal_runs": 7448,
+        "dark_ink_fraction": 0.024736,
+        "dark_vertical_runs": 7759,
+        "height": 1000,
+        "near_white_fraction": 0.964467,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-7bb5542a763b0235"
+    },
+    {
+      "diagram_id": "split_merge-906",
+      "image_ref": "diagrams/split_merge-906.png",
+      "image_sha256": "23a6adc965f3e34859159c5bb4a034871ff93479c02684c7b6845ff4b5fd8d1c",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.231875,
+            "local_stddev": 92.4857,
+            "owner_id": "IN906"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.214792,
+            "local_stddev": 87.0087,
+            "owner_id": "J907"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.212431,
+            "local_stddev": 87.3401,
+            "owner_id": "J910"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.21463,
+            "local_stddev": 88.7786,
+            "owner_id": "OUT911"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.230108,
+            "local_stddev": 89.4013,
+            "owner_id": "P909"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.233274,
+            "local_stddev": 90.776,
+            "owner_id": "XV908"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 87.0087
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5352,
+        "dark_ink_fraction": 0.018264,
+        "dark_vertical_runs": 5394,
+        "height": 1000,
+        "near_white_fraction": 0.973916,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-876f74e0d7fc76e8"
+    },
+    {
+      "diagram_id": "split_merge-906-mirror",
+      "image_ref": "pairs/split_merge-906-mirror.png",
+      "image_sha256": "dae8f5a1c51ed4904182ca9e1307eac791f98272b8579fd92b27623ece9ceb67",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.231875,
+            "local_stddev": 92.4857,
+            "owner_id": "IN906"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.221479,
+            "local_stddev": 86.6343,
+            "owner_id": "J907"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.220692,
+            "local_stddev": 87.0427,
+            "owner_id": "J910"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.21463,
+            "local_stddev": 88.7786,
+            "owner_id": "OUT911"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.235484,
+            "local_stddev": 88.8772,
+            "owner_id": "P909"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.235663,
+            "local_stddev": 90.2812,
+            "owner_id": "XV908"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 86.6343
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5378,
+        "dark_ink_fraction": 0.018309,
+        "dark_vertical_runs": 5394,
+        "height": 1000,
+        "near_white_fraction": 0.973324,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-876f74e0d7fc76e8-mirror"
+    },
+    {
+      "diagram_id": "measurement_control-2807-rwd8578b98",
+      "image_ref": "diagrams/measurement_control-2807-rwd8578b98.png",
+      "image_sha256": "8977e84dd4d630c6593adb74b430e5dd2acbe02331743dcf6ed579ae454e2d11",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.22658,
+            "local_stddev": 89.7351,
+            "owner_id": "CV2808"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.243087,
+            "local_stddev": 92.5119,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.223039,
+            "local_stddev": 89.1547,
+            "owner_id": "OUT2810"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.224808,
+            "local_stddev": 90.783,
+            "owner_id": "P2809"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.218478,
+            "local_stddev": 89.3718,
+            "owner_id": "PIC2812"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.222911,
+            "local_stddev": 87.2552,
+            "owner_id": "PT2811"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.209178,
+            "local_stddev": 87.9793,
+            "owner_id": "V2807"
+          }
+        ],
+        "labels_measured": 7,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 87.2552
+      },
+      "pixels": {
+        "dark_horizontal_runs": 6867,
+        "dark_ink_fraction": 0.023267,
+        "dark_vertical_runs": 7474,
+        "height": 1000,
+        "near_white_fraction": 0.966716,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-8bb6202ba1706fb1"
+    },
+    {
+      "diagram_id": "transfer-7678-rw47a64ab0",
+      "image_ref": "diagrams/transfer-7678-rw47a64ab0.png",
+      "image_sha256": "c89cfa00193ab4d8f042ab44d17cfe796f3cad7bab25a2eebba0712366d3a173",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.268596,
+            "local_stddev": 95.9812,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.236071,
+            "local_stddev": 90.7767,
+            "owner_id": "OUT7681"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.236804,
+            "local_stddev": 91.2979,
+            "owner_id": "P7680"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.268886,
+            "local_stddev": 96.4475,
+            "owner_id": "PICRW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.267091,
+            "local_stddev": 95.3555,
+            "owner_id": "PTRW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.222195,
+            "local_stddev": 89.653,
+            "owner_id": "V7678"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.225306,
+            "local_stddev": 89.0036,
+            "owner_id": "XV7679"
+          }
+        ],
+        "labels_measured": 7,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 89.0036
+      },
+      "pixels": {
+        "dark_horizontal_runs": 7446,
+        "dark_ink_fraction": 0.023261,
+        "dark_vertical_runs": 6810,
+        "height": 1000,
+        "near_white_fraction": 0.96719,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-8f454f1abc69475d"
+    },
+    {
+      "diagram_id": "split_merge-2484",
+      "image_ref": "diagrams/split_merge-2484.png",
+      "image_sha256": "b43eb7fa9a0873f5cde40af83e40b93e67b27abafdd1263c5890502e207b5cde",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.240267,
+            "local_stddev": 91.3074,
+            "owner_id": "IN2484"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.230795,
+            "local_stddev": 89.7468,
+            "owner_id": "J2485"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.241606,
+            "local_stddev": 90.3114,
+            "owner_id": "J2488"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.239341,
+            "local_stddev": 90.78,
+            "owner_id": "OUT2489"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.218126,
+            "local_stddev": 87.9295,
+            "owner_id": "P2487"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.236733,
+            "local_stddev": 90.0913,
+            "owner_id": "XV2486"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 87.9295
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5381,
+        "dark_ink_fraction": 0.018559,
+        "dark_vertical_runs": 5522,
+        "height": 1000,
+        "near_white_fraction": 0.973619,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-99a54bde30b3bdd1"
+    },
+    {
+      "diagram_id": "transfer-2915-rw07884b0a",
+      "image_ref": "diagrams/transfer-2915-rw07884b0a.png",
+      "image_sha256": "984a3e00445f395cf0ec75ebea44c6ca1db0f3c6ed60a3a8e4b1d1e4934337ca",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.251722,
+            "local_stddev": 95.1806,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.24277,
+            "local_stddev": 91.9878,
+            "owner_id": "OUT2918"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.211334,
+            "local_stddev": 89.0693,
+            "owner_id": "P2917"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.276953,
+            "local_stddev": 94.2631,
+            "owner_id": "PICRW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.254436,
+            "local_stddev": 94.8656,
+            "owner_id": "PTRW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.219204,
+            "local_stddev": 89.7826,
+            "owner_id": "V2915"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.222222,
+            "local_stddev": 89.8255,
+            "owner_id": "XV2916"
+          }
+        ],
+        "labels_measured": 7,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 89.0693
+      },
+      "pixels": {
+        "dark_horizontal_runs": 7409,
+        "dark_ink_fraction": 0.024848,
+        "dark_vertical_runs": 7280,
+        "height": 1000,
+        "near_white_fraction": 0.96569,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-9dace61666e34a42"
+    },
+    {
+      "diagram_id": "crossing-3069-rw82976e14",
+      "image_ref": "diagrams/crossing-3069-rw82976e14.png",
+      "image_sha256": "123c59da4d24b8fddfeb5ad42375b80a271894b5a8f7b6d18c99b51a02d7c491",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.24666,
+            "local_stddev": 90.9162,
+            "owner_id": "IN3069"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.231438,
+            "local_stddev": 89.35,
+            "owner_id": "IN3079"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.216785,
+            "local_stddev": 88.2357,
+            "owner_id": "OUT3071"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.23073,
+            "local_stddev": 90.122,
+            "owner_id": "OUT3081"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.231137,
+            "local_stddev": 90.5361,
+            "owner_id": "P3080"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.216115,
+            "local_stddev": 88.4227,
+            "owner_id": "V3070"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.261317,
+            "local_stddev": 89.7019,
+            "owner_id": "XVRW01"
+          }
+        ],
+        "labels_measured": 7,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 88.2357
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5395,
+        "dark_ink_fraction": 0.017343,
+        "dark_vertical_runs": 6058,
+        "height": 1000,
+        "near_white_fraction": 0.974441,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-b77ee14ab5baa03b"
+    },
+    {
+      "diagram_id": "crossing-3069-rw82976e14-mirror",
+      "image_ref": "pairs/crossing-3069-rw82976e14-mirror.png",
+      "image_sha256": "3b06de79abf7f0ae97110dc61ffa8112411725eada98547210e004cd874fbd8c",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.24635,
+            "local_stddev": 90.9833,
+            "owner_id": "IN3069"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.237962,
+            "local_stddev": 90.5314,
+            "owner_id": "IN3079"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.216785,
+            "local_stddev": 88.3888,
+            "owner_id": "OUT3071"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.230984,
+            "local_stddev": 91.215,
+            "owner_id": "OUT3081"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.233185,
+            "local_stddev": 91.4802,
+            "owner_id": "P3080"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.212541,
+            "local_stddev": 85.7033,
+            "owner_id": "V3070"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.255215,
+            "local_stddev": 93.5473,
+            "owner_id": "XVRW01"
+          }
+        ],
+        "labels_measured": 7,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 85.7033
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5391,
+        "dark_ink_fraction": 0.017989,
+        "dark_vertical_runs": 6063,
+        "height": 1000,
+        "near_white_fraction": 0.97445,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-b77ee14ab5baa03b-mirror"
+    },
+    {
+      "diagram_id": "crossing-412-rwc8ca3946",
+      "image_ref": "diagrams/crossing-412-rwc8ca3946.png",
+      "image_sha256": "7b158b9785f1bf14e1d5ed440f92128a2c901f35c929682d7f34f9b48eecb716",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.255765,
+            "local_stddev": 92.0647,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.25,
+            "local_stddev": 94.3738,
+            "owner_id": "CVVW02"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.233836,
+            "local_stddev": 90.1179,
+            "owner_id": "IN412"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.237153,
+            "local_stddev": 89.3696,
+            "owner_id": "IN422"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.23739,
+            "local_stddev": 89.8288,
+            "owner_id": "OUT414"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.240771,
+            "local_stddev": 89.5615,
+            "owner_id": "OUT424"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.214341,
+            "local_stddev": 86.5674,
+            "owner_id": "P423"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.212403,
+            "local_stddev": 85.0346,
+            "owner_id": "V413"
+          }
+        ],
+        "labels_measured": 8,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 85.0346
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5949,
+        "dark_ink_fraction": 0.019234,
+        "dark_vertical_runs": 6352,
+        "height": 1000,
+        "near_white_fraction": 0.97239,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-bd545b77cd23546a"
+    },
+    {
+      "diagram_id": "crossing-412-rwc8ca3946-mirror",
+      "image_ref": "pairs/crossing-412-rwc8ca3946-mirror.png",
+      "image_sha256": "86cd39117222d7198d646bb8d399241cca72dc6e03edd8403334189a323ed5a9",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.25656,
+            "local_stddev": 94.5427,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.253542,
+            "local_stddev": 91.8028,
+            "owner_id": "CVVW02"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.218056,
+            "local_stddev": 89.3479,
+            "owner_id": "IN412"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.233681,
+            "local_stddev": 89.8838,
+            "owner_id": "IN422"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.226446,
+            "local_stddev": 88.9714,
+            "owner_id": "OUT414"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.230854,
+            "local_stddev": 90.0511,
+            "owner_id": "OUT424"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.217442,
+            "local_stddev": 86.47,
+            "owner_id": "P423"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.206897,
+            "local_stddev": 88.1502,
+            "owner_id": "V413"
+          }
+        ],
+        "labels_measured": 8,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 86.47
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5937,
+        "dark_ink_fraction": 0.019803,
+        "dark_vertical_runs": 6352,
+        "height": 1000,
+        "near_white_fraction": 0.972152,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-bd545b77cd23546a-mirror"
+    },
+    {
+      "diagram_id": "split_merge-4859",
+      "image_ref": "diagrams/split_merge-4859.png",
+      "image_sha256": "5b65b37fc09dab842ad45d3b7ba519ce5372b0c25b1b3f94e0af908661966407",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.241379,
+            "local_stddev": 91.6951,
+            "owner_id": "IN4859"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.240106,
+            "local_stddev": 91.5967,
+            "owner_id": "J4860"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.24029,
+            "local_stddev": 89.9365,
+            "owner_id": "J4863"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.239116,
+            "local_stddev": 91.4495,
+            "owner_id": "OUT4864"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.23318,
+            "local_stddev": 90.068,
+            "owner_id": "P4862"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.23257,
+            "local_stddev": 89.3922,
+            "owner_id": "XV4861"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 89.3922
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5395,
+        "dark_ink_fraction": 0.018584,
+        "dark_vertical_runs": 5517,
+        "height": 1000,
+        "near_white_fraction": 0.973604,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-c5780f36bc6d8c98"
+    },
+    {
+      "diagram_id": "transfer-8343-rwa1a96557",
+      "image_ref": "diagrams/transfer-8343-rwa1a96557.png",
+      "image_sha256": "7b40e6fc2db4f2b881e5af1c2e25ea825685e7ec2d43fb4a7bdab3997b087db8",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.236195,
+            "local_stddev": 92.0007,
+            "owner_id": "OUT8346"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.232323,
+            "local_stddev": 90.4512,
+            "owner_id": "P8345"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.21748,
+            "local_stddev": 89.4465,
+            "owner_id": "V8343"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.23037,
+            "local_stddev": 91.6364,
+            "owner_id": "XV8344"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.246539,
+            "local_stddev": 92.4118,
+            "owner_id": "XVRW01"
+          }
+        ],
+        "labels_measured": 5,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 89.4465
+      },
+      "pixels": {
+        "dark_horizontal_runs": 6041,
+        "dark_ink_fraction": 0.019207,
+        "dark_vertical_runs": 5948,
+        "height": 1000,
+        "near_white_fraction": 0.973164,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-d2b3a2986e5647e7"
+    },
+    {
+      "diagram_id": "transfer-8343-rwa1a96557-mirror",
+      "image_ref": "pairs/transfer-8343-rwa1a96557-mirror.png",
+      "image_sha256": "51e134bb7df9ba5391f6192cf0b31180e43bc76a3b35f3efdd01ff488d0a9411",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.245541,
+            "local_stddev": 93.5451,
+            "owner_id": "OUT8346"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.234619,
+            "local_stddev": 90.0638,
+            "owner_id": "P8345"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.228339,
+            "local_stddev": 90.9119,
+            "owner_id": "V8343"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.234765,
+            "local_stddev": 92.4887,
+            "owner_id": "XV8344"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.246981,
+            "local_stddev": 93.5929,
+            "owner_id": "XVRW01"
+          }
+        ],
+        "labels_measured": 5,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 90.0638
+      },
+      "pixels": {
+        "dark_horizontal_runs": 6031,
+        "dark_ink_fraction": 0.019632,
+        "dark_vertical_runs": 5956,
+        "height": 1000,
+        "near_white_fraction": 0.973409,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-d2b3a2986e5647e7-mirror"
+    },
+    {
+      "diagram_id": "crossing-1116-rwc467cbf6",
+      "image_ref": "diagrams/crossing-1116-rwc467cbf6.png",
+      "image_sha256": "795599bcf01e6a69f7847f00baa40f8688497380fa040c4a4182dac9d571c52f",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.246983,
+            "local_stddev": 92.7221,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.26087,
+            "local_stddev": 93.0145,
+            "owner_id": "CVVW02"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.239264,
+            "local_stddev": 92.4426,
+            "owner_id": "CVVW03"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.215595,
+            "local_stddev": 87.5194,
+            "owner_id": "IN1116"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.220255,
+            "local_stddev": 88.6056,
+            "owner_id": "IN1126"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.216531,
+            "local_stddev": 88.1961,
+            "owner_id": "OUT1118"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.222363,
+            "local_stddev": 88.7816,
+            "owner_id": "OUT1128"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.193923,
+            "local_stddev": 83.3782,
+            "owner_id": "P1127"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.18368,
+            "local_stddev": 83.9804,
+            "owner_id": "V1117"
+          }
+        ],
+        "labels_measured": 9,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 83.3782
+      },
+      "pixels": {
+        "dark_horizontal_runs": 6477,
+        "dark_ink_fraction": 0.020346,
+        "dark_vertical_runs": 6801,
+        "height": 1000,
+        "near_white_fraction": 0.970008,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-f16247512efc0895"
+    },
+    {
+      "diagram_id": "crossing-282-rw6b17c986",
+      "image_ref": "diagrams/crossing-282-rw6b17c986.png",
+      "image_sha256": "c0c6612f782f913de8c5f4a6b1614ca4a3aeda413a14bf8ce7621e7f8081b17c",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.25364,
+            "local_stddev": 92.5401,
+            "owner_id": "CVVW01"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.232481,
+            "local_stddev": 88.8466,
+            "owner_id": "IN282"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.226919,
+            "local_stddev": 89.9795,
+            "owner_id": "IN292"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.228814,
+            "local_stddev": 89.3008,
+            "owner_id": "OUT284"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.223106,
+            "local_stddev": 90.766,
+            "owner_id": "OUT294"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.21777,
+            "local_stddev": 88.4204,
+            "owner_id": "P293"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.222364,
+            "local_stddev": 86.6602,
+            "owner_id": "V283"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.266275,
+            "local_stddev": 93.1858,
+            "owner_id": "XVRW01"
+          }
+        ],
+        "labels_measured": 8,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 86.6602
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5728,
+        "dark_ink_fraction": 0.017906,
+        "dark_vertical_runs": 6172,
+        "height": 1000,
+        "near_white_fraction": 0.973442,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-f7b444ebf3868b6f"
+    },
+    {
+      "diagram_id": "split_merge-3636",
+      "image_ref": "diagrams/split_merge-3636.png",
+      "image_sha256": "6b8938c4277f864f2605907e7402ae639c5441ad57d2f7b258ec54dbe9e8f5dd",
+      "labels": {
+        "clipped_labels": 0,
+        "labels": [
+          {
+            "clipped": false,
+            "ink_fraction": 0.232202,
+            "local_stddev": 91.0727,
+            "owner_id": "IN3636"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.218823,
+            "local_stddev": 87.0679,
+            "owner_id": "J3637"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.227781,
+            "local_stddev": 90.3297,
+            "owner_id": "J3640"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.230769,
+            "local_stddev": 89.2994,
+            "owner_id": "OUT3641"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.226728,
+            "local_stddev": 89.1255,
+            "owner_id": "P3639"
+          },
+          {
+            "clipped": false,
+            "ink_fraction": 0.23127,
+            "local_stddev": 90.0435,
+            "owner_id": "XV3638"
+          }
+        ],
+        "labels_measured": 6,
+        "low_contrast_labels": 0,
+        "lowest_label_stddev": 87.0679
+      },
+      "pixels": {
+        "dark_horizontal_runs": 5366,
+        "dark_ink_fraction": 0.018476,
+        "dark_vertical_runs": 5552,
+        "height": 1000,
+        "near_white_fraction": 0.973674,
+        "unique_gray_levels": 233,
+        "width": 1600
+      },
+      "task_id": "t-f924199058d67c7c"
+    }
+  ],
+  "input_run": "m14_main42",
+  "schema_version": "1.0"
+}

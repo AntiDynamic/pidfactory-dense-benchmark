@@ -1,0 +1,53 @@
+{
+  "accepted_answers": [
+    "CV-2105"
+  ],
+  "answer": "CV-2105",
+  "answer_type": "tag",
+  "arguments": {
+    "excluded_ids": [
+      "V2102"
+    ],
+    "required_ids": [
+      "V2104"
+    ],
+    "source_id": "IN2100",
+    "target_id": "OUT2109",
+    "vessel_id": "V2104"
+  },
+  "component_ids": [
+    "CV2105",
+    "IN2100",
+    "J2101",
+    "J2108",
+    "OUT2109",
+    "P2110",
+    "PIC2114",
+    "PT2112",
+    "V2104"
+  ],
+  "difficulty": {
+    "crossings": 0,
+    "hops": 4,
+    "instrument_steps": 4,
+    "label_density": 13,
+    "number_of_candidate_answers": 11,
+    "relevant_branches": 0,
+    "structural_complexity": 5
+  },
+  "edge_ids": [
+    "L001",
+    "L005",
+    "L006",
+    "L007",
+    "L008",
+    "L009",
+    "M002",
+    "S002",
+    "S003"
+  ],
+  "family": "instrument",
+  "program": "route_instrument_control_valve",
+  "prompt": "On a directed process route from IN-2100 to OUT-2109 that passes through vessel V-2104 and avoids V-2102, which control valve is associated through the measurement and control-signal lines?",
+  "solution": "The measurement line associates V-2104 with its transmitter; the signal lines continue through a controller to the depicted control valve."
+}

@@ -1,0 +1,53 @@
+{
+  "accepted_answers": [
+    "CV-2205"
+  ],
+  "answer": "CV-2205",
+  "answer_type": "tag",
+  "arguments": {
+    "excluded_ids": [
+      "V2204"
+    ],
+    "required_ids": [
+      "V2202"
+    ],
+    "source_id": "IN2200",
+    "target_id": "OUT2209",
+    "vessel_id": "V2202"
+  },
+  "component_ids": [
+    "CV2203",
+    "IN2200",
+    "J2201",
+    "J2208",
+    "OUT2209",
+    "P2210",
+    "PIC2213",
+    "PT2211",
+    "V2202"
+  ],
+  "difficulty": {
+    "crossings": 0,
+    "hops": 4,
+    "instrument_steps": 4,
+    "label_density": 13,
+    "number_of_candidate_answers": 11,
+    "relevant_branches": 0,
+    "structural_complexity": 5
+  },
+  "edge_ids": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "L008",
+    "L009",
+    "M001",
+    "S001",
+    "S004"
+  ],
+  "family": "instrument",
+  "program": "route_instrument_control_valve",
+  "prompt": "On a directed process route from IN-2200 to OUT-2209 that passes through vessel V-2202 and avoids V-2204, which control valve is associated through the measurement and control-signal lines?",
+  "solution": "Follow the same visible process and instrument relationships, then read the reassigned control-valve tag."
+}

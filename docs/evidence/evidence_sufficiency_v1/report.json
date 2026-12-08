@@ -1,0 +1,193 @@
+{
+  "schema_version": "evidence_sufficiency_v1",
+  "seed": 23,
+  "family_expression": "(A AND (B OR C))",
+  "question": "Is there a directed process-piping route from IN-1023 to OUT-1923?",
+  "response_source": "graph-oracle-validated_intervention_variants",
+  "variables": [
+    "A",
+    "B",
+    "C"
+  ],
+  "state_count": 8,
+  "proof_scope": "all binary completions in this finite family",
+  "states": [
+    {
+      "state": [
+        false,
+        false,
+        false
+      ],
+      "actual_state": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "answer": false,
+      "minimal_sufficient_subsets": [
+        {
+          "A": false
+        },
+        {
+          "B": false,
+          "C": false
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    },
+    {
+      "state": [
+        false,
+        false,
+        true
+      ],
+      "actual_state": {
+        "A": false,
+        "B": false,
+        "C": true
+      },
+      "answer": false,
+      "minimal_sufficient_subsets": [
+        {
+          "A": false
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    },
+    {
+      "state": [
+        false,
+        true,
+        false
+      ],
+      "actual_state": {
+        "A": false,
+        "B": true,
+        "C": false
+      },
+      "answer": false,
+      "minimal_sufficient_subsets": [
+        {
+          "A": false
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    },
+    {
+      "state": [
+        false,
+        true,
+        true
+      ],
+      "actual_state": {
+        "A": false,
+        "B": true,
+        "C": true
+      },
+      "answer": false,
+      "minimal_sufficient_subsets": [
+        {
+          "A": false
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    },
+    {
+      "state": [
+        true,
+        false,
+        false
+      ],
+      "actual_state": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "answer": false,
+      "minimal_sufficient_subsets": [
+        {
+          "B": false,
+          "C": false
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    },
+    {
+      "state": [
+        true,
+        false,
+        true
+      ],
+      "actual_state": {
+        "A": true,
+        "B": false,
+        "C": true
+      },
+      "answer": true,
+      "minimal_sufficient_subsets": [
+        {
+          "A": true,
+          "C": true
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    },
+    {
+      "state": [
+        true,
+        true,
+        false
+      ],
+      "actual_state": {
+        "A": true,
+        "B": true,
+        "C": false
+      },
+      "answer": true,
+      "minimal_sufficient_subsets": [
+        {
+          "A": true,
+          "B": true
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    },
+    {
+      "state": [
+        true,
+        true,
+        true
+      ],
+      "actual_state": {
+        "A": true,
+        "B": true,
+        "C": true
+      },
+      "answer": true,
+      "minimal_sufficient_subsets": [
+        {
+          "A": true,
+          "B": true
+        },
+        {
+          "A": true,
+          "C": true
+        }
+      ],
+      "examined_subsets": 8,
+      "proof_method": "exhaustive_evidence_subset_enumeration"
+    }
+  ],
+  "limitations": [
+    "Certificates concern only the declared intervention variables and graph question.",
+    "This report is a graph-level proof artifact, not a model answerability result.",
+    "Rendered pixel equivalence for hidden-state variants is assessed separately."
+  ]
+}

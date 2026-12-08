@@ -1,0 +1,112 @@
+{
+  "accelerate": "1.10.1",
+  "bundle_sha256": "95cc8fc60d9ad5892b62003a942ada9ecf7a0e568d50d2e0cef14a47e456548e",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "gpu_total_memory_bytes": 15637086208,
+  "models": {
+    "2b": {
+      "conditions": {
+        "graph_question": {
+          "error": null,
+          "latency_ms": 830,
+          "native_image_size": null,
+          "processor_image_grid_thw": null,
+          "processor_pixel_values_shape": null,
+          "raw_response": "{\n  \"answer\": \"true\",\n  \"confidence\": 1.0\n}",
+          "request_count": 1,
+          "status": "invalid_response"
+        },
+        "image_question": {
+          "error": null,
+          "latency_ms": 8828,
+          "native_image_size": [
+            1800,
+            1100
+          ],
+          "processor_image_grid_thw": [
+            [
+              1,
+              50,
+              80
+            ]
+          ],
+          "processor_pixel_values_shape": [
+            4000,
+            1536
+          ],
+          "raw_response": "```json\n{\n  \"answer\": \"true\",\n  \"confidence\": 1.0\n}\n```",
+          "request_count": 1,
+          "status": "invalid_response"
+        },
+        "question_only": {
+          "error": null,
+          "latency_ms": 605,
+          "native_image_size": null,
+          "processor_image_grid_thw": null,
+          "processor_pixel_values_shape": null,
+          "raw_response": "{\"answer\": \"true\", \"confidence\": 1.0}",
+          "request_count": 1,
+          "status": "invalid_response"
+        }
+      },
+      "log": "/content/pidfactory_eval/2b/smoke/smoke.log",
+      "returncode": 0,
+      "wall_seconds": 193.977
+    },
+    "4b": {
+      "conditions": {
+        "graph_question": {
+          "error": null,
+          "latency_ms": 1092,
+          "native_image_size": null,
+          "processor_image_grid_thw": null,
+          "processor_pixel_values_shape": null,
+          "raw_response": "{\n  \"answer\": true,\n  \"confidence\": null\n}",
+          "request_count": 1,
+          "status": "ok"
+        },
+        "image_question": {
+          "error": null,
+          "latency_ms": 6853,
+          "native_image_size": [
+            1800,
+            1100
+          ],
+          "processor_image_grid_thw": [
+            [
+              1,
+              50,
+              80
+            ]
+          ],
+          "processor_pixel_values_shape": [
+            4000,
+            1536
+          ],
+          "raw_response": "{\n  \"answer\": \"true\",\n  \"confidence\": 0.95\n}",
+          "request_count": 1,
+          "status": "invalid_response"
+        },
+        "question_only": {
+          "error": null,
+          "latency_ms": 954,
+          "native_image_size": null,
+          "processor_image_grid_thw": null,
+          "processor_pixel_values_shape": null,
+          "raw_response": "{\n  \"answer\": \"ABSTAIN\",\n  \"confidence\": null\n}",
+          "request_count": 1,
+          "status": "abstain"
+        }
+      },
+      "log": "/content/pidfactory_eval/4b/smoke/smoke.log",
+      "returncode": 0,
+      "wall_seconds": 252.425
+    }
+  },
+  "phase": "smoke",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "safetensors": "0.6.2",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.1"
+}

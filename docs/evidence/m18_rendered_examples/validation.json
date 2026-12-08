@@ -1,0 +1,79 @@
+[
+  {
+    "answer": 5,
+    "failed_codes": {},
+    "graph_id": "multi_stage-880",
+    "graph_valid": true,
+    "layer_results": {
+      "geometry": true,
+      "graph": true,
+      "image": true,
+      "oracle": true,
+      "raster": true,
+      "visual_quality": true
+    },
+    "name": "multi_stage",
+    "oracle_arguments": {
+      "source_id": "IN880",
+      "target_id": "OUT885"
+    },
+    "oracle_program": "shortest_process_route_length",
+    "png_path": "multi_stage.png",
+    "png_sha256": "c1cc938d788d8c8d1fa22a140b2f16b0b756bed632afb2f9c290383688e47d7a",
+    "question": "On the shortest depicted process-piping route following the arrows, how many pipe segments connect IN-880 to OUT-885? Give an integer.",
+    "svg_path": "multi_stage.svg",
+    "svg_sha256": "07599feb329b77d90cc8169d196cbcffd22c8650d8470f1e595690f69be9c3b1"
+  },
+  {
+    "answer": false,
+    "failed_codes": {},
+    "graph_id": "parallel_equipment-890",
+    "graph_valid": true,
+    "layer_results": {
+      "geometry": true,
+      "graph": true,
+      "image": true,
+      "oracle": true,
+      "raster": true,
+      "visual_quality": true
+    },
+    "name": "parallel_equipment",
+    "oracle_arguments": {
+      "branch_a_id": "P894",
+      "branch_b_id": "E892",
+      "merge_id": "J895",
+      "split_id": "J891"
+    },
+    "oracle_program": "compare_branch_route_lengths",
+    "png_path": "parallel_equipment.png",
+    "png_sha256": "31be378944c770810e789aa7db0654028c59e8b47bfa45f1600c96a115c0b347",
+    "question": "Between junctions J-891 and J-895, does the depicted route through P-894 use more process-pipe segments than the route through E-892?",
+    "svg_path": "parallel_equipment.svg",
+    "svg_sha256": "1b3a75f0f01fdd7c890f77315b549c5fb498958eb80f49c2ae192b36f0d3c66f"
+  },
+  {
+    "answer": 6,
+    "failed_codes": {},
+    "graph_id": "multi_stage-900",
+    "graph_valid": true,
+    "layer_results": {
+      "geometry": true,
+      "graph": true,
+      "image": true,
+      "oracle": true,
+      "raster": true,
+      "visual_quality": true
+    },
+    "name": "multi_stage_with_inserted_stage",
+    "oracle_arguments": {
+      "source_id": "IN900",
+      "target_id": "OUT905"
+    },
+    "oracle_program": "shortest_process_route_length",
+    "png_path": "multi_stage_with_inserted_stage.png",
+    "png_sha256": "1162ebee1106b66cfebc88032340e1e4e15e8478bedfc1135b6d4ddf3a255c3d",
+    "question": "On the shortest depicted process-piping route following the arrows, how many pipe segments connect IN-900 to OUT-905? Give an integer.",
+    "svg_path": "multi_stage_with_inserted_stage.svg",
+    "svg_sha256": "499b21c5cee6f23109443c1af1a6b853212c3a879ef089fb3661facd144211ff"
+  }
+]

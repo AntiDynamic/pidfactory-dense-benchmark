@@ -1,0 +1,1135 @@
+{
+  "assigned_item_accuracy": 0.0,
+  "assigned_items": 24,
+  "correct_items": 0,
+  "family_count": 4,
+  "family_reports": {
+    "alternative_with_combined_dependencies": {
+      "answered_accuracy": null,
+      "answered_items": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 8,
+      "closest_heuristics": [],
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": false,
+      "correct_items": 0,
+      "dependency_pattern_exact": false,
+      "dependency_pattern_hamming_distance": null,
+      "heuristic_baselines": {
+        "always_false": {
+          "accuracy": 0.375,
+          "correct": 3,
+          "total": 8
+        },
+        "always_true": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        },
+        "forward_count_at_least_1": {
+          "accuracy": 0.75,
+          "correct": 6,
+          "total": 8
+        },
+        "forward_count_at_least_2": {
+          "accuracy": 0.875,
+          "correct": 7,
+          "total": 8
+        },
+        "forward_count_at_least_3": {
+          "accuracy": 0.5,
+          "correct": 4,
+          "total": 8
+        },
+        "inspect_A_only": {
+          "accuracy": 0.875,
+          "correct": 7,
+          "total": 8
+        },
+        "inspect_B_only": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        },
+        "inspect_C_only": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        },
+        "majority_answer": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        }
+      },
+      "matched_comparisons": [
+        {
+          "both_correct": false,
+          "context": {
+            "B": false,
+            "C": true
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": false,
+            "C": false
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": true,
+            "C": false
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": true,
+            "C": true
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "C": true
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "C": false
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "C": false
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "C": true
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "B": false
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "B": true
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "B": false
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "B": true
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        }
+      ],
+      "oracle_answer_vector": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "predicted_answer_vector": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "prediction_pattern_complete": false,
+      "status_counts": {
+        "abstain": 0,
+        "invalid_response": 8,
+        "not_run": 0,
+        "ok": 0,
+        "request_error": 0
+      },
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 3
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        }
+      }
+    },
+    "parallel_two": {
+      "answered_accuracy": null,
+      "answered_items": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 4,
+      "closest_heuristics": [],
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": false,
+      "correct_items": 0,
+      "dependency_pattern_exact": false,
+      "dependency_pattern_hamming_distance": null,
+      "heuristic_baselines": {
+        "always_false": {
+          "accuracy": 0.25,
+          "correct": 1,
+          "total": 4
+        },
+        "always_true": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        },
+        "forward_count_at_least_1": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "forward_count_at_least_2": {
+          "accuracy": 0.5,
+          "correct": 2,
+          "total": 4
+        },
+        "inspect_A_only": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        },
+        "inspect_B_only": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        },
+        "majority_answer": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        }
+      },
+      "matched_comparisons": [
+        {
+          "both_correct": false,
+          "context": {
+            "B": true
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": false
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        }
+      ],
+      "oracle_answer_vector": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "predicted_answer_vector": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "prediction_pattern_complete": false,
+      "status_counts": {
+        "abstain": 0,
+        "invalid_response": 4,
+        "not_run": 0,
+        "ok": 0,
+        "request_error": 0
+      },
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        }
+      }
+    },
+    "series_two": {
+      "answered_accuracy": null,
+      "answered_items": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 4,
+      "closest_heuristics": [],
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": false,
+      "correct_items": 0,
+      "dependency_pattern_exact": false,
+      "dependency_pattern_hamming_distance": null,
+      "heuristic_baselines": {
+        "always_false": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        },
+        "always_true": {
+          "accuracy": 0.25,
+          "correct": 1,
+          "total": 4
+        },
+        "forward_count_at_least_1": {
+          "accuracy": 0.5,
+          "correct": 2,
+          "total": 4
+        },
+        "forward_count_at_least_2": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "inspect_A_only": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        },
+        "inspect_B_only": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        },
+        "majority_answer": {
+          "accuracy": 0.75,
+          "correct": 3,
+          "total": 4
+        }
+      },
+      "matched_comparisons": [
+        {
+          "both_correct": false,
+          "context": {
+            "B": true
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": false
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        }
+      ],
+      "oracle_answer_vector": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "predicted_answer_vector": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "prediction_pattern_complete": false,
+      "status_counts": {
+        "abstain": 0,
+        "invalid_response": 4,
+        "not_run": 0,
+        "ok": 0,
+        "request_error": 0
+      },
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        }
+      }
+    },
+    "shared_and_alternatives": {
+      "answered_accuracy": null,
+      "answered_items": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 8,
+      "closest_heuristics": [],
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": false,
+      "correct_items": 0,
+      "dependency_pattern_exact": false,
+      "dependency_pattern_hamming_distance": null,
+      "heuristic_baselines": {
+        "always_false": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        },
+        "always_true": {
+          "accuracy": 0.375,
+          "correct": 3,
+          "total": 8
+        },
+        "forward_count_at_least_1": {
+          "accuracy": 0.5,
+          "correct": 4,
+          "total": 8
+        },
+        "forward_count_at_least_2": {
+          "accuracy": 0.875,
+          "correct": 7,
+          "total": 8
+        },
+        "forward_count_at_least_3": {
+          "accuracy": 0.75,
+          "correct": 6,
+          "total": 8
+        },
+        "inspect_A_only": {
+          "accuracy": 0.875,
+          "correct": 7,
+          "total": 8
+        },
+        "inspect_B_only": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        },
+        "inspect_C_only": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        },
+        "majority_answer": {
+          "accuracy": 0.625,
+          "correct": 5,
+          "total": 8
+        }
+      },
+      "matched_comparisons": [
+        {
+          "both_correct": false,
+          "context": {
+            "B": true,
+            "C": true
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": true,
+            "C": false
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": false,
+            "C": false
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "B": false,
+            "C": true
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "A"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "C": true
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "C": false
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "C": true
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "C": false
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "B"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "B": true
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "B": true
+          },
+          "expected_answers": [
+            true,
+            true
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": false,
+            "B": false
+          },
+          "expected_answers": [
+            false,
+            false
+          ],
+          "expected_relation": "preserve",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        },
+        {
+          "both_correct": false,
+          "context": {
+            "A": true,
+            "B": false
+          },
+          "expected_answers": [
+            false,
+            true
+          ],
+          "expected_relation": "change",
+          "predicted_answers": [
+            null,
+            null
+          ],
+          "prediction_statuses": [
+            "invalid_response",
+            "invalid_response"
+          ],
+          "raw_consistent": false,
+          "variable": "C"
+        }
+      ],
+      "oracle_answer_vector": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "predicted_answer_vector": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "prediction_pattern_complete": false,
+      "status_counts": {
+        "abstain": 0,
+        "invalid_response": 8,
+        "not_run": 0,
+        "ok": 0,
+        "request_error": 0
+      },
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 3
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_consistency": 0.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "pivotal_accuracy": 0.0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 1
+        }
+      }
+    }
+  },
+  "input_condition": "question_only",
+  "prediction_record_count": 24,
+  "unanswered_records": 0
+}

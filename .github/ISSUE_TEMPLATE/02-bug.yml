@@ -1,0 +1,34 @@
+name: Bug report
+description: Reproducible problem with expected behavior
+labels: ["bug"]
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: Describe impact without sharing credentials or private data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal reproduction steps
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / version / logs (redacted)
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Definition of fixed / regression test
+    validations:
+      required: true

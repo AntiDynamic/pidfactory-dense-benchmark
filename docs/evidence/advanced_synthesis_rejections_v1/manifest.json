@@ -1,0 +1,78 @@
+{
+  "description": "Seeded contract-driven process networks with exact route counts, randomized equipment identifiers, a negative constrained-route question and same-image single-exclusion positive controls.",
+  "records": [],
+  "rejected_layout_candidates": [
+    {
+      "conflicting_edges": [
+        "L007"
+      ],
+      "crossings": [
+        {
+          "edge_ids": [
+            "L004",
+            "L007"
+          ],
+          "id": "X@414,593.5",
+          "point": [
+            414.0,
+            593.5
+          ]
+        }
+      ],
+      "reason": "router produced hard segment-contact conflicts",
+      "seed": 516,
+      "status": "rejected"
+    },
+    {
+      "reason": "RuntimeError: network-01 failed artifact validation: {'image': ['label_out_of_bounds', 'raster_label_unreadable']}; quality_violations=[]",
+      "requested": {
+        "equipment_count": [
+          20,
+          32
+        ],
+        "route_count": 9
+      },
+      "seed": 701,
+      "status": "rejected"
+    },
+    {
+      "reason": "RuntimeError: network-02 failed artifact validation: {'image': ['label_out_of_bounds', 'raster_label_unreadable'], 'visual_quality': ['false_junction']}; quality_violations=[{'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L001 and L003 have an unauthorized endpoint to interior touch in saved SVG geometry', 'edge_id': 'L001', 'component_id': '', 'label_id': '', 'other_id': 'L003', 'bounding_boxes': [], 'segments': [[554.0, 308.5, 554.0, 41.0], [470.0, 168.5, 554.0, 168.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [554.0, -478.25]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L001 and L003 have an unauthorized endpoint to interior touch in saved SVG geometry', 'edge_id': 'L001', 'component_id': '', 'label_id': '', 'other_id': 'L003', 'bounding_boxes': [], 'segments': [[554.0, 308.5, 554.0, 41.0], [554.0, 168.5, 580.0, 168.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [554.0, -478.25]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L033 and L035 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L033', 'component_id': '', 'label_id': '', 'other_id': 'L035', 'bounding_boxes': [], 'segments': [[610.0, 2128.5, 710.0, 2128.5], [710.0, 2164.5, 710.0, 2128.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [710.0, 1481.75]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L033 and L035 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L033', 'component_id': '', 'label_id': '', 'other_id': 'L035', 'bounding_boxes': [], 'segments': [[610.0, 2128.5, 710.0, 2128.5], [710.0, 2128.5, 736.0, 2128.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [710.0, 1481.75]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L033 and L035 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L033', 'component_id': '', 'label_id': '', 'other_id': 'L035', 'bounding_boxes': [], 'segments': [[710.0, 2128.5, 710.0, 1848.5], [710.0, 2164.5, 710.0, 2128.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [710.0, 1481.75]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L033 and L035 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L033', 'component_id': '', 'label_id': '', 'other_id': 'L035', 'bounding_boxes': [], 'segments': [[710.0, 2128.5, 710.0, 1848.5], [710.0, 2128.5, 736.0, 2128.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [710.0, 1481.75]}, {'code': 'false_junction', 'severity': 'fatal', 'detail': 'L003 endpoint touches L001 without a junction', 'edge_id': 'L003', 'component_id': '', 'label_id': '', 'other_id': 'L001', 'bounding_boxes': [], 'segments': [], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [554.0, -478.25]}, {'code': 'false_junction', 'severity': 'fatal', 'detail': 'L003 endpoint touches L001 without a junction', 'edge_id': 'L003', 'component_id': '', 'label_id': '', 'other_id': 'L001', 'bounding_boxes': [], 'segments': [], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [554.0, -478.25]}]",
+      "requested": {
+        "equipment_count": [
+          20,
+          32
+        ],
+        "route_count": 12
+      },
+      "seed": 700,
+      "status": "rejected"
+    },
+    {
+      "reason": "RuntimeError: network-03 failed artifact validation: {'image': ['label_out_of_bounds', 'raster_label_unreadable']}; quality_violations=[]",
+      "requested": {
+        "equipment_count": [
+          20,
+          32
+        ],
+        "route_count": 8
+      },
+      "seed": 703,
+      "status": "rejected"
+    }
+  ],
+  "rejected_request_count": 3,
+  "render": {
+    "font_size": 26,
+    "png_dimensions": [
+      5000,
+      1200
+    ],
+    "svg_canvas": [
+      5000,
+      1000
+    ]
+  },
+  "schema_version": "advanced-composition-showcase-v2",
+  "status": "no_valid_candidates",
+  "topology_class_count": 0
+}

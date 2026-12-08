@@ -1,0 +1,194 @@
+{
+  "canonical": {
+    "content_includes_timestamps": false,
+    "render_hash": "8bc43950d3c85c904d8174d1e7837daa0410aff226bc5cfae93f88eba438d650",
+    "semantic_hash": "c4cf5052edb265e00caf1f175b42e40d43366dada35d6efcbe1b2bc255c589d4"
+  },
+  "config": {
+    "balance_families": false,
+    "count": 2,
+    "debug_overlays": false,
+    "families": [
+      "branch"
+    ],
+    "font_size": 16,
+    "grammar_profile": "diagnostic_v3",
+    "image_height": 1500,
+    "image_profile": "benchmark_clean",
+    "image_width": 2200,
+    "max_attempts": 80,
+    "max_components": 16,
+    "output_dir": "runs/nested_composition_slice_release",
+    "patterns": [
+      "nested_network"
+    ],
+    "rewrite_operators": [
+      "insert_inline_isolation_valve"
+    ],
+    "rewrite_steps_max": 0,
+    "rewrite_steps_min": 0,
+    "schema_version": "1.0",
+    "seed": 31012,
+    "svg_height": 1400,
+    "svg_width": 2000,
+    "target_capabilities": [
+      "compositional_logic"
+    ],
+    "target_path_lengths": [],
+    "target_programs": [
+      "reachable_requiring_avoiding"
+    ]
+  },
+  "counterfactual_changed_edge_ids": [],
+  "counts": {
+    "accepted": 2,
+    "attempts": 2,
+    "boolean_answer_counts": {
+      "branch": {
+        "false": 1,
+        "true": 1
+      }
+    },
+    "boolean_quota_misses": {
+      "branch": 0
+    },
+    "boolean_quota_relaxed": {},
+    "capability_counts": {
+      "compositional_logic": 2
+    },
+    "complexity_bands": {
+      "hard": 2
+    },
+    "crossing_reconciliations": {
+      "unchanged": 2
+    },
+    "family_counts": {
+      "branch": 2
+    },
+    "layout_keys": {
+      "base": 2
+    },
+    "max_attempts": 80,
+    "pattern_counts": {
+      "nested_network": 2
+    },
+    "reject_reason_counts": {},
+    "rejected": 0,
+    "rewrite_operator_counts": {},
+    "rewrite_step_counts": {
+      "0": 2
+    }
+  },
+  "diversity": {
+    "distinct_graphs": 2,
+    "distinct_patterns": 1,
+    "distinct_question_families": 1,
+    "hard_negative_examples": [],
+    "hard_negative_pairs": 0,
+    "layout_class_sizes": [
+      1,
+      1
+    ],
+    "layout_distinct_graph_count": 2,
+    "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+    "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+    "structural_distributions": {
+      "branch_node_count_histogram": {
+        "2": 2
+      },
+      "cycle_node_count_histogram": {
+        "0": 2
+      },
+      "declared_crossing_count_histogram": {
+        "0": 2
+      },
+      "degree_histogram": {
+        "1": 4,
+        "2": 18,
+        "3": 8
+      },
+      "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+      "longest_path_depth_histogram": {
+        "10": 2
+      }
+    },
+    "tag_distinct_graph_count": 2,
+    "tag_distinct_is_topology_distinct": false,
+    "tag_regularity": {
+      "arithmetic_sequences": [],
+      "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+      "numeric_suffix_fraction": 1.0,
+      "tags_total": 30,
+      "tags_with_numeric_suffix": 30
+    },
+    "topology_and_layout_distinct_count": 2,
+    "topology_class_sizes": [
+      2
+    ],
+    "topology_classes": [
+      {
+        "member_ids": [
+          "t-2a8e0a9683288b32",
+          "t-9d9f89059076a47e"
+        ],
+        "representative_id": "t-2a8e0a9683288b32",
+        "size": 2
+      }
+    ],
+    "topology_distinct_graph_count": 1
+  },
+  "environment": {
+    "cairosvg": "2.9.1",
+    "generator_version": "0.1.0",
+    "networkx": "3.7",
+    "pillow": "13.0.0",
+    "platform": "Linux-7.2.15-4-omarchy-x86_64-with-glibc2.44",
+    "pydantic": "2.14.4",
+    "python": "3.13.15",
+    "pyyaml": "6.0.4",
+    "rich": "14.3.4",
+    "svgwrite": "1.4.3",
+    "typer": "0.29.2"
+  },
+  "family_quota": {
+    "achieved": {
+      "branch": 2
+    },
+    "enabled": false,
+    "families_met": 0,
+    "targets": {}
+  },
+  "generator_version": "0.1.0",
+  "layout_diagnostics": {
+    "astar_expansions": 2792,
+    "astar_fallbacks_count": 2,
+    "candidate_evaluations": 1312,
+    "candidate_rejections": 12,
+    "hard_conflict_edges_count": 0,
+    "label_conflicts_count": 0,
+    "label_retries": 116,
+    "routing_work_units": 4104,
+    "stale_waypoints_discarded_count": 0
+  },
+  "manifest_sha256": "515b0507d348835bad0546210e63c7a1ec5a998bb795c0d26c83e1f0b7d3fbb0",
+  "pairs": [],
+  "rewrites": {
+    "complexity_bands": {
+      "hard": 2
+    },
+    "operator_counts": {},
+    "rule_profile": "educational_synthetic_v1",
+    "steps_histogram": {
+      "0": 2
+    }
+  },
+  "schema_version": "1.0",
+  "visual_quality": {
+    "authorized_port_contacts": 40,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 2,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  }
+}

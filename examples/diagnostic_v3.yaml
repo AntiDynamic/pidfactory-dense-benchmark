@@ -1,0 +1,23 @@
+schema_version: "1.0"
+seed: 42
+count: 12
+max_attempts: 240
+grammar_profile: diagnostic_v3
+families:
+  - direct
+  - path
+  - bypass
+  - branch
+  - crossing
+rewrite_steps_min: 1
+rewrite_steps_max: 3
+max_components: 24
+balance_families: false
+target_capabilities:
+  - crossing_junction_discrimination
+  - directional_reasoning
+  - multi_hop_connectivity
+  - constrained_reachability
+  - compositional_logic
+  - counterfactual_reasoning
+  - layout_invariance

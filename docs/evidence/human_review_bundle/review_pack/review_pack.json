@@ -1,0 +1,9 @@
+{
+  "artifacts": {
+    "REVIEW.md": "f3efc882636a7b49934ba50d0c4f8db2f0bb6795b5913ca2262af9cf67889aec",
+    "contact_sheet.png": "cc1c338a41f315714a333a5430c1331cec7eb1622ac7a280ccf8b8ddf3fce526",
+    "pixel_analysis.json": "777ee742fa6a15a5c64d3c87fafa5ffc23f4b3933f29443c98b091892779f91f"
+  },
+  "human_signoff": "PENDING",
+  "schema_version": "1.0"
+}

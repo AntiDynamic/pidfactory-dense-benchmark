@@ -1,0 +1,622 @@
+{
+  "assumptions": [
+    "A typed serial/parallel composition for visual route reasoning.",
+    "Branches are schematic alternatives; no process-flow balance or equipment state is implied.",
+    "Process-pipe direction is the depicted design direction, not observed physical flow."
+  ],
+  "components": [
+    {
+      "attributes": {},
+      "id": "IN2503",
+      "ports": [
+        {
+          "component_id": "IN2503",
+          "id": "IN2503.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "IN-2503",
+      "type": "inlet"
+    },
+    {
+      "attributes": {},
+      "id": "V2603",
+      "ports": [
+        {
+          "component_id": "V2603",
+          "id": "V2603.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "V2603",
+          "id": "V2603.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "controlled relationship A",
+      "tag": "V-2603",
+      "type": "vessel"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "XV2604",
+      "ports": [
+        {
+          "component_id": "XV2604",
+          "id": "XV2604.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "XV2604",
+          "id": "XV2604.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "invariant context equipment",
+      "tag": "XV-2604",
+      "type": "valve"
+    },
+    {
+      "attributes": {
+        "state": "unknown"
+      },
+      "id": "P2605",
+      "ports": [
+        {
+          "component_id": "P2605",
+          "id": "P2605.suction",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "P2605",
+          "id": "P2605.discharge",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "controlled relationship B",
+      "tag": "P-2605",
+      "type": "pump"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "XV2606",
+      "ports": [
+        {
+          "component_id": "XV2606",
+          "id": "XV2606.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "XV2606",
+          "id": "XV2606.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "controlled relationship C",
+      "tag": "XV-2606",
+      "type": "valve"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "XV2607",
+      "ports": [
+        {
+          "component_id": "XV2607",
+          "id": "XV2607.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "XV2607",
+          "id": "XV2607.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "invariant context equipment",
+      "tag": "XV-2607",
+      "type": "valve"
+    },
+    {
+      "attributes": {
+        "circuits": "1-simplified"
+      },
+      "id": "E2608",
+      "ports": [
+        {
+          "component_id": "E2608",
+          "id": "E2608.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "E2608",
+          "id": "E2608.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "controlled relationship D",
+      "tag": "E-2608",
+      "type": "exchanger"
+    },
+    {
+      "attributes": {},
+      "id": "OUT3403",
+      "ports": [
+        {
+          "component_id": "OUT3403",
+          "id": "OUT3403.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "OUT-3403",
+      "type": "outlet"
+    }
+  ],
+  "connections": [
+    {
+      "design_direction": true,
+      "id": "L001",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI001S",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "JI001T",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L002",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI001T",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "V2603.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L003",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "V2603.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "XV2604.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L004",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI003S",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "JI003T",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L005",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI003T",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "P2605.suction",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L006",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JC002T",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "JI003S",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L007",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "P2605.discharge",
+        "kind": "port"
+      },
+      "target": {
+        "id": "JC002M",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L008",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI004S",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "JI004T",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L009",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI004T",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "XV2606.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L010",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "XV2606.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "XV2607.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L011",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI005S",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "JI005T",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L012",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JI005T",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "E2608.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L013",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "XV2607.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "JI005S",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L014",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JC002T",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "JI004S",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L015",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "E2608.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "JC002M",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L016",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "XV2604.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "JC002T",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L017",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "IN2503.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "JI001S",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L018",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "JC002M",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "OUT3403.in",
+        "kind": "port"
+      }
+    }
+  ],
+  "id": "nested_network-2503",
+  "junctions": [
+    {
+      "id": "JI001S",
+      "kind": "tee",
+      "medium": "process",
+      "tag": "M-3205"
+    },
+    {
+      "id": "JI001T",
+      "kind": "merge",
+      "medium": "process",
+      "tag": "M-3206"
+    },
+    {
+      "id": "JC002T",
+      "kind": "tee",
+      "medium": "process",
+      "tag": "J-3007"
+    },
+    {
+      "id": "JC002M",
+      "kind": "merge",
+      "medium": "process",
+      "tag": "J-3008"
+    },
+    {
+      "id": "JI003S",
+      "kind": "tee",
+      "medium": "process",
+      "tag": "M-3209"
+    },
+    {
+      "id": "JI003T",
+      "kind": "merge",
+      "medium": "process",
+      "tag": "M-3210"
+    },
+    {
+      "id": "JI004S",
+      "kind": "tee",
+      "medium": "process",
+      "tag": "M-3211"
+    },
+    {
+      "id": "JI004T",
+      "kind": "merge",
+      "medium": "process",
+      "tag": "M-3212"
+    },
+    {
+      "id": "JI005S",
+      "kind": "tee",
+      "medium": "process",
+      "tag": "M-3213"
+    },
+    {
+      "id": "JI005T",
+      "kind": "merge",
+      "medium": "process",
+      "tag": "M-3214"
+    }
+  ],
+  "layout_key": "base",
+  "legend_version": "pidfactory-legend-1.0",
+  "metadata": {
+    "composition_contract": {
+      "branch_nesting_depth": 1,
+      "component_count": 8,
+      "directed_route_count": 2,
+      "intervention_edge_ids": {
+        "gate_A": "L001",
+        "gate_B": "L004",
+        "gate_C": "L008",
+        "gate_D": "L011"
+      },
+      "production": "dependency_intervention_v1",
+      "role_ids": {
+        "context_A_1": "XV2604",
+        "context_C_1": "XV2607",
+        "intervention_A": "V2603",
+        "intervention_B": "P2605",
+        "intervention_C": "XV2606",
+        "intervention_D": "E2608"
+      }
+    },
+    "crossing_ids": [],
+    "layout_hints": {
+      "E2608": [
+        2775.0,
+        1140.0
+      ],
+      "IN2503": [
+        100.0,
+        1000.0
+      ],
+      "JC002M": [
+        2940.0,
+        1000.0
+      ],
+      "JC002T": [
+        1310.0,
+        1000.0
+      ],
+      "JI001S": [
+        290.0,
+        1000.0
+      ],
+      "JI001T": [
+        410.0,
+        1000.0
+      ],
+      "JI003S": [
+        1410.0,
+        860.0
+      ],
+      "JI003T": [
+        1530.0,
+        860.0
+      ],
+      "JI004S": [
+        1410.0,
+        1140.0
+      ],
+      "JI004T": [
+        1530.0,
+        1140.0
+      ],
+      "JI005S": [
+        2390.0,
+        1140.0
+      ],
+      "JI005T": [
+        2510.0,
+        1140.0
+      ],
+      "OUT3403": [
+        3180.0,
+        1000.0
+      ],
+      "P2605": [
+        1795.0,
+        860.0
+      ],
+      "V2603": [
+        675.0,
+        1000.0
+      ],
+      "XV2604": [
+        1005.0,
+        1000.0
+      ],
+      "XV2606": [
+        1795.0,
+        1140.0
+      ],
+      "XV2607": [
+        2125.0,
+        1140.0
+      ]
+    },
+    "route_waypoints": {}
+  },
+  "pattern_id": "nested_network",
+  "profile": "synthetic_schematic_v1"
+}

@@ -1,0 +1,31 @@
+{
+  "acceptance_fraction": 0.6875,
+  "accepted_family_count": 11,
+  "accepted_pattern_counts": {
+    "bypass": 1,
+    "exchanger_bypass": 3,
+    "parallel_equipment": 2,
+    "serial_chain": 2,
+    "split_merge": 2,
+    "transfer": 1
+  },
+  "accepted_request_count": 22,
+  "candidate_count": 16,
+  "dataset_version": "cad-style-controls-v1",
+  "limitations": [
+    "The candidate list is a deterministic complexity/pattern-stratified sample, not a random sample of all generated diagrams.",
+    "Each family compares two renderings of the same saved graph and question; these are not independent structures.",
+    "The source dataset passed hash checks, while exact rerender replay under the current working tree differs from its historical renderer version.",
+    "No model inference or human review is included."
+  ],
+  "median_runtime_seconds_per_accepted_family": 1.6175051840000378,
+  "owner_key": "runs/final_evaluation_v1/cad_style_controls_owner_key.private.json",
+  "rejected_count": 5,
+  "requests_sha256": "6c1bd430460492a4d161d2b02894ea3bcf5a551782712f6d7ef133feb7065afb",
+  "schema_version": "pidfactory-style-control-v1",
+  "seed": 771203,
+  "source_dataset": "docs/evidence/research_v4_common_development_20261203",
+  "status": "validated appearance-control candidate package; not model-evaluated",
+  "total_candidate_runtime_seconds": 25.705,
+  "unique_source_graph_hashes": 11
+}

@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "b4cc74a17c3b04aff82c13f8ad0b746f76e521b3fc13b11b5b110d17fc0fe5c0",
+    "semantic_hash_recomputed": "b4cc74a17c3b04aff82c13f8ad0b746f76e521b3fc13b11b5b110d17fc0fe5c0"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 5,
+  "run_dir_name": "capability_image_showcase_random_tags_20261201",
+  "tasks_checked": 12
+}

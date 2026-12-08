@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "run_date": "2026-11-29",
+  "label": "LOCAL",
+  "model": {
+    "name": "Qwen3-VL-2B-Instruct",
+    "quantization": "Q4_K_M",
+    "revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+    "license": "Apache-2.0",
+    "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae"
+  },
+  "projector": {
+    "file": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+    "quantization": "Q8_0",
+    "sha256": "f9a68fabba69c3b81e153367b2c7521030b0fa8bb0de400c9599c8e6725f9c82"
+  },
+  "runtime": {
+    "engine": "llama.cpp 1.1.0-dev build 12845 commit b80ec40d0",
+    "backend": "Vulkan0",
+    "device": "Intel Iris Xe Graphics",
+    "model_layers_offloaded": "29/29",
+    "vision_backend_log": "Vulkan0 MTMD backend; Vulkan and CPU compute buffers reported",
+    "context_size": 2048,
+    "gpu_layers_requested": 99,
+    "image_min_tokens": 1024,
+    "network": "offline; loopback only",
+    "api_spend_usd": 0
+  },
+  "hardware": {
+    "cpu": "Intel Core i7-1255U",
+    "gpu_driver": "32.0.101.7088",
+    "ram_installed_gb": 15.7,
+    "minimum_available_memory_bytes": 3774500864
+  },
+  "metrics": {
+    "tasks_total": 3,
+    "attempted": 3,
+    "correct": 1,
+    "incorrect": 1,
+    "abstain": 1,
+    "invalid_response": 0,
+    "request_error": 0,
+    "scored": 2,
+    "accuracy_scored": 0.5,
+    "accuracy_attempted": 0.3333333333,
+    "pairs_evaluated": 0,
+    "wrapper_latency_ms_total": 86650,
+    "monitor_samples": 33,
+    "monitor_duration_seconds_approx": 99.17,
+    "gpu_activity_samples": 25,
+    "peak_gpu_shared_memory_bytes": 2862026752,
+    "peak_process_working_set_bytes": 3669819392,
+    "peak_process_private_bytes": 3909242880,
+    "gpu_engine_peak_sum_percentage_points": 134.185,
+    "gpu_engine_peak_single_instance_percent": null,
+    "cpu_utilization_sampled": false,
+    "continuous_100_percent_gpu": "not established"
+  },
+  "responses": [
+    {
+      "task_id": "t-d2b3a2986e5647e7",
+      "family": "tag",
+      "question": "What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?",
+      "reference": "XV-8344",
+      "raw_response": "{\"answer\":\"V-8343\",\"confidence\":1.0}",
+      "prediction": "V-8343",
+      "state": "incorrect",
+      "request_latency_ms": 40156,
+      "prompt_eval_ms": 38436.991,
+      "prompt_eval_tokens": 1635,
+      "output_tokens": 28,
+      "output_tokens_per_second": 17.1700457741
+    },
+    {
+      "task_id": "t-f7b444ebf3868b6f",
+      "family": "path",
+      "question": "Following the drawn design-direction arrows, does a process-piping route exist from IN-282 to OUT-284?",
+      "reference": true,
+      "raw_response": "{\"answer\":\"ABSTAIN\",\"confidence\":null}",
+      "prediction": null,
+      "state": "abstain",
+      "request_latency_ms": 21750,
+      "prompt_eval_ms": 20382.68,
+      "prompt_eval_tokens": 1584,
+      "output_tokens": 22,
+      "output_tokens_per_second": 19.2271421325
+    },
+    {
+      "task_id": "t-7bb5542a763b0235",
+      "family": "instrument",
+      "question": "Which pressure transmitter is attached to vessel V-7070 by the dotted measurement line?",
+      "reference": "PT-7074",
+      "raw_response": "{\"answer\":\"PT-7074\",\"confidence\":1.0}",
+      "prediction": "PT-7074",
+      "state": "correct",
+      "request_latency_ms": 24744,
+      "prompt_eval_ms": 23139.92,
+      "prompt_eval_tokens": 1576,
+      "output_tokens": 28,
+      "output_tokens_per_second": 19.8194084861
+    }
+  ],
+  "interpretation": "Three-question smoke test only; do not treat accuracy as a model capability estimate. Prompt-evaluation time does not isolate vision preprocessing. The legacy GPU utilization counter summed engine instances and is not normalized utilization.",
+  "source_run_paths": [
+    "runs/m19_local_smoke_v2/responses.jsonl",
+    "runs/m19_local_smoke_v2/frozen_inputs.json",
+    "runs/m19_local_smoke_v2/llama-server.log",
+    "runs/m19_local_smoke_v2/resource_samples.csv"
+  ]
+}

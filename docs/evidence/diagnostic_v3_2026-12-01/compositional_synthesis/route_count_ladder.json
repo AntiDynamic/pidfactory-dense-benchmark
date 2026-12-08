@@ -1,0 +1,250 @@
+[
+  {
+    "level": "single_requirement",
+    "question": {
+      "family": "branch",
+      "prompt": "How many directed process-piping routes connect IN-1630 to OUT-7621 and pass through E-5192?",
+      "answer": 2,
+      "answer_type": "integer",
+      "accepted_answers": [
+        2
+      ],
+      "solution": "Exactly 2 directed routes satisfy the stated component constraints.",
+      "program": "count_constrained_process_routes",
+      "arguments": {
+        "source_id": "IN1630",
+        "target_id": "OUT7621",
+        "required_ids": [
+          "E5192"
+        ],
+        "excluded_ids": []
+      },
+      "component_ids": [
+        "E4664",
+        "E5192",
+        "IN1630",
+        "JC001M",
+        "JC001T",
+        "JC002M",
+        "JC002T",
+        "OUT7621",
+        "P1246",
+        "P5200",
+        "V3056",
+        "V5691",
+        "V8475",
+        "XV2751",
+        "XV5077",
+        "XV5124",
+        "XV8524"
+      ],
+      "edge_ids": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "difficulty": {
+        "hops": 11,
+        "relevant_branches": 2,
+        "crossings": 0,
+        "label_density": 17,
+        "instrument_steps": 0,
+        "number_of_candidate_answers": 13,
+        "structural_complexity": 7,
+        "candidate_routes": 3,
+        "permitted_routes": 2,
+        "required_entities": 1,
+        "excluded_entities": 0,
+        "logical_constraints": 1
+      }
+    },
+    "oracle_result": {
+      "answer": 2,
+      "answer_type": "integer",
+      "detail": "counted 2 of 3 directed routes after constraints"
+    },
+    "route_count": 3
+  },
+  {
+    "level": "one_exclusion",
+    "question": {
+      "family": "branch",
+      "prompt": "How many directed process-piping routes connect IN-1630 to OUT-7621 and pass through E-5192 while avoiding V-3056?",
+      "answer": 1,
+      "answer_type": "integer",
+      "accepted_answers": [
+        1
+      ],
+      "solution": "Exactly 1 directed routes satisfy the stated component constraints.",
+      "program": "count_constrained_process_routes",
+      "arguments": {
+        "source_id": "IN1630",
+        "target_id": "OUT7621",
+        "required_ids": [
+          "E5192"
+        ],
+        "excluded_ids": [
+          "V3056"
+        ]
+      },
+      "component_ids": [
+        "E4664",
+        "E5192",
+        "IN1630",
+        "JC001M",
+        "JC001T",
+        "JC002M",
+        "JC002T",
+        "OUT7621",
+        "P1246",
+        "P5200",
+        "V3056",
+        "V5691",
+        "V8475",
+        "XV2751",
+        "XV5077",
+        "XV5124",
+        "XV8524"
+      ],
+      "edge_ids": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "difficulty": {
+        "hops": 11,
+        "relevant_branches": 2,
+        "crossings": 0,
+        "label_density": 17,
+        "instrument_steps": 0,
+        "number_of_candidate_answers": 13,
+        "structural_complexity": 7,
+        "candidate_routes": 3,
+        "permitted_routes": 1,
+        "required_entities": 1,
+        "excluded_entities": 1,
+        "logical_constraints": 2
+      }
+    },
+    "oracle_result": {
+      "answer": 1,
+      "answer_type": "integer",
+      "detail": "counted 1 of 3 directed routes after constraints"
+    },
+    "route_count": 3
+  },
+  {
+    "level": "two_exclusions",
+    "question": {
+      "family": "branch",
+      "prompt": "How many directed process-piping routes connect IN-1630 to OUT-7621 and pass through E-5192 while avoiding V-3056 and XV-8524?",
+      "answer": 0,
+      "answer_type": "integer",
+      "accepted_answers": [
+        0
+      ],
+      "solution": "Exactly 0 directed routes satisfy the stated component constraints.",
+      "program": "count_constrained_process_routes",
+      "arguments": {
+        "source_id": "IN1630",
+        "target_id": "OUT7621",
+        "required_ids": [
+          "E5192"
+        ],
+        "excluded_ids": [
+          "V3056",
+          "XV8524"
+        ]
+      },
+      "component_ids": [
+        "E4664",
+        "E5192",
+        "IN1630",
+        "JC001M",
+        "JC001T",
+        "JC002M",
+        "JC002T",
+        "OUT7621",
+        "P1246",
+        "P5200",
+        "V3056",
+        "V5691",
+        "V8475",
+        "XV2751",
+        "XV5077",
+        "XV5124",
+        "XV8524"
+      ],
+      "edge_ids": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "difficulty": {
+        "hops": 11,
+        "relevant_branches": 2,
+        "crossings": 0,
+        "label_density": 17,
+        "instrument_steps": 0,
+        "number_of_candidate_answers": 13,
+        "structural_complexity": 7,
+        "candidate_routes": 3,
+        "permitted_routes": 0,
+        "required_entities": 1,
+        "excluded_entities": 2,
+        "logical_constraints": 3
+      }
+    },
+    "oracle_result": {
+      "answer": 0,
+      "answer_type": "integer",
+      "detail": "counted 0 of 3 directed routes after constraints"
+    },
+    "route_count": 3
+  }
+]

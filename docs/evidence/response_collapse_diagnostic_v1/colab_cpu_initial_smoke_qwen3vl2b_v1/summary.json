@@ -1,0 +1,14 @@
+{
+  "duplicate_request_ids_in_later_balanced_run": true,
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "note": "This positive-only smoke is preserved for provenance and not added to the balanced two-task result.",
+  "precision": "float32",
+  "requests": 4,
+  "runtime_device": "cpu",
+  "semantic_correct": 4,
+  "status": "completed actual adapter smoke; repeated subset excluded from primary metrics",
+  "strict_correct": 3,
+  "strict_valid_responses": 3,
+  "unique_task_count": 1
+}

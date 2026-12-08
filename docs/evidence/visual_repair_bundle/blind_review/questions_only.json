@@ -1,0 +1,149 @@
+[
+  {
+    "answer_type": "integer",
+    "image_ref": "refreshed_images/split_merge-6670.png",
+    "question": "How many process-pipe branches leave junction J-6674 in the drawn direction?",
+    "question_family": "branch",
+    "task_id": "t-013932a50b22350d"
+  },
+  {
+    "answer_type": "integer",
+    "image_ref": "refreshed_images/split_merge-906.png",
+    "question": "How many process-pipe branches leave junction J-907 in the drawn direction?",
+    "question_family": "branch",
+    "task_id": "t-876f74e0d7fc76e8"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/bypass-4891.png",
+    "question": "Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?",
+    "question_family": "bypass",
+    "task_id": "t-7856c1ce4b41432c"
+  },
+  {
+    "answer_type": "tag",
+    "image_ref": "refreshed_images/transfer-7678-rw47a64ab0.png",
+    "question": "Which controller sends the blue dashed control signal to valve CV-RW498A?",
+    "question_family": "control",
+    "task_id": "t-8f454f1abc69475d"
+  },
+  {
+    "answer_type": "tag",
+    "image_ref": "refreshed_images/measurement_control-2807-rwd8578b98.png",
+    "question": "Which controller sends the blue dashed control signal to valve CV-2808?",
+    "question_family": "control",
+    "task_id": "t-8bb6202ba1706fb1"
+  },
+  {
+    "answer_type": "integer",
+    "image_ref": "refreshed_images/crossing-4461-rwbdd861c2.png",
+    "question": "How many vessels are drawn on this schematic?",
+    "question_family": "count",
+    "task_id": "t-68fbd0ef2d3c03db"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/split_merge-2484.png",
+    "question": "Are the process lines joined at the filled-dot junction J-2488?",
+    "question_family": "crossing",
+    "task_id": "t-99a54bde30b3bdd1"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/crossing-412-rwc8ca3946.png",
+    "question": "Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?",
+    "question_family": "direct",
+    "task_id": "t-bd545b77cd23546a"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/crossing-3761-rwaee8d1f1.png",
+    "question": "Is CV-RW35AF directly joined to P-3772 by a single drawn process pipe (with no component in between)?",
+    "question_family": "direct",
+    "task_id": "t-249fc2f8bc3fe524"
+  },
+  {
+    "answer_type": "tag",
+    "image_ref": "refreshed_images/measurement_control-7070-rw6977a349.png",
+    "question": "Which pressure transmitter is attached to vessel V-7070 by the dotted measurement line?",
+    "question_family": "instrument",
+    "task_id": "t-7bb5542a763b0235"
+  },
+  {
+    "answer_type": "tag",
+    "image_ref": "refreshed_images/transfer-2915-rw07884b0a.png",
+    "question": "Which pressure transmitter is attached to vessel V-2915 by the dotted measurement line?",
+    "question_family": "instrument",
+    "task_id": "t-9dace61666e34a42"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/crossing-282-rw6b17c986.png",
+    "question": "Following the drawn design-direction arrows, does a process-piping route exist from IN-282 to OUT-284?",
+    "question_family": "path",
+    "task_id": "t-f7b444ebf3868b6f"
+  },
+  {
+    "answer_type": "tag",
+    "image_ref": "refreshed_images/transfer-8343-rwa1a96557.png",
+    "question": "What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?",
+    "question_family": "tag",
+    "task_id": "t-d2b3a2986e5647e7"
+  },
+  {
+    "answer_type": "tag",
+    "image_ref": "refreshed_images/crossing-1116-rwc467cbf6.png",
+    "question": "What tag is printed on the component directly upstream of pump P-1127 along the depicted process pipe?",
+    "question_family": "tag",
+    "task_id": "t-f16247512efc0895"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/bypass-4891-counterfactual.png",
+    "question": "Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?",
+    "question_family": "bypass",
+    "task_id": "t-3348fb7ab51ef9a3-counterfactual"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/crossing-412-rwc8ca3946-mirror.png",
+    "question": "Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?",
+    "question_family": "direct",
+    "task_id": "t-bd545b77cd23546a-mirror"
+  },
+  {
+    "answer_type": "boolean",
+    "image_ref": "refreshed_images/exchanger_bypass-8177-counterfactual.png",
+    "question": "Is there a depicted process-piping route from IN-8177 to OUT-8181 that does not pass through E-8179?",
+    "question_family": "bypass",
+    "task_id": "t-7a19002ad824042d-counterfactual"
+  },
+  {
+    "answer_type": "integer",
+    "image_ref": "refreshed_images/split_merge-6670-mirror.png",
+    "question": "How many process-pipe branches leave junction J-6674 in the drawn direction?",
+    "question_family": "branch",
+    "task_id": "t-013932a50b22350d-mirror"
+  },
+  {
+    "answer_type": "integer",
+    "image_ref": "refreshed_images/split_merge-906-mirror.png",
+    "question": "How many process-pipe branches leave junction J-907 in the drawn direction?",
+    "question_family": "branch",
+    "task_id": "t-876f74e0d7fc76e8-mirror"
+  },
+  {
+    "answer_type": "integer",
+    "image_ref": "refreshed_images/crossing-3069-rw82976e14-mirror.png",
+    "question": "How many vessels are drawn on this schematic?",
+    "question_family": "count",
+    "task_id": "t-b77ee14ab5baa03b-mirror"
+  },
+  {
+    "answer_type": "tag",
+    "image_ref": "refreshed_images/transfer-8343-rwa1a96557-mirror.png",
+    "question": "What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?",
+    "question_family": "tag",
+    "task_id": "t-d2b3a2986e5647e7-mirror"
+  }
+]

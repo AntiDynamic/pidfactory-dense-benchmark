@@ -1,0 +1,13 @@
+[
+  {
+    "architecture": "separation_recovery",
+    "band": "D3",
+    "codes": {
+      "visual_quality": [
+        "wrong_attachment_or_port_side"
+      ]
+    },
+    "seed": 20281219,
+    "stage": "saved_artifacts"
+  }
+]

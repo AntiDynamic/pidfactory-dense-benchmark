@@ -1,0 +1,25 @@
+{
+  "evidence_representations": [
+    "image",
+    "directed_edge_list",
+    "adjacency_list",
+    "typed_graph_json"
+  ],
+  "levels": [
+    "isolated_arrow_direction",
+    "direct_connectivity",
+    "two_hop_connectivity",
+    "four_hop_connectivity",
+    "alternative_route_connectivity",
+    "interacting_route_constraints"
+  ],
+  "request_count": 48,
+  "requests_sha256": "ffc104730373fa76a1196339766648395f1145ab72cf5204d515b67be80e185a",
+  "response_formats": [
+    "boolean_json"
+  ],
+  "schema_version": "response-collapse-colab-subset-v1",
+  "source_dataset_manifest_sha256": "77b5e8bc382140bcc97292c27699bfd90f6ab5fc3f4c7109ad530e6d374a5021",
+  "status": "answer-free input subset; no reference answers or owner key",
+  "task_count": 12
+}

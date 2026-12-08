@@ -1,0 +1,346 @@
+{
+  "baseline_comparison": {
+    "graph_first_equipment_budget_sweep": {
+      "accepted": 0,
+      "requested": 4
+    },
+    "graph_first_route_count_sweep": {
+      "accepted": 0,
+      "requested": 6
+    },
+    "witness_first_full_render_and_artifact_validation": {
+      "evidence_directory": "../witness_first_route4_v1/",
+      "full_sweep_rendered": false,
+      "matching_request": {
+        "equipment_count": [
+          20,
+          32
+        ],
+        "route_count": 4,
+        "seed": 704
+      },
+      "matching_specimens": 1,
+      "rendered_specimens": 1
+    },
+    "witness_first_graph_and_question_contract": {
+      "accepted": 10,
+      "requested": 10
+    }
+  },
+  "description": "Replays the saved failed route-count and equipment-budget requests. This sweep validates graph construction and executable question contracts; it does not claim that every record passed rendering. A fully rendered, independently checked route-4 example is stored alongside this evidence.",
+  "graph_question_accepts": 10,
+  "records": [
+    {
+      "achieved": {
+        "component_count": 22,
+        "equipment_count": 20,
+        "junction_count": 6,
+        "parallel_depth": 2,
+        "route_count": 4
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 32,
+      "min_equipment_count": 20,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 4,
+      "seed": 704,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/manifest.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-01-s704-r4"
+    },
+    {
+      "achieved": {
+        "component_count": 22,
+        "equipment_count": 20,
+        "junction_count": 8,
+        "parallel_depth": 3,
+        "route_count": 5
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 32,
+      "min_equipment_count": 20,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 5,
+      "seed": 705,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/manifest.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-02-s705-r5"
+    },
+    {
+      "achieved": {
+        "component_count": 22,
+        "equipment_count": 20,
+        "junction_count": 12,
+        "parallel_depth": 4,
+        "route_count": 7
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 32,
+      "min_equipment_count": 20,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 7,
+      "seed": 706,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/manifest.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-03-s706-r7"
+    },
+    {
+      "achieved": {
+        "component_count": 22,
+        "equipment_count": 20,
+        "junction_count": 14,
+        "parallel_depth": 4,
+        "route_count": 10
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 32,
+      "min_equipment_count": 20,
+      "previous_reason": "RuntimeError: network-04 failed artifact validation: {'visual_quality': ['label_pipe_occlusion'], 'raster': ['raster_text_route_collision']}; quality_violations=[{'code': 'label_pipe_occlusion', 'severity': 'fatal', 'detail': 'J-1905 is crossed by L011', 'edge_id': 'L011', 'component_id': '', 'label_id': 'JC003M', 'other_id': '', 'bounding_boxes': [[2010.30332, 965.5, 119.39335999999999, 18.0]], 'segments': [[2070.0, 593.5, 2070.0, 1013.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-04.svg', 'pixel_location': [2018.1823037136983, 969.2845284759051]}]",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 10,
+      "seed": 707,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/manifest.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-04-s707-r10"
+    },
+    {
+      "achieved": {
+        "component_count": 22,
+        "equipment_count": 20,
+        "junction_count": 4,
+        "parallel_depth": 2,
+        "route_count": 3
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 32,
+      "min_equipment_count": 20,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 3,
+      "seed": 708,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/manifest.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-05-s708-r3"
+    },
+    {
+      "achieved": {
+        "component_count": 22,
+        "equipment_count": 20,
+        "junction_count": 16,
+        "parallel_depth": 4,
+        "route_count": 12
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 32,
+      "min_equipment_count": 20,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 12,
+      "seed": 709,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/manifest.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-06-s709-r12"
+    },
+    {
+      "achieved": {
+        "component_count": 26,
+        "equipment_count": 24,
+        "junction_count": 10,
+        "parallel_depth": 3,
+        "route_count": 8
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 28,
+      "min_equipment_count": 24,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 8,
+      "seed": 710,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/equipment_budget_sweep.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-07-s710-r8"
+    },
+    {
+      "achieved": {
+        "component_count": 26,
+        "equipment_count": 24,
+        "junction_count": 12,
+        "parallel_depth": 4,
+        "route_count": 9
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 30,
+      "min_equipment_count": 24,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 9,
+      "seed": 711,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/equipment_budget_sweep.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-08-s711-r9"
+    },
+    {
+      "achieved": {
+        "component_count": 32,
+        "equipment_count": 30,
+        "junction_count": 12,
+        "parallel_depth": 4,
+        "route_count": 8
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 34,
+      "min_equipment_count": 30,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 8,
+      "seed": 712,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/equipment_budget_sweep.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-09-s712-r8"
+    },
+    {
+      "achieved": {
+        "component_count": 22,
+        "equipment_count": 20,
+        "junction_count": 12,
+        "parallel_depth": 4,
+        "route_count": 9
+      },
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "construction": "witness_first_constraints_v1",
+      "graph_validation_failures": [],
+      "max_equipment_count": 24,
+      "min_equipment_count": 20,
+      "previous_reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "rendering": "not_run_in_sweep; separately demonstrated by witness_first_route4_v1",
+      "route_count": 9,
+      "seed": 713,
+      "source_manifest": "docs/evidence/advanced_composition_rejections_v1/equipment_budget_sweep.json",
+      "stages": {
+        "graph_construction": true,
+        "graph_validation": true,
+        "question_contract": true
+      },
+      "status": "graph_and_question_validated",
+      "stem": "case-10-s713-r9"
+    }
+  ],
+  "request_count": 10,
+  "schema_version": "witness-first-replay-v1"
+}

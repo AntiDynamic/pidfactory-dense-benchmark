@@ -1,0 +1,6 @@
+Human visual review requested.
+1. Open review_pack/contact_sheet.png for an overview.
+2. Open every native_images/*.png at full size.
+3. Follow the five checks in review_pack/REVIEW.md.
+4. Record pass/fail per task plus a signed note OUTSIDE this zip.
+5. Do not edit REVIEW.md to claim sign-off.

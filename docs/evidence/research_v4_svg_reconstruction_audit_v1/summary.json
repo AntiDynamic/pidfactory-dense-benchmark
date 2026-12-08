@@ -1,0 +1,55 @@
+{
+  "schema_version": "svg-reconstruction-coverage-v1",
+  "input_run": "docs/evidence/research_v4_common_development_20261203",
+  "tasks_audited": 96,
+  "statuses": {
+    "fully_reconstructed_exact_match": 61,
+    "partially_reconstructed": 35
+  },
+  "exact_reconstruction_count": 61,
+  "exact_reconstruction_fraction": 0.6354166666666666,
+  "by_question_family": {
+    "branch": {
+      "fully_reconstructed_exact_match": 9,
+      "partially_reconstructed": 2
+    },
+    "bypass": {
+      "fully_reconstructed_exact_match": 10,
+      "partially_reconstructed": 1
+    },
+    "control": {
+      "fully_reconstructed_exact_match": 6,
+      "partially_reconstructed": 5
+    },
+    "count": {
+      "fully_reconstructed_exact_match": 8,
+      "partially_reconstructed": 3
+    },
+    "crossing": {
+      "fully_reconstructed_exact_match": 6,
+      "partially_reconstructed": 5
+    },
+    "direct": {
+      "fully_reconstructed_exact_match": 7,
+      "partially_reconstructed": 4
+    },
+    "instrument": {
+      "fully_reconstructed_exact_match": 4,
+      "partially_reconstructed": 6
+    },
+    "path": {
+      "fully_reconstructed_exact_match": 8,
+      "partially_reconstructed": 2
+    },
+    "tag": {
+      "fully_reconstructed_exact_match": 3,
+      "partially_reconstructed": 7
+    }
+  },
+  "limitations": [
+    "The saved graph is used only after SVG reconstruction as an audit comparator.",
+    "This checks exact typed relationship recovery, not question-answer recomputation.",
+    "It reads saved SVG, not PNG pixels; raster reconstruction is a separate capability.",
+    "Task and topology variants may be related; counts are coverage records, not independent samples."
+  ]
+}

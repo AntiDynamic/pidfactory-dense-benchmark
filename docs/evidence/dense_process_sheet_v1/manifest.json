@@ -1,0 +1,44 @@
+{
+  "artifacts": {
+    "graph": {
+      "path": "diagrams/dense-process-sheet.graph.json",
+      "sha256": "5f9d9e50637bd2837a0c5e6726bfd6761000f40c93d61b719a990dc0a9072791"
+    },
+    "png": {
+      "path": "diagrams/dense-process-sheet.png",
+      "sha256": "2ce08542b42f457a5d48eeb8357123d2403ec0e3fe43f484bd58503e0ca988b1"
+    },
+    "question": {
+      "path": "question.json",
+      "sha256": "c461af1bdb8a29c951c61a81c3d502de4a170698b442e0d450b07c25c29160d6"
+    },
+    "svg": {
+      "path": "diagrams/dense-process-sheet.svg",
+      "sha256": "ce3d52b8d0e815f1282ef36743916173b66c9497049e4b6c10111b640b4126cc"
+    }
+  },
+  "counts": {
+    "components": 33,
+    "connections": 48,
+    "junctions": 8,
+    "process_routes": 6,
+    "process_trains": 3
+  },
+  "generator": "pidfactory.domain.patterns.build_dense_process_sheet",
+  "graph_id": "dense_process_sheet-4000",
+  "pattern_id": "dense_process_sheet",
+  "question": "On a directed process route from IN-2824 to OUT-5012 that passes through CV-3615 and avoids V-1520, V-7912, which control valve is connected through the measurement and control-signal lines to the vessel on that route?",
+  "question_program": "route_instrument_control_valve_v2",
+  "reference_answer": "CV-1106",
+  "schema_version": "1.0",
+  "scope": "Synthetic educational schematic. Its graph and question are generated and validated by PIDFactory; symbols are project-owned simplified glyphs, not an industrial standard.",
+  "seed": 42,
+  "validation": {
+    "geometry": true,
+    "graph": true,
+    "image": true,
+    "oracle": true,
+    "raster": true,
+    "visual_quality": true
+  }
+}

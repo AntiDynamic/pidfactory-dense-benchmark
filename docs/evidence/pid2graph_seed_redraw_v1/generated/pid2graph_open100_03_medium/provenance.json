@@ -1,0 +1,421 @@
+{
+  "annotation_class_counts": {
+    "arrow": 15,
+    "background": 4,
+    "connector": 152,
+    "crossing": 36,
+    "general": 20,
+    "inlet/outlet": 3,
+    "instrumentation": 31,
+    "pump": 2,
+    "tank": 2,
+    "valve": 15
+  },
+  "annotation_edge_count": 279,
+  "annotation_node_count": 280,
+  "arrow_annotation_count": 15,
+  "class_counts": {
+    "general": 20,
+    "inlet/outlet": 3,
+    "instrumentation": 31,
+    "pump": 2,
+    "tank": 2,
+    "valve": 15
+  },
+  "component_count": 73,
+  "crossing_policy": "crossing nodes are barriers and are removed",
+  "direction_policy": "unknown; no flow direction imported or added",
+  "elapsed_seconds": 2.484,
+  "generated_tags": {
+    "general13": "9S-4384",
+    "general15": "HZ-2042",
+    "general25": "FF-5035",
+    "general31": "Z8-4090",
+    "general33": "3N-4660",
+    "general37": "Z8-9124",
+    "general39": "UG-904",
+    "general40": "5V-936",
+    "general42": "PF-6136",
+    "general43": "2C-1681",
+    "general44": "SJ-5628",
+    "general46": "7R-8069",
+    "general48": "SS-2927",
+    "general49": "SQ-1777",
+    "general50": "SD-6832",
+    "general52": "GU-5665",
+    "general54": "S5-2245",
+    "general55": "M9-692",
+    "general75": "6E-7654",
+    "general9": "U8-4610",
+    "inlet/outlet16": "EY-7229",
+    "inlet/outlet82": "EN-5310",
+    "inlet/outlet89": "8X-4671",
+    "instrumentation11": "CN-2284",
+    "instrumentation20": "VG-6523",
+    "instrumentation28": "8C-1149",
+    "instrumentation3": "5P-181",
+    "instrumentation30": "HH-1105",
+    "instrumentation32": "CV-9735",
+    "instrumentation34": "HB-2705",
+    "instrumentation35": "HB-9921",
+    "instrumentation38": "RF-2960",
+    "instrumentation41": "9F-4645",
+    "instrumentation51": "XL-7168",
+    "instrumentation53": "TR-7419",
+    "instrumentation57": "WY-1981",
+    "instrumentation59": "TP-5379",
+    "instrumentation61": "YF-4974",
+    "instrumentation62": "PT-8154",
+    "instrumentation66": "L8-7651",
+    "instrumentation68": "JS-5275",
+    "instrumentation69": "YP-9606",
+    "instrumentation71": "9K-8369",
+    "instrumentation73": "B3-3214",
+    "instrumentation74": "M3-8231",
+    "instrumentation76": "8D-9135",
+    "instrumentation78": "S4-4413",
+    "instrumentation79": "KT-4372",
+    "instrumentation83": "42-3887",
+    "instrumentation85": "A8-5377",
+    "instrumentation87": "AG-204",
+    "instrumentation88": "PW-6169",
+    "instrumentation90": "G2-493",
+    "instrumentation91": "GL-4359",
+    "pump21": "B6-2350",
+    "pump45": "98-8232",
+    "tank14": "23-9306",
+    "tank18": "BS-8930",
+    "valve10": "2Z-9819",
+    "valve12": "DX-3658",
+    "valve17": "PV-1018",
+    "valve19": "L4-2016",
+    "valve22": "Y8-8547",
+    "valve23": "NL-743",
+    "valve24": "ZR-9007",
+    "valve26": "M3-7870",
+    "valve27": "LK-4076",
+    "valve29": "HZ-7302",
+    "valve60": "Y6-1393",
+    "valve67": "8N-4806",
+    "valve77": "JP-7094",
+    "valve8": "VD-4804",
+    "valve86": "X4-812"
+  },
+  "generated_topology_semantics": "undirected physical-object graph after connector contraction",
+  "output_directory": "pid2graph_open100_03_medium",
+  "physical_edge_count": 46,
+  "png_dimensions": [
+    2400,
+    1613
+  ],
+  "png_sha256": "46918697f03ef6fba5a5b9469c588e0cd04e58cd217dd3fa31f2fca6a49760ff",
+  "position_jitter_source_units": 3.0,
+  "profile": "pid2graph_seed_redraw_v1",
+  "question": "How many pump symbols are shown in this drawing?",
+  "question_class": "pump",
+  "rendered_height": 1124,
+  "rendered_positions": {
+    "general13": [
+      332.7607610364862,
+      628.5152550454313
+    ],
+    "general15": [
+      424.5727413128282,
+      337.14619418190364
+    ],
+    "general25": [
+      528.3555843716072,
+      342.2038764077703
+    ],
+    "general31": [
+      594.5619447374389,
+      337.6475566571845
+    ],
+    "general33": [
+      526.9219987098244,
+      446.2089421797381
+    ],
+    "general37": [
+      1485.6885567058468,
+      913.2529965119595
+    ],
+    "general39": [
+      1367.8634080248482,
+      910.5800283042333
+    ],
+    "general40": [
+      1513.7245146607693,
+      990.362959967666
+    ],
+    "general42": [
+      528.982198659756,
+      483.52327241803573
+    ],
+    "general43": [
+      1302.3404585179458,
+      964.8079902030825
+    ],
+    "general44": [
+      1305.4111577544695,
+      935.738826464491
+    ],
+    "general46": [
+      1273.728731743437,
+      933.9085896017707
+    ],
+    "general48": [
+      674.8704688896637,
+      418.08157433033796
+    ],
+    "general49": [
+      678.585804244159,
+      381.6935774666948
+    ],
+    "general50": [
+      738.9005815233218,
+      627.234921585334
+    ],
+    "general52": [
+      747.7853136526262,
+      936.0966751108108
+    ],
+    "general54": [
+      440.28087249587145,
+      671.4815745371154
+    ],
+    "general55": [
+      1438.547913340527,
+      950.861718736639
+    ],
+    "general75": [
+      745.4497287897141,
+      1268.0280682703292
+    ],
+    "general9": [
+      331.87592795427815,
+      530.1211222749453
+    ],
+    "inlet/outlet16": [
+      1832.4564529186575,
+      613.789645598488
+    ],
+    "inlet/outlet82": [
+      1833.757727377194,
+      324.2080336186001
+    ],
+    "inlet/outlet89": [
+      1832.1274867556835,
+      471.92720695086587
+    ],
+    "instrumentation11": [
+      911.697784312158,
+      346.72919290511686
+    ],
+    "instrumentation20": [
+      679.7547885264969,
+      468.5640724560134
+    ],
+    "instrumentation28": [
+      1328.6411132636435,
+      676.5241816971538
+    ],
+    "instrumentation3": [
+      566.6973951772477,
+      772.6255842726771
+    ],
+    "instrumentation30": [
+      694.6980138020092,
+      768.0218822394296
+    ],
+    "instrumentation32": [
+      884.451582637035,
+      484.69444439515956
+    ],
+    "instrumentation34": [
+      838.9819998834967,
+      595.7335001996096
+    ],
+    "instrumentation35": [
+      883.1903578985987,
+      595.3222910454829
+    ],
+    "instrumentation38": [
+      764.1970365514301,
+      789.8007036762453
+    ],
+    "instrumentation41": [
+      1285.4701743921598,
+      679.7187367385709
+    ],
+    "instrumentation51": [
+      1023.826739564981,
+      930.9863671620644
+    ],
+    "instrumentation53": [
+      1116.1349635215192,
+      918.5851614878717
+    ],
+    "instrumentation57": [
+      469.83602530173346,
+      1117.119973870872
+    ],
+    "instrumentation59": [
+      695.4110047038928,
+      1098.3259868989608
+    ],
+    "instrumentation61": [
+      478.9300092567969,
+      789.8235094364845
+    ],
+    "instrumentation62": [
+      1169.508653073939,
+      759.6776201875093
+    ],
+    "instrumentation66": [
+      1424.7378725261765,
+      579.0344320074437
+    ],
+    "instrumentation68": [
+      995.4848860495476,
+      1070.523907672498
+    ],
+    "instrumentation69": [
+      1208.728571225728,
+      934.598239521476
+    ],
+    "instrumentation71": [
+      1036.6557102525267,
+      1072.0169300112814
+    ],
+    "instrumentation73": [
+      570.8370520327524,
+      1098.9218178912595
+    ],
+    "instrumentation74": [
+      736.4281863341412,
+      359.04180383622065
+    ],
+    "instrumentation76": [
+      749.1186280325524,
+      1117.1049048727994
+    ],
+    "instrumentation78": [
+      836.1170404686723,
+      482.7908646409235
+    ],
+    "instrumentation79": [
+      1480.650695536291,
+      567.4020731851099
+    ],
+    "instrumentation83": [
+      489.8485307065041,
+      704.2517994417983
+    ],
+    "instrumentation85": [
+      531.1073331184359,
+      705.9794097240208
+    ],
+    "instrumentation87": [
+      694.9903730502508,
+      359.42640150285155
+    ],
+    "instrumentation88": [
+      635.4141947658577,
+      282.1681989067855
+    ],
+    "instrumentation90": [
+      636.9231314256754,
+      314.3139295992902
+    ],
+    "instrumentation91": [
+      567.8517233288183,
+      308.9112584594177
+    ],
+    "pump21": [
+      661.9095865671541,
+      1223.354560494799
+    ],
+    "pump45": [
+      662.0428674019972,
+      888.3427819054541
+    ],
+    "tank14": [
+      529.1007848866238,
+      395.99993233088674
+    ],
+    "tank18": [
+      538.1038034863899,
+      577.9503958406558
+    ],
+    "valve10": [
+      1396.6227207163795,
+      605.423351186008
+    ],
+    "valve12": [
+      1273.6567436786966,
+      968.1498831164643
+    ],
+    "valve17": [
+      762.187397100405,
+      623.6016453620208
+    ],
+    "valve19": [
+      495.85327702883103,
+      1132.2411920183954
+    ],
+    "valve22": [
+      791.9872271936182,
+      804.6128096612952
+    ],
+    "valve23": [
+      883.9482819761906,
+      376.2625516142963
+    ],
+    "valve24": [
+      998.8274569675265,
+      958.3687476893101
+    ],
+    "valve26": [
+      1056.3728305902607,
+      928.058335474142
+    ],
+    "valve27": [
+      1087.4960896428577,
+      927.2179471728149
+    ],
+    "valve29": [
+      1123.4941693765454,
+      887.4506792524118
+    ],
+    "valve60": [
+      778.0550281203834,
+      1134.0866576494464
+    ],
+    "valve67": [
+      505.0596275737722,
+      808.1937877908738
+    ],
+    "valve77": [
+      822.9655361626855,
+      1143.5503333513516
+    ],
+    "valve8": [
+      693.0936700115935,
+      415.384114837929
+    ],
+    "valve86": [
+      847.3131855438519,
+      818.7814372283902
+    ]
+  },
+  "rendered_width": 1672,
+  "saved_png_decoded": true,
+  "saved_svg_annotation_match": true,
+  "seed": 9319,
+  "source_file_sha256": "2da92f64aaf3dbd611e14585ba23c948307ba1770c4ed945be4adb33f11f67ae",
+  "source_filename": "pid2graph_open100_03_medium.graphml",
+  "source_graph_semantics": "undirected_symbol_and_connector_annotations",
+  "source_graph_sha256": "2da92f64aaf3dbd611e14585ba23c948307ba1770c4ed945be4adb33f11f67ae",
+  "svg_sha256": "6932d515ddd79fa13d77851f720963a27879500bc737b741f35e1a4ec7ede4c1",
+  "tag_policy": "generated neutral tags, independent of source node IDs and classes"
+}

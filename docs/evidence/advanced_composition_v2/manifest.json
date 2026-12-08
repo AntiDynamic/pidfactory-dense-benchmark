@@ -1,0 +1,446 @@
+{
+  "description": "Seeded contract-driven process networks with exact route counts, randomized equipment identifiers, a negative constrained-route question and same-image single-exclusion positive controls.",
+  "records": [
+    {
+      "achieved": {
+        "component_count": 22,
+        "connection_count": 36,
+        "declared_unconnected_crossings": 0,
+        "equipment_count": 20,
+        "junction_count": 10,
+        "parallel_depth": 2,
+        "route_count": 8
+      },
+      "constraint_certificate": {
+        "excluded_tags": [
+          "P-2530",
+          "XV-2181"
+        ],
+        "primary_answer": false,
+        "required_tags": [
+          "E-6172"
+        ],
+        "routes": [
+          {
+            "edge_ids": [
+              "L035",
+              "L016",
+              "L005",
+              "L004",
+              "L006",
+              "L015",
+              "L010",
+              "L007",
+              "L008",
+              "L009",
+              "L011",
+              "L017",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "V-7345",
+              "E-6172",
+              "V-5192",
+              "XV-4183",
+              "V-2860",
+              "P-2530",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "contains_first_exclusion"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L035",
+              "L016",
+              "L005",
+              "L004",
+              "L006",
+              "L015",
+              "L013",
+              "L012",
+              "L014",
+              "L017",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "V-7345",
+              "E-6172",
+              "XV-2181",
+              "XV-7501",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "contains_second_exclusion"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L035",
+              "L016",
+              "L002",
+              "L001",
+              "L003",
+              "L015",
+              "L010",
+              "L007",
+              "L008",
+              "L009",
+              "L011",
+              "L017",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "XV-8155",
+              "XV-1726",
+              "V-5192",
+              "XV-4183",
+              "V-2860",
+              "P-2530",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "missing_required",
+              "contains_first_exclusion"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L035",
+              "L016",
+              "L002",
+              "L001",
+              "L003",
+              "L015",
+              "L013",
+              "L012",
+              "L014",
+              "L017",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "XV-8155",
+              "XV-1726",
+              "XV-2181",
+              "XV-7501",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "missing_required",
+              "contains_second_exclusion"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L035",
+              "L032",
+              "L019",
+              "L018",
+              "L020",
+              "L031",
+              "L029",
+              "L028",
+              "L030",
+              "L033",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "V-3292",
+              "P-2072",
+              "V-5433",
+              "V-1895",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "missing_required"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L035",
+              "L032",
+              "L019",
+              "L018",
+              "L020",
+              "L031",
+              "L026",
+              "L027",
+              "L033",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "V-3292",
+              "P-2072",
+              "XV-1392",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "missing_required"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L035",
+              "L032",
+              "L024",
+              "L021",
+              "L022",
+              "L023",
+              "L025",
+              "L031",
+              "L029",
+              "L028",
+              "L030",
+              "L033",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "V-9476",
+              "XV-6566",
+              "P-2972",
+              "XV-8372",
+              "V-5433",
+              "V-1895",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "missing_required"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L035",
+              "L032",
+              "L024",
+              "L021",
+              "L022",
+              "L023",
+              "L025",
+              "L031",
+              "L026",
+              "L027",
+              "L033",
+              "L034",
+              "L036"
+            ],
+            "equipment_tags": [
+              "IN-5624",
+              "V-9476",
+              "XV-6566",
+              "P-2972",
+              "XV-8372",
+              "XV-1392",
+              "E-2346",
+              "OUT-6524"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "missing_required"
+            ]
+          }
+        ],
+        "single_exclusion_controls": {
+          "without_first": true,
+          "without_second": true
+        },
+        "source_tag": "IN-5624",
+        "target_tag": "OUT-6524",
+        "unrestricted_route_count": 8
+      },
+      "graph_hash": "3fd843b3757aec88bf82fbb4afe3d1c3ac1ab1b80fd54c91797370eb051de0b5",
+      "png_sha256": "2929274482189f45f62bca459154f1500dcf260456a9acc7774e985013cdfdae",
+      "questions": [
+        {
+          "answer": false,
+          "arguments": {
+            "excluded_ids": [
+              "P5731",
+              "XV5732"
+            ],
+            "required_ids": [
+              "E5727"
+            ],
+            "source_id": "IN5624",
+            "target_id": "OUT6524"
+          },
+          "difficulty_features": {
+            "branching_regions": 5,
+            "constraints": 3,
+            "excluded_components": 2,
+            "relevant_route_count": 8,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5624 to OUT-6524 pass through E-6172 while avoiding P-2530 and XV-2181?",
+          "question_file": "questions/network-01-q1.json",
+          "svg_reconstructed_answer": false
+        },
+        {
+          "answer": true,
+          "arguments": {
+            "excluded_ids": [
+              "XV5732"
+            ],
+            "required_ids": [
+              "E5727"
+            ],
+            "source_id": "IN5624",
+            "target_id": "OUT6524"
+          },
+          "difficulty_features": {
+            "branching_regions": 5,
+            "constraints": 2,
+            "excluded_components": 1,
+            "relevant_route_count": 8,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5624 to OUT-6524 pass through E-6172 while avoiding XV-2181?",
+          "question_file": "questions/network-01-q2.json",
+          "svg_reconstructed_answer": true
+        },
+        {
+          "answer": true,
+          "arguments": {
+            "excluded_ids": [
+              "P5731"
+            ],
+            "required_ids": [
+              "E5727"
+            ],
+            "source_id": "IN5624",
+            "target_id": "OUT6524"
+          },
+          "difficulty_features": {
+            "branching_regions": 5,
+            "constraints": 2,
+            "excluded_components": 1,
+            "relevant_route_count": 8,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5624 to OUT-6524 pass through E-6172 while avoiding P-2530?",
+          "question_file": "questions/network-01-q3.json",
+          "svg_reconstructed_answer": true
+        },
+        {
+          "answer": true,
+          "arguments": {
+            "excluded_ids": [],
+            "required_ids": [
+              "E5727"
+            ],
+            "source_id": "IN5624",
+            "target_id": "OUT6524"
+          },
+          "difficulty_features": {
+            "branching_regions": 5,
+            "constraints": 1,
+            "excluded_components": 0,
+            "relevant_route_count": 8,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5624 to OUT-6524 pass through E-6172?",
+          "question_file": "questions/network-01-q4.json",
+          "svg_reconstructed_answer": true
+        }
+      ],
+      "requested": {
+        "equipment_count": [
+          20,
+          20
+        ],
+        "interacting_constraints": 3,
+        "parallel_depth": [
+          2,
+          4
+        ],
+        "route_count": 8
+      },
+      "seed": 624,
+      "stem": "network-01",
+      "svg_sha256": "c98980fd22a29215ffc6591d7df166d31447475ae39d19f939da9a967b98512f",
+      "untyped_topology_class": 1,
+      "validation": {
+        "artifact_layers": {
+          "geometry": true,
+          "graph": true,
+          "image": true,
+          "oracle": true,
+          "raster": true,
+          "visual_quality": true
+        },
+        "crossing_declarations": "unchanged",
+        "graph": true,
+        "saved_svg": true,
+        "visual_quality": true
+      }
+    }
+  ],
+  "rejected_layout_candidates": [
+    {
+      "conflicting_edges": [
+        "L007"
+      ],
+      "crossings": [
+        {
+          "edge_ids": [
+            "L004",
+            "L007"
+          ],
+          "id": "X@414,593.5",
+          "point": [
+            414.0,
+            593.5
+          ]
+        }
+      ],
+      "reason": "router produced hard segment-contact conflicts",
+      "seed": 516,
+      "status": "rejected"
+    }
+  ],
+  "render": {
+    "font_size": 26,
+    "png_dimensions": [
+      5000,
+      1200
+    ],
+    "svg_canvas": [
+      5000,
+      1000
+    ]
+  },
+  "schema_version": "advanced-composition-showcase-v2",
+  "topology_class_count": 1
+}

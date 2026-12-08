@@ -1,0 +1,267 @@
+{
+  "claim": "offline multi-seed production evidence; no human sign-off, no model results",
+  "holdout_overlap": {
+    "holdout_tasks": 12,
+    "overlap": [],
+    "training_tasks": 54
+  },
+  "holdout_seed": 101,
+  "runs": [
+    {
+      "accepted": 18,
+      "attempts": 31,
+      "diversity": {
+        "hard_negative_pairs": 28,
+        "tag_distinct_graph_count": 18,
+        "topology_class_sizes": [
+          4,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "topology_distinct_graph_count": 12
+      },
+      "family_quota": {
+        "achieved": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 2,
+          "crossing": 2,
+          "direct": 2,
+          "instrument": 2,
+          "path": 2,
+          "tag": 2
+        },
+        "enabled": true,
+        "families_met": 9,
+        "targets": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 2,
+          "crossing": 2,
+          "direct": 2,
+          "instrument": 2,
+          "path": 2,
+          "tag": 2
+        }
+      },
+      "holdout": false,
+      "run": "seed_42",
+      "saved_run_verification_ok": true,
+      "seed": 42,
+      "shortcuts": {
+        "flags_by_code": {},
+        "ok": true
+      },
+      "visual_quality": {
+        "authorized_port_contacts": 198,
+        "classified_fatal_violations": 0,
+        "fatal_counts_by_code": {},
+        "images": 20,
+        "raw_box_segment_contacts": 0,
+        "zero_fatal": true
+      }
+    },
+    {
+      "accepted": 18,
+      "attempts": 33,
+      "diversity": {
+        "hard_negative_pairs": 29,
+        "tag_distinct_graph_count": 18,
+        "topology_class_sizes": [
+          4,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "topology_distinct_graph_count": 11
+      },
+      "family_quota": {
+        "achieved": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 2,
+          "crossing": 2,
+          "direct": 2,
+          "instrument": 2,
+          "path": 2,
+          "tag": 2
+        },
+        "enabled": true,
+        "families_met": 9,
+        "targets": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 2,
+          "crossing": 2,
+          "direct": 2,
+          "instrument": 2,
+          "path": 2,
+          "tag": 2
+        }
+      },
+      "holdout": false,
+      "run": "seed_43",
+      "saved_run_verification_ok": true,
+      "seed": 43,
+      "shortcuts": {
+        "flags_by_code": {},
+        "ok": true
+      },
+      "visual_quality": {
+        "authorized_port_contacts": 208,
+        "classified_fatal_violations": 0,
+        "fatal_counts_by_code": {},
+        "images": 20,
+        "raw_box_segment_contacts": 0,
+        "zero_fatal": true
+      }
+    },
+    {
+      "accepted": 18,
+      "attempts": 26,
+      "diversity": {
+        "hard_negative_pairs": 23,
+        "tag_distinct_graph_count": 18,
+        "topology_class_sizes": [
+          4,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "topology_distinct_graph_count": 11
+      },
+      "family_quota": {
+        "achieved": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 2,
+          "crossing": 2,
+          "direct": 2,
+          "instrument": 2,
+          "path": 2,
+          "tag": 2
+        },
+        "enabled": true,
+        "families_met": 9,
+        "targets": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 2,
+          "crossing": 2,
+          "direct": 2,
+          "instrument": 2,
+          "path": 2,
+          "tag": 2
+        }
+      },
+      "holdout": false,
+      "run": "seed_44",
+      "saved_run_verification_ok": true,
+      "seed": 44,
+      "shortcuts": {
+        "flags_by_code": {},
+        "ok": true
+      },
+      "visual_quality": {
+        "authorized_port_contacts": 192,
+        "classified_fatal_violations": 0,
+        "fatal_counts_by_code": {},
+        "images": 20,
+        "raw_box_segment_contacts": 0,
+        "zero_fatal": true
+      }
+    },
+    {
+      "accepted": 12,
+      "attempts": 17,
+      "diversity": {
+        "hard_negative_pairs": 11,
+        "tag_distinct_graph_count": 12,
+        "topology_class_sizes": [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "topology_distinct_graph_count": 9
+      },
+      "family_quota": {
+        "achieved": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 1,
+          "crossing": 1,
+          "direct": 1,
+          "instrument": 1,
+          "path": 1,
+          "tag": 1
+        },
+        "enabled": true,
+        "families_met": 9,
+        "targets": {
+          "branch": 2,
+          "bypass": 2,
+          "control": 2,
+          "count": 1,
+          "crossing": 1,
+          "direct": 1,
+          "instrument": 1,
+          "path": 1,
+          "tag": 1
+        }
+      },
+      "holdout": true,
+      "run": "holdout_101",
+      "saved_run_verification_ok": true,
+      "seed": 101,
+      "shortcuts": {
+        "flags_by_code": {},
+        "ok": true
+      },
+      "visual_quality": {
+        "authorized_port_contacts": 128,
+        "classified_fatal_violations": 0,
+        "fatal_counts_by_code": {},
+        "images": 14,
+        "raw_box_segment_contacts": 0,
+        "zero_fatal": true
+      }
+    }
+  ],
+  "schema_version": "1.0"
+}

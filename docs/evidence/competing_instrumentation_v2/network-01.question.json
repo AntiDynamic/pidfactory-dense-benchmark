@@ -1,0 +1,57 @@
+{
+  "accepted_answers": [
+    "CV-5617"
+  ],
+  "answer": "CV-5617",
+  "answer_type": "tag",
+  "arguments": {
+    "excluded_ids": [
+      "V7634"
+    ],
+    "required_ids": [
+      "V5969"
+    ],
+    "source_id": "IN7890",
+    "target_id": "OUT9376",
+    "vessel_id": "V5969"
+  },
+  "component_ids": [
+    "CV3281",
+    "CV5617",
+    "CV9268",
+    "IN7890",
+    "J1663",
+    "J5242",
+    "OUT9376",
+    "P8961",
+    "PIC9725",
+    "PT2553",
+    "V5969"
+  ],
+  "difficulty": {
+    "crossings": 0,
+    "hops": 4,
+    "instrument_steps": 4,
+    "label_density": 17,
+    "number_of_candidate_answers": 15,
+    "relevant_branches": 0,
+    "structural_complexity": 5
+  },
+  "edge_ids": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "L005",
+    "L006",
+    "L012",
+    "L013",
+    "M001",
+    "S001",
+    "S002"
+  ],
+  "family": "instrument",
+  "program": "route_instrument_control_valve",
+  "prompt": "On a directed process route from IN-7890 to OUT-9376 that passes through vessel V-5969 and avoids V-7634, which control valve is associated through the measurement and control-signal lines?",
+  "solution": "The route contains multiple control valves, so process location alone leaves more than one candidate. The measurement line associates V-5969 with its transmitter; follow the typed signal links through the controller to identify the associated valve."
+}

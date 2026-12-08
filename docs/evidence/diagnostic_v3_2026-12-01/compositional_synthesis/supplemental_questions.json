@@ -1,0 +1,217 @@
+[
+  {
+    "question": {
+      "family": "branch",
+      "prompt": "Does any directed process-piping route from IN-1630 to OUT-7621 pass through E-5192 while avoiding V-3056 and XV-8524?",
+      "answer": false,
+      "answer_type": "boolean",
+      "accepted_answers": [
+        false
+      ],
+      "solution": "A route does not satisfy all required and excluded-component conditions across 3 depicted directed alternatives.",
+      "program": "multi_constraint_route_exists",
+      "arguments": {
+        "source_id": "IN1630",
+        "target_id": "OUT7621",
+        "required_ids": [
+          "E5192"
+        ],
+        "excluded_ids": [
+          "V3056",
+          "XV8524"
+        ]
+      },
+      "component_ids": [
+        "E4664",
+        "E5192",
+        "IN1630",
+        "JC001M",
+        "JC001T",
+        "JC002M",
+        "JC002T",
+        "OUT7621",
+        "P1246",
+        "P5200",
+        "V3056",
+        "V5691",
+        "V8475",
+        "XV2751",
+        "XV5077",
+        "XV5124",
+        "XV8524"
+      ],
+      "edge_ids": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "difficulty": {
+        "hops": 11,
+        "relevant_branches": 2,
+        "crossings": 0,
+        "label_density": 17,
+        "instrument_steps": 0,
+        "number_of_candidate_answers": 13,
+        "structural_complexity": 7,
+        "required_entities": 1,
+        "excluded_entities": 2,
+        "candidate_routes": 3,
+        "permitted_routes": 0,
+        "logical_constraints": 3,
+        "individually_critical_exclusions": 2
+      }
+    },
+    "independent_oracle_result": {
+      "answer": false,
+      "answer_type": "boolean",
+      "detail": "checked 3 directed routes against 1 required and 2 excluded components"
+    },
+    "route_certificate": [
+      {
+        "component_ids": [
+          "IN1630",
+          "V8475",
+          "JC001T",
+          "E5192",
+          "JC002T",
+          "P1246",
+          "V3056",
+          "XV2751",
+          "JC002M",
+          "JC001M",
+          "XV5077",
+          "OUT7621"
+        ],
+        "component_tags": [
+          "IN-1630",
+          "V-8475",
+          "E-5192",
+          "P-1246",
+          "V-3056",
+          "XV-2751",
+          "XV-5077",
+          "OUT-7621"
+        ],
+        "edge_ids": [
+          "L017",
+          "L015",
+          "L010",
+          "L009",
+          "L003",
+          "L001",
+          "L002",
+          "L004",
+          "L011",
+          "L016",
+          "L018"
+        ],
+        "contains_required": true,
+        "excluded_components_present": [
+          "V3056"
+        ],
+        "satisfies_all_constraints": false
+      },
+      {
+        "component_ids": [
+          "IN1630",
+          "V8475",
+          "JC001T",
+          "E5192",
+          "JC002T",
+          "XV8524",
+          "E4664",
+          "V5691",
+          "JC002M",
+          "JC001M",
+          "XV5077",
+          "OUT7621"
+        ],
+        "component_tags": [
+          "IN-1630",
+          "V-8475",
+          "E-5192",
+          "XV-8524",
+          "E-4664",
+          "V-5691",
+          "XV-5077",
+          "OUT-7621"
+        ],
+        "edge_ids": [
+          "L017",
+          "L015",
+          "L010",
+          "L009",
+          "L007",
+          "L005",
+          "L006",
+          "L008",
+          "L011",
+          "L016",
+          "L018"
+        ],
+        "contains_required": true,
+        "excluded_components_present": [
+          "XV8524"
+        ],
+        "satisfies_all_constraints": false
+      },
+      {
+        "component_ids": [
+          "IN1630",
+          "V8475",
+          "JC001T",
+          "P5200",
+          "XV5124",
+          "JC001M",
+          "XV5077",
+          "OUT7621"
+        ],
+        "component_tags": [
+          "IN-1630",
+          "V-8475",
+          "P-5200",
+          "XV-5124",
+          "XV-5077",
+          "OUT-7621"
+        ],
+        "edge_ids": [
+          "L017",
+          "L015",
+          "L013",
+          "L012",
+          "L014",
+          "L016",
+          "L018"
+        ],
+        "contains_required": false,
+        "excluded_components_present": [],
+        "satisfies_all_constraints": false
+      }
+    ],
+    "single_exclusion_ablation": [
+      {
+        "removed_exclusion_id": "V3056",
+        "answer": true
+      },
+      {
+        "removed_exclusion_id": "XV8524",
+        "answer": true
+      }
+    ]
+  }
+]

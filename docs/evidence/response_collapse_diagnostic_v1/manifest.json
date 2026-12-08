@@ -1,0 +1,61 @@
+{
+  "evidence_representations": [
+    "image",
+    "directed_edge_list",
+    "adjacency_list",
+    "typed_graph_json"
+  ],
+  "independent_graph_instances": 48,
+  "levels": {
+    "alternative_route_connectivity": {
+      "false": 4,
+      "n": 8,
+      "true": 4
+    },
+    "direct_connectivity": {
+      "false": 4,
+      "n": 8,
+      "true": 4
+    },
+    "four_hop_connectivity": {
+      "false": 4,
+      "n": 8,
+      "true": 4
+    },
+    "interacting_route_constraints": {
+      "false": 4,
+      "n": 8,
+      "true": 4
+    },
+    "isolated_arrow_direction": {
+      "false": 4,
+      "n": 8,
+      "true": 4
+    },
+    "two_hop_connectivity": {
+      "false": 4,
+      "n": 8,
+      "true": 4
+    }
+  },
+  "limitations": [
+    "The initial set uses supported process-network operations; it does not cover instrumentation.",
+    "Within one level, positive and negative examples are balanced; larger matched studies are still needed.",
+    "Graph and image evidence conditions share the same underlying task and are not independent samples.",
+    "The typed graph text exposes topology and edge type but does not provide the answer.",
+    "The multiple-choice option-to-label mapping is randomized per request and saved in the private key.",
+    "All artifact validation uses the current independent SVG/PNG artifact checks; this is not general pixel-to-graph reconstruction."
+  ],
+  "request_count": 576,
+  "requests_sha256": "8a42abc1a2b77122c838c08046c6a5fc0891d21a2732fee127c71fd3823f5b97",
+  "response_formats": [
+    "boolean_json",
+    "plain_yes_no",
+    "randomized_multiple_choice"
+  ],
+  "schema_version": "response-collapse-diagnostic-v1",
+  "seed": 873102,
+  "status": "frozen exploratory development set; independent review pending",
+  "task_count": 48,
+  "tasks_sha256": "4af382f7bec089c42e93db4c90b79dfb69b105b7609f23c00bee288d3b8d00f2"
+}

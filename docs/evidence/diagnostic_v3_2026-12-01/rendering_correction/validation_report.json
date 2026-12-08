@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "58c765d0964feb59f47a453907dd5d31e2728eb6e09373eac085f34262067ff6",
+    "semantic_hash_recomputed": "58c765d0964feb59f47a453907dd5d31e2728eb6e09373eac085f34262067ff6"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 1,
+  "run_dir_name": "nested_composition_rendering_check",
+  "tasks_checked": 1
+}

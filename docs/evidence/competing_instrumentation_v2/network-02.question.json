@@ -1,0 +1,55 @@
+{
+  "accepted_answers": [
+    "CV-2537"
+  ],
+  "answer": "CV-2537",
+  "answer_type": "tag",
+  "arguments": {
+    "excluded_ids": [
+      "V7219"
+    ],
+    "required_ids": [
+      "V8737"
+    ],
+    "source_id": "IN2033",
+    "target_id": "OUT9117",
+    "vessel_id": "V8737"
+  },
+  "component_ids": [
+    "CV2537",
+    "CV4439",
+    "IN2033",
+    "J2931",
+    "J5179",
+    "OUT9117",
+    "P8364",
+    "PIC1034",
+    "PT7386",
+    "V8737"
+  ],
+  "difficulty": {
+    "crossings": 0,
+    "hops": 4,
+    "instrument_steps": 4,
+    "label_density": 15,
+    "number_of_candidate_answers": 13,
+    "relevant_branches": 0,
+    "structural_complexity": 5
+  },
+  "edge_ids": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "L005",
+    "L010",
+    "L011",
+    "M001",
+    "S001",
+    "S002"
+  ],
+  "family": "instrument",
+  "program": "route_instrument_control_valve",
+  "prompt": "On a directed process route from IN-2033 to OUT-9117 that passes through vessel V-8737 and avoids V-7219, which control valve is associated through the measurement and control-signal lines?",
+  "solution": "The route contains multiple control valves, so process location alone leaves more than one candidate. The measurement line associates V-8737 with its transmitter; follow the typed signal links through the controller to identify the associated valve."
+}

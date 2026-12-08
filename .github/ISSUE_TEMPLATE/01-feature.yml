@@ -1,0 +1,39 @@
+name: Feature / improvement
+description: Define a small, testable piece of work
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Prefer one independently reviewable change per issue."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and user impact
+      description: Why is this needed?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe observable behavior with Given/When/Then where helpful.
+      placeholder: "- [ ] Given ..., when ..., then ..."
+    validations:
+      required: true
+  - type: textarea
+    id: non-goals
+    attributes:
+      label: Non-goals and constraints
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation plan and failure cases
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      options: [low, medium, high]
+    validations:
+      required: true

@@ -1,0 +1,554 @@
+{
+  "seed": 23,
+  "expression": "A AND (B OR C)",
+  "dependency_analysis": {
+    "pivotal_contexts": {
+      "A": [
+        {
+          "B": false,
+          "C": true
+        },
+        {
+          "B": true,
+          "C": false
+        },
+        {
+          "B": true,
+          "C": true
+        }
+      ],
+      "B": [
+        {
+          "A": true,
+          "C": false
+        }
+      ],
+      "C": [
+        {
+          "A": true,
+          "B": false
+        }
+      ]
+    },
+    "minimal_changes_from_all_false_to_true": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "minimal_changes_from_all_true_to_false": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "scope": "Only the three declared edge-direction interventions in this family."
+  },
+  "variables": {
+    "A": "directed connection L002",
+    "B": "directed connection L004",
+    "C": "directed connection L008"
+  },
+  "answer_vector": [
+    {
+      "A": false,
+      "B": false,
+      "C": false,
+      "answer": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "C": true,
+      "answer": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "C": false,
+      "answer": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "C": true,
+      "answer": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "C": false,
+      "answer": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "C": true,
+      "answer": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "C": false,
+      "answer": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "C": true,
+      "answer": true
+    }
+  ],
+  "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+  "variants": [
+    {
+      "neutral_case_id": "network-01",
+      "review_package": "review-f0e8bf72b4db.zip",
+      "state": [
+        false,
+        false,
+        false
+      ],
+      "expected_answer": false,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "857c7e769d2762756cac66402306e1d1fa2a378a3a8de702483d04296033f635",
+      "saved_graph_sha256": "f4267e4949f65aff8ac191ba46fe5d438e4c8b2bfe650885e37e21c21098ac12",
+      "png_sha256": "7a5a2009c465ba54bdfa40772260ccdd4b4bed16ce80dea6023da80bbd050807",
+      "svg_sha256": "c4c1840f6e4bed336ff975a257aba2f054963511ab63140cbb1c0a515e60f7fd",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    },
+    {
+      "neutral_case_id": "network-02",
+      "review_package": "review-f92e2c743984.zip",
+      "state": [
+        false,
+        false,
+        true
+      ],
+      "expected_answer": false,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "dbe9de354ad4c94231bcd0ecb2576ff12e4edb7d47833928fac03ae6d6720407",
+      "saved_graph_sha256": "988d97a2dd3ce7dccf74a164577479962d2cbf83c8dc3ab184b5b8e55601d027",
+      "png_sha256": "c68c17b7df0d8b0bba0ca3b6172fad56b76422c8744b937bac545a9e9a432ecd",
+      "svg_sha256": "448e6f8192aa45d24b8ac13e38edbedbbcfb1c82818eeccea199b9c8a90680cf",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    },
+    {
+      "neutral_case_id": "network-03",
+      "review_package": "review-42ebfa8d0708.zip",
+      "state": [
+        false,
+        true,
+        false
+      ],
+      "expected_answer": false,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "5fa593763c82e1ca1d7008ba210cfb5b9fb629f9a61f92efbee61950288ac4c1",
+      "saved_graph_sha256": "300bd29ffd720dbb527e08649d899c2640e89a38007c57a0725e3ed4aa21a0c4",
+      "png_sha256": "5cbe99debfb6318e810c21282462b23cf801f10b3d9f76a44ed67f3da8f27a3a",
+      "svg_sha256": "a8b84ad4d2c7047e38dab0681c59d98805b374afddb01c4892808c18c5401a7f",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    },
+    {
+      "neutral_case_id": "network-04",
+      "review_package": "review-064984709434.zip",
+      "state": [
+        false,
+        true,
+        true
+      ],
+      "expected_answer": false,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "10bc34003265a9e47de97c2672e1c0e6d641b83842c8fe812302717dde618aac",
+      "saved_graph_sha256": "9ba48777d3b996ae0cbe4bee08f53c45cdcefb409580cf33aba05daf97c06539",
+      "png_sha256": "56aa4a8efa659c47d7506ecc4108b65d6bc3a450aeea7128512c00fc257c7776",
+      "svg_sha256": "0b2b21c9d2cda9876a05ebd494d6f5d40b1364a5f1db813cccd6b0957f781427",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    },
+    {
+      "neutral_case_id": "network-05",
+      "review_package": "review-4c17bfcc184d.zip",
+      "state": [
+        true,
+        false,
+        false
+      ],
+      "expected_answer": false,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "b444d08fac848c6554b8e079a3aa3cdd53a7f148cd31d76bb792721d09fecf9c",
+      "saved_graph_sha256": "3311b10c96b789f6f03dd7c41e00730449ef0abc0a1d6cd8f25b9c9ed769ff25",
+      "png_sha256": "809cf8f1e2cea8835ca1cea97202917a2754e7ea9de69e448b2753a20edea231",
+      "svg_sha256": "49aea19777fad0a7258330ab429b6c670c8e1a4666f8987d4d4560c9d2d52201",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    },
+    {
+      "neutral_case_id": "network-06",
+      "review_package": "review-51837a7f7249.zip",
+      "state": [
+        true,
+        false,
+        true
+      ],
+      "expected_answer": true,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "3a4166969fc33be618d4c67db5fbd2c0d1f590a545e41a38cc1adf8db7ffc05c",
+      "saved_graph_sha256": "7dda2223f3c95f895339572ba870cf33eb43a3dbd74c965496d1a39c02401fae",
+      "png_sha256": "2cefb8a4433f485dafbc9f15f8549557322d07fe7d88e957571f97ddb182a3cf",
+      "svg_sha256": "8dab89f7b7903ee1eba82c27cdc1f8df5e46f2f2325637f3e9da4497ebfd14e5",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    },
+    {
+      "neutral_case_id": "network-07",
+      "review_package": "review-98b6f6595172.zip",
+      "state": [
+        true,
+        true,
+        false
+      ],
+      "expected_answer": true,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "e9453d4adbaf05148cdca8b1dd64738a292562b584550ee34850cb9023a1669e",
+      "saved_graph_sha256": "41197a496451894fd46da3e75b477eda1d24521a5f274fa18ec8d1b519753fb3",
+      "png_sha256": "67fcfdec43902b4b572d17ca753dcacecca70e010be06b83df2d03f06f889825",
+      "svg_sha256": "5fd93721d725c4e8660a678b1b41d213aaec56357a1621d1811ed9bb979dc663",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    },
+    {
+      "neutral_case_id": "network-08",
+      "review_package": "review-22cb8bec1d53.zip",
+      "state": [
+        true,
+        true,
+        true
+      ],
+      "expected_answer": true,
+      "question": "Is there a directed process-piping route from IN-4123 to OUT-5030?",
+      "program": "reachable_process",
+      "arguments": {
+        "source_id": "IN4123",
+        "target_id": "OUT5030"
+      },
+      "graph_hash": "0d3789eb767936bc6e97b9e3caa91e8828fba352750562b735ec504cd5299238",
+      "saved_graph_sha256": "fd5a583a9c1b783868554d8d1bc033604ea2172e506343060fd06c921854946d",
+      "png_sha256": "734cedc1d89d1358968514925f0dda742f239e0f0de67af46fcab1ac4d7b9a6f",
+      "svg_sha256": "626c808a339416d0e1aa01bc5e3f6d99a4c236cc59837ec4ac8561e75a30e157",
+      "view_box": [
+        4.402,
+        0.0,
+        2103.456,
+        1177.935
+      ],
+      "validation": {
+        "graph": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "oracle": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "geometry": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "image": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "visual_quality": {
+          "ok": true,
+          "failed_codes": []
+        },
+        "raster": {
+          "ok": true,
+          "failed_codes": []
+        }
+      },
+      "visual_quality_fatal_count": 0,
+      "raw_segment_contacts": 11,
+      "saved_svg_contact_errors": []
+    }
+  ],
+  "all_eight_states_validated": true,
+  "independent_oracle": "reachable_process with graph reachability and bounded enumeration checks"
+}

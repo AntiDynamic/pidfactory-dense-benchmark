@@ -1,0 +1,93 @@
+{
+  "bands": [
+    "Simple construction",
+    "Intermediate construction",
+    "Advanced construction"
+  ],
+  "dataset_version": "primary-64-v1",
+  "model_difficulty_calibrated": false,
+  "representatives": [
+    {
+      "band": "Simple construction",
+      "capability": "text_recognition",
+      "complexity_score": 8,
+      "component_count": 4,
+      "image": "images/r-75a5c4239b19820b6a19.png",
+      "request_id": "r-75a5c4239b19820b6a19",
+      "split": "development"
+    },
+    {
+      "band": "Simple construction",
+      "capability": "line_type_discrimination",
+      "complexity_score": 13,
+      "component_count": 6,
+      "image": "images/r-84b864ad05a4d0616818.png",
+      "request_id": "r-84b864ad05a4d0616818",
+      "split": "development"
+    },
+    {
+      "band": "Simple construction",
+      "capability": "crossing_junction_discrimination",
+      "complexity_score": 16,
+      "component_count": 4,
+      "image": "images/r-1a472f270134c575ff39.png",
+      "request_id": "r-1a472f270134c575ff39",
+      "split": "development"
+    },
+    {
+      "band": "Intermediate construction",
+      "capability": "directional_reasoning",
+      "complexity_score": 16,
+      "component_count": 4,
+      "image": "images/r-2784bb32ce8bc7d0dd8e.png",
+      "request_id": "r-2784bb32ce8bc7d0dd8e",
+      "split": "holdout"
+    },
+    {
+      "band": "Intermediate construction",
+      "capability": "symbol_recognition",
+      "complexity_score": 16,
+      "component_count": 4,
+      "image": "images/r-92608de5e416f79891e3.png",
+      "request_id": "r-92608de5e416f79891e3",
+      "split": "development"
+    },
+    {
+      "band": "Intermediate construction",
+      "capability": "direct_connectivity",
+      "complexity_score": 16,
+      "component_count": 4,
+      "image": "images/r-d9707b8106fd70a10ea1.png",
+      "request_id": "r-d9707b8106fd70a10ea1",
+      "split": "holdout"
+    },
+    {
+      "band": "Advanced construction",
+      "capability": "branch_reasoning",
+      "complexity_score": 16,
+      "component_count": 4,
+      "image": "images/r-e41cf3147e7cf8d297a8.png",
+      "request_id": "r-e41cf3147e7cf8d297a8",
+      "split": "development"
+    },
+    {
+      "band": "Advanced construction",
+      "capability": "line_type_discrimination",
+      "complexity_score": 19,
+      "component_count": 8,
+      "image": "images/r-e373c6b1ce0e4ff2ca90.png",
+      "request_id": "r-e373c6b1ce0e4ff2ca90",
+      "split": "development"
+    },
+    {
+      "band": "Advanced construction",
+      "capability": "directional_reasoning",
+      "complexity_score": 31,
+      "component_count": 10,
+      "image": "images/r-4f99f52c01eed0354a30.png",
+      "request_id": "r-4f99f52c01eed0354a30",
+      "split": "development"
+    }
+  ],
+  "selection": "tertiles of the saved generator complexity score across the primary 64"
+}

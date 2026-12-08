@@ -1,0 +1,7 @@
+{
+  "schema_version": "pidfactory-seed-request-1",
+  "request_id": "seed-e76bf9c6ddda",
+  "question": "How many valve symbols are shown in this drawing?",
+  "image": "diagram.png",
+  "response_type": "integer"
+}

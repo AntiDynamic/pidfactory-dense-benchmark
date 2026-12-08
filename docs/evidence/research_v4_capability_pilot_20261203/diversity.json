@@ -1,0 +1,201 @@
+{
+  "hard_negative_examples": [
+    {
+      "first": "t-dee62b21f221ae18",
+      "second": "t-fc04563c767f712d",
+      "signature": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "first": "t-dee62b21f221ae18",
+      "second": "t-b5c418b52fbf7ff1",
+      "signature": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "first": "t-dee62b21f221ae18",
+      "second": "t-b113d9e921dbf810",
+      "signature": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "first": "t-fc04563c767f712d",
+      "second": "t-b113d9e921dbf810",
+      "signature": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "first": "t-b5c418b52fbf7ff1",
+      "second": "t-b113d9e921dbf810",
+      "signature": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "first": "t-ee6b4f51dffc02f6",
+      "second": "t-8c7ebb73dc54257a",
+      "signature": [
+        8,
+        0,
+        7
+      ]
+    }
+  ],
+  "hard_negative_pairs": 6,
+  "layout_class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "layout_distinct_graph_count": 12,
+  "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+  "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+  "run_dir_name": "research_v4_capability_pilot_20261203",
+  "structural_distributions": {
+    "branch_node_count_histogram": {
+      "0": 4,
+      "1": 8
+    },
+    "cycle_node_count_histogram": {
+      "0": 12
+    },
+    "declared_crossing_count_histogram": {
+      "0": 10,
+      "1": 2
+    },
+    "degree_histogram": {
+      "1": 26,
+      "2": 42,
+      "3": 12
+    },
+    "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+    "longest_path_depth_histogram": {
+      "2": 2,
+      "4": 4,
+      "5": 2,
+      "6": 3,
+      "7": 1
+    }
+  },
+  "tag_distinct_graph_count": 12,
+  "tag_distinct_is_topology_distinct": false,
+  "tag_regularity": {
+    "arithmetic_sequences": [],
+    "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+    "numeric_suffix_fraction": 0.9625,
+    "tags_total": 80,
+    "tags_with_numeric_suffix": 77
+  },
+  "tasks_analyzed": 12,
+  "topology_and_layout_distinct_count": 12,
+  "topology_class_sizes": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "topology_classes": [
+    {
+      "member_ids": [
+        "t-dee62b21f221ae18"
+      ],
+      "representative_id": "t-dee62b21f221ae18",
+      "size": 1
+    },
+    {
+      "member_ids": [
+        "t-ee6b4f51dffc02f6"
+      ],
+      "representative_id": "t-ee6b4f51dffc02f6",
+      "size": 1
+    },
+    {
+      "member_ids": [
+        "t-fc04563c767f712d",
+        "t-b5c418b52fbf7ff1"
+      ],
+      "representative_id": "t-fc04563c767f712d",
+      "size": 2
+    },
+    {
+      "member_ids": [
+        "t-dca8851edb529580"
+      ],
+      "representative_id": "t-dca8851edb529580",
+      "size": 1
+    },
+    {
+      "member_ids": [
+        "t-895fce60b0ba1056",
+        "t-e3f09fb3926cb0cb"
+      ],
+      "representative_id": "t-895fce60b0ba1056",
+      "size": 2
+    },
+    {
+      "member_ids": [
+        "t-8c7ebb73dc54257a"
+      ],
+      "representative_id": "t-8c7ebb73dc54257a",
+      "size": 1
+    },
+    {
+      "member_ids": [
+        "t-3cdf1e16c663e45a"
+      ],
+      "representative_id": "t-3cdf1e16c663e45a",
+      "size": 1
+    },
+    {
+      "member_ids": [
+        "t-47f68af92d16ccd0"
+      ],
+      "representative_id": "t-47f68af92d16ccd0",
+      "size": 1
+    },
+    {
+      "member_ids": [
+        "t-b113d9e921dbf810"
+      ],
+      "representative_id": "t-b113d9e921dbf810",
+      "size": 1
+    },
+    {
+      "member_ids": [
+        "t-1b03bd93e22df040"
+      ],
+      "representative_id": "t-1b03bd93e22df040",
+      "size": 1
+    }
+  ],
+  "topology_distinct_graph_count": 10
+}

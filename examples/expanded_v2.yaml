@@ -1,0 +1,8 @@
+schema_version: "1.0"
+grammar_profile: expanded_v2
+seed: 42
+count: 10
+max_attempts: 200
+rewrite_steps_min: 1
+rewrite_steps_max: 3
+max_components: 24

@@ -1,0 +1,597 @@
+{
+  "assumptions": [
+    "Two directed process alternatives contain separate measured vessels and control valves.",
+    "Measurement links are green dotted signal associations, not process pipes.",
+    "Blue dashed control signals connect transmitters through controllers to control valves.",
+    "Each process branch has a separate depicted measurement and control chain.",
+    "This is a symbolic diagram relationship, not a claim about controller behavior or plant operation."
+  ],
+  "components": [
+    {
+      "attributes": {},
+      "id": "IN2300",
+      "ports": [
+        {
+          "component_id": "IN2300",
+          "id": "IN2300.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "IN-2300",
+      "type": "inlet"
+    },
+    {
+      "attributes": {},
+      "id": "V2302",
+      "ports": [
+        {
+          "component_id": "V2302",
+          "id": "V2302.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "V2302",
+          "id": "V2302.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "V2302",
+          "id": "V2302.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "buffer vessel",
+      "tag": "V-2302",
+      "type": "vessel"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "CV2303",
+      "ports": [
+        {
+          "component_id": "CV2303",
+          "id": "CV2303.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "CV2303",
+          "id": "CV2303.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "CV2303",
+          "id": "CV2303.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "control valve",
+      "tag": "CV-2303",
+      "type": "control_valve"
+    },
+    {
+      "attributes": {},
+      "id": "V2304",
+      "ports": [
+        {
+          "component_id": "V2304",
+          "id": "V2304.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "V2304",
+          "id": "V2304.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "V2304",
+          "id": "V2304.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "buffer vessel",
+      "tag": "V-2304",
+      "type": "vessel"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "CV2305",
+      "ports": [
+        {
+          "component_id": "CV2305",
+          "id": "CV2305.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "CV2305",
+          "id": "CV2305.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "CV2305",
+          "id": "CV2305.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "control valve",
+      "tag": "CV-2305",
+      "type": "control_valve"
+    },
+    {
+      "attributes": {
+        "state": "unknown"
+      },
+      "id": "P2310",
+      "ports": [
+        {
+          "component_id": "P2310",
+          "id": "P2310.suction",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "P2310",
+          "id": "P2310.discharge",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "transfer pump",
+      "tag": "P-2310",
+      "type": "pump"
+    },
+    {
+      "attributes": {},
+      "id": "OUT2309",
+      "ports": [
+        {
+          "component_id": "OUT2309",
+          "id": "OUT2309.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "OUT-2309",
+      "type": "outlet"
+    },
+    {
+      "attributes": {},
+      "id": "PT2311",
+      "ports": [
+        {
+          "component_id": "PT2311",
+          "id": "PT2311.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "component_id": "PT2311",
+          "id": "PT2311.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-2311",
+      "type": "pressure_transmitter"
+    },
+    {
+      "attributes": {},
+      "id": "PT2312",
+      "ports": [
+        {
+          "component_id": "PT2312",
+          "id": "PT2312.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "component_id": "PT2312",
+          "id": "PT2312.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-2312",
+      "type": "pressure_transmitter"
+    },
+    {
+      "attributes": {},
+      "id": "PIC2313",
+      "ports": [
+        {
+          "component_id": "PIC2313",
+          "id": "PIC2313.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "component_id": "PIC2313",
+          "id": "PIC2313.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-2313",
+      "type": "controller"
+    },
+    {
+      "attributes": {},
+      "id": "PIC2314",
+      "ports": [
+        {
+          "component_id": "PIC2314",
+          "id": "PIC2314.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "component_id": "PIC2314",
+          "id": "PIC2314.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-2314",
+      "type": "controller"
+    }
+  ],
+  "connections": [
+    {
+      "design_direction": true,
+      "id": "L001",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "IN2300.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "J2301",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L002",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "J2301",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "V2302.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L003",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "V2302.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2303.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L004",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "CV2303.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "J2308",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L005",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "J2301",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "V2304.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L006",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "V2304.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2305.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L007",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "CV2305.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "J2308",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L008",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "J2308",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "P2310.suction",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L009",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "P2310.discharge",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUT2309.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M001",
+      "kind": "measurement_link",
+      "service": "measurement",
+      "source": {
+        "id": "V2302.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT2311.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M002",
+      "kind": "measurement_link",
+      "service": "measurement",
+      "source": {
+        "id": "V2304.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT2312.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S001",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PT2311.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC2313.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S002",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PIC2314.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2305.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S003",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PT2312.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC2314.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S004",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PIC2313.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2303.signal",
+        "kind": "port"
+      }
+    }
+  ],
+  "id": "competing_instrumentation-2300",
+  "junctions": [
+    {
+      "id": "J2301",
+      "kind": "tee",
+      "medium": "process",
+      "tag": "J-2301"
+    },
+    {
+      "id": "J2308",
+      "kind": "merge",
+      "medium": "process",
+      "tag": "J-2308"
+    }
+  ],
+  "layout_key": "base",
+  "legend_version": "pidfactory-legend-1.0",
+  "metadata": {
+    "crossing_ids": [],
+    "layout_hints": {
+      "CV2303": [
+        770,
+        285
+      ],
+      "CV2305": [
+        770,
+        575
+      ],
+      "IN2300": [
+        90,
+        430
+      ],
+      "J2301": [
+        320,
+        430
+      ],
+      "J2308": [
+        1030,
+        430
+      ],
+      "OUT2309": [
+        1470,
+        430
+      ],
+      "P2310": [
+        1220,
+        430
+      ],
+      "PIC2313": [
+        770,
+        125
+      ],
+      "PIC2314": [
+        770,
+        735
+      ],
+      "PT2311": [
+        500,
+        125
+      ],
+      "PT2312": [
+        500,
+        735
+      ],
+      "V2302": [
+        500,
+        285
+      ],
+      "V2304": [
+        500,
+        575
+      ]
+    },
+    "route_waypoints": {}
+  },
+  "pattern_id": "competing_instrumentation",
+  "profile": "synthetic_schematic_v1"
+}

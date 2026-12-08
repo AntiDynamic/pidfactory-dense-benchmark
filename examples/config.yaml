@@ -1,0 +1,37 @@
+schema_version: "1.0"
+seed: 42
+count: 12
+max_attempts: 120
+patterns:
+  - transfer
+  - split_merge
+  - bypass
+  - measurement_control
+  - exchanger_bypass
+  - crossing
+families:
+  - count
+  - tag
+  - direct
+  - path
+  - bypass
+  - branch
+  - instrument
+  - control
+  - crossing
+image_width: 1600
+image_height: 1000
+svg_width: 1200
+svg_height: 750
+font_size: 14
+# Bounded typed rewrites applied to the six reviewed seed motifs.
+# 0 keeps the original fixed motifs; 1-3 composes new legal structures.
+rewrite_steps_min: 1
+rewrite_steps_max: 3
+max_components: 16
+rewrite_operators:
+  - insert_inline_isolation_valve
+  - insert_measurement_association
+  - insert_inline_control_valve
+  - attach_control_loop
+  - insert_valve_bypass

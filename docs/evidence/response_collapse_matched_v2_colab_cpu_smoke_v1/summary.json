@@ -1,0 +1,41 @@
+{
+  "experiment": "response_collapse_matched_v2_colab_cpu_smoke_v1",
+  "limitations": [
+    "Single matched task only; not a performance estimate.",
+    "CPU FP32 execution; not comparable to GPU runs.",
+    "The image response was incorrect while the question-only response was correct; this does not establish why."
+  ],
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "request_count": 2,
+  "responses_by_condition": {
+    "image": [
+      "YES"
+    ],
+    "question_only": [
+      "NO"
+    ]
+  },
+  "semantic_accuracy_by_condition": {
+    "image": {
+      "assigned": 1,
+      "correct": 0
+    },
+    "question_only": {
+      "assigned": 1,
+      "correct": 1
+    }
+  },
+  "strict_accuracy_by_condition": {
+    "image": {
+      "assigned": 1,
+      "correct": 0,
+      "valid": 1
+    },
+    "question_only": {
+      "assigned": 1,
+      "correct": 1,
+      "valid": 1
+    }
+  },
+  "unique_task_count": 1
+}

@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "a280a99063407072e8d74686346aa644ff93fecff46eafc26a1c8f3ae098915e",
+    "semantic_hash_recomputed": "a280a99063407072e8d74686346aa644ff93fecff46eafc26a1c8f3ae098915e"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 2,
+  "run_dir_name": "diagnostic_unique_route_verified_20261201",
+  "tasks_checked": 2
+}

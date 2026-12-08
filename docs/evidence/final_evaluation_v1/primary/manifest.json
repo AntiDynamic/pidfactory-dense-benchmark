@@ -1,0 +1,62 @@
+{
+  "capability_counts": {
+    "branch_reasoning": 8,
+    "constrained_reachability": 8,
+    "crossing_junction_discrimination": 8,
+    "direct_connectivity": 8,
+    "directional_reasoning": 8,
+    "line_type_discrimination": 8,
+    "symbol_recognition": 8,
+    "text_recognition": 8
+  },
+  "capability_split_counts": {
+    "branch_reasoning:development": 6,
+    "branch_reasoning:holdout": 2,
+    "constrained_reachability:development": 6,
+    "constrained_reachability:holdout": 2,
+    "crossing_junction_discrimination:development": 6,
+    "crossing_junction_discrimination:holdout": 2,
+    "direct_connectivity:development": 6,
+    "direct_connectivity:holdout": 2,
+    "directional_reasoning:development": 6,
+    "directional_reasoning:holdout": 2,
+    "line_type_discrimination:development": 6,
+    "line_type_discrimination:holdout": 2,
+    "symbol_recognition:development": 6,
+    "symbol_recognition:holdout": 2,
+    "text_recognition:development": 6,
+    "text_recognition:holdout": 2
+  },
+  "dataset_version": "primary-64-v1",
+  "instrument_line_family_counts": {
+    "line_type_discrimination:control": 4,
+    "line_type_discrimination:instrument": 4
+  },
+  "limitations": [
+    "The selected items come from a development dataset, not an independently human-validated final test set.",
+    "The source split groups semantic graph hashes, but typed topology overlap across source splits was previously observed.",
+    "Counterfactual and evidence-sufficiency tasks remain in the separate advanced diagnostic package.",
+    "The CAD-style candidate is an additional probe, not part of the balanced primary 64."
+  ],
+  "model_facing_allowlist": [
+    "README.md",
+    "manifest.json",
+    "requests.jsonl",
+    "responses_template.jsonl",
+    "images/*.png"
+  ],
+  "request_count": 64,
+  "requests_sha256": "84dbe6812c474efb5d4578a084b5453555df791e428b2a76eecf23e8e45d954d",
+  "schema_version": "pidfactory-eval-requests-v1",
+  "seed": 20261203,
+  "selection_policy": "8 per primary capability; 6 development and 2 holdout; one request per unique source image; complexity scores spread within each cell; paired counterpart images are not included",
+  "source_dataset": "docs/evidence/research_v4_common_development_20261203",
+  "source_manifest_sha256": "59d6e1e120b5f37edc52cab2e7ed061504c597762c598acef3b906493cfa10ad",
+  "source_split_sha256": "9c876df9db9c94c42d25a666367436a935125ed570b1ef0b04b87d8499684aac",
+  "split_counts": {
+    "development": 48,
+    "holdout": 16
+  },
+  "status": "frozen development/holdout evaluation package; no new model responses included",
+  "unique_images": 64
+}

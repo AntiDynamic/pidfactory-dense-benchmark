@@ -1,0 +1,965 @@
+{
+  "families": [
+    {
+      "answers_by_position": {
+        "first": "CV-3281",
+        "last": "CV-2553",
+        "middle": "CV-5617"
+      },
+      "base_question_strategy_contract": {
+        "correct_typed_solver": "CV-5617",
+        "first_valve_on_route": "CV-3281",
+        "ignored_route_constraints": [
+          "CV-2553",
+          "CV-3281",
+          "CV-3289",
+          "CV-4578",
+          "CV-5617",
+          "CV-6866",
+          "CV-8808",
+          "CV-9268"
+        ],
+        "last_valve_on_route": "CV-2553",
+        "middle_valve_on_route": "CV-5617",
+        "nearest_control_valve": "CV-3281",
+        "process_only": [
+          "CV-2553",
+          "CV-3281",
+          "CV-3289",
+          "CV-5617"
+        ],
+        "same_route_valve_set": [
+          "CV-2553",
+          "CV-3281",
+          "CV-3289",
+          "CV-5617"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 8,
+        "vessel_suffix_plus_one": null
+      },
+      "component_count": 17,
+      "family_question": "On a directed process route from IN-7890 to OUT-9376 that passes through vessel V-5969 and avoids V-7634, which control valve is associated through the measurement and control-signal lines?",
+      "permitted_label_adjustments": [
+        "CV-2553",
+        "CV-3281",
+        "CV-3289",
+        "CV-5617"
+      ],
+      "pixel_diff_checks": [
+        {
+          "changed_pixels": 1470,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "first",
+          "to": "middle"
+        },
+        {
+          "changed_pixels": 2837,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "middle",
+          "to": "last"
+        }
+      ],
+      "process_only_returns_ambiguous_set": true,
+      "route_valve_order": [
+        "CV-3281",
+        "CV-5617",
+        "CV-3289",
+        "CV-2553"
+      ],
+      "seed": 0,
+      "shortcut_accuracy_over_three_variants": {
+        "first_valve_on_route": 1,
+        "last_valve_on_route": 1,
+        "middle_valve_on_route": 1,
+        "nearest_control_valve": 1
+      },
+      "signal_connection_id": "S004",
+      "states": [
+        {
+          "answer": "CV-3281",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "first",
+          "process_pipe_count": 15,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-3281",
+            "first_valve_on_route": "CV-3281",
+            "ignored_route_constraints": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-4578",
+              "CV-5617",
+              "CV-6866",
+              "CV-8808",
+              "CV-9268"
+            ],
+            "last_valve_on_route": "CV-2553",
+            "middle_valve_on_route": "CV-5617",
+            "nearest_control_valve": "CV-3281",
+            "process_only": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-5617"
+            ],
+            "same_route_valve_set": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-5617"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 8,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-5617",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "middle",
+          "process_pipe_count": 15,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-5617",
+            "first_valve_on_route": "CV-3281",
+            "ignored_route_constraints": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-4578",
+              "CV-5617",
+              "CV-6866",
+              "CV-8808",
+              "CV-9268"
+            ],
+            "last_valve_on_route": "CV-2553",
+            "middle_valve_on_route": "CV-5617",
+            "nearest_control_valve": "CV-3281",
+            "process_only": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-5617"
+            ],
+            "same_route_valve_set": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-5617"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 8,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-2553",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "last",
+          "process_pipe_count": 15,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-2553",
+            "first_valve_on_route": "CV-3281",
+            "ignored_route_constraints": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-4578",
+              "CV-5617",
+              "CV-6866",
+              "CV-8808",
+              "CV-9268"
+            ],
+            "last_valve_on_route": "CV-2553",
+            "middle_valve_on_route": "CV-5617",
+            "nearest_control_valve": "CV-3281",
+            "process_only": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-5617"
+            ],
+            "same_route_valve_set": [
+              "CV-2553",
+              "CV-3281",
+              "CV-3289",
+              "CV-5617"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 8,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        }
+      ],
+      "svg_identical_outside_signal_paths_and_route_valve_labels": true,
+      "topology_class": "two_routes_4_valves_per_route"
+    },
+    {
+      "answers_by_position": {
+        "first": "CV-1464",
+        "last": "CV-8090",
+        "middle": "CV-7386"
+      },
+      "base_question_strategy_contract": {
+        "correct_typed_solver": "CV-7386",
+        "first_valve_on_route": "CV-1464",
+        "ignored_route_constraints": [
+          "CV-1464",
+          "CV-2537",
+          "CV-4439",
+          "CV-7386",
+          "CV-8090",
+          "CV-8993"
+        ],
+        "last_valve_on_route": "CV-8090",
+        "middle_valve_on_route": "CV-7386",
+        "nearest_control_valve": "CV-1464",
+        "process_only": [
+          "CV-1464",
+          "CV-7386",
+          "CV-8090"
+        ],
+        "same_route_valve_set": [
+          "CV-1464",
+          "CV-7386",
+          "CV-8090"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 6,
+        "vessel_suffix_plus_one": null
+      },
+      "component_count": 15,
+      "family_question": "On a directed process route from IN-2033 to OUT-9117 that passes through vessel V-7219 and avoids V-8737, which control valve is associated through the measurement and control-signal lines?",
+      "permitted_label_adjustments": [
+        "CV-1464",
+        "CV-7386",
+        "CV-8090"
+      ],
+      "pixel_diff_checks": [
+        {
+          "changed_pixels": 1269,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "first",
+          "to": "middle"
+        },
+        {
+          "changed_pixels": 1288,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "middle",
+          "to": "last"
+        }
+      ],
+      "process_only_returns_ambiguous_set": true,
+      "route_valve_order": [
+        "CV-1464",
+        "CV-7386",
+        "CV-8090"
+      ],
+      "seed": 1,
+      "shortcut_accuracy_over_three_variants": {
+        "first_valve_on_route": 1,
+        "last_valve_on_route": 1,
+        "middle_valve_on_route": 1,
+        "nearest_control_valve": 1
+      },
+      "signal_connection_id": "S002",
+      "states": [
+        {
+          "answer": "CV-1464",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "first",
+          "process_pipe_count": 13,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-1464",
+            "first_valve_on_route": "CV-1464",
+            "ignored_route_constraints": [
+              "CV-1464",
+              "CV-2537",
+              "CV-4439",
+              "CV-7386",
+              "CV-8090",
+              "CV-8993"
+            ],
+            "last_valve_on_route": "CV-8090",
+            "middle_valve_on_route": "CV-7386",
+            "nearest_control_valve": "CV-1464",
+            "process_only": [
+              "CV-1464",
+              "CV-7386",
+              "CV-8090"
+            ],
+            "same_route_valve_set": [
+              "CV-1464",
+              "CV-7386",
+              "CV-8090"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 6,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-7386",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "middle",
+          "process_pipe_count": 13,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-7386",
+            "first_valve_on_route": "CV-1464",
+            "ignored_route_constraints": [
+              "CV-1464",
+              "CV-2537",
+              "CV-4439",
+              "CV-7386",
+              "CV-8090",
+              "CV-8993"
+            ],
+            "last_valve_on_route": "CV-8090",
+            "middle_valve_on_route": "CV-7386",
+            "nearest_control_valve": "CV-1464",
+            "process_only": [
+              "CV-1464",
+              "CV-7386",
+              "CV-8090"
+            ],
+            "same_route_valve_set": [
+              "CV-1464",
+              "CV-7386",
+              "CV-8090"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 6,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-8090",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "last",
+          "process_pipe_count": 13,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-8090",
+            "first_valve_on_route": "CV-1464",
+            "ignored_route_constraints": [
+              "CV-1464",
+              "CV-2537",
+              "CV-4439",
+              "CV-7386",
+              "CV-8090",
+              "CV-8993"
+            ],
+            "last_valve_on_route": "CV-8090",
+            "middle_valve_on_route": "CV-7386",
+            "nearest_control_valve": "CV-1464",
+            "process_only": [
+              "CV-1464",
+              "CV-7386",
+              "CV-8090"
+            ],
+            "same_route_valve_set": [
+              "CV-1464",
+              "CV-7386",
+              "CV-8090"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 6,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        }
+      ],
+      "svg_identical_outside_signal_paths_and_route_valve_labels": true,
+      "topology_class": "two_routes_3_valves_per_route"
+    },
+    {
+      "answers_by_position": {
+        "first": "CV-2854",
+        "last": "CV-5039",
+        "middle": "CV-7091"
+      },
+      "base_question_strategy_contract": {
+        "correct_typed_solver": "CV-7091",
+        "first_valve_on_route": "CV-2854",
+        "ignored_route_constraints": [
+          "CV-2670",
+          "CV-2854",
+          "CV-5039",
+          "CV-5085",
+          "CV-7091",
+          "CV-7238",
+          "CV-8685",
+          "CV-9908"
+        ],
+        "last_valve_on_route": "CV-5039",
+        "middle_valve_on_route": "CV-7091",
+        "nearest_control_valve": "CV-2854",
+        "process_only": [
+          "CV-2854",
+          "CV-5039",
+          "CV-7091",
+          "CV-8685"
+        ],
+        "same_route_valve_set": [
+          "CV-2854",
+          "CV-5039",
+          "CV-7091",
+          "CV-8685"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 8,
+        "vessel_suffix_plus_one": null
+      },
+      "component_count": 17,
+      "family_question": "On a directed process route from IN-6874 to OUT-8628 that passes through vessel V-1849 and avoids V-3569, which control valve is associated through the measurement and control-signal lines?",
+      "permitted_label_adjustments": [
+        "CV-2854",
+        "CV-5039",
+        "CV-7091",
+        "CV-8685"
+      ],
+      "pixel_diff_checks": [
+        {
+          "changed_pixels": 1478,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "first",
+          "to": "middle"
+        },
+        {
+          "changed_pixels": 2871,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "middle",
+          "to": "last"
+        }
+      ],
+      "process_only_returns_ambiguous_set": true,
+      "route_valve_order": [
+        "CV-2854",
+        "CV-7091",
+        "CV-8685",
+        "CV-5039"
+      ],
+      "seed": 5,
+      "shortcut_accuracy_over_three_variants": {
+        "first_valve_on_route": 1,
+        "last_valve_on_route": 1,
+        "middle_valve_on_route": 1,
+        "nearest_control_valve": 1
+      },
+      "signal_connection_id": "S004",
+      "states": [
+        {
+          "answer": "CV-2854",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "first",
+          "process_pipe_count": 15,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-2854",
+            "first_valve_on_route": "CV-2854",
+            "ignored_route_constraints": [
+              "CV-2670",
+              "CV-2854",
+              "CV-5039",
+              "CV-5085",
+              "CV-7091",
+              "CV-7238",
+              "CV-8685",
+              "CV-9908"
+            ],
+            "last_valve_on_route": "CV-5039",
+            "middle_valve_on_route": "CV-7091",
+            "nearest_control_valve": "CV-2854",
+            "process_only": [
+              "CV-2854",
+              "CV-5039",
+              "CV-7091",
+              "CV-8685"
+            ],
+            "same_route_valve_set": [
+              "CV-2854",
+              "CV-5039",
+              "CV-7091",
+              "CV-8685"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 8,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-7091",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "middle",
+          "process_pipe_count": 15,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-7091",
+            "first_valve_on_route": "CV-2854",
+            "ignored_route_constraints": [
+              "CV-2670",
+              "CV-2854",
+              "CV-5039",
+              "CV-5085",
+              "CV-7091",
+              "CV-7238",
+              "CV-8685",
+              "CV-9908"
+            ],
+            "last_valve_on_route": "CV-5039",
+            "middle_valve_on_route": "CV-7091",
+            "nearest_control_valve": "CV-2854",
+            "process_only": [
+              "CV-2854",
+              "CV-5039",
+              "CV-7091",
+              "CV-8685"
+            ],
+            "same_route_valve_set": [
+              "CV-2854",
+              "CV-5039",
+              "CV-7091",
+              "CV-8685"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 8,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-5039",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "last",
+          "process_pipe_count": 15,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-5039",
+            "first_valve_on_route": "CV-2854",
+            "ignored_route_constraints": [
+              "CV-2670",
+              "CV-2854",
+              "CV-5039",
+              "CV-5085",
+              "CV-7091",
+              "CV-7238",
+              "CV-8685",
+              "CV-9908"
+            ],
+            "last_valve_on_route": "CV-5039",
+            "middle_valve_on_route": "CV-7091",
+            "nearest_control_valve": "CV-2854",
+            "process_only": [
+              "CV-2854",
+              "CV-5039",
+              "CV-7091",
+              "CV-8685"
+            ],
+            "same_route_valve_set": [
+              "CV-2854",
+              "CV-5039",
+              "CV-7091",
+              "CV-8685"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 8,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        }
+      ],
+      "svg_identical_outside_signal_paths_and_route_valve_labels": true,
+      "topology_class": "two_routes_4_valves_per_route"
+    },
+    {
+      "answers_by_position": {
+        "first": "CV-7565",
+        "last": "CV-8522",
+        "middle": "CV-1496"
+      },
+      "base_question_strategy_contract": {
+        "correct_typed_solver": "CV-1496",
+        "first_valve_on_route": "CV-7565",
+        "ignored_route_constraints": [
+          "CV-1496",
+          "CV-4430",
+          "CV-5054",
+          "CV-7565",
+          "CV-8522",
+          "CV-9296"
+        ],
+        "last_valve_on_route": "CV-8522",
+        "middle_valve_on_route": "CV-1496",
+        "nearest_control_valve": "CV-7565",
+        "process_only": [
+          "CV-1496",
+          "CV-7565",
+          "CV-8522"
+        ],
+        "same_route_valve_set": [
+          "CV-1496",
+          "CV-7565",
+          "CV-8522"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 6,
+        "vessel_suffix_plus_one": null
+      },
+      "component_count": 15,
+      "family_question": "On a directed process route from IN-7068 to OUT-4164 that passes through vessel V-3242 and avoids V-2395, which control valve is associated through the measurement and control-signal lines?",
+      "permitted_label_adjustments": [
+        "CV-1496",
+        "CV-7565",
+        "CV-8522"
+      ],
+      "pixel_diff_checks": [
+        {
+          "changed_pixels": 1276,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "first",
+          "to": "middle"
+        },
+        {
+          "changed_pixels": 1269,
+          "confined_to_signal_paths_and_declared_route_labels": true,
+          "from": "middle",
+          "to": "last"
+        }
+      ],
+      "process_only_returns_ambiguous_set": true,
+      "route_valve_order": [
+        "CV-7565",
+        "CV-1496",
+        "CV-8522"
+      ],
+      "seed": 8,
+      "shortcut_accuracy_over_three_variants": {
+        "first_valve_on_route": 1,
+        "last_valve_on_route": 1,
+        "middle_valve_on_route": 1,
+        "nearest_control_valve": 1
+      },
+      "signal_connection_id": "S002",
+      "states": [
+        {
+          "answer": "CV-7565",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "first",
+          "process_pipe_count": 13,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-7565",
+            "first_valve_on_route": "CV-7565",
+            "ignored_route_constraints": [
+              "CV-1496",
+              "CV-4430",
+              "CV-5054",
+              "CV-7565",
+              "CV-8522",
+              "CV-9296"
+            ],
+            "last_valve_on_route": "CV-8522",
+            "middle_valve_on_route": "CV-1496",
+            "nearest_control_valve": "CV-7565",
+            "process_only": [
+              "CV-1496",
+              "CV-7565",
+              "CV-8522"
+            ],
+            "same_route_valve_set": [
+              "CV-1496",
+              "CV-7565",
+              "CV-8522"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 6,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-1496",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "middle",
+          "process_pipe_count": 13,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-1496",
+            "first_valve_on_route": "CV-7565",
+            "ignored_route_constraints": [
+              "CV-1496",
+              "CV-4430",
+              "CV-5054",
+              "CV-7565",
+              "CV-8522",
+              "CV-9296"
+            ],
+            "last_valve_on_route": "CV-8522",
+            "middle_valve_on_route": "CV-1496",
+            "nearest_control_valve": "CV-7565",
+            "process_only": [
+              "CV-1496",
+              "CV-7565",
+              "CV-8522"
+            ],
+            "same_route_valve_set": [
+              "CV-1496",
+              "CV-7565",
+              "CV-8522"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 6,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        },
+        {
+          "answer": "CV-8522",
+          "control_signal_count": 4,
+          "independent_png_typed_reconstruction": "not_implemented",
+          "measurement_link_count": 2,
+          "position": "last",
+          "process_pipe_count": 13,
+          "question_prompt_unchanged": true,
+          "strategy_predictions": {
+            "correct_typed_solver": "CV-8522",
+            "first_valve_on_route": "CV-7565",
+            "ignored_route_constraints": [
+              "CV-1496",
+              "CV-4430",
+              "CV-5054",
+              "CV-7565",
+              "CV-8522",
+              "CV-9296"
+            ],
+            "last_valve_on_route": "CV-8522",
+            "middle_valve_on_route": "CV-1496",
+            "nearest_control_valve": "CV-7565",
+            "process_only": [
+              "CV-1496",
+              "CV-7565",
+              "CV-8522"
+            ],
+            "same_route_valve_set": [
+              "CV-1496",
+              "CV-7565",
+              "CV-8522"
+            ],
+            "typed_edges_used": [
+              "measurement_link"
+            ],
+            "unconstrained_candidate_count": 6,
+            "vessel_suffix_plus_one": null
+          },
+          "typed_svg_reconstruction_complete": true,
+          "typed_svg_relationships_match": true,
+          "validation_gates": {
+            "geometry": true,
+            "graph": true,
+            "image": true,
+            "oracle": true,
+            "raster": true,
+            "visual_quality": true
+          }
+        }
+      ],
+      "svg_identical_outside_signal_paths_and_route_valve_labels": true,
+      "topology_class": "two_routes_3_valves_per_route"
+    }
+  ],
+  "family_count": 4,
+  "generator_source_commit": "1a88895dc82a5e7032cfe8ae9ada8b9bbf6d222e",
+  "intervention": "The controller signal target moves among first, middle and last valves. Tags, process pipes, measurement links, layout hints and question prompts remain identical. The renderer may adjust labels of valves on the selected route to keep signal lines legible; those local label boxes are explicitly included in pixel-difference bounds.",
+  "process_only_ambiguity_count": {
+    "ambiguous": 12,
+    "total": 12
+  },
+  "schema_version": "instrument-signal-families-v1",
+  "shortcut_baseline_accuracy": {
+    "first_valve_on_route": {
+      "correct": 4,
+      "total": 12
+    },
+    "last_valve_on_route": {
+      "correct": 4,
+      "total": 12
+    },
+    "middle_valve_on_route": {
+      "correct": 4,
+      "total": 12
+    },
+    "nearest_control_valve": {
+      "correct": 4,
+      "total": 12
+    }
+  },
+  "status": "matched semantic intervention families; model and human review pending",
+  "topology_class_count": 2,
+  "topology_classes": [
+    "two_routes_3_valves_per_route",
+    "two_routes_4_valves_per_route"
+  ],
+  "variant_count": 12
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "svg-compact-arrow-repair-probe-v1",
+  "status": "renderer regression probe; not an updated benchmark archive",
+  "source_run": "docs/evidence/research_v4_common_development_20261203",
+  "source_audit": "docs/evidence/research_v4_svg_reconstruction_audit_v1",
+  "tasks": 11,
+  "exact_reconstructions": 10,
+  "limitations": [
+    "Graphs are used to rerender each source case and compare results only after SVG-only reconstruction.",
+    "The reconstruction call receives serialized SVG text only.",
+    "One source case has ambiguous visible label-to-symbol associations and remains incomplete.",
+    "This probe does not modify or replace the immutable source PNGs or the foundational benchmark.",
+    "The result is SVG reconstruction coverage, not independent PNG-to-graph reconstruction."
+  ]
+}

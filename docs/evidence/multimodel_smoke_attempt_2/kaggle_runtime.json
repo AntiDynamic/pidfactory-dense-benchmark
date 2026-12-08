@@ -1,0 +1,22 @@
+{
+  "phase": "smoke_v2",
+  "input_mode": "extracted_dataset_files",
+  "bundle_sha256": null,
+  "gpu_available": true,
+  "torch_version": "2.11.0+cu130",
+  "cuda_version": "13.0",
+  "transformers_version": "4.57.1",
+  "accelerate_version": "1.15.0",
+  "safetensors_version": "0.8.0",
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "gpu_devices": [
+    {
+      "name": "Tesla T4",
+      "total_memory_bytes": 15636037632
+    },
+    {
+      "name": "Tesla T4",
+      "total_memory_bytes": 15636037632
+    }
+  ]
+}

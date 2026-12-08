@@ -1,0 +1,352 @@
+{
+  "description": "Seeded witness_first process networks with exact route counts, randomized equipment identifiers, a negative constrained-route question and same-image single-exclusion positive controls.",
+  "records": [
+    {
+      "achieved": {
+        "component_count": 22,
+        "connection_count": 27,
+        "declared_unconnected_crossings": 0,
+        "equipment_count": 20,
+        "junction_count": 4,
+        "logical_canvas": [
+          5000,
+          1489
+        ],
+        "parallel_depth": 2,
+        "png_dimensions": [
+          5000,
+          1489
+        ],
+        "route_count": 3
+      },
+      "constraint_certificate": {
+        "excluded_tags": [
+          "XV-7308",
+          "XV-7593"
+        ],
+        "primary_answer": false,
+        "required_tags": [
+          "E-5541"
+        ],
+        "routes": [
+          {
+            "edge_ids": [
+              "L026",
+              "L001",
+              "L002",
+              "L024",
+              "L014",
+              "L003",
+              "L004",
+              "L005",
+              "L006",
+              "L013",
+              "L008",
+              "L007",
+              "L009",
+              "L015",
+              "L025",
+              "L023",
+              "L027"
+            ],
+            "equipment_tags": [
+              "IN-5708",
+              "V-9557",
+              "V-7640",
+              "P-5464",
+              "E-5541",
+              "XV-3916",
+              "P-1218",
+              "E-1070",
+              "E-2762",
+              "XV-7308",
+              "E-1957",
+              "V-5707",
+              "XV-1537",
+              "OUT-6608"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "contains_first_exclusion"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L026",
+              "L001",
+              "L002",
+              "L024",
+              "L014",
+              "L003",
+              "L004",
+              "L005",
+              "L006",
+              "L013",
+              "L011",
+              "L010",
+              "L012",
+              "L015",
+              "L025",
+              "L023",
+              "L027"
+            ],
+            "equipment_tags": [
+              "IN-5708",
+              "V-9557",
+              "V-7640",
+              "P-5464",
+              "E-5541",
+              "XV-3916",
+              "P-1218",
+              "E-1070",
+              "E-2762",
+              "XV-7593",
+              "V-5938",
+              "V-5707",
+              "XV-1537",
+              "OUT-6608"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "contains_second_exclusion"
+            ]
+          },
+          {
+            "edge_ids": [
+              "L026",
+              "L001",
+              "L002",
+              "L024",
+              "L021",
+              "L016",
+              "L017",
+              "L018",
+              "L019",
+              "L020",
+              "L022",
+              "L025",
+              "L023",
+              "L027"
+            ],
+            "equipment_tags": [
+              "IN-5708",
+              "V-9557",
+              "V-7640",
+              "P-5464",
+              "P-8577",
+              "V-8001",
+              "P-7278",
+              "P-6066",
+              "P-8254",
+              "P-3943",
+              "V-5707",
+              "XV-1537",
+              "OUT-6608"
+            ],
+            "satisfies_primary": false,
+            "violations": [
+              "missing_required"
+            ]
+          }
+        ],
+        "single_exclusion_controls": {
+          "without_first": true,
+          "without_second": true
+        },
+        "source_tag": "IN-5708",
+        "target_tag": "OUT-6608",
+        "unrestricted_route_count": 3
+      },
+      "construction": "witness_first",
+      "graph_hash": "6e21c4e960ea0a915335599aafeed5b86d5eb8885288782b2240770ab6cbcbd0",
+      "png_sha256": "c9bd61db72b7d0cfb861f01e42a40f2d08134c6ed3865117f86c790ad79eebf8",
+      "questions": [
+        {
+          "answer": false,
+          "arguments": {
+            "excluded_ids": [
+              "XV5816",
+              "XV5818"
+            ],
+            "required_ids": [
+              "E5811"
+            ],
+            "source_id": "IN5708",
+            "target_id": "OUT6608"
+          },
+          "difficulty_features": {
+            "branching_regions": 2,
+            "constraints": 3,
+            "excluded_components": 2,
+            "relevant_route_count": 3,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5708 to OUT-6608 pass through E-5541 while avoiding XV-7308 and XV-7593?",
+          "question_file": "questions/network-01-q1.json",
+          "svg_reconstructed_answer": false
+        },
+        {
+          "answer": true,
+          "arguments": {
+            "excluded_ids": [
+              "XV5818"
+            ],
+            "required_ids": [
+              "E5811"
+            ],
+            "source_id": "IN5708",
+            "target_id": "OUT6608"
+          },
+          "difficulty_features": {
+            "branching_regions": 2,
+            "constraints": 2,
+            "excluded_components": 1,
+            "relevant_route_count": 3,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5708 to OUT-6608 pass through E-5541 while avoiding XV-7593?",
+          "question_file": "questions/network-01-q2.json",
+          "svg_reconstructed_answer": true
+        },
+        {
+          "answer": true,
+          "arguments": {
+            "excluded_ids": [
+              "XV5816"
+            ],
+            "required_ids": [
+              "E5811"
+            ],
+            "source_id": "IN5708",
+            "target_id": "OUT6608"
+          },
+          "difficulty_features": {
+            "branching_regions": 2,
+            "constraints": 2,
+            "excluded_components": 1,
+            "relevant_route_count": 3,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5708 to OUT-6608 pass through E-5541 while avoiding XV-7308?",
+          "question_file": "questions/network-01-q3.json",
+          "svg_reconstructed_answer": true
+        },
+        {
+          "answer": true,
+          "arguments": {
+            "excluded_ids": [],
+            "required_ids": [
+              "E5811"
+            ],
+            "source_id": "IN5708",
+            "target_id": "OUT6608"
+          },
+          "difficulty_features": {
+            "branching_regions": 2,
+            "constraints": 1,
+            "excluded_components": 0,
+            "relevant_route_count": 3,
+            "required_components": 1
+          },
+          "png_raster_supported": true,
+          "prompt": "Does any directed process-piping route from IN-5708 to OUT-6608 pass through E-5541?",
+          "question_file": "questions/network-01-q4.json",
+          "svg_reconstructed_answer": true
+        }
+      ],
+      "requested": {
+        "equipment_count": [
+          20,
+          32
+        ],
+        "interacting_constraints": 3,
+        "parallel_depth": [
+          2,
+          4
+        ],
+        "route_count": 3
+      },
+      "seed": 708,
+      "stem": "network-01",
+      "svg_sha256": "143451179e64a17ce92c50784185392a3aefd214d37055653978e8416cf18d30",
+      "untyped_topology_class": 1,
+      "validation": {
+        "artifact_layers": {
+          "geometry": true,
+          "graph": true,
+          "image": true,
+          "oracle": true,
+          "raster": true,
+          "visual_quality": true
+        },
+        "crossing_declarations": "unchanged",
+        "graph": true,
+        "saved_svg": true,
+        "visual_quality": true
+      }
+    }
+  ],
+  "rejected_layout_candidates": [
+    {
+      "conflicting_edges": [
+        "L007"
+      ],
+      "crossings": [
+        {
+          "edge_ids": [
+            "L004",
+            "L007"
+          ],
+          "id": "X@414,593.5",
+          "point": [
+            414.0,
+            593.5
+          ]
+        }
+      ],
+      "reason": "router produced hard segment-contact conflicts",
+      "seed": 516,
+      "status": "rejected"
+    },
+    {
+      "reason": "RuntimeError: network-02 failed artifact validation: {'visual_quality': ['unrelated_edge_contact']}; quality_violations=[{'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L026 and L031 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L026', 'component_id': '', 'label_id': '', 'other_id': 'L031', 'bounding_boxes': [], 'segments': [[1080.0, 1929.5, 1164.0, 1929.5], [1164.0, 1965.5, 1164.0, 1929.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [1164.0, 1929.5]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L026 and L031 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L026', 'component_id': '', 'label_id': '', 'other_id': 'L031', 'bounding_boxes': [], 'segments': [[1080.0, 1929.5, 1164.0, 1929.5], [1164.0, 1929.5, 1190.0, 1929.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [1164.0, 1929.5]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L026 and L031 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L026', 'component_id': '', 'label_id': '', 'other_id': 'L031', 'bounding_boxes': [], 'segments': [[1164.0, 1929.5, 1164.0, 1649.5], [1164.0, 1965.5, 1164.0, 1929.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [1164.0, 1929.5]}, {'code': 'unrelated_edge_contact', 'severity': 'fatal', 'detail': 'L026 and L031 have an unauthorized endpoint touch in saved SVG geometry', 'edge_id': 'L026', 'component_id': '', 'label_id': '', 'other_id': 'L031', 'bounding_boxes': [], 'segments': [[1164.0, 1929.5, 1164.0, 1649.5], [1164.0, 1929.5, 1190.0, 1929.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-02.svg', 'pixel_location': [1164.0, 1929.5]}]",
+      "requested": {
+        "equipment_count": [
+          24,
+          30
+        ],
+        "route_count": 9
+      },
+      "seed": 711,
+      "status": "rejected"
+    },
+    {
+      "reason": "RuntimeError: network-03 failed artifact validation: {'visual_quality': ['label_pipe_occlusion'], 'raster': ['raster_text_route_collision']}; quality_violations=[{'code': 'label_pipe_occlusion', 'severity': 'fatal', 'detail': 'M-3191 is crossed by L010', 'edge_id': 'L010', 'component_id': '', 'label_id': 'M-3191', 'other_id': '', 'bounding_boxes': [[814.58452, 971.5, 138.83095999999998, 18.0]], 'segments': [[884.0, 1439.5, 884.0, 459.5]], 'clearance': 0.0, 'exemption_reason': '', 'rendered_svg': 'diagrams/network-03.svg', 'pixel_location': [814.58452, 971.5]}]",
+      "requested": {
+        "equipment_count": [
+          20,
+          32
+        ],
+        "route_count": 12
+      },
+      "seed": 709,
+      "status": "rejected"
+    }
+  ],
+  "rejected_request_count": 2,
+  "render": {
+    "font_size": 26,
+    "png_height_policy": "preserve expanded logical canvas aspect ratio",
+    "png_width": 5000,
+    "svg_canvas": [
+      5000,
+      1000
+    ]
+  },
+  "schema_version": "advanced-composition-showcase-v2",
+  "status": "accepted_with_rejections",
+  "topology_class_count": 1
+}

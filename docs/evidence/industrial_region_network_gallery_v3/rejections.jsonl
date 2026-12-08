@@ -1,0 +1,3 @@
+{"target": 25, "architecture": "interconnected_regions", "seed": 20261508, "failed": {"geometry": ["unintended_junction"], "visual_quality": ["false_junction"]}}
+{"target": 50, "architecture": "interconnected_regions", "seed": 20261609, "failed": {"geometry": ["unintended_junction"], "visual_quality": ["false_junction"]}}
+{"target": 100, "architecture": "interconnected_regions", "seed": 20261710, "failed": {"geometry": ["unintended_junction"], "visual_quality": ["false_junction"]}}

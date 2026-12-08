@@ -1,0 +1,70 @@
+{
+  "accepted_answers": [
+    "CV-1106"
+  ],
+  "answer": "CV-1106",
+  "answer_type": "tag",
+  "arguments": {
+    "excluded_ids": [
+      "V1520",
+      "V7912"
+    ],
+    "required_ids": [
+      "CV3615"
+    ],
+    "source_id": "IN2824",
+    "target_id": "OUT5012"
+  },
+  "component_ids": [
+    "CV1106",
+    "CV3615",
+    "E1488",
+    "E4811",
+    "IN2824",
+    "J1409",
+    "J5506",
+    "JX1711",
+    "JX6881",
+    "OUT5012",
+    "P3286",
+    "P4657",
+    "PIC2519",
+    "PT4527",
+    "V2424",
+    "V4257",
+    "V4611"
+  ],
+  "difficulty": {
+    "crossings": 0,
+    "hops": 4,
+    "instrument_steps": 4,
+    "label_density": 41,
+    "number_of_candidate_answers": 33,
+    "relevant_branches": 0,
+    "structural_complexity": 12
+  },
+  "edge_ids": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "L005",
+    "L006",
+    "L007",
+    "L008",
+    "L009",
+    "L010",
+    "L011",
+    "L012",
+    "L013",
+    "L038",
+    "L039",
+    "M001",
+    "S001",
+    "S002"
+  ],
+  "family": "instrument",
+  "program": "route_instrument_control_valve_v2",
+  "prompt": "On a directed process route from IN-2824 to OUT-5012 that passes through CV-3615 and avoids V-1520, V-7912, which control valve is connected through the measurement and control-signal lines to the vessel on that route?",
+  "solution": "The route constraint selects the process branch containing V-2424. Several control valves lie on that route, so process location alone leaves more than one candidate. The measurement line associates V-2424 with its transmitter; follow the typed signal links through the controller to identify the associated valve."
+}

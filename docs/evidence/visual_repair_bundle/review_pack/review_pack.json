@@ -1,0 +1,12 @@
+{
+  "artifacts": {
+    "REVIEW.md": "569f768c1aec354c9a8bb798515bfc11eb24d03858a9dcd75415e794c158da75",
+    "audit_questions.csv": "5487bf35ab537af9da904f2882bda02f346a9391aa4f1d6ac84d358b0c0f69dd",
+    "audit_questions.html": "6237259a0bada542149d7fab56e550e95a714bfb9b95a1697a82d0007650afca",
+    "audit_questions.json": "b264f18c5c32e62ea73a7968a76269a1e036be7de141ddda3215360259cff76b",
+    "contact_sheet.png": "d7aed5b0ad51163b02b6168aa6ac8432ff32f2f0399939c0cba08c0f8ef9a438",
+    "pixel_analysis.json": "4ce6784769de3c340f20b94774ad333066e9cc8fba3c7a1eb8426f00edf9fbd9"
+  },
+  "human_signoff": "PENDING",
+  "schema_version": "1.0"
+}

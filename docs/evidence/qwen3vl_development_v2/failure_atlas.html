@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen3-VL development failure atlas</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:1.5rem;color:#18212b} table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #cbd5df;padding:.6rem;vertical-align:top} th{position:sticky;top:0;background:#eef3f8}
+td:first-child{min-width:250px} td:nth-child(2){min-width:280px} img{width:240px;max-width:100%;height:auto;display:block}
+small,.muted{color:#617080} pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:320px} details{margin-top:.35rem}
+</style>
+<h1>Qwen3-VL development failure atlas</h1>
+<p>Owner-view inspection of real outputs from four development families. Rows are ordered by the number of strict model-condition errors. Reference answers and model-facing IDs are shown for analysis; this is not a blind-review package.</p>
+<p>Rows: 24. One row represents a matched intervention state. The six response columns are separate evidence conditions and models.</p>
+<h2>Observed record statuses</h2><ul><li>2b:graph_question:ok: 24</li><li>2b:image_question:invalid_response: 24</li><li>2b:question_only:invalid_response: 24</li><li>4b:graph_question:ok: 24</li><li>4b:image_question:ok: 24</li><li>4b:question_only:abstain: 24</li></ul>
+<table><thead><tr><th>Image and opaque case ID</th><th>Question and reference</th><th>2b · image_question</th><th>2b · graph_question</th><th>2b · question_only</th><th>4b · image_question</th><th>4b · graph_question</th><th>4b · question_only</th></tr></thead>
+<tbody><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-031b0510675004f634fe.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-031b0510675004f634fe.png" alt="P&amp;ID item-031b0510675004f634fe"></a><small>item-031b0510675004f634fe</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-119230e38539d2ee2811.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-119230e38539d2ee2811.png" alt="P&amp;ID item-119230e38539d2ee2811"></a><small>item-119230e38539d2ee2811</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-2f8f7ad44410d18ab201.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-2f8f7ad44410d18ab201.png" alt="P&amp;ID item-2f8f7ad44410d18ab201"></a><small>item-2f8f7ad44410d18ab201</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-7b95adf01034ce6913ae.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-7b95adf01034ce6913ae.png" alt="P&amp;ID item-7b95adf01034ce6913ae"></a><small>item-7b95adf01034ce6913ae</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-83c2a3f26299b6702332.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-83c2a3f26299b6702332.png" alt="P&amp;ID item-83c2a3f26299b6702332"></a><small>item-83c2a3f26299b6702332</small></td><td>Is there a directed process-piping route from IN-1124 to OUT-2024?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-aa1f2fac117f4e9486d3.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-aa1f2fac117f4e9486d3.png" alt="P&amp;ID item-aa1f2fac117f4e9486d3"></a><small>item-aa1f2fac117f4e9486d3</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-afd081a66a33e2286295.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-afd081a66a33e2286295.png" alt="P&amp;ID item-afd081a66a33e2286295"></a><small>item-afd081a66a33e2286295</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-b295ce3a9e566609a2fa.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-b295ce3a9e566609a2fa.png" alt="P&amp;ID item-b295ce3a9e566609a2fa"></a><small>item-b295ce3a9e566609a2fa</small></td><td>Is there a directed process-piping route from IN-1023 to OUT-1923?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;false&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;false&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-d3cf39cad2ec6bde4e54.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-d3cf39cad2ec6bde4e54.png" alt="P&amp;ID item-d3cf39cad2ec6bde4e54"></a><small>item-d3cf39cad2ec6bde4e54</small></td><td>Is there a directed process-piping route from IN-1023 to OUT-1923?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;false&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;false&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-e44771a28a00d84f167c.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-e44771a28a00d84f167c.png" alt="P&amp;ID item-e44771a28a00d84f167c"></a><small>item-e44771a28a00d84f167c</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ec835d20fb244287a71d.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ec835d20fb244287a71d.png" alt="P&amp;ID item-ec835d20fb244287a71d"></a><small>item-ec835d20fb244287a71d</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ee76420182257fc77f4a.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ee76420182257fc77f4a.png" alt="P&amp;ID item-ee76420182257fc77f4a"></a><small>item-ee76420182257fc77f4a</small></td><td>Is there a directed process-piping route from IN-1023 to OUT-1923?<br><b>Reference: FALSE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;false&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;false&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-0a021fe58b7decb29eb5.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-0a021fe58b7decb29eb5.png" alt="P&amp;ID item-0a021fe58b7decb29eb5"></a><small>item-0a021fe58b7decb29eb5</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-11aa9ffd59761be6fd1d.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-11aa9ffd59761be6fd1d.png" alt="P&amp;ID item-11aa9ffd59761be6fd1d"></a><small>item-11aa9ffd59761be6fd1d</small></td><td>Is there a directed process-piping route from IN-1023 to OUT-1923?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;false&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;false&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-3329e15e37dda180e1db.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-3329e15e37dda180e1db.png" alt="P&amp;ID item-3329e15e37dda180e1db"></a><small>item-3329e15e37dda180e1db</small></td><td>Is there a directed process-piping route from IN-1124 to OUT-2024?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-4ce7ec8ea6d369bb745f.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-4ce7ec8ea6d369bb745f.png" alt="P&amp;ID item-4ce7ec8ea6d369bb745f"></a><small>item-4ce7ec8ea6d369bb745f</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-633c41d785a9ef1b674d.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-633c41d785a9ef1b674d.png" alt="P&amp;ID item-633c41d785a9ef1b674d"></a><small>item-633c41d785a9ef1b674d</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-68980dd09cfe1280a99e.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-68980dd09cfe1280a99e.png" alt="P&amp;ID item-68980dd09cfe1280a99e"></a><small>item-68980dd09cfe1280a99e</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-6faddae26458a86a6d48.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-6faddae26458a86a6d48.png" alt="P&amp;ID item-6faddae26458a86a6d48"></a><small>item-6faddae26458a86a6d48</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-7aae40bb2404bb55e1bb.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-7aae40bb2404bb55e1bb.png" alt="P&amp;ID item-7aae40bb2404bb55e1bb"></a><small>item-7aae40bb2404bb55e1bb</small></td><td>Is there a directed process-piping route from IN-1124 to OUT-2024?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-84be2b9bff752cc24617.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-84be2b9bff752cc24617.png" alt="P&amp;ID item-84be2b9bff752cc24617"></a><small>item-84be2b9bff752cc24617</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ad6d7ad9aa1a3de910fe.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ad6d7ad9aa1a3de910fe.png" alt="P&amp;ID item-ad6d7ad9aa1a3de910fe"></a><small>item-ad6d7ad9aa1a3de910fe</small></td><td>Is there a directed process-piping route from IN-1124 to OUT-2024?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ae04d8517aa2b0e9501f.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-ae04d8517aa2b0e9501f.png" alt="P&amp;ID item-ae04d8517aa2b0e9501f"></a><small>item-ae04d8517aa2b0e9501f</small></td><td>Is there a directed process-piping route from IN-1225 to OUT-2125?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1.0}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr><tr><td><a href="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-c9674f659d14cc53cfb4.png" target="_blank" rel="noreferrer"><img loading="lazy" src="../diagnostic_v3_2026-12-01/family_inference_inputs_v1/image_question/item-c9674f659d14cc53cfb4.png" alt="P&amp;ID item-c9674f659d14cc53cfb4"></a><small>item-c9674f659d14cc53cfb4</small></td><td>Is there a directed process-piping route from IN-1326 to OUT-2226?<br><b>Reference: TRUE</b></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>```json
+{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 1}
+```</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>invalid_response</b><br>normalized=null<br>parsed=&quot;true&quot;<details><summary>raw response</summary><pre>{&quot;answer&quot;: &quot;true&quot;, &quot;confidence&quot;: 0.95}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 0.95
+}</pre></details></td><td><b>ok</b><br>normalized=true<br>parsed=true<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1.0
+}</pre></details></td><td><b>abstain</b><br>normalized=null<br>parsed=&quot;ABSTAIN&quot;<details><summary>raw response</summary><pre>{
+  &quot;answer&quot;: &quot;ABSTAIN&quot;,
+  &quot;confidence&quot;: null
+}</pre></details></td></tr></tbody></table>
+<p>These outputs support behavioral descriptions only. A wrong answer does not identify its internal cause. Independent review is pending.</p>
+</html>

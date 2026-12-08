@@ -1,0 +1,81 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pidfactory"
+version = "0.1.0"
+description = "Deterministic graph-grounded P&ID visual benchmark factory"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+authors = [{ name = "PIDFactory contributors" }]
+license = { text = "Proprietary" }
+dependencies = [
+    "cairosvg>=2.9.1,<3",
+    "networkx>=3.7,<4",
+    "pillow>=13,<14",
+    "pydantic>=2.12,<3",
+    "pyyaml>=6,<7",
+    "rich>=14,<15",
+    "svgwrite>=1.4.3,<2",
+    "typer>=0.20,<1",
+]
+
+[project.scripts]
+pidfactory = "pidfactory.cli:main"
+
+[project.optional-dependencies]
+raster = [
+    "opencv-python-headless>=4.11,<5",
+]
+analysis = [
+    "matplotlib>=3.9,<4",
+]
+
+[dependency-groups]
+dev = [
+  "hypothesis>=6,<8",
+  "mypy>=1.17,<2",
+  "pytest>=8,<10",
+  "pytest-cov>=6,<8",
+  "ruff>=0.15,<0.18",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pidfactory"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF012", "B008"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+mypy_path = "src"
+packages = ["pidfactory"]
+show_error_codes = true
+
+[[tool.mypy.overrides]]
+module = ["networkx.*", "yaml.*", "cairosvg.*", "svgwrite.*", "cv2.*", "numpy.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["cv2", "numpy"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+markers = [
+  "integration: cross-module tests exercising generation, persistence, or CLI workflows",
+  "slow: expensive raster or saved-run verification tests, reserved for release checkpoints",
+  "research: large benchmark experiments run explicitly outside routine test cycles",
+]
+
+[tool.hypothesis]
+profile = "default"

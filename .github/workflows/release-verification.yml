@@ -1,0 +1,47 @@
+name: Release verification
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-verification-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Full release acceptance
+    runs-on: ubuntu-latest
+    # Historical full suite was reported at 75m32s; allow margin, but retain a hard cap.
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install uv and Python
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          python-version: '3.13'
+          enable-cache: true
+      - name: Install locked dependencies
+        run: uv sync --locked --dev
+      - name: Static checks
+        run: |
+          uv run ruff format --check .
+          uv run ruff check .
+          uv run mypy src
+      - name: Full test suite
+        run: uv run pytest -q --durations=30
+      - name: Offline doctor and self-test
+        run: |
+          uv run pidfactory doctor
+          uv run pidfactory self-test
+      - name: Offline demo and independent validation
+        run: |
+          uv run pidfactory demo --offline --seed 42 --out runs/release-demo
+          uv run pidfactory validate --run runs/release-demo
+      - name: Build packages
+        run: uv build

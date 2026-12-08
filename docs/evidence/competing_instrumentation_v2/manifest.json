@@ -1,0 +1,218 @@
+{
+  "construction_contract": "Each selected process route contains two control valves. The typed controller chain selects the downstream valve; a process-only solver returns multiple candidates, and the nearest-valve baseline selects the upstream decoy.",
+  "example_count": 4,
+  "examples": [
+    {
+      "component_count": 15,
+      "connection_count": 19,
+      "contract": "network-01.contract.json",
+      "control_valve_count": 6,
+      "correct_answer": "CV-5617",
+      "diagram": "network-01.png",
+      "distinct_process_only_valve_candidates": 3,
+      "graph": "network-01.graph.json",
+      "independent_png_typed_reconstruction": "not_implemented",
+      "png_raster_corroboration_supported": true,
+      "predictions": {
+        "correct_typed_solver": "CV-5617",
+        "ignored_route_constraints": [
+          "CV-3281",
+          "CV-4578",
+          "CV-5617",
+          "CV-6866",
+          "CV-8808",
+          "CV-9268"
+        ],
+        "nearest_control_valve": "CV-9268",
+        "process_only": [
+          "CV-3281",
+          "CV-5617",
+          "CV-9268"
+        ],
+        "same_route_valve_set": [
+          "CV-3281",
+          "CV-5617",
+          "CV-9268"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 6,
+        "vessel_suffix_plus_one": null
+      },
+      "process_route_count": 2,
+      "question": "network-01.question.json",
+      "seed": 0,
+      "svg": "network-01.svg",
+      "typed_svg_reconstruction_complete": true,
+      "typed_svg_relationships_match": true,
+      "validation_gates": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "component_count": 13,
+      "connection_count": 17,
+      "contract": "network-02.contract.json",
+      "control_valve_count": 4,
+      "correct_answer": "CV-2537",
+      "diagram": "network-02.png",
+      "distinct_process_only_valve_candidates": 2,
+      "graph": "network-02.graph.json",
+      "independent_png_typed_reconstruction": "not_implemented",
+      "png_raster_corroboration_supported": true,
+      "predictions": {
+        "correct_typed_solver": "CV-2537",
+        "ignored_route_constraints": [
+          "CV-1464",
+          "CV-2537",
+          "CV-4439",
+          "CV-8993"
+        ],
+        "nearest_control_valve": "CV-4439",
+        "process_only": [
+          "CV-2537",
+          "CV-4439"
+        ],
+        "same_route_valve_set": [
+          "CV-2537",
+          "CV-4439"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 4,
+        "vessel_suffix_plus_one": null
+      },
+      "process_route_count": 2,
+      "question": "network-02.question.json",
+      "seed": 1,
+      "svg": "network-02.svg",
+      "typed_svg_reconstruction_complete": true,
+      "typed_svg_relationships_match": true,
+      "validation_gates": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "component_count": 15,
+      "connection_count": 19,
+      "contract": "network-03.contract.json",
+      "control_valve_count": 6,
+      "correct_answer": "CV-9908",
+      "diagram": "network-03.png",
+      "distinct_process_only_valve_candidates": 3,
+      "graph": "network-03.graph.json",
+      "independent_png_typed_reconstruction": "not_implemented",
+      "png_raster_corroboration_supported": true,
+      "predictions": {
+        "correct_typed_solver": "CV-9908",
+        "ignored_route_constraints": [
+          "CV-2854",
+          "CV-5039",
+          "CV-7091",
+          "CV-7238",
+          "CV-8685",
+          "CV-9908"
+        ],
+        "nearest_control_valve": "CV-5039",
+        "process_only": [
+          "CV-5039",
+          "CV-7238",
+          "CV-9908"
+        ],
+        "same_route_valve_set": [
+          "CV-5039",
+          "CV-7238",
+          "CV-9908"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 6,
+        "vessel_suffix_plus_one": null
+      },
+      "process_route_count": 2,
+      "question": "network-03.question.json",
+      "seed": 5,
+      "svg": "network-03.svg",
+      "typed_svg_reconstruction_complete": true,
+      "typed_svg_relationships_match": true,
+      "validation_gates": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "component_count": 13,
+      "connection_count": 17,
+      "contract": "network-04.contract.json",
+      "control_valve_count": 4,
+      "correct_answer": "CV-7565",
+      "diagram": "network-04.png",
+      "distinct_process_only_valve_candidates": 2,
+      "graph": "network-04.graph.json",
+      "independent_png_typed_reconstruction": "not_implemented",
+      "png_raster_corroboration_supported": true,
+      "predictions": {
+        "correct_typed_solver": "CV-7565",
+        "ignored_route_constraints": [
+          "CV-4430",
+          "CV-5054",
+          "CV-7565",
+          "CV-9296"
+        ],
+        "nearest_control_valve": "CV-4430",
+        "process_only": [
+          "CV-4430",
+          "CV-7565"
+        ],
+        "same_route_valve_set": [
+          "CV-4430",
+          "CV-7565"
+        ],
+        "typed_edges_used": [
+          "measurement_link"
+        ],
+        "unconstrained_candidate_count": 4,
+        "vessel_suffix_plus_one": null
+      },
+      "process_route_count": 2,
+      "question": "network-04.question.json",
+      "seed": 8,
+      "svg": "network-04.svg",
+      "typed_svg_reconstruction_complete": true,
+      "typed_svg_relationships_match": true,
+      "validation_gates": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    }
+  ],
+  "generator_source_commit": "8a6ad1b83c223f6d54e649f6790b8c33ae67d5aa",
+  "schema_version": "competing-instrumentation-v2",
+  "status": "validated development examples; human and model review pending",
+  "topology_class_count": 2,
+  "topology_classes": [
+    "parallel_routes_2_valves_2_each",
+    "parallel_routes_2_valves_3_each"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "canonical": {
+    "content_includes_timestamps": false,
+    "render_hash": "4cbbf744264e2880d803f9dc348a82554afb9fabbaa3e274405c372c82e7a4a9",
+    "semantic_hash": "7460694a13699f71d00f4dae628b279cf0ed2bc77d15ba9d95d185372da362be"
+  },
+  "config": {
+    "balance_families": false,
+    "count": 1,
+    "debug_overlays": false,
+    "families": [
+      "path"
+    ],
+    "font_size": 14,
+    "grammar_profile": "diagnostic_v3",
+    "image_height": 1000,
+    "image_profile": "benchmark_clean",
+    "image_width": 1600,
+    "max_attempts": 80,
+    "max_components": 40,
+    "output_dir": "runs/diagnostic_ordered_route_verified_20261201",
+    "patterns": [
+      "transfer",
+      "split_merge",
+      "bypass",
+      "measurement_control",
+      "exchanger_bypass",
+      "crossing",
+      "multi_stage",
+      "parallel_equipment",
+      "serial_chain",
+      "shared_parallel"
+    ],
+    "rewrite_operators": [
+      "insert_inline_isolation_valve",
+      "insert_measurement_association",
+      "insert_inline_control_valve",
+      "attach_control_loop",
+      "insert_valve_bypass",
+      "insert_equipment_stage"
+    ],
+    "rewrite_steps_max": 0,
+    "rewrite_steps_min": 0,
+    "schema_version": "1.0",
+    "seed": 8432,
+    "svg_height": 750,
+    "svg_width": 1200,
+    "target_capabilities": [
+      "multi_hop_connectivity"
+    ],
+    "target_path_lengths": [
+      6
+    ],
+    "target_programs": [
+      "ordered_equipment_on_unique_process_route"
+    ]
+  },
+  "counterfactual_changed_edge_ids": [],
+  "counts": {
+    "accepted": 1,
+    "attempts": 1,
+    "boolean_answer_counts": {},
+    "boolean_quota_misses": {},
+    "boolean_quota_relaxed": {},
+    "capability_counts": {
+      "multi_hop_connectivity": 1
+    },
+    "complexity_bands": {
+      "moderate": 1
+    },
+    "crossing_reconciliations": {
+      "unchanged": 1
+    },
+    "family_counts": {
+      "path": 1
+    },
+    "layout_keys": {
+      "base": 1
+    },
+    "max_attempts": 80,
+    "pattern_counts": {
+      "serial_chain": 1
+    },
+    "reject_reason_counts": {},
+    "rejected": 0,
+    "rewrite_operator_counts": {},
+    "rewrite_step_counts": {
+      "0": 1
+    }
+  },
+  "diversity": {
+    "distinct_graphs": 1,
+    "distinct_patterns": 1,
+    "distinct_question_families": 1,
+    "hard_negative_examples": [],
+    "hard_negative_pairs": 0,
+    "layout_class_sizes": [
+      1
+    ],
+    "layout_distinct_graph_count": 1,
+    "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+    "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+    "structural_distributions": {
+      "branch_node_count_histogram": {
+        "0": 1
+      },
+      "cycle_node_count_histogram": {
+        "0": 1
+      },
+      "declared_crossing_count_histogram": {
+        "0": 1
+      },
+      "degree_histogram": {
+        "1": 2,
+        "2": 5
+      },
+      "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+      "longest_path_depth_histogram": {
+        "6": 1
+      }
+    },
+    "tag_distinct_graph_count": 1,
+    "tag_distinct_is_topology_distinct": true,
+    "tag_regularity": {
+      "arithmetic_sequences": [],
+      "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+      "numeric_suffix_fraction": 1.0,
+      "tags_total": 7,
+      "tags_with_numeric_suffix": 7
+    },
+    "topology_and_layout_distinct_count": 1,
+    "topology_class_sizes": [
+      1
+    ],
+    "topology_classes": [
+      {
+        "member_ids": [
+          "t-2e0404eeaecd59f5"
+        ],
+        "representative_id": "t-2e0404eeaecd59f5",
+        "size": 1
+      }
+    ],
+    "topology_distinct_graph_count": 1
+  },
+  "environment": {
+    "cairosvg": "2.9.1",
+    "generator_version": "0.1.0",
+    "networkx": "3.7",
+    "pillow": "13.0.0",
+    "platform": "Linux-7.2.15-4-omarchy-x86_64-with-glibc2.44",
+    "pydantic": "2.14.4",
+    "python": "3.13.15",
+    "pyyaml": "6.0.4",
+    "rich": "14.3.4",
+    "svgwrite": "1.4.3",
+    "typer": "0.29.2"
+  },
+  "family_quota": {
+    "achieved": {
+      "path": 1
+    },
+    "enabled": false,
+    "families_met": 0,
+    "targets": {}
+  },
+  "generator_version": "0.1.0",
+  "layout_diagnostics": {
+    "astar_expansions": 0,
+    "astar_fallbacks_count": 0,
+    "candidate_evaluations": 217,
+    "candidate_rejections": 0,
+    "hard_conflict_edges_count": 0,
+    "label_conflicts_count": 0,
+    "label_retries": 7,
+    "routing_work_units": 217,
+    "stale_waypoints_discarded_count": 0
+  },
+  "manifest_sha256": "1deaa96ea77f201de5f7417a813f9650cf6c5609ece054b95dd29b7eb79a004e",
+  "pairs": [
+    {
+      "answer_equal": true,
+      "base_answer": "E-6269 > V-6270 > P-6271 > XV-6272 > E-6273",
+      "base_graph_hash": "a4415170ddb6cf688c4c60ee8ce36868e099554ba63cf2e1b06b62cbed2574b7",
+      "base_image_ref": "diagrams/serial_chain-6268.png",
+      "base_png_hash": "f6a9dae73b046bd61f8ad9e792f9e1074fb485266f4e0023af93f0ce10fed393",
+      "base_svg_hash": "dab528aab77ef6b3722aac8c66b57e04098856593ac7c1657868c5ccd236cc60",
+      "base_task_id": "t-2e0404eeaecd59f5",
+      "base_view_box": [
+        0.0,
+        0.0,
+        1179.577,
+        737.235
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-001",
+      "pair_type": "layout_invariant",
+      "variant_answer": "E-6269 > V-6270 > P-6271 > XV-6272 > E-6273",
+      "variant_graph_hash": "a4415170ddb6cf688c4c60ee8ce36868e099554ba63cf2e1b06b62cbed2574b7",
+      "variant_image_ref": "pairs/serial_chain-6268-mirror.png",
+      "variant_png_hash": "9c462ac13e7f7818d5f9465c1990d011d48ed9e422b2de11cb18a1463c2910fd",
+      "variant_svg_hash": "1518956e1ff04651980233a31069c7ede5d7264e5236e1acb4bea7980d744c6e",
+      "variant_task_id": "t-2e0404eeaecd59f5-mirror",
+      "variant_view_box": [
+        0.0,
+        12.765,
+        1179.577,
+        737.235
+      ]
+    }
+  ],
+  "rewrites": {
+    "complexity_bands": {
+      "moderate": 1
+    },
+    "operator_counts": {},
+    "rule_profile": "educational_synthetic_v1",
+    "steps_histogram": {
+      "0": 1
+    }
+  },
+  "schema_version": "1.0",
+  "visual_quality": {
+    "authorized_port_contacts": 24,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 2,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  }
+}

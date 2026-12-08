@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "70aa17c3cbad1fdf24c7a8cdc6882e779c81ae2dd0ebf09b2ec76fe99be2830f",
+    "semantic_hash_recomputed": "70aa17c3cbad1fdf24c7a8cdc6882e779c81ae2dd0ebf09b2ec76fe99be2830f"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 5,
+  "run_dir_name": "research_v4_common_development_20261203",
+  "tasks_checked": 96
+}

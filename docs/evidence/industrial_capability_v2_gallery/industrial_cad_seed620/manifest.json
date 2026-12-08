@@ -1,0 +1,16 @@
+{
+  "source_commit": "de7a1b45ad1fd8208d89c87db203cb7478ada80f",
+  "seed": 620,
+  "attempt": 0,
+  "grammar_profile": "industrial_dense_v3",
+  "render_profile": "industrial_cad",
+  "topology_variation": "2 parallel pump trains; valved exchanger bypass; suction-side pump isolation; randomized control targets",
+  "component_count": 24,
+  "connection_count": 32,
+  "svg_sha256": "d4317285f5d1a806fe4c2a466111588baa4d0221c86c9a793da71d6b1e6ca077",
+  "png_sha256": "bf27a6c80fea650f5e4554e9e333e347b4a28cc2174b6ba165377fb7c9456637",
+  "semantic_oracle_recomputed": true,
+  "all_validation_layers_passed": true,
+  "source_tree_clean": false,
+  "source_commit_note": "Generated from a working tree based on source_commit; implementation changes were not committed."
+}

@@ -1,0 +1,153 @@
+{
+  "results": [
+    {
+      "answer_preserving_accuracy": 0.5,
+      "answer_preserving_both_correct": 9,
+      "answer_preserving_consistency": 1.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 18,
+      "assigned_item_accuracy": 0.5,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "image_question",
+      "correct_items": 12,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "internvl35_8b",
+      "normalization": "strict",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 24,
+      "response_status_counts": {
+        "ok": 24
+      },
+      "unanswered_records": 0,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 2,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 4,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 4,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 8,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 3,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 6,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    },
+    {
+      "answer_preserving_accuracy": 0.5,
+      "answer_preserving_both_correct": 9,
+      "answer_preserving_consistency": 1.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 18,
+      "assigned_item_accuracy": 0.5,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "question_only",
+      "correct_items": 12,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "internvl35_8b",
+      "normalization": "strict",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 24,
+      "response_status_counts": {
+        "ok": 24
+      },
+      "unanswered_records": 0,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 2,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 4,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 4,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 8,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 3,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 6,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    },
+    {
+      "answer_preserving_accuracy": 0.4444444444444444,
+      "answer_preserving_both_correct": 8,
+      "answer_preserving_consistency": 0.9444444444444444,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 17,
+      "assigned_item_accuracy": 0.5,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "graph_question",
+      "correct_items": 12,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "internvl35_8b",
+      "normalization": "strict",
+      "pivotal_accuracy": 0.07142857142857142,
+      "pivotal_both_correct": 1,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 24,
+      "response_status_counts": {
+        "ok": 24
+      },
+      "unanswered_records": 0,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 1,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 3,
+          "pivotal_both_correct": 1,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 4,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 8,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 3,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 6,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    }
+  ],
+  "schema_version": 1,
+  "scoring_contract": "strict frozen JSON Boolean/ABSTAIN; missing and invalid remain assigned errors"
+}

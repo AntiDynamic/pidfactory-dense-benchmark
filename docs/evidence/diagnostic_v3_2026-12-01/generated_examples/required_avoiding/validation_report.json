@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "19768740a1448efa9b6d3e88c70d5b134ba224e821ab87447cf27769b47f75fc",
+    "semantic_hash_recomputed": "19768740a1448efa9b6d3e88c70d5b134ba224e821ab87447cf27769b47f75fc"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 1,
+  "run_dir_name": "diagnostic_required_avoiding_verified_20261201",
+  "tasks_checked": 2
+}

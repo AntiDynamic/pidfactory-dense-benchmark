@@ -1,0 +1,1147 @@
+{
+  "id": "nested_network-12708",
+  "pattern_id": "nested_network",
+  "components": [
+    {
+      "id": "IN12708",
+      "type": "inlet",
+      "tag": "IN-12708",
+      "ports": [
+        {
+          "id": "IN12708.out",
+          "component_id": "IN12708",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "drawing boundary",
+      "attributes": {}
+    },
+    {
+      "id": "V12808",
+      "type": "vessel",
+      "tag": "V-9557",
+      "ports": [
+        {
+          "id": "V12808.in",
+          "component_id": "V12808",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "V12808.out",
+          "component_id": "V12808",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "shared upstream",
+      "attributes": {}
+    },
+    {
+      "id": "V12809",
+      "type": "vessel",
+      "tag": "V-7640",
+      "ports": [
+        {
+          "id": "V12809.in",
+          "component_id": "V12809",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "V12809.out",
+          "component_id": "V12809",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {}
+    },
+    {
+      "id": "P12810",
+      "type": "pump",
+      "tag": "P-5464",
+      "ports": [
+        {
+          "id": "P12810.suction",
+          "component_id": "P12810",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P12810.discharge",
+          "component_id": "P12810",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "E12811",
+      "type": "exchanger",
+      "tag": "E-5541",
+      "ports": [
+        {
+          "id": "E12811.in",
+          "component_id": "E12811",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "E12811.out",
+          "component_id": "E12811",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "required by the question",
+      "attributes": {
+        "circuits": "1-simplified"
+      }
+    },
+    {
+      "id": "XV12812",
+      "type": "valve",
+      "tag": "XV-3916",
+      "ports": [
+        {
+          "id": "XV12812.in",
+          "component_id": "XV12812",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "XV12812.out",
+          "component_id": "XV12812",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "current_state": "unknown"
+      }
+    },
+    {
+      "id": "P12813",
+      "type": "pump",
+      "tag": "P-1218",
+      "ports": [
+        {
+          "id": "P12813.suction",
+          "component_id": "P12813",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P12813.discharge",
+          "component_id": "P12813",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "E12814",
+      "type": "exchanger",
+      "tag": "E-1070",
+      "ports": [
+        {
+          "id": "E12814.in",
+          "component_id": "E12814",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "E12814.out",
+          "component_id": "E12814",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "circuits": "1-simplified"
+      }
+    },
+    {
+      "id": "E12815",
+      "type": "exchanger",
+      "tag": "E-2762",
+      "ports": [
+        {
+          "id": "E12815.in",
+          "component_id": "E12815",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "E12815.out",
+          "component_id": "E12815",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "circuits": "1-simplified"
+      }
+    },
+    {
+      "id": "XV12816",
+      "type": "valve",
+      "tag": "XV-7308",
+      "ports": [
+        {
+          "id": "XV12816.in",
+          "component_id": "XV12816",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "XV12816.out",
+          "component_id": "XV12816",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "first excluded component",
+      "attributes": {
+        "current_state": "unknown"
+      }
+    },
+    {
+      "id": "E12817",
+      "type": "exchanger",
+      "tag": "E-1957",
+      "ports": [
+        {
+          "id": "E12817.in",
+          "component_id": "E12817",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "E12817.out",
+          "component_id": "E12817",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "circuits": "1-simplified"
+      }
+    },
+    {
+      "id": "XV12818",
+      "type": "valve",
+      "tag": "XV-7593",
+      "ports": [
+        {
+          "id": "XV12818.in",
+          "component_id": "XV12818",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "XV12818.out",
+          "component_id": "XV12818",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "second excluded component",
+      "attributes": {
+        "current_state": "unknown"
+      }
+    },
+    {
+      "id": "V12819",
+      "type": "vessel",
+      "tag": "V-5938",
+      "ports": [
+        {
+          "id": "V12819.in",
+          "component_id": "V12819",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "V12819.out",
+          "component_id": "V12819",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {}
+    },
+    {
+      "id": "P12820",
+      "type": "pump",
+      "tag": "P-8577",
+      "ports": [
+        {
+          "id": "P12820.suction",
+          "component_id": "P12820",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P12820.discharge",
+          "component_id": "P12820",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "route omitting required equipment",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "V12821",
+      "type": "vessel",
+      "tag": "V-8001",
+      "ports": [
+        {
+          "id": "V12821.in",
+          "component_id": "V12821",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "V12821.out",
+          "component_id": "V12821",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {}
+    },
+    {
+      "id": "P12822",
+      "type": "pump",
+      "tag": "P-7278",
+      "ports": [
+        {
+          "id": "P12822.suction",
+          "component_id": "P12822",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P12822.discharge",
+          "component_id": "P12822",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "P12823",
+      "type": "pump",
+      "tag": "P-6066",
+      "ports": [
+        {
+          "id": "P12823.suction",
+          "component_id": "P12823",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P12823.discharge",
+          "component_id": "P12823",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "P12824",
+      "type": "pump",
+      "tag": "P-8254",
+      "ports": [
+        {
+          "id": "P12824.suction",
+          "component_id": "P12824",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P12824.discharge",
+          "component_id": "P12824",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "P12825",
+      "type": "pump",
+      "tag": "P-3943",
+      "ports": [
+        {
+          "id": "P12825.suction",
+          "component_id": "P12825",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P12825.discharge",
+          "component_id": "P12825",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "V12826",
+      "type": "vessel",
+      "tag": "V-5707",
+      "ports": [
+        {
+          "id": "V12826.in",
+          "component_id": "V12826",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "V12826.out",
+          "component_id": "V12826",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "shared downstream",
+      "attributes": {}
+    },
+    {
+      "id": "XV12827",
+      "type": "valve",
+      "tag": "XV-1537",
+      "ports": [
+        {
+          "id": "XV12827.in",
+          "component_id": "XV12827",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "XV12827.out",
+          "component_id": "XV12827",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "answer-neutral equipment expansion",
+      "attributes": {
+        "current_state": "unknown"
+      }
+    },
+    {
+      "id": "OUT13608",
+      "type": "outlet",
+      "tag": "OUT-13608",
+      "ports": [
+        {
+          "id": "OUT13608.in",
+          "component_id": "OUT13608",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        }
+      ],
+      "role": "drawing boundary",
+      "attributes": {}
+    }
+  ],
+  "junctions": [
+    {
+      "id": "JC001T",
+      "tag": "J-9271",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "JC001M",
+      "tag": "J-3957",
+      "kind": "merge",
+      "medium": "process"
+    },
+    {
+      "id": "JC002T",
+      "tag": "J-4419",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "JC002M",
+      "tag": "J-3343",
+      "kind": "merge",
+      "medium": "process"
+    }
+  ],
+  "connections": [
+    {
+      "id": "L001",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V12808.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V12809.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L002",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V12809.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P12810.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L003",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E12811.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "XV12812.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L004",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "XV12812.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P12813.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L005",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P12813.discharge"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E12814.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L006",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E12814.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E12815.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L007",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "XV12816.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E12817.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L008",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JC002T"
+      },
+      "target": {
+        "kind": "port",
+        "id": "XV12816.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L009",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E12817.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JC002M"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L010",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "XV12818.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V12819.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L011",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JC002T"
+      },
+      "target": {
+        "kind": "port",
+        "id": "XV12818.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L012",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V12819.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JC002M"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L013",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E12815.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JC002T"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L014",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JC001T"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E12811.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L015",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JC002M"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JC001M"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L016",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P12820.discharge"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V12821.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L017",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V12821.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P12822.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L018",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P12822.discharge"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P12823.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L019",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P12823.discharge"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P12824.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L020",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P12824.discharge"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P12825.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L021",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JC001T"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P12820.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L022",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P12825.discharge"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JC001M"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L023",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V12826.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "XV12827.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L024",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P12810.discharge"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JC001T"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L025",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JC001M"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V12826.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L026",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "IN12708.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V12808.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L027",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "XV12827.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "OUT13608.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    }
+  ],
+  "assumptions": [
+    "A typed serial/parallel composition for visual route reasoning.",
+    "Branches are schematic alternatives; no process-flow balance or equipment state is implied.",
+    "Process-pipe direction is the depicted design direction, not observed physical flow."
+  ],
+  "profile": "synthetic_schematic_v1",
+  "legend_version": "pidfactory-legend-1.0",
+  "layout_key": "base",
+  "metadata": {
+    "layout_hints": {
+      "IN12708": [
+        100.0,
+        1000.0
+      ],
+      "OUT13608": [
+        4810.0,
+        1000.0
+      ],
+      "V12808": [
+        355.0,
+        1000.0
+      ],
+      "V12809": [
+        685.0,
+        1000.0
+      ],
+      "P12810": [
+        1015.0,
+        1000.0
+      ],
+      "JC001T": [
+        1320.0,
+        1000.0
+      ],
+      "JC001M": [
+        3910.0,
+        1000.0
+      ],
+      "E12811": [
+        1485.0,
+        860.0
+      ],
+      "XV12812": [
+        1815.0,
+        860.0
+      ],
+      "P12813": [
+        2145.0,
+        860.0
+      ],
+      "E12814": [
+        2475.0,
+        860.0
+      ],
+      "E12815": [
+        2805.0,
+        860.0
+      ],
+      "JC002T": [
+        3110.0,
+        860.0
+      ],
+      "JC002M": [
+        3770.0,
+        860.0
+      ],
+      "XV12816": [
+        3275.0,
+        720.0
+      ],
+      "E12817": [
+        3605.0,
+        720.0
+      ],
+      "XV12818": [
+        3275.0,
+        1000.0
+      ],
+      "V12819": [
+        3605.0,
+        1000.0
+      ],
+      "P12820": [
+        1485.0,
+        1280.0
+      ],
+      "V12821": [
+        1815.0,
+        1280.0
+      ],
+      "P12822": [
+        2145.0,
+        1280.0
+      ],
+      "P12823": [
+        2475.0,
+        1280.0
+      ],
+      "P12824": [
+        2805.0,
+        1280.0
+      ],
+      "P12825": [
+        3135.0,
+        1280.0
+      ],
+      "V12826": [
+        4215.0,
+        1000.0
+      ],
+      "XV12827": [
+        4545.0,
+        1000.0
+      ]
+    },
+    "route_waypoints": {},
+    "crossing_ids": [],
+    "composition_contract": {
+      "production": "witness_first_constraints_v1",
+      "branch_nesting_depth": 2,
+      "directed_route_count": 3,
+      "component_count": 22,
+      "role_ids": {
+        "witness_shared_upstream": "V12808",
+        "witness_padding_004": "V12809",
+        "witness_padding_003": "P12810",
+        "witness_required": "E12811",
+        "witness_padding_012": "XV12812",
+        "witness_padding_007": "P12813",
+        "witness_padding_005": "E12814",
+        "witness_padding_002": "E12815",
+        "witness_exclusion_x": "XV12816",
+        "witness_padding_011": "E12817",
+        "witness_exclusion_y": "XV12818",
+        "witness_padding_009": "V12819",
+        "witness_alternative": "P12820",
+        "witness_padding_014": "V12821",
+        "witness_padding_010": "P12822",
+        "witness_padding_008": "P12823",
+        "witness_padding_006": "P12824",
+        "witness_padding_001": "P12825",
+        "witness_shared_downstream": "V12826",
+        "witness_padding_013": "XV12827"
+      },
+      "intervention_edge_ids": {}
+    },
+    "tag_assignment_scheme": "composition_seeded_permutation_v1",
+    "tag_assignment_seed": 708,
+    "witness_first_contract": {
+      "schema_version": "witness-first-v1",
+      "requested_route_count": 3,
+      "achieved_route_count": 3,
+      "requested_equipment_count": [
+        20,
+        32
+      ],
+      "achieved_equipment_count": 20,
+      "requested_parallel_depth": [
+        2,
+        4
+      ],
+      "achieved_parallel_depth": 2,
+      "seed": 708,
+      "role_ids": {
+        "witness_required": "E12811",
+        "witness_exclusion_x": "XV12816",
+        "witness_exclusion_y": "XV12818"
+      },
+      "construction": "required-route pair and exclusion-free alternative, then serial equipment padding"
+    }
+  }
+}

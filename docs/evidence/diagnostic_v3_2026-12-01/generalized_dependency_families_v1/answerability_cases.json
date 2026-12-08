@@ -1,0 +1,129 @@
+{
+  "seed": 23,
+  "family_expression": "(A AND (B OR C))",
+  "question": "Is there a directed process-piping route from IN-1023 to OUT-1923?",
+  "method": "exhaustive enumeration of graph-oracle-validated family states",
+  "cases": [
+    {
+      "case_id": "hidden_B_pivotal",
+      "status": "underdetermined",
+      "observed": {
+        "A": true,
+        "C": false
+      },
+      "hidden_variables": [
+        "B"
+      ],
+      "completion_count": 2,
+      "completions": [
+        {
+          "assignment": {
+            "A": true,
+            "B": false,
+            "C": false
+          },
+          "answer": false
+        },
+        {
+          "assignment": {
+            "A": true,
+            "B": true,
+            "C": false
+          },
+          "answer": true
+        }
+      ],
+      "answer": null,
+      "witness_answers": [
+        {
+          "assignment": {
+            "A": true,
+            "B": false,
+            "C": false
+          },
+          "answer": false
+        },
+        {
+          "assignment": {
+            "A": true,
+            "B": true,
+            "C": false
+          },
+          "answer": true
+        }
+      ],
+      "proof_method": "exhaustive_intervention_state_enumeration"
+    },
+    {
+      "case_id": "hidden_B_irrelevant_shared_off",
+      "status": "determinate",
+      "observed": {
+        "A": false,
+        "C": false
+      },
+      "hidden_variables": [
+        "B"
+      ],
+      "completion_count": 2,
+      "completions": [
+        {
+          "assignment": {
+            "A": false,
+            "B": false,
+            "C": false
+          },
+          "answer": false
+        },
+        {
+          "assignment": {
+            "A": false,
+            "B": true,
+            "C": false
+          },
+          "answer": false
+        }
+      ],
+      "answer": false,
+      "witness_answers": null,
+      "proof_method": "exhaustive_intervention_state_enumeration"
+    },
+    {
+      "case_id": "hidden_B_irrelevant_C_on",
+      "status": "determinate",
+      "observed": {
+        "A": true,
+        "C": true
+      },
+      "hidden_variables": [
+        "B"
+      ],
+      "completion_count": 2,
+      "completions": [
+        {
+          "assignment": {
+            "A": true,
+            "B": false,
+            "C": true
+          },
+          "answer": true
+        },
+        {
+          "assignment": {
+            "A": true,
+            "B": true,
+            "C": true
+          },
+          "answer": true
+        }
+      ],
+      "answer": true,
+      "witness_answers": null,
+      "proof_method": "exhaustive_intervention_state_enumeration"
+    }
+  ],
+  "limitations": [
+    "This certifies graph-level uncertainty over this finite direction-intervention family.",
+    "No masked PNGs are generated here; visually equivalent hidden-state renderings are not yet certified.",
+    "No model has been evaluated on these cases."
+  ]
+}

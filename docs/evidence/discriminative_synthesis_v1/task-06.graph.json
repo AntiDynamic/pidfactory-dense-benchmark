@@ -1,0 +1,292 @@
+{
+  "assumptions": [
+    "Measurement and control arcs are not process pipes.",
+    "Controller logic is symbolic; no tuning or control performance is implied."
+  ],
+  "components": [
+    {
+      "attributes": {},
+      "id": "V900",
+      "ports": [
+        {
+          "component_id": "V900",
+          "id": "V900.in",
+          "medium": "process",
+          "occupancy": 0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "V900",
+          "id": "V900.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "V900",
+          "id": "V900.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "buffer vessel",
+      "tag": "V-900",
+      "type": "vessel"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "CV901",
+      "ports": [
+        {
+          "component_id": "CV901",
+          "id": "CV901.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "CV901",
+          "id": "CV901.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "CV901",
+          "id": "CV901.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "control valve",
+      "tag": "CV-901",
+      "type": "control_valve"
+    },
+    {
+      "attributes": {
+        "state": "unknown"
+      },
+      "id": "P902",
+      "ports": [
+        {
+          "component_id": "P902",
+          "id": "P902.suction",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "P902",
+          "id": "P902.discharge",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "transfer pump",
+      "tag": "P-902",
+      "type": "pump"
+    },
+    {
+      "attributes": {},
+      "id": "OUT903",
+      "ports": [
+        {
+          "component_id": "OUT903",
+          "id": "OUT903.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "OUT-903",
+      "type": "outlet"
+    },
+    {
+      "attributes": {},
+      "id": "PT904",
+      "ports": [
+        {
+          "component_id": "PT904",
+          "id": "PT904.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "component_id": "PT904",
+          "id": "PT904.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-904",
+      "type": "pressure_transmitter"
+    },
+    {
+      "attributes": {},
+      "id": "PIC905",
+      "ports": [
+        {
+          "component_id": "PIC905",
+          "id": "PIC905.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "component_id": "PIC905",
+          "id": "PIC905.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-905",
+      "type": "controller"
+    }
+  ],
+  "connections": [
+    {
+      "design_direction": true,
+      "id": "L001",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "V900.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV901.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L002",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "CV901.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "P902.suction",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L003",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "P902.discharge",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUT903.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M001",
+      "kind": "measurement_link",
+      "service": "measurement",
+      "source": {
+        "id": "V900.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT904.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S001",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PT904.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC905.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S002",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PIC905.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV901.signal",
+        "kind": "port"
+      }
+    }
+  ],
+  "id": "measurement_control-900",
+  "junctions": [],
+  "layout_key": "base",
+  "legend_version": "pidfactory-legend-1.0",
+  "metadata": {
+    "crossing_ids": [],
+    "layout_hints": {
+      "CV901": [
+        420,
+        390
+      ],
+      "OUT903": [
+        850,
+        390
+      ],
+      "P902": [
+        620,
+        390
+      ],
+      "PIC905": [
+        600,
+        170
+      ],
+      "PT904": [
+        300,
+        220
+      ],
+      "V900": [
+        150,
+        390
+      ]
+    },
+    "route_waypoints": {}
+  },
+  "pattern_id": "measurement_control",
+  "profile": "synthetic_schematic_v1"
+}

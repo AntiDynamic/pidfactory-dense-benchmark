@@ -1,0 +1,294 @@
+{
+  "results": [
+    {
+      "answer_preserving_accuracy": 0.0,
+      "answer_preserving_both_correct": 0,
+      "answer_preserving_consistency": 0.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "image_question",
+      "correct_items": 0,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "phi35",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 1,
+      "response_status_counts": {
+        "request_error": 1
+      },
+      "unanswered_records": 23,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    },
+    {
+      "answer_preserving_accuracy": 0.0,
+      "answer_preserving_both_correct": 0,
+      "answer_preserving_consistency": 0.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "question_only",
+      "correct_items": 0,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "phi35",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 1,
+      "response_status_counts": {
+        "request_error": 1
+      },
+      "unanswered_records": 23,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    },
+    {
+      "answer_preserving_accuracy": 0.0,
+      "answer_preserving_both_correct": 0,
+      "answer_preserving_consistency": 0.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "graph_question",
+      "correct_items": 0,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "phi35",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 1,
+      "response_status_counts": {
+        "request_error": 1
+      },
+      "unanswered_records": 23,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    },
+    {
+      "answer_preserving_accuracy": 0.0,
+      "answer_preserving_both_correct": 0,
+      "answer_preserving_consistency": 0.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "image_question",
+      "correct_items": 0,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "smol2",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 1,
+      "response_status_counts": {
+        "invalid_response": 1
+      },
+      "unanswered_records": 23,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    },
+    {
+      "answer_preserving_accuracy": 0.0,
+      "answer_preserving_both_correct": 0,
+      "answer_preserving_consistency": 0.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "question_only",
+      "correct_items": 0,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "smol2",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 1,
+      "response_status_counts": {
+        "abstain": 1
+      },
+      "unanswered_records": 23,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    },
+    {
+      "answer_preserving_accuracy": 0.0,
+      "answer_preserving_both_correct": 0,
+      "answer_preserving_consistency": 0.0,
+      "answer_preserving_contexts": 18,
+      "answer_preserving_raw_consistent": 0,
+      "assigned_item_accuracy": 0.0,
+      "assigned_items": 24,
+      "complete_family_accuracy": 0.0,
+      "complete_family_correct": 0,
+      "condition": "graph_question",
+      "correct_items": 0,
+      "dependency_pattern_accuracy": 0.0,
+      "exact_dependency_patterns": 0,
+      "family_count": 4,
+      "model": "smol2",
+      "pivotal_accuracy": 0.0,
+      "pivotal_both_correct": 0,
+      "pivotal_contexts": 14,
+      "prediction_record_count": 1,
+      "response_status_counts": {
+        "invalid_response": 1
+      },
+      "unanswered_records": 23,
+      "variable_sensitivity": {
+        "A": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 4,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 8
+        },
+        "B": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 8,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 4
+        },
+        "C": {
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_contexts": 6,
+          "answer_preserving_raw_consistent": 0,
+          "pivotal_both_correct": 0,
+          "pivotal_contexts": 2
+        }
+      }
+    }
+  ],
+  "schema_version": 1,
+  "scoring_contract": "strict frozen JSON Boolean/ABSTAIN; missing and invalid remain assigned errors"
+}

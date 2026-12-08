@@ -1,0 +1,392 @@
+{
+  "canonical": {
+    "content_includes_timestamps": false,
+    "render_hash": "02abcbc2a4846b0489b4de2a41e2a85bd1c65f3304bbf27ed61a277f80db156e",
+    "semantic_hash": "39c4a77aefabbd5b3d4bab40942d64317bac20f1d8df51aaf35e763c48f47e15"
+  },
+  "config": {
+    "balance_families": false,
+    "count": 4,
+    "debug_overlays": false,
+    "families": [
+      "path"
+    ],
+    "font_size": 14,
+    "grammar_profile": "diagnostic_v3",
+    "image_height": 1000,
+    "image_profile": "benchmark_clean",
+    "image_width": 1600,
+    "max_attempts": 60,
+    "max_components": 40,
+    "output_dir": "runs/diagnostic_depth_ladder_verified_20261201",
+    "patterns": [
+      "transfer",
+      "split_merge",
+      "bypass",
+      "measurement_control",
+      "exchanger_bypass",
+      "crossing",
+      "multi_stage",
+      "parallel_equipment",
+      "serial_chain",
+      "shared_parallel"
+    ],
+    "rewrite_operators": [
+      "insert_inline_isolation_valve",
+      "insert_measurement_association",
+      "insert_inline_control_valve",
+      "attach_control_loop",
+      "insert_valve_bypass",
+      "insert_equipment_stage"
+    ],
+    "rewrite_steps_max": 0,
+    "rewrite_steps_min": 0,
+    "schema_version": "1.0",
+    "seed": 7301,
+    "svg_height": 750,
+    "svg_width": 1200,
+    "target_capabilities": [
+      "multi_hop_connectivity"
+    ],
+    "target_path_lengths": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "target_programs": []
+  },
+  "counterfactual_changed_edge_ids": [],
+  "counts": {
+    "accepted": 4,
+    "attempts": 4,
+    "boolean_answer_counts": {},
+    "boolean_quota_misses": {},
+    "boolean_quota_relaxed": {},
+    "capability_counts": {
+      "multi_hop_connectivity": 4
+    },
+    "complexity_bands": {
+      "easy": 1,
+      "hard": 1,
+      "moderate": 2
+    },
+    "crossing_reconciliations": {
+      "unchanged": 4
+    },
+    "family_counts": {
+      "path": 4
+    },
+    "layout_keys": {
+      "base": 4
+    },
+    "max_attempts": 60,
+    "pattern_counts": {
+      "serial_chain": 4
+    },
+    "reject_reason_counts": {},
+    "rejected": 0,
+    "rewrite_operator_counts": {},
+    "rewrite_step_counts": {
+      "0": 4
+    }
+  },
+  "diversity": {
+    "distinct_graphs": 4,
+    "distinct_patterns": 1,
+    "distinct_question_families": 1,
+    "hard_negative_examples": [],
+    "hard_negative_pairs": 0,
+    "layout_class_sizes": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "layout_distinct_graph_count": 4,
+    "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+    "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+    "structural_distributions": {
+      "branch_node_count_histogram": {
+        "0": 4
+      },
+      "cycle_node_count_histogram": {
+        "0": 4
+      },
+      "declared_crossing_count_histogram": {
+        "0": 4
+      },
+      "degree_histogram": {
+        "1": 8,
+        "2": 16
+      },
+      "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+      "longest_path_depth_histogram": {
+        "2": 1,
+        "4": 1,
+        "6": 1,
+        "8": 1
+      }
+    },
+    "tag_distinct_graph_count": 4,
+    "tag_distinct_is_topology_distinct": true,
+    "tag_regularity": {
+      "arithmetic_sequences": [],
+      "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+      "numeric_suffix_fraction": 1.0,
+      "tags_total": 24,
+      "tags_with_numeric_suffix": 24
+    },
+    "topology_and_layout_distinct_count": 4,
+    "topology_class_sizes": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "topology_classes": [
+      {
+        "member_ids": [
+          "t-af4c7d5d5305192a"
+        ],
+        "representative_id": "t-af4c7d5d5305192a",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-93c3978faa5eaaee"
+        ],
+        "representative_id": "t-93c3978faa5eaaee",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-950a9c4e7d45805b"
+        ],
+        "representative_id": "t-950a9c4e7d45805b",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-f106c80ed18ab6a1"
+        ],
+        "representative_id": "t-f106c80ed18ab6a1",
+        "size": 1
+      }
+    ],
+    "topology_distinct_graph_count": 4
+  },
+  "environment": {
+    "cairosvg": "2.9.1",
+    "generator_version": "0.1.0",
+    "networkx": "3.7",
+    "pillow": "13.0.0",
+    "platform": "Linux-7.2.15-4-omarchy-x86_64-with-glibc2.44",
+    "pydantic": "2.14.4",
+    "python": "3.13.15",
+    "pyyaml": "6.0.4",
+    "rich": "14.3.4",
+    "svgwrite": "1.4.3",
+    "typer": "0.29.2"
+  },
+  "family_quota": {
+    "achieved": {
+      "path": 4
+    },
+    "enabled": false,
+    "families_met": 0,
+    "targets": {}
+  },
+  "generator_version": "0.1.0",
+  "layout_diagnostics": {
+    "astar_expansions": 0,
+    "astar_fallbacks_count": 0,
+    "candidate_evaluations": 720,
+    "candidate_rejections": 0,
+    "hard_conflict_edges_count": 0,
+    "label_conflicts_count": 0,
+    "label_retries": 24,
+    "routing_work_units": 720,
+    "stale_waypoints_discarded_count": 0
+  },
+  "manifest_sha256": "8b6e30febe68739437e446c8df0f2fea041a1709786c2cbac1b612892b585adc",
+  "pairs": [
+    {
+      "answer_equal": true,
+      "base_answer": "P-2442",
+      "base_graph_hash": "b273c8eb80a2c61cacc261abefa4040fed5f5715c4dad38c1b1a6197a0d8a71c",
+      "base_image_ref": "diagrams/serial_chain-2441.png",
+      "base_png_hash": "23afa853458a6048bdb846cfa2789e72f29978863be4c1ec517253e9be666442",
+      "base_svg_hash": "548e3103f41b933a2e5b705c2143ad9172aaf371f2c247f41c77367ba3265b62",
+      "base_task_id": "t-af4c7d5d5305192a",
+      "base_view_box": [
+        0.0,
+        0.0,
+        1179.577,
+        737.235
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-001",
+      "pair_type": "layout_invariant",
+      "variant_answer": "P-2442",
+      "variant_graph_hash": "b273c8eb80a2c61cacc261abefa4040fed5f5715c4dad38c1b1a6197a0d8a71c",
+      "variant_image_ref": "pairs/serial_chain-2441-mirror.png",
+      "variant_png_hash": "3db5cab40476defa4e7c6d56d23491d0593c8d574e71de9985baf7e76d6ed3ca",
+      "variant_svg_hash": "2b4b095d2c32b8c1352701ef0f64ca473e3fec006367ab8b6b93e406512dce69",
+      "variant_task_id": "t-af4c7d5d5305192a-mirror",
+      "variant_view_box": [
+        0.0,
+        12.765,
+        1179.577,
+        737.235
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": "P-3816 > XV-3817 > E-3818",
+      "base_graph_hash": "5fc4ff4cabcf309508ee6956f174ae9081be2155e2e2f8542a69c023103111ef",
+      "base_image_ref": "diagrams/serial_chain-3815.png",
+      "base_png_hash": "656af3f278d16b8e9d5a88b91e6256f22527ccf6d2fa2c414a9a42bedab5c3eb",
+      "base_svg_hash": "b43e68b2b3b4260a7d1bf2cbfe7f2e4a7cfd95710c7c5058ee2e343b456976b2",
+      "base_task_id": "t-93c3978faa5eaaee",
+      "base_view_box": [
+        0.0,
+        0.0,
+        1179.577,
+        737.235
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-002",
+      "pair_type": "layout_invariant",
+      "variant_answer": "P-3816 > XV-3817 > E-3818",
+      "variant_graph_hash": "5fc4ff4cabcf309508ee6956f174ae9081be2155e2e2f8542a69c023103111ef",
+      "variant_image_ref": "pairs/serial_chain-3815-mirror.png",
+      "variant_png_hash": "9de8b24198e2e9204d0f8977efebef0a84acb493f524d06818e043e38b651d45",
+      "variant_svg_hash": "c0820a0ee2eb72dd32d1feb7752e80a9d6b796aa7e9d565d0d9bf386f7cfc123",
+      "variant_task_id": "t-93c3978faa5eaaee-mirror",
+      "variant_view_box": [
+        0.0,
+        12.765,
+        1179.577,
+        737.235
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": 6,
+      "base_graph_hash": "07a536aa58bac6adc7d003309b410e83d2fe7ece4862d2d22121bc0de3d1d5d3",
+      "base_image_ref": "diagrams/serial_chain-7685.png",
+      "base_png_hash": "6139cb460c7a9a0c62089e90f11aa79473c0834511c4179ec7c33b6dda8ba23f",
+      "base_svg_hash": "3661456ded51114b6fcc9952a8eee61304fe9300bf1af30598ab704771dc37eb",
+      "base_task_id": "t-950a9c4e7d45805b",
+      "base_view_box": [
+        0.0,
+        0.0,
+        1179.577,
+        737.235
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-003",
+      "pair_type": "layout_invariant",
+      "variant_answer": 6,
+      "variant_graph_hash": "07a536aa58bac6adc7d003309b410e83d2fe7ece4862d2d22121bc0de3d1d5d3",
+      "variant_image_ref": "pairs/serial_chain-7685-mirror.png",
+      "variant_png_hash": "312c427869b4a7de14a82786ebf4148c411e0531361a4f004ef1ef73d9200f68",
+      "variant_svg_hash": "6429297c635ae220748435d5a64c86258109370e4a2bbf73d819b5d569ed590f",
+      "variant_task_id": "t-950a9c4e7d45805b-mirror",
+      "variant_view_box": [
+        0.0,
+        12.765,
+        1179.577,
+        737.235
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": 1,
+      "base_graph_hash": "def5fef92f8fb0149f60763337845c8940e91c554a5af74b1fec04d2712f03e7",
+      "base_image_ref": "diagrams/serial_chain-3542.png",
+      "base_png_hash": "394b2b4b510135d0e74fc8ef326810c23e70cb9c32b86c952645e9392131f101",
+      "base_svg_hash": "adc4b24a9ba7deb08ae931f8ab30916137a47d38d43c2f88f3dc43ada7eed7e9",
+      "base_task_id": "t-f106c80ed18ab6a1",
+      "base_view_box": [
+        0.0,
+        0.0,
+        1179.577,
+        737.235
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-004",
+      "pair_type": "layout_invariant",
+      "variant_answer": 1,
+      "variant_graph_hash": "def5fef92f8fb0149f60763337845c8940e91c554a5af74b1fec04d2712f03e7",
+      "variant_image_ref": "pairs/serial_chain-3542-mirror.png",
+      "variant_png_hash": "6f92b676a035f81e6c08c4925ef381434efd98ecf3cc85b88021cdf5d0569b8e",
+      "variant_svg_hash": "43d8c6855beb4294b72689e5ffdf24f8e6f7cb7f025a44a705484017a544c852",
+      "variant_task_id": "t-f106c80ed18ab6a1-mirror",
+      "variant_view_box": [
+        0.0,
+        12.765,
+        1179.577,
+        737.235
+      ]
+    }
+  ],
+  "rewrites": {
+    "complexity_bands": {
+      "easy": 1,
+      "hard": 1,
+      "moderate": 2
+    },
+    "operator_counts": {},
+    "rule_profile": "educational_synthetic_v1",
+    "steps_histogram": {
+      "0": 4
+    }
+  },
+  "schema_version": "1.0",
+  "visual_quality": {
+    "authorized_port_contacts": 80,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 8,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  }
+}

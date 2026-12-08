@@ -1,0 +1,16 @@
+schema_version: "1.0"
+seed: 8432
+count: 4
+max_attempts: 120
+grammar_profile: diagnostic_v3
+families:
+  - path
+target_capabilities:
+  - multi_hop_connectivity
+target_programs:
+  - ordered_equipment_on_unique_process_route
+target_path_lengths:
+  - 6
+rewrite_steps_min: 0
+rewrite_steps_max: 0
+max_components: 40

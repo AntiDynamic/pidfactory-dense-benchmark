@@ -1,0 +1,1033 @@
+[
+  {
+    "task_id": "t-827de3f9577d739d",
+    "question_family": "control",
+    "source_task_png_sha256": "4d956f5f43976cb7fa1a971d6ed8ec52950b6b20d363ca171a443ed1137d409d",
+    "rerendered_png_sha256": "dd7cd57ab417b427cf20b1176e3724f1b8589a6efaad84206ac6dc8ed6e348f4",
+    "rerendered_svg_sha256": "4024041d1c1da32d2406c7727ed31c2af5efa34cde3f6af17da5770bd0b1e2da",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-6207",
+        "target": "CV-3903"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-4964",
+        "target": "PIC-6207"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-4964",
+        "target": "V-7477"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-3903",
+        "target": "P-4357"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWFC13",
+        "target": "OUT-4068"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-4357",
+        "target": "V-RW5727"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-7477",
+        "target": "CV-3903"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-RW5727",
+        "target": "CV-RWFC13"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-6207",
+        "target": "CV-3903"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-4964",
+        "target": "PIC-6207"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-4964",
+        "target": "V-7477"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-3903",
+        "target": "P-4357"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWFC13",
+        "target": "OUT-4068"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-4357",
+        "target": "V-RW5727"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-7477",
+        "target": "CV-3903"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-RW5727",
+        "target": "CV-RWFC13"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-52960b21b2172103",
+    "question_family": "control",
+    "source_task_png_sha256": "11a259d0af7fb054a969fe86f982eceda887f8b9db921a6e09420e795e58c1bd",
+    "rerendered_png_sha256": "ca73a9bbdca6365e8d0b74ccafd06c6b7feb69c6382a90ef1be55360e3d009a4",
+    "rerendered_svg_sha256": "856d2c8225716eb0d36eeb32fb1388fba7cf9efe03c25724da705ab69ec516b8",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-2463",
+        "target": "CV-4445"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-8886",
+        "target": "PIC-2463"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-8886",
+        "target": "V-9415"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4445",
+        "target": "V-RW1DCA"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWF919",
+        "target": "CV-4445"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-3104",
+        "target": "XV-RW9842"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-9415",
+        "target": "CV-RWF919"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-RW1DCA",
+        "target": "P-3104"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-RW9842",
+        "target": "OUT-2902"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-2463",
+        "target": "CV-4445"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-8886",
+        "target": "PIC-2463"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-8886",
+        "target": "V-9415"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4445",
+        "target": "V-RW1DCA"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWF919",
+        "target": "CV-4445"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-3104",
+        "target": "XV-RW9842"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-9415",
+        "target": "CV-RWF919"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-RW1DCA",
+        "target": "P-3104"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-RW9842",
+        "target": "OUT-2902"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-e5893fb726e903a1",
+    "question_family": "instrument",
+    "source_task_png_sha256": "ac978b16be88700e3987c881d5d9915db21f93f5bd244705d78956c7bf131e9c",
+    "rerendered_png_sha256": "98bc6c7ad9ac3a08a1ec30a2fbce59f03469eee86ed5d5a6f427126a848c5423",
+    "rerendered_svg_sha256": "4fc8ff24d5f52c8daab279879b81b7afad8ce2417189559fbf4466cb85dc7c4a",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-8286",
+        "target": "CV-4573"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-2224",
+        "target": "PIC-8286"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-2224",
+        "target": "V-1877"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4573",
+        "target": "P-7380"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW4C13",
+        "target": "OUT-4707"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-7380",
+        "target": "CV-RW4C13"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-1877",
+        "target": "CV-4573"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-8286",
+        "target": "CV-4573"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-2224",
+        "target": "PIC-8286"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-2224",
+        "target": "V-1877"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4573",
+        "target": "P-7380"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW4C13",
+        "target": "OUT-4707"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-7380",
+        "target": "CV-RW4C13"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-1877",
+        "target": "CV-4573"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-cdffe1c7509b8377",
+    "question_family": "instrument",
+    "source_task_png_sha256": "1dc0b875610e7c82626afcb39367cdb364574c708110651b6407f531622587ee",
+    "rerendered_png_sha256": "762c2266994f7c6dfe9f1dba0d64f6164da04e1b8d915793ca0a0f3fd527543d",
+    "rerendered_svg_sha256": "62876eb00129611686c97c905f942fbf2a93aa67488792ec87a051b5868bd7a4",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-1645",
+        "target": "CV-1366"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-5091",
+        "target": "PIC-1645"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-5091",
+        "target": "V-7219"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-1366",
+        "target": "P-1242"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW962A",
+        "target": "CV-1366"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-1242",
+        "target": "OUT-9831"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-7219",
+        "target": "CV-RW962A"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-1645",
+        "target": "CV-1366"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-5091",
+        "target": "PIC-1645"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-5091",
+        "target": "V-7219"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-1366",
+        "target": "P-1242"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW962A",
+        "target": "CV-1366"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-1242",
+        "target": "OUT-9831"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-7219",
+        "target": "CV-RW962A"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-a90ce24063d70dae",
+    "question_family": "control",
+    "source_task_png_sha256": "b611a38a123ad6d0dff613f949711b9304d2e83d7453622e3a997a01fa041874",
+    "rerendered_png_sha256": "a7015b0c5b7157272ca1dca33c6b7da0523c8d1a5739a275e650c4e3f52081e8",
+    "rerendered_svg_sha256": "49efd49c53ebd4405d9f787770f8859d5828ca2a0e0ad281d86d289343676def",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-7709",
+        "target": "CV-9245"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-1118",
+        "target": "PIC-7709"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-1118",
+        "target": "V-9474"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-9245",
+        "target": "P-2689"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW89FB",
+        "target": "CV-9245"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-2689",
+        "target": "OUT-2979"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-9474",
+        "target": "CV-RW89FB"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-7709",
+        "target": "CV-9245"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-1118",
+        "target": "PIC-7709"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-1118",
+        "target": "V-9474"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-9245",
+        "target": "P-2689"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW89FB",
+        "target": "CV-9245"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-2689",
+        "target": "OUT-2979"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-9474",
+        "target": "CV-RW89FB"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-2910734b840ab212",
+    "question_family": "instrument",
+    "source_task_png_sha256": "6bf6cf738f46da6d2461a736bc818356280f6a3dca12c6f2bbce444c1b17e27b",
+    "rerendered_png_sha256": "5e593d156d2d798666f48b9505a1e68772f10eeee26279dde4a525acf05bcf1f",
+    "rerendered_svg_sha256": "ce5556d05eadb70e04cee108f31e27601ff019685c8d393ee332a31bbda2b738",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-1853",
+        "target": "CV-8184"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-1377",
+        "target": "PIC-1853"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-1377",
+        "target": "V-6043"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-8184",
+        "target": "P-9733"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW65B3",
+        "target": "CV-8184"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "M-2082",
+        "target": "XV-RWB77Bm"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "M-2082",
+        "target": "XV-RWB77Bp"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "M-4434",
+        "target": "OUT-7363"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-9733",
+        "target": "M-2082"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-6043",
+        "target": "CV-RW65B3"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-RWB77Bm",
+        "target": "M-4434"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-RWB77Bp",
+        "target": "M-4434"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-1853",
+        "target": "CV-8184"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-1377",
+        "target": "PIC-1853"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-1377",
+        "target": "V-6043"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW65B3",
+        "target": "CV-8184"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "M-2082",
+        "target": "M-4434"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "M-2082",
+        "target": "XV-RWB77Bp"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-6043",
+        "target": "CV-RW65B3"
+      }
+    ],
+    "exact_relationship_match": false,
+    "parser_issues": [
+      "ambiguous visible label association near 'OUT-7363'",
+      "ambiguous visible label association near 'P-9733'",
+      "ambiguous visible label association near 'XV-RWB77Bm'",
+      "solid line 0 has an unresolved visible endpoint",
+      "solid line 1 has an unresolved visible endpoint",
+      "solid line 3 has an unresolved visible endpoint",
+      "solid line 5 has an unresolved visible endpoint",
+      "solid line 6 has an unresolved visible endpoint"
+    ]
+  },
+  {
+    "task_id": "t-bd4989324df52e64",
+    "question_family": "instrument",
+    "source_task_png_sha256": "8ebf8f98e790ae743aeb2ebcac8302878c3029ab0db5b9f2fd7b34b9936dc654",
+    "rerendered_png_sha256": "f9321cd8f04d36235d64cbb6d13d3d73794551db95ec9ac20864d161a177eb08",
+    "rerendered_svg_sha256": "638360233cadabe040707e7c0dbf985ca0ac24d862635eb01b90ed2e66c82d49",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-6854",
+        "target": "CV-4961"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-6524",
+        "target": "PIC-6854"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-6524",
+        "target": "V-6003"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4961",
+        "target": "P-8814"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWD945",
+        "target": "CV-4961"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-8814",
+        "target": "OUT-6454"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-6003",
+        "target": "CV-RWD945"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-6854",
+        "target": "CV-4961"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-6524",
+        "target": "PIC-6854"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-6524",
+        "target": "V-6003"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4961",
+        "target": "P-8814"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWD945",
+        "target": "CV-4961"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-8814",
+        "target": "OUT-6454"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-6003",
+        "target": "CV-RWD945"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-62c62c63f2afc172",
+    "question_family": "instrument",
+    "source_task_png_sha256": "d68928a499af459f08fd0eeb32b2d31087b16dfc998f2927a19f38b48c6ccc1b",
+    "rerendered_png_sha256": "88d8ebe5561b5bac809d6c748a5fe3285016409aa5053ec3646fc1e5e8924076",
+    "rerendered_svg_sha256": "97556e8d8868020e85cf3809a7d4ae846ef9fe357417d56ae4a7c35a9420fb27",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-7490",
+        "target": "CV-5253"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-3855",
+        "target": "PIC-7490"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-3855",
+        "target": "V-4050"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-5253",
+        "target": "P-5055"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW07F3",
+        "target": "CV-RWCAE0"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWCAE0",
+        "target": "OUT-9747"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-5055",
+        "target": "CV-RW07F3"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-4050",
+        "target": "CV-5253"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-7490",
+        "target": "CV-5253"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-3855",
+        "target": "PIC-7490"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-3855",
+        "target": "V-4050"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-5253",
+        "target": "P-5055"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW07F3",
+        "target": "CV-RWCAE0"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RWCAE0",
+        "target": "OUT-9747"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-5055",
+        "target": "CV-RW07F3"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-4050",
+        "target": "CV-5253"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-1381cd42b606ed8f",
+    "question_family": "control",
+    "source_task_png_sha256": "cb491fcc12da32a14786228bf7b64b7dd1c6f088d7bc709bab7c10704cb19b65",
+    "rerendered_png_sha256": "79bf5444782f39099298ee6e3f293e97b5f948d138b7a0b560c5d7a3190c5a5e",
+    "rerendered_svg_sha256": "5971f2051072eb0e8d304b0e37f7ce6378400686df3a013abfc02c2342d4b8bd",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-RW9357",
+        "target": "CV-RW8C6C"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-RW15B4",
+        "target": "PIC-RW9357"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-RW15B4",
+        "target": "V-7888"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW8C6C",
+        "target": "P-5495"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-5495",
+        "target": "OUT-2341"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-7888",
+        "target": "XV-6320"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-6320",
+        "target": "CV-RW8C6C"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-RW9357",
+        "target": "CV-RW8C6C"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-RW15B4",
+        "target": "PIC-RW9357"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-RW15B4",
+        "target": "V-7888"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW8C6C",
+        "target": "P-5495"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-5495",
+        "target": "OUT-2341"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-7888",
+        "target": "XV-6320"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-6320",
+        "target": "CV-RW8C6C"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-c060cc113332f47c",
+    "question_family": "instrument",
+    "source_task_png_sha256": "45cde657128d81905a4677f910e3c51a0905d81e49911e901738458d0ed77325",
+    "rerendered_png_sha256": "78c3826e66000fdb2993f2bf3b26afb561bbcf5feedeb95b4dee5412203ee70f",
+    "rerendered_svg_sha256": "01cb4978ffc77b47d5d34002ec71522ca73da1be42cc76d42ae4aee812a192fd",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-1050",
+        "target": "CV-6335"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-4013",
+        "target": "PIC-1050"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-4013",
+        "target": "V-2161"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-6335",
+        "target": "XV-RW5FC6"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-3676",
+        "target": "OUT-3039"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-2161",
+        "target": "CV-6335"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-RW5FC6",
+        "target": "P-3676"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-1050",
+        "target": "CV-6335"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-4013",
+        "target": "PIC-1050"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-4013",
+        "target": "V-2161"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-6335",
+        "target": "XV-RW5FC6"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-3676",
+        "target": "OUT-3039"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-2161",
+        "target": "CV-6335"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "XV-RW5FC6",
+        "target": "P-3676"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  },
+  {
+    "task_id": "t-a442a4a16aa37b41",
+    "question_family": "control",
+    "source_task_png_sha256": "1a9f381e8269e8c04f0bf6628bb9d67110046d8f8ceb8e89a12f982da3061114",
+    "rerendered_png_sha256": "45efb028623cb367c622260f04796498dd955d53d34351fd01f40aa3fc0f2d2a",
+    "rerendered_svg_sha256": "969e2cf9136539a0daf4b1524a333105fb06beac320d0ad895596fdc1fa27e71",
+    "png_dimensions": [
+      1200,
+      900
+    ],
+    "expected_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-4617",
+        "target": "CV-4766"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-4751",
+        "target": "PIC-4617"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-4751",
+        "target": "V-3994"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4766",
+        "target": "P-5208"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW2EB6",
+        "target": "OUT-7193"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-5208",
+        "target": "CV-RW2EB6"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-3994",
+        "target": "CV-4766"
+      }
+    ],
+    "reconstructed_relationships": [
+      {
+        "kind": "control_signal",
+        "source": "PIC-4617",
+        "target": "CV-4766"
+      },
+      {
+        "kind": "control_signal",
+        "source": "PT-4751",
+        "target": "PIC-4617"
+      },
+      {
+        "kind": "measurement_link",
+        "source": "PT-4751",
+        "target": "V-3994"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-4766",
+        "target": "P-5208"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "CV-RW2EB6",
+        "target": "OUT-7193"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "P-5208",
+        "target": "CV-RW2EB6"
+      },
+      {
+        "kind": "process_pipe",
+        "source": "V-3994",
+        "target": "CV-4766"
+      }
+    ],
+    "exact_relationship_match": true,
+    "parser_issues": []
+  }
+]

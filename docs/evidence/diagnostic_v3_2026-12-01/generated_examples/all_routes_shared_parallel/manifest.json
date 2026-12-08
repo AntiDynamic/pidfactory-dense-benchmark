@@ -1,0 +1,300 @@
+{
+  "canonical": {
+    "content_includes_timestamps": false,
+    "render_hash": "64cfeb20caa6c85680d16628c8ea32b44cc8de5ea6f2ba76d843b18a4cb126b4",
+    "semantic_hash": "75714c44cd7ff42a03c374ccbd76db67dec5a2c941e332e6c16cc4d8eae7f756"
+  },
+  "config": {
+    "balance_families": false,
+    "count": 2,
+    "debug_overlays": false,
+    "families": [
+      "branch"
+    ],
+    "font_size": 14,
+    "grammar_profile": "diagnostic_v3",
+    "image_height": 1000,
+    "image_profile": "benchmark_clean",
+    "image_width": 1600,
+    "max_attempts": 160,
+    "max_components": 40,
+    "output_dir": "runs/diagnostic_all_routes_shared_20261201",
+    "patterns": [
+      "transfer",
+      "split_merge",
+      "bypass",
+      "measurement_control",
+      "exchanger_bypass",
+      "crossing",
+      "multi_stage",
+      "parallel_equipment",
+      "serial_chain",
+      "shared_parallel"
+    ],
+    "rewrite_operators": [
+      "insert_inline_isolation_valve",
+      "insert_measurement_association",
+      "insert_inline_control_valve",
+      "attach_control_loop",
+      "insert_valve_bypass",
+      "insert_equipment_stage"
+    ],
+    "rewrite_steps_max": 0,
+    "rewrite_steps_min": 0,
+    "schema_version": "1.0",
+    "seed": 6119,
+    "svg_height": 750,
+    "svg_width": 1200,
+    "target_capabilities": [
+      "compositional_logic"
+    ],
+    "target_path_lengths": [],
+    "target_programs": [
+      "component_on_every_process_route"
+    ]
+  },
+  "counterfactual_changed_edge_ids": [],
+  "counts": {
+    "accepted": 2,
+    "attempts": 3,
+    "boolean_answer_counts": {
+      "branch": {
+        "false": 1,
+        "true": 1
+      }
+    },
+    "boolean_quota_misses": {
+      "branch": 0
+    },
+    "boolean_quota_relaxed": {},
+    "capability_counts": {
+      "compositional_logic": 2
+    },
+    "complexity_bands": {
+      "hard": 1,
+      "moderate": 1
+    },
+    "crossing_reconciliations": {
+      "unchanged": 2
+    },
+    "family_counts": {
+      "branch": 2
+    },
+    "layout_keys": {
+      "base": 2
+    },
+    "max_attempts": 160,
+    "pattern_counts": {
+      "shared_parallel": 1,
+      "split_merge": 1
+    },
+    "reject_reason_counts": {
+      "layout_infeasible": 1
+    },
+    "rejected": 1,
+    "rewrite_operator_counts": {},
+    "rewrite_step_counts": {
+      "0": 2
+    }
+  },
+  "diversity": {
+    "distinct_graphs": 2,
+    "distinct_patterns": 2,
+    "distinct_question_families": 1,
+    "hard_negative_examples": [],
+    "hard_negative_pairs": 0,
+    "layout_class_sizes": [
+      1,
+      1
+    ],
+    "layout_distinct_graph_count": 2,
+    "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+    "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+    "structural_distributions": {
+      "branch_node_count_histogram": {
+        "1": 2
+      },
+      "cycle_node_count_histogram": {
+        "0": 2
+      },
+      "declared_crossing_count_histogram": {
+        "0": 2
+      },
+      "degree_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 4
+      },
+      "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+      "longest_path_depth_histogram": {
+        "4": 1,
+        "5": 1
+      }
+    },
+    "tag_distinct_graph_count": 2,
+    "tag_distinct_is_topology_distinct": true,
+    "tag_regularity": {
+      "arithmetic_sequences": [],
+      "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+      "numeric_suffix_fraction": 1.0,
+      "tags_total": 13,
+      "tags_with_numeric_suffix": 13
+    },
+    "topology_and_layout_distinct_count": 2,
+    "topology_class_sizes": [
+      1,
+      1
+    ],
+    "topology_classes": [
+      {
+        "member_ids": [
+          "t-7dbaf32c8f4dccc2"
+        ],
+        "representative_id": "t-7dbaf32c8f4dccc2",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-475b83e69bacbec1"
+        ],
+        "representative_id": "t-475b83e69bacbec1",
+        "size": 1
+      }
+    ],
+    "topology_distinct_graph_count": 2
+  },
+  "environment": {
+    "cairosvg": "2.9.1",
+    "generator_version": "0.1.0",
+    "networkx": "3.7",
+    "pillow": "13.0.0",
+    "platform": "Linux-7.2.15-4-omarchy-x86_64-with-glibc2.44",
+    "pydantic": "2.14.4",
+    "python": "3.13.15",
+    "pyyaml": "6.0.4",
+    "rich": "14.3.4",
+    "svgwrite": "1.4.3",
+    "typer": "0.29.2"
+  },
+  "family_quota": {
+    "achieved": {
+      "branch": 2
+    },
+    "enabled": false,
+    "families_met": 0,
+    "targets": {}
+  },
+  "generator_version": "0.1.0",
+  "layout_diagnostics": {
+    "astar_expansions": 0,
+    "astar_fallbacks_count": 0,
+    "candidate_evaluations": 576,
+    "candidate_rejections": 0,
+    "hard_conflict_edges_count": 0,
+    "label_conflicts_count": 0,
+    "label_retries": 19,
+    "routing_work_units": 576,
+    "stale_waypoints_discarded_count": 0
+  },
+  "manifest_sha256": "1426e769412225007dcdfe22b7e679199c7b9bef053b03280456f2f801088a40",
+  "pairs": [
+    {
+      "answer_equal": true,
+      "base_answer": false,
+      "base_graph_hash": "2de503a669b6612f442a7a5bfc924eb248a54ed68d82fe79649d956b145ffb96",
+      "base_image_ref": "diagrams/split_merge-5571.png",
+      "base_png_hash": "806acade121061474302d8b2713ddf477172bc49a3d8d400c03a29be06e9a522",
+      "base_svg_hash": "97f2e0f5aec55195adaf58ea482944784ee0c9ccc8d532208f050f29ab58d9ab",
+      "base_task_id": "t-7dbaf32c8f4dccc2",
+      "base_view_box": [
+        34.98,
+        37.882,
+        979.577,
+        612.235
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-001",
+      "pair_type": "layout_invariant",
+      "variant_answer": false,
+      "variant_graph_hash": "2de503a669b6612f442a7a5bfc924eb248a54ed68d82fe79649d956b145ffb96",
+      "variant_image_ref": "pairs/split_merge-5571-mirror.png",
+      "variant_png_hash": "879744298f79f7809d54ce8e471b7c8ba9caffaab794edd4f9b54f59677f2aa4",
+      "variant_svg_hash": "fd44063b3b2efc630e5df2f51b0db5f222d75cad8e45e20223c273012897ca3a",
+      "variant_task_id": "t-7dbaf32c8f4dccc2-mirror",
+      "variant_view_box": [
+        34.98,
+        111.882,
+        979.577,
+        612.235
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": true,
+      "base_graph_hash": "32d5886aebcb5a1698ff29d2fc71f7a574455fea141c76d8adc8dba5e11cbc19",
+      "base_image_ref": "diagrams/shared_parallel-2261.png",
+      "base_png_hash": "5d24a9a0c9fe35237c7015e27a5106c7a4d9d5ca8cd0bb9bd79b4c381ec11a7b",
+      "base_svg_hash": "a197110c22945a4bf671e3051fa8b86f929b2aa76c98db6a765956df2bd8116d",
+      "base_task_id": "t-475b83e69bacbec1",
+      "base_view_box": [
+        0.0,
+        0.0,
+        1149.577,
+        718.485
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-002",
+      "pair_type": "layout_invariant",
+      "variant_answer": true,
+      "variant_graph_hash": "32d5886aebcb5a1698ff29d2fc71f7a574455fea141c76d8adc8dba5e11cbc19",
+      "variant_image_ref": "pairs/shared_parallel-2261-mirror.png",
+      "variant_png_hash": "cd8cab2e947792a2586c8230d09bb998a9763647e0a1eb6370d7d2b34173afab",
+      "variant_svg_hash": "862492c439265318920f9dd7abe639ce8b00686229128753a941630386ffa544",
+      "variant_task_id": "t-475b83e69bacbec1-mirror",
+      "variant_view_box": [
+        0.0,
+        31.515,
+        1149.577,
+        718.485
+      ]
+    }
+  ],
+  "rewrites": {
+    "complexity_bands": {
+      "hard": 1,
+      "moderate": 1
+    },
+    "operator_counts": {},
+    "rule_profile": "educational_synthetic_v1",
+    "steps_histogram": {
+      "0": 2
+    }
+  },
+  "schema_version": "1.0",
+  "visual_quality": {
+    "authorized_port_contacts": 28,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 4,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  }
+}

@@ -1,0 +1,22 @@
+task_id,image_ref,question_family,question,answer_type
+t-013932a50b22350d,refreshed_images/split_merge-6670.png,branch,How many process-pipe branches leave junction J-6674 in the drawn direction?,integer
+t-876f74e0d7fc76e8,refreshed_images/split_merge-906.png,branch,How many process-pipe branches leave junction J-907 in the drawn direction?,integer
+t-7856c1ce4b41432c,refreshed_images/bypass-4891.png,bypass,Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?,boolean
+t-8f454f1abc69475d,refreshed_images/transfer-7678-rw47a64ab0.png,control,Which controller sends the blue dashed control signal to valve CV-RW498A?,tag
+t-8bb6202ba1706fb1,refreshed_images/measurement_control-2807-rwd8578b98.png,control,Which controller sends the blue dashed control signal to valve CV-2808?,tag
+t-68fbd0ef2d3c03db,refreshed_images/crossing-4461-rwbdd861c2.png,count,How many vessels are drawn on this schematic?,integer
+t-99a54bde30b3bdd1,refreshed_images/split_merge-2484.png,crossing,Are the process lines joined at the filled-dot junction J-2488?,boolean
+t-bd545b77cd23546a,refreshed_images/crossing-412-rwc8ca3946.png,direct,Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?,boolean
+t-249fc2f8bc3fe524,refreshed_images/crossing-3761-rwaee8d1f1.png,direct,Is CV-RW35AF directly joined to P-3772 by a single drawn process pipe (with no component in between)?,boolean
+t-7bb5542a763b0235,refreshed_images/measurement_control-7070-rw6977a349.png,instrument,Which pressure transmitter is attached to vessel V-7070 by the dotted measurement line?,tag
+t-9dace61666e34a42,refreshed_images/transfer-2915-rw07884b0a.png,instrument,Which pressure transmitter is attached to vessel V-2915 by the dotted measurement line?,tag
+t-f7b444ebf3868b6f,refreshed_images/crossing-282-rw6b17c986.png,path,"Following the drawn design-direction arrows, does a process-piping route exist from IN-282 to OUT-284?",boolean
+t-d2b3a2986e5647e7,refreshed_images/transfer-8343-rwa1a96557.png,tag,What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?,tag
+t-f16247512efc0895,refreshed_images/crossing-1116-rwc467cbf6.png,tag,What tag is printed on the component directly upstream of pump P-1127 along the depicted process pipe?,tag
+t-3348fb7ab51ef9a3-counterfactual,refreshed_images/bypass-4891-counterfactual.png,bypass,Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?,boolean
+t-bd545b77cd23546a-mirror,refreshed_images/crossing-412-rwc8ca3946-mirror.png,direct,Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?,boolean
+t-7a19002ad824042d-counterfactual,refreshed_images/exchanger_bypass-8177-counterfactual.png,bypass,Is there a depicted process-piping route from IN-8177 to OUT-8181 that does not pass through E-8179?,boolean
+t-013932a50b22350d-mirror,refreshed_images/split_merge-6670-mirror.png,branch,How many process-pipe branches leave junction J-6674 in the drawn direction?,integer
+t-876f74e0d7fc76e8-mirror,refreshed_images/split_merge-906-mirror.png,branch,How many process-pipe branches leave junction J-907 in the drawn direction?,integer
+t-b77ee14ab5baa03b-mirror,refreshed_images/crossing-3069-rw82976e14-mirror.png,count,How many vessels are drawn on this schematic?,integer
+t-d2b3a2986e5647e7-mirror,refreshed_images/transfer-8343-rwa1a96557-mirror.png,tag,What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?,tag

@@ -1,0 +1,17 @@
+schema_version: "1.0"
+seed: 42
+count: 1
+max_attempts: 8
+grammar_profile: expanded_v2
+patterns:
+  - dense_process_sheet
+families:
+  - instrument
+image_width: 2400
+image_height: 1800
+svg_width: 3000
+svg_height: 2200
+font_size: 16
+max_components: 40
+rewrite_steps_min: 0
+rewrite_steps_max: 0

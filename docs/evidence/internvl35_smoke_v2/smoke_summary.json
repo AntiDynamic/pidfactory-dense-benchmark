@@ -1,0 +1,34 @@
+{
+  "phase": "internvl35_smoke_v2",
+  "started_unix": 1796203822.6992726,
+  "finished_unix": 1796204024.9497955,
+  "returncode": 0,
+  "runtime": {
+    "phase": "internvl35_smoke_v2",
+    "bundle_sha256": "d50131e31f54219fbcff7ac0fed0ad183aaa9b980444f1754d1036ceb6ae8b9f",
+    "torch_version": "2.11.0+cu130",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "accelerate_version": "1.15.0",
+    "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "gpu_devices": [
+      {
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      },
+      {
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      }
+    ],
+    "model_id": "OpenGVLab/InternVL3_5-8B-Instruct",
+    "model_revision": "27506812aa9914804018996329e895977ee2d0c8",
+    "precision": "float16",
+    "quantization": null,
+    "device_map": "auto",
+    "attention_implementation": "eager",
+    "remote_code_revision_pinned": true,
+    "request_limit_per_condition": 2
+  },
+  "log_tail": "WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1796203858.537738      62 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n`torch_dtype` is deprecated! Use `dtype` instead!\nFlashAttention2 is not installed.\n\nFetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]\nFetching 4 files:  25%|\u2588\u2588\u258c       | 1/4 [01:11<03:33, 71.09s/it]\nFetching 4 files:  50%|\u2588\u2588\u2588\u2588\u2588     | 2/4 [01:19<01:08, 34.14s/it]\nFetching 4 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 4/4 [01:19<00:00, 19.87s/it]\n\nLoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]\nLoading checkpoint shards:  25%|\u2588\u2588\u258c       | 1/4 [00:09<00:29,  9.93s/it]\nLoading checkpoint shards:  50%|\u2588\u2588\u2588\u2588\u2588     | 2/4 [00:18<00:17,  8.98s/it]\nLoading checkpoint shards:  75%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c  | 3/4 [00:32<00:11, 11.36s/it]\nLoading checkpoint shards: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 4/4 [00:40<00:00, 10.22s/it]\nLoading checkpoint shards: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 4/4 [00:40<00:00, 10.23s/it]\nSetting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\ninternvl35_8b 1/2 item-0a021fe58b7decb29eb5 ok\nSetting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\ninternvl35_8b 2/2 item-ae04d8517aa2b0e9501f ok\nSetting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\ninternvl35_8b 1/2 item-ef320516bb0d6e6ed71c ok\nSetting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\ninternvl35_8b 2/2 item-3c4fcffd7d09aef70091 ok\nSetting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\ninternvl35_8b 1/2 item-30140a69efc1c3daca76 ok\nSetting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\ninternvl35_8b 2/2 item-64ab96badcce048de61b ok\n{\n  \"model_key\": \"internvl35_8b\",\n  \"model_id\": \"OpenGVLab/InternVL3_5-8B-Instruct\",\n  \"model_revision\": \"27506812aa9914804018996329e895977ee2d0c8\",\n  \"runtime\": {\n    \"python_version\": \"3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\",\n    \"torch_version\": \"2.11.0+cu130\",\n    \"cuda_version\": \"13.0\",\n    \"transformers_version\": \"4.57.1\",\n    \"gpu_devices\": [\n      {\n        \"name\": \"Tesla T4\",\n        \"total_memory_bytes\": 15636037632\n      },\n      {\n        \"name\": \"Tesla T4\",\n        \"total_memory_bytes\": 15636037632\n      }\n    ],\n    \"device_map\": \"auto\",\n    \"model_device_map\": {\n      \"vision_model\": 0,\n      \"language_model.model.embed_tokens\": 0,\n      \"language_model.model.layers.0\": 0,\n      \"language_model.model.layers.1\": 0,\n      \"language_model.model.layers.2\": 0,\n      \"language_model.model.layers.3\": 0,\n      \"language_model.model.layers.4\": 0,\n      \"language_model.model.layers.5\": 0,\n      \"language_model.model.layers.6\": 0,\n      \"language_model.model.layers.7\": 0,\n      \"language_model.model.layers.8\": 0,\n      \"language_model.model.layers.9\": 0,\n      \"language_model.model.layers.10\": 0,\n      \"language_model.model.layers.11\": 0,\n      \"language_model.model.layers.12\": 0,\n      \"language_model.model.layers.13\": 0,\n      \"language_model.model.layers.14\": 0,\n      \"language_model.model.layers.15\": 0,\n      \"language_model.model.layers.16\": 1,\n      \"language_model.model.layers.17\": 1,\n      \"language_model.model.layers.18\": 1,\n      \"language_model.model.layers.19\": 1,\n      \"language_model.model.layers.20\": 1,\n      \"language_model.model.layers.21\": 1,\n      \"language_model.model.layers.22\": 1,\n      \"language_model.model.layers.23\": 1,\n      \"language_model.model.layers.24\": 1,\n      \"language_model.model.layers.25\": 1,\n      \"language_model.model.layers.26\": 1,\n      \"language_model.model.layers.27\": 1,\n      \"language_model.model.layers.28\": 1,\n      \"language_model.model.layers.29\": 1,\n      \"language_model.model.layers.30\": 1,\n      \"language_model.model.layers.31\": 1,\n      \"language_model.model.layers.32\": 1,\n      \"language_model.model.layers.33\": 1,\n      \"language_model.model.layers.34\": 1,\n      \"language_model.model.layers.35\": 1,\n      \"language_model.model.norm\": 1,\n      \"language_model.model.rotary_emb\": 1,\n      \"language_model.lm_head\": 1,\n      \"mlp1\": 1\n    },\n    \"model_settings\": {\n      \"precision\": \"float16\",\n      \"quantization\": null,\n      \"attention_implementation\": \"eager\",\n      \"image_processor\": \"publisher dynamic 448px tiles plus thumbnail\",\n      \"image_processor_max_grid_tiles\": 4,\n      \"image_processor_thumbnail\": \"enabled when the selected grid has multiple tiles\",\n      \"trust_remote_code\": true,\n      \"reviewed_remote_code_revision\": \"27506812aa9914804018996329e895977ee2d0c8\"\n    },\n    \"model_architecture\": \"InternVL3.5\",\n    \"model_license\": \"apache-2.0\"\n  },\n  \"results\": [\n    {\n      \"condition\": \"image_question\",\n      \"selected\": 2,\n      \"output\": \"/kaggle/working/pidfactory_internvl35_v2/internvl35_8b/internvl35_smoke_v2/image_question.jsonl\"\n    },\n    {\n      \"condition\": \"question_only\",\n      \"selected\": 2,\n      \"output\": \"/kaggle/working/pidfactory_internvl35_v2/internvl35_8b/internvl35_smoke_v2/question_only.jsonl\"\n    },\n    {\n      \"condition\": \"graph_question\",\n      \"selected\": 2,\n      \"output\": \"/kaggle/working/pidfactory_internvl35_v2/internvl35_8b/internvl35_smoke_v2/graph_question.jsonl\"\n    }\n  ]\n}\n"
+}

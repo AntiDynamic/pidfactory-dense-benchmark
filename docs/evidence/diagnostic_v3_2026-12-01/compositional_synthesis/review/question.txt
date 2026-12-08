@@ -1,0 +1,3 @@
+Does any directed process-piping route from IN-1630 to OUT-7621 pass through E-5192 while avoiding V-3056 and XV-8524?
+
+Answer with Yes or No.
