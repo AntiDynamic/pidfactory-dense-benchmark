@@ -134,112 +134,21 @@ def test_gemini_inline_image_and_response_usage() -> None:
     assert preflight["worst_case_usd"] == 0.0
 
 
-def test_gemini_31_flash_lite_uses_model_specific_endpoint_and_thinking_config() -> None:
-    captured: dict[str, object] = {}
-
-    def transport(
-        url: str, headers: dict[str, str], body: bytes, timeout: float
-    ) -> tuple[int, bytes]:
-        captured.update(url=url, body=json.loads(body))
-        return 200, json.dumps(
-            {
-                "candidates": [
-                    {"content": {"parts": [{"text": '{"answer": 2, "confidence": null}'}]}}
-                ],
-                "usageMetadata": {"promptTokenCount": 100, "candidatesTokenCount": 4},
-            }
-        ).encode()
-
-    adapter = GeminiGenerateContentAdapter(
-        model="gemini-3.1-flash-lite",
-        api_key="test-secret-value",
-        allow_network=True,
-        allow_spend=True,
-        max_usd=None,
-        transport=transport,
-    )
-    response = adapter.answer(_request(), index=0)
-
-    assert captured["url"].endswith("/gemini-3.1-flash-lite:generateContent")
-    assert captured["body"]["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "MINIMAL"}
-    assert "responseJsonSchema" in captured["body"]["generationConfig"]
-    assert response.estimated_cost_usd == pytest.approx(0.000031)
-
-
 def test_cloud_adapters_reject_unallowlisted_models() -> None:
-    with pytest.raises(ProviderError, match="not supported"):
-        OpenAIResponsesAdapter(
-            model="gpt-nonexistent",
-            api_key="test-secret-value",
-            allow_network=True,
-            allow_spend=True,
-            max_usd=None,
-        )
-
-
-def test_gpt55_uses_original_diagram_and_reasoning_token_headroom() -> None:
-    captured: dict[str, object] = {}
-
-    def transport(
-        url: str, headers: dict[str, str], body: bytes, timeout: float
-    ) -> tuple[int, bytes]:
-        captured["body"] = json.loads(body)
-        return 200, json.dumps(
-            {
-                "output": [
-                    {
-                        "type": "message",
-                        "content": [
-                            {"type": "output_text", "text": '{"answer":2,"confidence":null}'}
-                        ],
-                    }
-                ],
-                "usage": {"input_tokens": 10, "output_tokens": 4},
-            }
-        ).encode()
-
-    adapter = OpenAIResponsesAdapter(
-        model="gpt-5.5",
-        api_key="test-secret-value",
-        allow_network=True,
-        allow_spend=True,
-        max_usd=None,
-        max_tokens=25_000,
-        transport=transport,
-    )
-    adapter.answer(_request(), index=0)
-
-    body = captured["body"]
-    assert body["input"][0]["content"][1]["detail"] == "original"
-    assert body["max_output_tokens"] == 25_000
-
-
-def test_gemini_31_pro_uses_supported_low_thinking_level() -> None:
-    captured: dict[str, object] = {}
-
-    def transport(
-        url: str, headers: dict[str, str], body: bytes, timeout: float
-    ) -> tuple[int, bytes]:
-        captured["body"] = json.loads(body)
-        return 200, json.dumps(
-            {
-                "candidates": [
-                    {"content": {"parts": [{"text": '{"answer":2,"confidence":null}'}]}}
-                ],
-                "usageMetadata": {"promptTokenCount": 10, "candidatesTokenCount": 4},
-            }
-        ).encode()
-
-    adapter = GeminiGenerateContentAdapter(
-        model="gemini-3.1-pro-preview",
-        api_key="test-secret-value",
-        allow_network=True,
-        allow_spend=True,
-        max_usd=None,
-        transport=transport,
-    )
-    adapter.answer(_request(), index=0)
-    assert captured["body"]["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "LOW"}
+    for adapter_type, model in (
+        (OpenAIResponsesAdapter, "gpt-5.5"),
+        (OpenAIResponsesAdapter, "gpt-nonexistent"),
+        (GeminiGenerateContentAdapter, "gemini-3.1-flash-lite"),
+        (GeminiGenerateContentAdapter, "gemini-3.1-pro-preview"),
+    ):
+        with pytest.raises(ProviderError, match="not supported"):
+            adapter_type(
+                model=model,
+                api_key="test-secret-value",
+                allow_network=True,
+                allow_spend=True,
+                max_usd=None,
+            )
 
 
 def test_cloud_response_parser_rejects_extra_text_and_loose_objects() -> None:

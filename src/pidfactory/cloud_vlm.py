@@ -242,7 +242,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
     endpoint = "https://api.openai.com/v1/responses"
     input_price_per_million = 0.15
     output_price_per_million = 0.60
-    supported_models = {"gpt-4o-mini": (0.15, 0.60), "gpt-5.5": (5.0, 30.0)}
+    supported_models = {"gpt-4o-mini": (0.15, 0.60)}
 
     def __init__(self, *, reasoning_effort: str = "low", **kwargs: Any) -> None:
         if reasoning_effort not in {"none", "low", "medium", "high", "xhigh"}:
@@ -271,7 +271,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
                         {
                             "type": "input_image",
                             "image_url": f"data:image/png;base64,{image}",
-                            "detail": "original" if self.model == "gpt-5.5" else "high",
+                            "detail": "high",
                         },
                     ],
                 }
@@ -323,9 +323,6 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
     )
     supported_models = {
         "gemini-2.5-flash": (0.30, 2.50),
-        "gemini-3-flash-preview": (0.50, 3.0),
-        "gemini-3.1-flash-lite": (0.25, 1.50),
-        "gemini-3.1-pro-preview": (2.0, 12.0),
     }
 
     def __init__(self, **kwargs: Any) -> None:
@@ -352,11 +349,7 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
             "responseMimeType": "application/json",
             "responseJsonSchema": request.response_schema,
         }
-        if self.model.startswith("gemini-3"):
-            thinking_level = "LOW" if self.model == "gemini-3.1-pro-preview" else "MINIMAL"
-            generation_config["thinkingConfig"] = {"thinkingLevel": thinking_level}
-        else:
-            generation_config["thinkingConfig"] = {"thinkingBudget": 128}
+        generation_config["thinkingConfig"] = {"thinkingBudget": 128}
         if self.max_tokens is not None:
             generation_config["maxOutputTokens"] = self.max_tokens
         return {

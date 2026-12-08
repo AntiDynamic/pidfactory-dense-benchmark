@@ -9,14 +9,11 @@ This guide runs every validated main task and every declared pair variant from a
 | OpenAI | `gpt-4o-mini` | Responses | Paid; explicit `--allow-spend`; optional `--max-usd` guard |
 | Google | `gemini-2.5-flash` | Gemini Developer API `generateContent` | Free tier may be available on eligible projects; paid pricing is listed on Google's current pricing page |
 
-The Render Studio also supports GPT-5.5, Gemini 3 Flash Preview, Gemini 3.1
-Flash-Lite and Gemini 3.1 Pro Preview. It prioritizes Gemini 3.1 Flash-Lite;
-free-tier availability depends on Google project eligibility and quota. GPT-5.5
-and Gemini 3.1 Pro Preview are paid models. Studio model IDs are allowlisted,
-and the adapter assigns model-specific input/output rates for reporting. The
-Studio omits Gemini 2.5 Flash because Google has deprecated it and routes
-requests to a different replacement model; it remains available only as a
-legacy CLI adapter for reproducibility.
+The Render Studio and cloud adapters are restricted to GPT-4o mini and Gemini
+2.5 Flash, the older models selected for this deployment. Gemini free-tier
+availability depends on Google project eligibility and quota. Model IDs are
+allowlisted, and the adapter assigns model-specific input/output rates for
+reporting.
 
 Both adapters send the original validated PNG, question and strict answer format only. They do not send task IDs, reference answers, graph data or oracle programs. The default older models are GPT-4o mini and Gemini 2.5 Flash; Gemini uses a 128-token thinking budget. No client output-token ceiling is set unless `--max-tokens` is supplied. Requests use separate contexts. `--task-id` and `--pair-id` are optional selectors; omit them to process all main tasks and all declared pairs in the source run. `--total-timeout-seconds` is unset by default. API/provider rate limits and request timeouts still apply.
 

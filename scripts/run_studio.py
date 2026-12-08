@@ -18,12 +18,9 @@ from urllib.parse import unquote, urlparse
 
 OPENAI_MODELS = {
     "gpt-4o-mini": (0.15, 0.60),
-    "gpt-5.5": (5.0, 30.0),
 }
 GEMINI_MODELS = {
-    "gemini-3.1-flash-lite": (0.25, 1.50),
-    "gemini-3-flash-preview": (0.50, 3.0),
-    "gemini-3.1-pro-preview": (2.0, 12.0),
+    "gemini-2.5-flash": (0.30, 2.50),
 }
 
 JUDGE_CONFIGS: dict[str, dict[str, Any]] = {
@@ -132,7 +129,7 @@ def _run_summary(path: Path) -> dict[str, Any]:
 
 def _provider_status() -> dict[str, Any]:
     openai_model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip()
-    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite").strip()
+    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
     return {
         "openai_configured": bool(os.environ.get("OPENAI_API_KEY", "").strip()),
         "gemini_configured": bool(
@@ -144,7 +141,7 @@ def _provider_status() -> dict[str, Any]:
             {
                 "provider": "gemini",
                 "id": model,
-                "label": f"{model} · {'paid' if model == 'gemini-3.1-pro-preview' else 'free tier if eligible'}",
+                "label": f"{model} · free tier if eligible",
                 "available": bool(
                     (
                         os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
@@ -558,7 +555,7 @@ class Handler(BaseHTTPRequestHandler):
                             )
                         )
                         if provider == "openai":
-                            max_tokens = 25_000 if model == "gpt-5.5" else 256
+                            max_tokens = 256
                             adapter = OpenAIResponsesAdapter(
                                 model=model,
                                 api_key=api_key,
@@ -580,7 +577,7 @@ class Handler(BaseHTTPRequestHandler):
                                 total_timeout_seconds=600,
                             ).metrics
                         else:
-                            max_tokens = 1024 if model.startswith("gemini-3") else 256
+                            max_tokens = 256
                             adapter = GeminiGenerateContentAdapter(
                                 model=model,
                                 api_key=api_key,

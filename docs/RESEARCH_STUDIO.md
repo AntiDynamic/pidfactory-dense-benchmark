@@ -92,10 +92,9 @@ difficulty ratings. The judge sample is generated offline on service startup;
 it does not require an AI provider key. Public cloud evaluation allows at most
 five tasks per request, with one question selected by default.
 
-OpenAI evaluation supports GPT-4o mini and GPT-5.5; OpenAI usage is paid.
-Gemini supports Gemini 3.1 Flash-Lite, Gemini 3 Flash Preview and Gemini 3.1
-Pro Preview. Gemini free-tier availability depends on model, project and
-quota; Gemini 3.1 Pro Preview is paid. Cloud requests send images and questions to the
+OpenAI evaluation supports GPT-4o mini; OpenAI usage is paid.
+Gemini supports Gemini 2.5 Flash. Free-tier availability depends on project and
+quota. Cloud requests send images and questions to the
 provider. Public run views expose questions and generated
 diagrams, while answer-bearing reports and private run files are not served.
 
