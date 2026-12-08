@@ -1,0 +1,263 @@
+{
+  "id": "multi_stage-880",
+  "pattern_id": "multi_stage",
+  "components": [
+    {
+      "id": "IN880",
+      "type": "inlet",
+      "tag": "IN-880",
+      "ports": [
+        {
+          "id": "IN880.out",
+          "component_id": "IN880",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "drawing boundary",
+      "attributes": {}
+    },
+    {
+      "id": "V881",
+      "type": "vessel",
+      "tag": "V-881",
+      "ports": [
+        {
+          "id": "V881.in",
+          "component_id": "V881",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "V881.out",
+          "component_id": "V881",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        },
+        {
+          "id": "V881.meas",
+          "component_id": "V881",
+          "role": "measurement",
+          "medium": "signal",
+          "side": "top",
+          "occupancy": 0
+        }
+      ],
+      "role": "buffer vessel",
+      "attributes": {}
+    },
+    {
+      "id": "P882",
+      "type": "pump",
+      "tag": "P-882",
+      "ports": [
+        {
+          "id": "P882.suction",
+          "component_id": "P882",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P882.discharge",
+          "component_id": "P882",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "transfer pump",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "V883",
+      "type": "vessel",
+      "tag": "V-883",
+      "ports": [
+        {
+          "id": "V883.in",
+          "component_id": "V883",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "V883.out",
+          "component_id": "V883",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "buffer vessel",
+      "attributes": {}
+    },
+    {
+      "id": "E884",
+      "type": "exchanger",
+      "tag": "E-884",
+      "ports": [
+        {
+          "id": "E884.in",
+          "component_id": "E884",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "E884.out",
+          "component_id": "E884",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "single-circuit schematic exchanger",
+      "attributes": {
+        "circuits": "1-simplified"
+      }
+    },
+    {
+      "id": "OUT885",
+      "type": "outlet",
+      "tag": "OUT-885",
+      "ports": [
+        {
+          "id": "OUT885.in",
+          "component_id": "OUT885",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        }
+      ],
+      "role": "drawing boundary",
+      "attributes": {}
+    }
+  ],
+  "junctions": [],
+  "connections": [
+    {
+      "id": "L001",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "IN880.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V881.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L002",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V881.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P882.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L003",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P882.discharge"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V883.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L004",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V883.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E884.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L005",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E884.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "OUT885.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    }
+  ],
+  "assumptions": [
+    "Synthetic multi-stage route for connectivity reasoning; not a process design.",
+    "The exchanger is the single simplified circuit defined by educational_synthetic_v1.",
+    "No operating state, duty, sizing, or actual flow is implied."
+  ],
+  "profile": "synthetic_schematic_v1",
+  "legend_version": "pidfactory-legend-1.0",
+  "layout_key": "base",
+  "metadata": {
+    "layout_hints": {
+      "IN880": [
+        80,
+        350
+      ],
+      "V881": [
+        245,
+        350
+      ],
+      "P882": [
+        420,
+        350
+      ],
+      "V883": [
+        590,
+        350
+      ],
+      "E884": [
+        760,
+        350
+      ],
+      "OUT885": [
+        960,
+        350
+      ]
+    },
+    "route_waypoints": {},
+    "crossing_ids": []
+  }
+}

@@ -1,0 +1,1678 @@
+{
+  "id": "industrial-dense-7156",
+  "pattern_id": "industrial_dense_v3",
+  "schema_version": "2.0",
+  "components": [
+    {
+      "id": "IN8998",
+      "type": "inlet",
+      "tag": "IN-8998",
+      "ports": [
+        {
+          "id": "IN8998.out",
+          "component_id": "IN8998",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "feed drawing boundary",
+      "attributes": {},
+      "width": null,
+      "height": null,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "V9353",
+      "type": "vessel",
+      "tag": "V-9353",
+      "ports": [
+        {
+          "id": "V9353.in",
+          "component_id": "V9353",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "V9353.out",
+          "component_id": "V9353",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "V9353.meas",
+          "component_id": "V9353",
+          "role": "measurement",
+          "medium": "signal",
+          "side": "top",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "feed vessel",
+      "attributes": {},
+      "width": 132.0,
+      "height": 92.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-VESSEL",
+          "source_port_id": "V9353.in",
+          "target_port_id": "V9353.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "C1403",
+      "type": "column",
+      "tag": "C-1403",
+      "ports": [
+        {
+          "id": "C1403.feed",
+          "component_id": "C1403",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "C1403.overhead",
+          "component_id": "C1403",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": -0.25,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "C1403.bottoms",
+          "component_id": "C1403",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.25,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "multi-nozzle separation column",
+      "attributes": {},
+      "width": 136.0,
+      "height": 264.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-COLUMN-OH",
+          "source_port_id": "C1403.feed",
+          "target_port_id": "C1403.overhead",
+          "medium": "process",
+          "circuit_id": "process"
+        },
+        {
+          "id": "T-7156-COLUMN-BTM",
+          "source_port_id": "C1403.feed",
+          "target_port_id": "C1403.bottoms",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "E6047",
+      "type": "exchanger",
+      "tag": "E-6047",
+      "ports": [
+        {
+          "id": "E6047.p_in",
+          "component_id": "E6047",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "E6047.p_out",
+          "component_id": "E6047",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "E6047.u_in",
+          "component_id": "E6047",
+          "role": "utility_in",
+          "medium": "utility",
+          "side": "bottom",
+          "offset": -0.25,
+          "circuit_id": "utility",
+          "occupancy": 0
+        },
+        {
+          "id": "E6047.u_out",
+          "component_id": "E6047",
+          "role": "utility_out",
+          "medium": "utility",
+          "side": "bottom",
+          "offset": 0.25,
+          "circuit_id": "utility",
+          "occupancy": 0
+        }
+      ],
+      "role": "two-circuit heat exchanger; process and utility paths remain isolated",
+      "attributes": {},
+      "width": 148.0,
+      "height": 86.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7176-HX-PROCESS",
+          "source_port_id": "E6047.p_in",
+          "target_port_id": "E6047.p_out",
+          "medium": "process",
+          "circuit_id": "process"
+        },
+        {
+          "id": "T-7176-HX-UTILITY",
+          "source_port_id": "E6047.u_in",
+          "target_port_id": "E6047.u_out",
+          "medium": "utility",
+          "circuit_id": "utility"
+        }
+      ]
+    },
+    {
+      "id": "XV5300",
+      "type": "valve",
+      "tag": "XV-5300",
+      "ports": [
+        {
+          "id": "XV5300.in",
+          "component_id": "XV5300",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "XV5300.out",
+          "component_id": "XV5300",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "bypass isolation valve",
+      "attributes": {},
+      "width": null,
+      "height": null,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7176-BYPASS",
+          "source_port_id": "XV5300.in",
+          "target_port_id": "XV5300.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "P7243",
+      "type": "pump",
+      "tag": "P-7243",
+      "ports": [
+        {
+          "id": "P7243.in",
+          "component_id": "P7243",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "P7243.out",
+          "component_id": "P7243",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "parallel transfer pump",
+      "attributes": {},
+      "width": 84.0,
+      "height": 62.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7196-P1",
+          "source_port_id": "P7243.in",
+          "target_port_id": "P7243.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "P8846",
+      "type": "pump",
+      "tag": "P-8846",
+      "ports": [
+        {
+          "id": "P8846.in",
+          "component_id": "P8846",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "P8846.out",
+          "component_id": "P8846",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "parallel transfer pump",
+      "attributes": {},
+      "width": 84.0,
+      "height": 62.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7196-P2",
+          "source_port_id": "P8846.in",
+          "target_port_id": "P8846.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "XV5472",
+      "type": "valve",
+      "tag": "XV-5472",
+      "ports": [
+        {
+          "id": "XV5472.in",
+          "component_id": "XV5472",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "XV5472.out",
+          "component_id": "XV5472",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "pump suction isolation valve",
+      "attributes": {},
+      "width": null,
+      "height": null,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7196-XV1",
+          "source_port_id": "XV5472.in",
+          "target_port_id": "XV5472.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "XV9277",
+      "type": "valve",
+      "tag": "XV-9277",
+      "ports": [
+        {
+          "id": "XV9277.in",
+          "component_id": "XV9277",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "XV9277.out",
+          "component_id": "XV9277",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "pump suction isolation valve",
+      "attributes": {},
+      "width": null,
+      "height": null,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7196-XV2",
+          "source_port_id": "XV9277.in",
+          "target_port_id": "XV9277.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "CV3245",
+      "type": "control_valve",
+      "tag": "CV-3245",
+      "ports": [
+        {
+          "id": "CV3245.in",
+          "component_id": "CV3245",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "CV3245.out",
+          "component_id": "CV3245",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "CV3245.signal",
+          "component_id": "CV3245",
+          "role": "signal_in",
+          "medium": "signal",
+          "side": "top",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "process control valve",
+      "attributes": {},
+      "width": 84.0,
+      "height": 54.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-CVMAIN",
+          "source_port_id": "CV3245.in",
+          "target_port_id": "CV3245.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "CV2437",
+      "type": "control_valve",
+      "tag": "CV-2437",
+      "ports": [
+        {
+          "id": "CV2437.in",
+          "component_id": "CV2437",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "CV2437.out",
+          "component_id": "CV2437",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "CV2437.signal",
+          "component_id": "CV2437",
+          "role": "signal_in",
+          "medium": "signal",
+          "side": "top",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "shared downstream control valve",
+      "attributes": {},
+      "width": 84.0,
+      "height": 54.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-CVFINAL",
+          "source_port_id": "CV2437.in",
+          "target_port_id": "CV2437.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "OUT4016",
+      "type": "outlet",
+      "tag": "OUT-4016",
+      "ports": [
+        {
+          "id": "OUT4016.in",
+          "component_id": "OUT4016",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "product drawing boundary",
+      "attributes": {},
+      "width": null,
+      "height": null,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "V9924",
+      "type": "vessel",
+      "tag": "V-9924",
+      "ports": [
+        {
+          "id": "V9924.in",
+          "component_id": "V9924",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "V9924.out",
+          "component_id": "V9924",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "V9924.meas",
+          "component_id": "V9924",
+          "role": "measurement",
+          "medium": "signal",
+          "side": "top",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "bottoms receiver vessel",
+      "attributes": {},
+      "width": 126.0,
+      "height": 88.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-VBTM",
+          "source_port_id": "V9924.in",
+          "target_port_id": "V9924.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "P8667",
+      "type": "pump",
+      "tag": "P-8667",
+      "ports": [
+        {
+          "id": "P8667.in",
+          "component_id": "P8667",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "P8667.out",
+          "component_id": "P8667",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "bottoms transfer pump",
+      "attributes": {},
+      "width": null,
+      "height": null,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-PBTM",
+          "source_port_id": "P8667.in",
+          "target_port_id": "P8667.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "OUT2735",
+      "type": "outlet",
+      "tag": "OUT-2735",
+      "ports": [
+        {
+          "id": "OUT2735.in",
+          "component_id": "OUT2735",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        }
+      ],
+      "role": "bottoms drawing boundary",
+      "attributes": {},
+      "width": null,
+      "height": null,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "CV2309",
+      "type": "control_valve",
+      "tag": "CV-2309",
+      "ports": [
+        {
+          "id": "CV2309.in",
+          "component_id": "CV2309",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "CV2309.out",
+          "component_id": "CV2309",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "CV2309.signal",
+          "component_id": "CV2309",
+          "role": "signal_in",
+          "medium": "signal",
+          "side": "top",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "bottoms control valve",
+      "attributes": {},
+      "width": 84.0,
+      "height": 54.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-CVBTM",
+          "source_port_id": "CV2309.in",
+          "target_port_id": "CV2309.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "E1623",
+      "type": "exchanger",
+      "tag": "E-1623",
+      "ports": [
+        {
+          "id": "E1623.p_in",
+          "component_id": "E1623",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "E1623.p_out",
+          "component_id": "E1623",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "E1623.u_in",
+          "component_id": "E1623",
+          "role": "utility_in",
+          "medium": "utility",
+          "side": "bottom",
+          "offset": -0.25,
+          "circuit_id": "utility",
+          "occupancy": 0
+        },
+        {
+          "id": "E1623.u_out",
+          "component_id": "E1623",
+          "role": "utility_out",
+          "medium": "utility",
+          "side": "bottom",
+          "offset": 0.25,
+          "circuit_id": "utility",
+          "occupancy": 0
+        }
+      ],
+      "role": "two-circuit bottoms exchanger",
+      "attributes": {},
+      "width": 148.0,
+      "height": 86.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-HX-BTM-P",
+          "source_port_id": "E1623.p_in",
+          "target_port_id": "E1623.p_out",
+          "medium": "process",
+          "circuit_id": "process"
+        },
+        {
+          "id": "T-7156-HX-BTM-U",
+          "source_port_id": "E1623.u_in",
+          "target_port_id": "E1623.u_out",
+          "medium": "utility",
+          "circuit_id": "utility"
+        }
+      ]
+    },
+    {
+      "id": "V6473",
+      "type": "vessel",
+      "tag": "V-6473",
+      "ports": [
+        {
+          "id": "V6473.in",
+          "component_id": "V6473",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "V6473.out",
+          "component_id": "V6473",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": "process",
+          "occupancy": 1
+        },
+        {
+          "id": "V6473.meas",
+          "component_id": "V6473",
+          "role": "measurement",
+          "medium": "signal",
+          "side": "top",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "overhead receiver vessel",
+      "attributes": {},
+      "width": 126.0,
+      "height": 88.0,
+      "orientation": 0,
+      "internal_transitions": [
+        {
+          "id": "T-7156-VOH",
+          "source_port_id": "V6473.in",
+          "target_port_id": "V6473.out",
+          "medium": "process",
+          "circuit_id": "process"
+        }
+      ]
+    },
+    {
+      "id": "PT2620",
+      "type": "pressure_transmitter",
+      "tag": "PT-2620",
+      "ports": [
+        {
+          "id": "PT2620.meas",
+          "component_id": "PT2620",
+          "role": "measurement",
+          "medium": "signal",
+          "side": "bottom",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        },
+        {
+          "id": "PT2620.out",
+          "component_id": "PT2620",
+          "role": "signal_out",
+          "medium": "signal",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "pressure transmitter",
+      "attributes": {},
+      "width": 62.0,
+      "height": 48.0,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "PIC4966",
+      "type": "controller",
+      "tag": "PIC-4966",
+      "ports": [
+        {
+          "id": "PIC4966.in",
+          "component_id": "PIC4966",
+          "role": "signal_in",
+          "medium": "signal",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        },
+        {
+          "id": "PIC4966.out",
+          "component_id": "PIC4966",
+          "role": "signal_out",
+          "medium": "signal",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "indicating controller",
+      "attributes": {},
+      "width": 72.0,
+      "height": 48.0,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "PT6931",
+      "type": "pressure_transmitter",
+      "tag": "PT-6931",
+      "ports": [
+        {
+          "id": "PT6931.meas",
+          "component_id": "PT6931",
+          "role": "measurement",
+          "medium": "signal",
+          "side": "bottom",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        },
+        {
+          "id": "PT6931.out",
+          "component_id": "PT6931",
+          "role": "signal_out",
+          "medium": "signal",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "pressure transmitter",
+      "attributes": {},
+      "width": 62.0,
+      "height": 48.0,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "PIC2220",
+      "type": "controller",
+      "tag": "PIC-2220",
+      "ports": [
+        {
+          "id": "PIC2220.in",
+          "component_id": "PIC2220",
+          "role": "signal_in",
+          "medium": "signal",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        },
+        {
+          "id": "PIC2220.out",
+          "component_id": "PIC2220",
+          "role": "signal_out",
+          "medium": "signal",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "indicating controller",
+      "attributes": {},
+      "width": 72.0,
+      "height": 48.0,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "PT6502",
+      "type": "pressure_transmitter",
+      "tag": "PT-6502",
+      "ports": [
+        {
+          "id": "PT6502.meas",
+          "component_id": "PT6502",
+          "role": "measurement",
+          "medium": "signal",
+          "side": "bottom",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        },
+        {
+          "id": "PT6502.out",
+          "component_id": "PT6502",
+          "role": "signal_out",
+          "medium": "signal",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "pressure transmitter",
+      "attributes": {},
+      "width": 62.0,
+      "height": 48.0,
+      "orientation": 0,
+      "internal_transitions": []
+    },
+    {
+      "id": "PIC1826",
+      "type": "controller",
+      "tag": "PIC-1826",
+      "ports": [
+        {
+          "id": "PIC1826.in",
+          "component_id": "PIC1826",
+          "role": "signal_in",
+          "medium": "signal",
+          "side": "left",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        },
+        {
+          "id": "PIC1826.out",
+          "component_id": "PIC1826",
+          "role": "signal_out",
+          "medium": "signal",
+          "side": "right",
+          "offset": 0.0,
+          "circuit_id": null,
+          "occupancy": 1
+        }
+      ],
+      "role": "indicating controller",
+      "attributes": {},
+      "width": 72.0,
+      "height": 48.0,
+      "orientation": 0,
+      "internal_transitions": []
+    }
+  ],
+  "junctions": [
+    {
+      "id": "J7176-HX-IN",
+      "tag": "M-1025",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "J7176-HX-OUT",
+      "tag": "M-7811",
+      "kind": "merge",
+      "medium": "process"
+    },
+    {
+      "id": "J7196-PS",
+      "tag": "M-5980",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "J7196-PD",
+      "tag": "M-3073",
+      "kind": "merge",
+      "medium": "process"
+    }
+  ],
+  "connections": [
+    {
+      "id": "L-7156-01",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "IN8998.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V9353.in"
+      },
+      "design_direction": true,
+      "service": "feed"
+    },
+    {
+      "id": "L-7156-02",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V9353.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "C1403.feed"
+      },
+      "design_direction": true,
+      "service": "feed"
+    },
+    {
+      "id": "L-7176-HX-A",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "J7176-HX-IN"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E6047.p_in"
+      },
+      "design_direction": true,
+      "service": "exchanger process circuit"
+    },
+    {
+      "id": "L-7176-BP-A",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "J7176-HX-IN"
+      },
+      "target": {
+        "kind": "port",
+        "id": "XV5300.in"
+      },
+      "design_direction": true,
+      "service": "process bypass"
+    },
+    {
+      "id": "L-7176-BP-B",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "XV5300.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "J7176-HX-OUT"
+      },
+      "design_direction": true,
+      "service": "process bypass"
+    },
+    {
+      "id": "L-7196-P1-A",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "J7196-PS"
+      },
+      "target": {
+        "kind": "port",
+        "id": "XV5472.in"
+      },
+      "design_direction": true,
+      "service": "parallel pump suction"
+    },
+    {
+      "id": "L-7196-P1-B",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "XV5472.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P7243.in"
+      },
+      "design_direction": true,
+      "service": "parallel pump discharge"
+    },
+    {
+      "id": "L-7196-P1-C",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P7243.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "J7196-PD"
+      },
+      "design_direction": true,
+      "service": "parallel pump discharge"
+    },
+    {
+      "id": "L-7196-P2-A",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "J7196-PS"
+      },
+      "target": {
+        "kind": "port",
+        "id": "XV9277.in"
+      },
+      "design_direction": true,
+      "service": "parallel pump suction"
+    },
+    {
+      "id": "L-7196-P2-B",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "XV9277.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P8846.in"
+      },
+      "design_direction": true,
+      "service": "parallel pump discharge"
+    },
+    {
+      "id": "L-7196-P2-C",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P8846.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "J7196-PD"
+      },
+      "design_direction": true,
+      "service": "parallel pump discharge"
+    },
+    {
+      "id": "L-7156-COL-OH",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "C1403.overhead"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "J7176-HX-IN"
+      },
+      "design_direction": true,
+      "service": "column overhead to exchanger region"
+    },
+    {
+      "id": "L-7156-HX-TO-VOH",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E6047.p_out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V6473.in"
+      },
+      "design_direction": true,
+      "service": "overhead receiver inlet"
+    },
+    {
+      "id": "L-7156-CV-TO-HX-MERGE",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "CV3245.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "J7176-HX-OUT"
+      },
+      "design_direction": true,
+      "service": "exchanger train"
+    },
+    {
+      "id": "L-7156-MERGE-TO-PUMPS",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "J7176-HX-OUT"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "J7196-PS"
+      },
+      "design_direction": true,
+      "service": "overhead product to parallel pump header"
+    },
+    {
+      "id": "L-7156-PUMPS-TO-CV",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "J7196-PD"
+      },
+      "target": {
+        "kind": "port",
+        "id": "CV2437.in"
+      },
+      "design_direction": true,
+      "service": "shared product header"
+    },
+    {
+      "id": "L-7156-CV-OUT",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "CV2437.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "OUT4016.in"
+      },
+      "design_direction": true,
+      "service": "product outlet"
+    },
+    {
+      "id": "L-7156-COL-BTM",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "C1403.bottoms"
+      },
+      "target": {
+        "kind": "port",
+        "id": "V9924.in"
+      },
+      "design_direction": true,
+      "service": "column bottoms"
+    },
+    {
+      "id": "L-7156-BTM-V-HX",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V9924.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E1623.p_in"
+      },
+      "design_direction": true,
+      "service": "bottoms transfer"
+    },
+    {
+      "id": "L-7156-BTM-HX-CV",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E1623.p_out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "CV2309.in"
+      },
+      "design_direction": true,
+      "service": "bottoms control section"
+    },
+    {
+      "id": "L-7156-BTM-CV-PUMP",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "CV2309.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P8667.in"
+      },
+      "design_direction": true,
+      "service": "controlled bottoms"
+    },
+    {
+      "id": "L-7156-BTM-PUMP-OUT",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P8667.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "OUT2735.in"
+      },
+      "design_direction": true,
+      "service": "bottoms product"
+    },
+    {
+      "id": "L-7156-VOH-TO-CV",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "V6473.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "CV3245.in"
+      },
+      "design_direction": true,
+      "service": "overhead receiver outlet"
+    },
+    {
+      "id": "M-7156-1",
+      "kind": "measurement_link",
+      "source": {
+        "kind": "port",
+        "id": "V9353.meas"
+      },
+      "target": {
+        "kind": "port",
+        "id": "PT2620.meas"
+      },
+      "design_direction": false,
+      "service": "measurement"
+    },
+    {
+      "id": "S-7156-1-A",
+      "kind": "control_signal",
+      "source": {
+        "kind": "port",
+        "id": "PT2620.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "PIC4966.in"
+      },
+      "design_direction": true,
+      "service": "measurement signal"
+    },
+    {
+      "id": "S-7156-1-B",
+      "kind": "control_signal",
+      "source": {
+        "kind": "port",
+        "id": "PIC4966.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "CV3245.signal"
+      },
+      "design_direction": true,
+      "service": "control signal"
+    },
+    {
+      "id": "M-7156-2",
+      "kind": "measurement_link",
+      "source": {
+        "kind": "port",
+        "id": "V9924.meas"
+      },
+      "target": {
+        "kind": "port",
+        "id": "PT6931.meas"
+      },
+      "design_direction": false,
+      "service": "measurement"
+    },
+    {
+      "id": "S-7156-2-A",
+      "kind": "control_signal",
+      "source": {
+        "kind": "port",
+        "id": "PT6931.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "PIC2220.in"
+      },
+      "design_direction": true,
+      "service": "measurement signal"
+    },
+    {
+      "id": "S-7156-2-B",
+      "kind": "control_signal",
+      "source": {
+        "kind": "port",
+        "id": "PIC2220.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "CV2309.signal"
+      },
+      "design_direction": true,
+      "service": "control signal"
+    },
+    {
+      "id": "M-7156-3",
+      "kind": "measurement_link",
+      "source": {
+        "kind": "port",
+        "id": "V6473.meas"
+      },
+      "target": {
+        "kind": "port",
+        "id": "PT6502.meas"
+      },
+      "design_direction": false,
+      "service": "measurement"
+    },
+    {
+      "id": "S-7156-3-A",
+      "kind": "control_signal",
+      "source": {
+        "kind": "port",
+        "id": "PT6502.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "PIC1826.in"
+      },
+      "design_direction": true,
+      "service": "measurement signal"
+    },
+    {
+      "id": "S-7156-3-B",
+      "kind": "control_signal",
+      "source": {
+        "kind": "port",
+        "id": "PIC1826.out"
+      },
+      "target": {
+        "kind": "port",
+        "id": "CV2437.signal"
+      },
+      "design_direction": true,
+      "service": "control signal"
+    }
+  ],
+  "assumptions": [
+    "Original synthetic P&ID-inspired benchmark schematic; not a plant design.",
+    "Solid process lines encode declared port-to-port design connectivity only.",
+    "The exchanger process and utility circuits are independent unless a typed utility line connects them.",
+    "Process route questions use explicit port transitions and never traverse measurement or control lines.",
+    "Symbols and line conventions are simplified educational graphics, not standards certification."
+  ],
+  "profile": "synthetic_schematic_v1",
+  "legend_version": "pidfactory-legend-1.0",
+  "layout_key": "base",
+  "metadata": {
+    "grammar_profile": "industrial_dense_v3",
+    "layout_engine": "functional_regions_v1",
+    "region_names": [
+      "separation",
+      "heat_exchange",
+      "parallel_pumps",
+      "bottoms_transfer",
+      "instrumentation"
+    ],
+    "region_bounds": {
+      "separation": [
+        40,
+        365,
+        760,
+        840
+      ],
+      "heat_exchange": [
+        820,
+        360,
+        1370,
+        760
+      ],
+      "parallel_pumps": [
+        1390,
+        355,
+        1970,
+        740
+      ],
+      "bottoms_transfer": [
+        800,
+        710,
+        1780,
+        930
+      ],
+      "instrumentation": [
+        300,
+        100,
+        2000,
+        1100
+      ]
+    },
+    "layout_hints": {
+      "C1403": [
+        590,
+        585
+      ],
+      "CV3245": [
+        1405,
+        465
+      ],
+      "CV2437": [
+        2135,
+        535
+      ],
+      "CV2309": [
+        1450,
+        820
+      ],
+      "E6047": [
+        1080,
+        465
+      ],
+      "E1623": [
+        1220,
+        820
+      ],
+      "IN8998": [
+        110,
+        585
+      ],
+      "J7176-HX-IN": [
+        895,
+        535
+      ],
+      "J7176-HX-OUT": [
+        1275,
+        535
+      ],
+      "J7196-PD": [
+        1900,
+        535
+      ],
+      "J7196-PS": [
+        1450,
+        535
+      ],
+      "OUT4016": [
+        2350,
+        535
+      ],
+      "OUT2735": [
+        1900,
+        820
+      ],
+      "P7243": [
+        1725,
+        435
+      ],
+      "P8846": [
+        1725,
+        635
+      ],
+      "P8667": [
+        1630,
+        820
+      ],
+      "PIC4966": [
+        1015,
+        245
+      ],
+      "PIC2220": [
+        1175,
+        1075
+      ],
+      "PIC1826": [
+        2015,
+        245
+      ],
+      "PT2620": [
+        850,
+        245
+      ],
+      "PT6931": [
+        1010,
+        1075
+      ],
+      "PT6502": [
+        1850,
+        245
+      ],
+      "V9353": [
+        315,
+        585
+      ],
+      "V9924": [
+        1000,
+        820
+      ],
+      "V6473": [
+        1380,
+        355
+      ],
+      "XV5300": [
+        1080,
+        650
+      ],
+      "XV5472": [
+        1580,
+        435
+      ],
+      "XV9277": [
+        1580,
+        635
+      ]
+    },
+    "route_waypoints": {},
+    "crossing_ids": [],
+    "functional_regions": [
+      "separation",
+      "heat_exchange",
+      "parallel_pumps",
+      "instrumentation"
+    ],
+    "parallel_pump_train_count": 2,
+    "topology_variation": "2 parallel pump trains; valved exchanger bypass; suction-side pump isolation; randomized control targets",
+    "tag_assignment_scheme": "type_prefix_random_suffix_all_profiles_v2",
+    "marker_label_scheme": "neutral_all_profiles_v2",
+    "rewrite_history": [],
+    "rewrite_rejected_attempts": [],
+    "rule_profile": "educational_synthetic_v1"
+  }
+}

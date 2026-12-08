@@ -1,0 +1,42 @@
+[
+  {
+    "case": "false_reference_01",
+    "image": "false_reference_01.png",
+    "request_id": "item-119230e38539d2ee2811",
+    "family_id": "shared_and_alternatives",
+    "question": "Is there a directed process-piping route from IN-1225 to OUT-2125?",
+    "reference_answer": false,
+    "qwen3_vl_2b_raw_answer": "```json\n{\"answer\": \"true\", \"confidence\": 1}\n```",
+    "qwen3_vl_4b_raw_answer": "{\n  \"answer\": true,\n  \"confidence\": 0.95\n}"
+  },
+  {
+    "case": "false_reference_02",
+    "image": "false_reference_02.png",
+    "request_id": "item-afd081a66a33e2286295",
+    "family_id": "alternative_with_combined_dependencies",
+    "question": "Is there a directed process-piping route from IN-1326 to OUT-2226?",
+    "reference_answer": false,
+    "qwen3_vl_2b_raw_answer": "```json\n{\"answer\": \"true\", \"confidence\": 1}\n```",
+    "qwen3_vl_4b_raw_answer": "{\n  \"answer\": true,\n  \"confidence\": 0.95\n}"
+  },
+  {
+    "case": "false_reference_03",
+    "image": "false_reference_03.png",
+    "request_id": "item-83c2a3f26299b6702332",
+    "family_id": "parallel_two",
+    "question": "Is there a directed process-piping route from IN-1124 to OUT-2024?",
+    "reference_answer": false,
+    "qwen3_vl_2b_raw_answer": "```json\n{\"answer\": \"true\", \"confidence\": 1}\n```",
+    "qwen3_vl_4b_raw_answer": "{\n  \"answer\": true,\n  \"confidence\": 0.95\n}"
+  },
+  {
+    "case": "false_reference_04",
+    "image": "false_reference_04.png",
+    "request_id": "item-ee76420182257fc77f4a",
+    "family_id": "series_two",
+    "question": "Is there a directed process-piping route from IN-1023 to OUT-1923?",
+    "reference_answer": false,
+    "qwen3_vl_2b_raw_answer": "{\"answer\": \"true\", \"confidence\": 1}",
+    "qwen3_vl_4b_raw_answer": "{\n  \"answer\": true,\n  \"confidence\": 0.95\n}"
+  }
+]

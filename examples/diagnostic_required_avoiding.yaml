@@ -1,0 +1,15 @@
+schema_version: "1.0"
+seed: 5042
+count: 2
+max_attempts: 160
+grammar_profile: diagnostic_v3
+families:
+  - branch
+  - bypass
+target_capabilities:
+  - constrained_reachability
+target_programs:
+  - reachable_requiring_avoiding
+rewrite_steps_min: 0
+rewrite_steps_max: 0
+max_components: 40

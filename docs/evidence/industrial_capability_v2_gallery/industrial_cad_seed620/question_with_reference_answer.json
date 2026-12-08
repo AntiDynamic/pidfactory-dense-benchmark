@@ -1,0 +1,56 @@
+{
+  "diagram_id": "industrial-dense-7156",
+  "question": "On a depicted process route from boundary IN-8998 to boundary OUT-4016 that passes through E-6047 and avoids P-7243, which control valve is connected to the controller receiving the measurement from the first vessel downstream of E-6047 on that route?",
+  "reference_answer": "CV-2437",
+  "answer_type": "tag",
+  "oracle_program": "port_aware_route_instrument_control_valve",
+  "oracle_arguments": {
+    "source_port_id": "IN8998.out",
+    "target_port_id": "OUT4016.in",
+    "required_ids": [
+      "E6047"
+    ],
+    "excluded_ids": [
+      "P7243"
+    ],
+    "vessel_after_id": "E6047"
+  },
+  "evidence_components": [
+    "C1403",
+    "CV2437",
+    "CV3245",
+    "E6047",
+    "IN8998",
+    "J7176-HX-IN",
+    "J7176-HX-OUT",
+    "J7196-PD",
+    "J7196-PS",
+    "OUT4016",
+    "P7243",
+    "P8846",
+    "PIC1826",
+    "PT6502",
+    "V6473",
+    "V9353",
+    "XV9277"
+  ],
+  "evidence_connections": [
+    "L-7156-01",
+    "L-7156-02",
+    "L-7156-COL-OH",
+    "L-7156-CV-OUT",
+    "L-7156-CV-TO-HX-MERGE",
+    "L-7156-HX-TO-VOH",
+    "L-7156-MERGE-TO-PUMPS",
+    "L-7156-PUMPS-TO-CV",
+    "L-7156-VOH-TO-CV",
+    "L-7176-HX-A",
+    "L-7196-P2-A",
+    "L-7196-P2-B",
+    "L-7196-P2-C",
+    "M-7156-3",
+    "S-7156-3-A",
+    "S-7156-3-B"
+  ],
+  "warning": "Reference answer is generated and independently recomputed; no model response was run."
+}

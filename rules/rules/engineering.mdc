@@ -1,0 +1,8 @@
+---
+description: Repository-wide Python engineering and GitHub workflow rules
+alwaysApply: true
+---
+
+Before editing, read root `AGENTS.md` and relevant `docs/` files. These are the canonical rules; this adapter is deliberately short to avoid drift.
+
+Always inspect the current worktree and issue context, define acceptance tests, make small typed/tested changes in an issue branch, run actual quality gates, review the diff, and use a PR rather than pushing directly to `main`. Remote writes, merges, deletes and deployments require explicit permission. No fabricated checks, approvals or CI status. Follow security boundaries and report remaining risks.

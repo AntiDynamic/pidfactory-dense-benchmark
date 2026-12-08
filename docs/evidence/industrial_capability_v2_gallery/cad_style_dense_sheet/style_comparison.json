@@ -1,0 +1,14 @@
+[
+  {
+    "diagram_id": "dense_process_sheet-6215",
+    "artifact_variant": "dense_process_sheet-6215",
+    "question": "On a directed process route from IN-2027 to OUT-5957 that passes through CV-4488 and avoids V-2958, V-6503, which control valve is connected through the measurement and control-signal lines to the vessel on that route?",
+    "reference_answer": "CV-8028",
+    "svg": "docs/evidence/industrial_capability_v2_gallery/cad_style_dense_sheet/diagrams/dense_process_sheet-6215.svg",
+    "png": "docs/evidence/industrial_capability_v2_gallery/cad_style_dense_sheet/diagrams/dense_process_sheet-6215.png",
+    "saved_svg_route_validation": "passed",
+    "saved_svg_visual_quality": "passed",
+    "saved_png_validation": "passed",
+    "source_svg": "docs/evidence/dense_process_sheet_cli_v2/diagrams/dense_process_sheet-6215.svg"
+  }
+]

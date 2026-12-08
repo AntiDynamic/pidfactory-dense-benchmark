@@ -1,0 +1,368 @@
+{
+  "accepted": true,
+  "complexity": {
+    "band": "hard",
+    "component_count": 33,
+    "connection_count": 48,
+    "crossing_count": 0,
+    "instrument_count": 12,
+    "junction_count": 8,
+    "label_density": 41,
+    "longest_path_truncated": true,
+    "longest_process_path_edges": 0,
+    "max_process_out_degree": 3,
+    "path_multiplicity": 6,
+    "path_multiplicity_truncated": false,
+    "process_edge_count": 39,
+    "route_length": 14582.0,
+    "score": 101,
+    "signal_edge_count": 9
+  },
+  "diagram_id": "dense_process_sheet-6215",
+  "layers": {
+    "geometry": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "components_within_canvas",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "labels_within_canvas",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "rendered=0 declared=0",
+          "name": "crossings_match_declaration",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "pattern declares no crossing markers",
+          "name": "crossing_markers_labeled",
+          "status": "skipped"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "svg_contains_all_tags",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "line_styles_distinguishable",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "markers=8 junctions=8",
+          "name": "junctions_have_markers",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "pattern declares no crossing markers",
+          "name": "crossing_markers_rendered",
+          "status": "skipped"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "svg_has_viewbox",
+          "status": "passed"
+        }
+      ],
+      "layer": "geometry",
+      "ok": true
+    },
+    "graph": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "",
+          "name": "unique_ids",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "unique_tags",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "unique_port_ids",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "no_dangling_endpoints",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "compatible_port_media",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "connection_port_roles_match_direction",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "measurement_link_is_vessel_to_pressure_transmitter",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "port_occupancy_matches_connections",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "junctions_are_referenced",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "components_on_process_network",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "process_components_connected",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "legend_declared",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "question_references_exist",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "question_scope_supported",
+          "status": "passed"
+        }
+      ],
+      "layer": "graph",
+      "ok": true
+    },
+    "image": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "",
+          "name": "png_decodes",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "expected=(2400, 1800) actual=(2400, 1800)",
+          "name": "png_expected_size",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "distinct=1809",
+          "name": "png_not_blank",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "raster_labels_in_frame",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "raster_labels_have_contrast",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "counts=[32257, 250, 2800] required=(True, True, True)",
+          "name": "raster_line_styles_distinguishable",
+          "status": "passed"
+        }
+      ],
+      "layer": "image",
+      "ok": true
+    },
+    "oracle": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "",
+          "name": "oracle_program_known",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "oracle_arguments_valid",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "recomputed='CV-8028' stored='CV-8028'",
+          "name": "oracle_answer_matches",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "recomputed=tag stored=tag",
+          "name": "oracle_answer_type_matches",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "program=route_instrument_control_valve_v2 family=instrument",
+          "name": "oracle_family_matches",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "accepted_answers_consistent",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "oracle_component_references_exist",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "oracle_edge_references_exist",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "oracle_evidence_declared",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "answer_type_declared",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "solution_grounded",
+          "status": "passed"
+        }
+      ],
+      "layer": "oracle",
+      "ok": true
+    },
+    "raster": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "overlap_pixels=0;labels=",
+          "name": "raster_text_route_clear",
+          "status": "passed"
+        }
+      ],
+      "layer": "raster",
+      "ok": true
+    },
+    "visual_quality": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "fatal=0 raw_box_contacts=0 authorized=70",
+          "name": "visual_quality_fatal_free",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "visual_quality_report_complete",
+          "status": "passed"
+        }
+      ],
+      "layer": "visual_quality",
+      "ok": true
+    }
+  },
+  "layout_diagnostics": {
+    "astar_expansions": 0,
+    "astar_fallbacks": [],
+    "candidate_evaluations": 1964,
+    "candidate_rejections": 10,
+    "hard_conflict_edges": [],
+    "label_conflicts": [],
+    "label_retries": 65,
+    "routing_work_units": 1964,
+    "stale_waypoints_discarded": []
+  },
+  "rewrite_history": [],
+  "rewrite_rejected_attempts": [],
+  "task": {
+    "checks": [
+      {
+        "code": "",
+        "detail": "",
+        "name": "question_nonempty",
+        "status": "passed"
+      },
+      {
+        "code": "",
+        "detail": "diagrams/dense_process_sheet-6215.png",
+        "name": "no_answer_in_filename",
+        "status": "passed"
+      },
+      {
+        "code": "",
+        "detail": "[]",
+        "name": "no_metadata_in_question",
+        "status": "passed"
+      },
+      {
+        "code": "",
+        "detail": "",
+        "name": "boolean_question_not_leading",
+        "status": "skipped"
+      },
+      {
+        "code": "",
+        "detail": "dense_process_sheet-6215|route_instrument_control_valve_v2|On a directed process route from IN-2027 to OUT-5957 that passes through CV-4488 and avoids V-2958, V-6503, which control valve is connected through the measurement and control-signal lines to the vessel on that route?",
+        "name": "not_near_duplicate",
+        "status": "passed"
+      }
+    ],
+    "layer": "task",
+    "ok": true
+  },
+  "task_id": "t-806a4cf5556b2e71"
+}

@@ -1,0 +1,52 @@
+{
+  "balance_families": true,
+  "count": 96,
+  "debug_overlays": false,
+  "families": [
+    "count",
+    "tag",
+    "direct",
+    "path",
+    "bypass",
+    "branch",
+    "instrument",
+    "control",
+    "crossing"
+  ],
+  "font_size": 14,
+  "grammar_profile": "diagnostic_v3",
+  "image_height": 1000,
+  "image_profile": "benchmark_clean",
+  "image_width": 1600,
+  "max_attempts": 3000,
+  "max_components": 40,
+  "output_dir": "runs/research_v4_common_candidate_replay_20261203",
+  "patterns": [
+    "transfer",
+    "split_merge",
+    "bypass",
+    "measurement_control",
+    "exchanger_bypass",
+    "crossing",
+    "multi_stage",
+    "parallel_equipment",
+    "serial_chain"
+  ],
+  "rewrite_operators": [
+    "insert_inline_isolation_valve",
+    "insert_measurement_association",
+    "insert_inline_control_valve",
+    "attach_control_loop",
+    "insert_valve_bypass",
+    "insert_equipment_stage"
+  ],
+  "rewrite_steps_max": 3,
+  "rewrite_steps_min": 0,
+  "schema_version": "1.0",
+  "seed": 20261204,
+  "svg_height": 750,
+  "svg_width": 1200,
+  "target_capabilities": [],
+  "target_path_lengths": [],
+  "target_programs": []
+}

@@ -1,0 +1,573 @@
+{
+  "answer_balance_per_level": {
+    "negative": 1,
+    "positive": 1
+  },
+  "by_level": {
+    "alternative_route_connectivity": {
+      "adjacency_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "directed_edge_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "image": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 0
+      },
+      "typed_graph_json": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      }
+    },
+    "direct_connectivity": {
+      "adjacency_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "directed_edge_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "image": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 0
+      },
+      "typed_graph_json": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      }
+    },
+    "four_hop_connectivity": {
+      "adjacency_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "directed_edge_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      },
+      "image": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 0
+      },
+      "typed_graph_json": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      }
+    },
+    "interacting_route_constraints": {
+      "adjacency_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "directed_edge_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "image": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 0
+      },
+      "typed_graph_json": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      }
+    },
+    "isolated_arrow_direction": {
+      "adjacency_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      },
+      "directed_edge_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      },
+      "image": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 0
+      },
+      "typed_graph_json": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      }
+    },
+    "two_hop_connectivity": {
+      "adjacency_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 1,
+        "strict_correct": 1
+      },
+      "directed_edge_list": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      },
+      "image": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 0
+      },
+      "typed_graph_json": {
+        "assigned": 2,
+        "semantic_answered": 2,
+        "semantic_correct": 2,
+        "strict_correct": 2
+      }
+    }
+  },
+  "by_representation": {
+    "adjacency_list": {
+      "assigned": 12,
+      "invalid_responses": 0,
+      "runtime_errors": 0,
+      "semantic_accuracy": 0.5833333333333334,
+      "semantic_answered": 12,
+      "semantic_correct": 7,
+      "semantic_response_distribution": {
+        "False": 11,
+        "True": 1
+      },
+      "strict_accuracy": 0.5833333333333334,
+      "strict_correct": 7,
+      "strict_valid": 12
+    },
+    "directed_edge_list": {
+      "assigned": 12,
+      "invalid_responses": 0,
+      "runtime_errors": 0,
+      "semantic_accuracy": 0.75,
+      "semantic_answered": 12,
+      "semantic_correct": 9,
+      "semantic_response_distribution": {
+        "False": 9,
+        "True": 3
+      },
+      "strict_accuracy": 0.75,
+      "strict_correct": 9,
+      "strict_valid": 12
+    },
+    "image": {
+      "assigned": 12,
+      "invalid_responses": 12,
+      "runtime_errors": 0,
+      "semantic_accuracy": 0.75,
+      "semantic_answered": 12,
+      "semantic_correct": 9,
+      "semantic_response_distribution": {
+        "False": 9,
+        "True": 3
+      },
+      "strict_accuracy": 0.0,
+      "strict_correct": 0,
+      "strict_valid": 0
+    },
+    "typed_graph_json": {
+      "assigned": 12,
+      "invalid_responses": 0,
+      "runtime_errors": 0,
+      "semantic_accuracy": 0.8333333333333334,
+      "semantic_answered": 12,
+      "semantic_correct": 10,
+      "semantic_response_distribution": {
+        "False": 8,
+        "True": 4
+      },
+      "strict_accuracy": 0.8333333333333334,
+      "strict_correct": 10,
+      "strict_valid": 12
+    }
+  },
+  "evidence_representations": [
+    "image",
+    "directed_edge_list",
+    "adjacency_list",
+    "typed_graph_json"
+  ],
+  "failure_cases": [
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": false,
+      "image": "images/d-75b299c299c44c.png",
+      "incorrect_representations": [
+        "image",
+        "directed_edge_list",
+        "adjacency_list",
+        "typed_graph_json"
+      ],
+      "level": "direct_connectivity",
+      "question": "Are IN-3685 and E-9072 joined directly by a process pipe?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-75b299c299c44c"
+    },
+    {
+      "all_representations_agree": false,
+      "all_representations_correct": false,
+      "image": "images/d-ff7df2da2f3749.png",
+      "incorrect_representations": [
+        "adjacency_list"
+      ],
+      "level": "two_hop_connectivity",
+      "question": "Following process-pipe arrows, can IN-9060 reach OUT-5418?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": true,
+        "image": true,
+        "typed_graph_json": true
+      },
+      "task_id": "d-ff7df2da2f3749"
+    },
+    {
+      "all_representations_agree": false,
+      "all_representations_correct": false,
+      "image": "images/d-c655478b11e748.png",
+      "incorrect_representations": [
+        "adjacency_list"
+      ],
+      "level": "four_hop_connectivity",
+      "question": "Following process-pipe arrows, can IN-9584 reach OUT-6664?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": true,
+        "image": true,
+        "typed_graph_json": true
+      },
+      "task_id": "d-c655478b11e748"
+    },
+    {
+      "all_representations_agree": false,
+      "all_representations_correct": false,
+      "image": "images/d-d422e63fef4f46.png",
+      "incorrect_representations": [
+        "image",
+        "directed_edge_list",
+        "adjacency_list"
+      ],
+      "level": "alternative_route_connectivity",
+      "question": "Is there a directed process route from IN-4032 to OUT-9648 that avoids P-8890?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": true
+      },
+      "task_id": "d-d422e63fef4f46"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": false,
+      "image": "images/d-4e52e441276947.png",
+      "incorrect_representations": [
+        "image",
+        "directed_edge_list",
+        "adjacency_list",
+        "typed_graph_json"
+      ],
+      "level": "interacting_route_constraints",
+      "question": "Does a directed process route from IN-9689 to OUT-4584 pass through E-8411 while avoiding both XV-6407 and XV-7246?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-4e52e441276947"
+    }
+  ],
+  "inference_metadata": {
+    "cuda": null,
+    "device_map": {
+      "": "cpu"
+    },
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 64
+    },
+    "gpu_devices": [],
+    "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+    "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "package_sha256": "ffc104730373fa76a1196339766648395f1145ab72cf5204d515b67be80e185a",
+    "precision": "float32",
+    "processor_max_pixels": 1048576,
+    "processor_min_pixels": 50176,
+    "quantization": null,
+    "runtime_device": "cpu",
+    "selection_contract": {
+      "level": null,
+      "limit": 48,
+      "representation": null,
+      "response_format": null,
+      "selected_request_ids_sha256": "b220d956a8c264ffc09b4d16ef62b9ae904003817a63fff7d4cc757a3d98f064"
+    },
+    "source_commit": "1be055a",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.1"
+  },
+  "levels": [
+    "isolated_arrow_direction",
+    "direct_connectivity",
+    "two_hop_connectivity",
+    "four_hop_connectivity",
+    "alternative_route_connectivity",
+    "interacting_route_constraints"
+  ],
+  "missing_count": 0,
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "note": "Only 2 graph tasks per level and one model; results are descriptive, highly uncertain and not an explanation of the earlier family-level response collapse. The owner key was joined locally after inference. CPU runtime and FP32 are not directly comparable with prior GPU runs.",
+  "overall": {
+    "semantic_answered": 48,
+    "semantic_correct": 35,
+    "strict_correct": 26,
+    "strict_valid": 36
+  },
+  "precision": "float32",
+  "raw_output_count": 48,
+  "request_count": 48,
+  "runtime_device": "cpu",
+  "scoring_contract": "strict response parser plus separately labeled explicit semantic normalization",
+  "status": "completed actual Qwen inference; exploratory CPU run",
+  "status_counts": {
+    "invalid_response": 12,
+    "ok": 36
+  },
+  "task_results": [
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": true,
+      "image": "images/d-ec45ddb9f31540.png",
+      "level": "isolated_arrow_direction",
+      "question": "Does the drawn process-pipe arrow point from XV-3365 toward OUT-7583?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": true,
+        "directed_edge_list": true,
+        "image": true,
+        "typed_graph_json": true
+      },
+      "task_id": "d-ec45ddb9f31540"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": true,
+      "image": "images/d-94457aaca5a84b.png",
+      "level": "isolated_arrow_direction",
+      "question": "Does the drawn process-pipe arrow point from OUT-9670 toward XV-2682?",
+      "reference_answer": false,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-94457aaca5a84b"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": false,
+      "image": "images/d-75b299c299c44c.png",
+      "level": "direct_connectivity",
+      "question": "Are IN-3685 and E-9072 joined directly by a process pipe?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-75b299c299c44c"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": true,
+      "image": "images/d-20f76f0da0d349.png",
+      "level": "direct_connectivity",
+      "question": "Are IN-9418 and OUT-9559 joined directly by a process pipe?",
+      "reference_answer": false,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-20f76f0da0d349"
+    },
+    {
+      "all_representations_agree": false,
+      "all_representations_correct": false,
+      "image": "images/d-ff7df2da2f3749.png",
+      "level": "two_hop_connectivity",
+      "question": "Following process-pipe arrows, can IN-9060 reach OUT-5418?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": true,
+        "image": true,
+        "typed_graph_json": true
+      },
+      "task_id": "d-ff7df2da2f3749"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": true,
+      "image": "images/d-328b1b1e5b9540.png",
+      "level": "two_hop_connectivity",
+      "question": "Following process-pipe arrows, can OUT-8239 reach IN-9851?",
+      "reference_answer": false,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-328b1b1e5b9540"
+    },
+    {
+      "all_representations_agree": false,
+      "all_representations_correct": false,
+      "image": "images/d-c655478b11e748.png",
+      "level": "four_hop_connectivity",
+      "question": "Following process-pipe arrows, can IN-9584 reach OUT-6664?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": true,
+        "image": true,
+        "typed_graph_json": true
+      },
+      "task_id": "d-c655478b11e748"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": true,
+      "image": "images/d-6cc5b90f1f2647.png",
+      "level": "four_hop_connectivity",
+      "question": "Following process-pipe arrows, can OUT-2107 reach IN-7669?",
+      "reference_answer": false,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-6cc5b90f1f2647"
+    },
+    {
+      "all_representations_agree": false,
+      "all_representations_correct": false,
+      "image": "images/d-d422e63fef4f46.png",
+      "level": "alternative_route_connectivity",
+      "question": "Is there a directed process route from IN-4032 to OUT-9648 that avoids P-8890?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": true
+      },
+      "task_id": "d-d422e63fef4f46"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": true,
+      "image": "images/d-c92b622dd40241.png",
+      "level": "alternative_route_connectivity",
+      "question": "Is there a directed process route from IN-6913 to OUT-2458 that avoids V-5935?",
+      "reference_answer": false,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-c92b622dd40241"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": false,
+      "image": "images/d-4e52e441276947.png",
+      "level": "interacting_route_constraints",
+      "question": "Does a directed process route from IN-9689 to OUT-4584 pass through E-8411 while avoiding both XV-6407 and XV-7246?",
+      "reference_answer": true,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-4e52e441276947"
+    },
+    {
+      "all_representations_agree": true,
+      "all_representations_correct": true,
+      "image": "images/d-ec175c7609e84f.png",
+      "level": "interacting_route_constraints",
+      "question": "Does a directed process route from IN-8826 to OUT-2982 pass through E-8220 while avoiding both XV-2425 and XV-9204?",
+      "reference_answer": false,
+      "semantic_predictions": {
+        "adjacency_list": false,
+        "directed_edge_list": false,
+        "image": false,
+        "typed_graph_json": false
+      },
+      "task_id": "d-ec175c7609e84f"
+    }
+  ],
+  "tasks_all_representations_agree": 9,
+  "tasks_all_representations_correct": 7,
+  "unique_task_count": 12
+}

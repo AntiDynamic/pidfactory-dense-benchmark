@@ -1,0 +1,8 @@
+<!doctype html><meta charset='utf-8'><title>Phi-3.5 Vision response examples</title><style>body{font:16px system-ui;max-width:1500px;margin:2rem auto}img{width:100%;border:1px solid #aaa}section{margin:3rem 0}</style><h1>Two observed Phi-3.5 Vision errors</h1><p>Exploratory examples from the image condition; these do not identify internal reasoning.</p><section><h2>False negative: reference TRUE, model FALSE</h2><p><b>Question:</b> Is there a directed process-piping route from IN-1326 to OUT-2226?</p><img src="phi_false_negative.png"><details><summary>Raw response</summary><pre>{
+  &quot;answer&quot;: false,
+  &quot;confidence&quot;: 1
+}</pre></details><p>Visible route directions appear to contradict the response; this is an author visual inspection, not an independent reconstruction.</p></section>
+<section><h2>False positive: reference FALSE, model TRUE</h2><p><b>Question:</b> Is there a directed process-piping route from IN-1124 to OUT-2024?</p><img src="phi_false_positive.png"><details><summary>Raw response</summary><pre>{
+  &quot;answer&quot;: true,
+  &quot;confidence&quot;: 1
+}</pre></details><p>Visible route directions appear to contradict the response; this is an author visual inspection, not an independent reconstruction.</p></section>

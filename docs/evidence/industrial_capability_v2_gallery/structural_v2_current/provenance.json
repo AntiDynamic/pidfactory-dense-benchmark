@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "9b2f97de8b808e2a8814bdd4730f61876c1de4d8",
+  "config_path": "examples/industrial_dense_v2.yaml",
+  "config_sha256": "f34d010c144e6d8cb649da0c44a7ba7303a6e9a15083622d9f7270c4460315c8",
+  "command": "uv run pidfactory generate --config examples/industrial_dense_v2.yaml --seed 620 --count 3 --max-attempts 36 --out docs/evidence/industrial_capability_v2_gallery/structural_v2_current",
+  "validation_command": "uv run pidfactory validate --run docs/evidence/industrial_capability_v2_gallery/structural_v2_current",
+  "saved_validation": "passed",
+  "counts": {
+    "accepted": 3,
+    "attempts": 4,
+    "boolean_answer_counts": {},
+    "boolean_quota_misses": {},
+    "boolean_quota_relaxed": {},
+    "capability_counts": {},
+    "complexity_bands": {
+      "hard": 3
+    },
+    "crossing_reconciliations": {
+      "unchanged": 3
+    },
+    "family_counts": {
+      "instrument": 3
+    },
+    "layout_keys": {
+      "base": 3
+    },
+    "max_attempts": 36,
+    "pattern_counts": {
+      "industrial_dense_v2": 3
+    },
+    "reject_reason_counts": {
+      "layout_infeasible": 1
+    },
+    "rejected": 1,
+    "rewrite_operator_counts": {},
+    "rewrite_step_counts": {
+      "0": 3
+    }
+  },
+  "saved_visual_quality": {
+    "authorized_port_contacts": 150,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 3,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  },
+  "component_counts": [
+    23,
+    23,
+    23
+  ],
+  "typed_topology_class_count": 2,
+  "graph_files": [
+    "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/graphs/industrial-dense-1390.json",
+    "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/graphs/industrial-dense-3107.json",
+    "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/graphs/industrial-dense-8574.json"
+  ],
+  "image_files": [
+    "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/diagrams/industrial-dense-1390.png",
+    "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/diagrams/industrial-dense-3107.png",
+    "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/diagrams/industrial-dense-8574.png"
+  ],
+  "model_inference": "not run",
+  "notes": [
+    "Small fixed-seed generation probe; 3/4 is not a general acceptance-rate estimate.",
+    "Two accepted typed topologies differ by open versus valved exchanger bypass; all use two parallel pump trains."
+  ]
+}

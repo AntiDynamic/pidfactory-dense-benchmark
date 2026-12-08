@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "3a743f15c1586d87133e71e744e209d000a702fa10cb5fd1c5954cdf886212a5",
+    "semantic_hash_recomputed": "3a743f15c1586d87133e71e744e209d000a702fa10cb5fd1c5954cdf886212a5"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 0,
+  "run_dir_name": "structural_v2_current",
+  "tasks_checked": 3
+}

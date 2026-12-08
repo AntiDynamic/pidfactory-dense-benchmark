@@ -1,0 +1,599 @@
+{
+  "accepted_cases": 12,
+  "architectures": [
+    "parallel_headers",
+    "dual_feed_groups",
+    "dual_product_groups"
+  ],
+  "dataset_id": "industrial_scale_gallery_v1",
+  "difficulty_bands": [
+    {
+      "accepted_component_counts": [
+        26,
+        27,
+        27
+      ],
+      "band": "D1",
+      "requested_components": 26
+    },
+    {
+      "accepted_component_counts": [
+        52,
+        53,
+        53
+      ],
+      "band": "D2",
+      "requested_components": 52
+    },
+    {
+      "accepted_component_counts": [
+        98,
+        99,
+        99
+      ],
+      "band": "D3",
+      "requested_components": 98
+    },
+    {
+      "accepted_component_counts": [
+        158,
+        159,
+        159
+      ],
+      "band": "D4",
+      "requested_components": 158
+    }
+  ],
+  "full_validation_acceptance": "12/12 planned cases",
+  "limitations": [
+    "These are synthetic process schematics, not operational plant P&IDs.",
+    "The scale grammar currently uses repeated process lanes and shared headers.",
+    "The industrial CAD profile is an engineering-inspired renderer, not a standards implementation.",
+    "Difficulty bands describe construction scale, not measured model difficulty.",
+    "The listed acceptance rate applies only to the declared 12-case seed and architecture matrix."
+  ],
+  "planned_cases": 12,
+  "profile": "industrial_scale_v1",
+  "records": [
+    {
+      "answer_type": "boolean",
+      "architecture": "parallel_headers",
+      "component_count": 26,
+      "components_by_type": {
+        "control_valve": 3,
+        "controller": 3,
+        "exchanger": 4,
+        "inlet": 1,
+        "outlet": 1,
+        "pressure_transmitter": 3,
+        "pump": 4,
+        "valve": 3,
+        "vessel": 4
+      },
+      "connection_count": 36,
+      "connections_by_type": {
+        "control_signal": 6,
+        "measurement_link": 3,
+        "process_pipe": 27,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D1",
+      "generation_seconds": 1.469,
+      "graph": "graphs/a24e57efa06215a4.json",
+      "graph_sha256": "2afb0442d3351b4bcf3cf6183092145fca50c334543978460b6f1044d17c7b9c",
+      "junction_count": 6,
+      "png": "images/a24e57efa06215a4.png",
+      "png_sha256": "09e640505000ffb8631f407acf19dd1fb663d903a75cb9bc4c84fc1cded37819",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "a24e57efa06215a4",
+      "seed": 31415,
+      "svg": "diagrams/a24e57efa06215a4.svg",
+      "svg_sha256": "a9da09239ad119773f2ad65e96f79cfbddc571b7e6931e2c32250e6163f103aa",
+      "validation": "validation/a24e57efa06215a4.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_feed_groups",
+      "component_count": 27,
+      "components_by_type": {
+        "control_valve": 3,
+        "controller": 3,
+        "exchanger": 4,
+        "inlet": 2,
+        "outlet": 1,
+        "pressure_transmitter": 3,
+        "pump": 4,
+        "valve": 3,
+        "vessel": 4
+      },
+      "connection_count": 36,
+      "connections_by_type": {
+        "control_signal": 6,
+        "measurement_link": 3,
+        "process_pipe": 27,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D1",
+      "generation_seconds": 1.388,
+      "graph": "graphs/dfd6b510daf0c7e9.json",
+      "graph_sha256": "f5945b88c8775d96ffdc5cf0584432bbff28b9a29090da3a593a4730dd19ac25",
+      "junction_count": 6,
+      "png": "images/dfd6b510daf0c7e9.png",
+      "png_sha256": "122c6720c09266f6f7850ce2cff52ed1914e54fc24a77ad356570f85d2eed5a4",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "dfd6b510daf0c7e9",
+      "seed": 31512,
+      "svg": "diagrams/dfd6b510daf0c7e9.svg",
+      "svg_sha256": "ec3f857616963187ccad1079b3f18aa288f2a22c46984e9fa71f8898bb7f913b",
+      "validation": "validation/dfd6b510daf0c7e9.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_product_groups",
+      "component_count": 27,
+      "components_by_type": {
+        "control_valve": 3,
+        "controller": 3,
+        "exchanger": 4,
+        "inlet": 1,
+        "outlet": 2,
+        "pressure_transmitter": 3,
+        "pump": 4,
+        "valve": 3,
+        "vessel": 4
+      },
+      "connection_count": 36,
+      "connections_by_type": {
+        "control_signal": 6,
+        "measurement_link": 3,
+        "process_pipe": 27,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D1",
+      "generation_seconds": 1.375,
+      "graph": "graphs/14e455084ebcf241.json",
+      "graph_sha256": "63af4491599de22627b3771322873c9486e280fc3ce955bad7d7a7167a4f14e8",
+      "junction_count": 6,
+      "png": "images/14e455084ebcf241.png",
+      "png_sha256": "7e0d116da0631f4c171c92c493b530756301599772420aa452e6292d9e59824b",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "14e455084ebcf241",
+      "seed": 31609,
+      "svg": "diagrams/14e455084ebcf241.svg",
+      "svg_sha256": "0115c09afadd6abc345ed327f30a3a1ea25d426521ad769751aa831eb17e73cf",
+      "validation": "validation/14e455084ebcf241.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "parallel_headers",
+      "component_count": 52,
+      "components_by_type": {
+        "control_valve": 8,
+        "controller": 5,
+        "exchanger": 8,
+        "inlet": 1,
+        "outlet": 1,
+        "pressure_transmitter": 5,
+        "pump": 8,
+        "valve": 8,
+        "vessel": 8
+      },
+      "connection_count": 70,
+      "connections_by_type": {
+        "control_signal": 10,
+        "measurement_link": 5,
+        "process_pipe": 55,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D2",
+      "generation_seconds": 1.878,
+      "graph": "graphs/c7dd6e15937ea4fe.json",
+      "graph_sha256": "553191e3e10befbc2f40e68c106aeb910fbe6dbc1add7e1d4a824cbaaa75aca3",
+      "junction_count": 10,
+      "png": "images/c7dd6e15937ea4fe.png",
+      "png_sha256": "cdc454b4317715bb15664f695c62998a856d26ad8eb20b005eb0f0cb45f7feb4",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "c7dd6e15937ea4fe",
+      "seed": 32424,
+      "svg": "diagrams/c7dd6e15937ea4fe.svg",
+      "svg_sha256": "7673d2bbde874b4d8bf207872618568e82a8c402c8dd9eef1c97d07ec1dd1cd9",
+      "validation": "validation/c7dd6e15937ea4fe.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_feed_groups",
+      "component_count": 53,
+      "components_by_type": {
+        "control_valve": 8,
+        "controller": 5,
+        "exchanger": 8,
+        "inlet": 2,
+        "outlet": 1,
+        "pressure_transmitter": 5,
+        "pump": 8,
+        "valve": 8,
+        "vessel": 8
+      },
+      "connection_count": 70,
+      "connections_by_type": {
+        "control_signal": 10,
+        "measurement_link": 5,
+        "process_pipe": 55,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D2",
+      "generation_seconds": 1.921,
+      "graph": "graphs/256cf7afa92385ca.json",
+      "graph_sha256": "aa8603ff1351eb95852e73d23c9d0b3680e793d5b21b456ed08ad019ef3fc1ad",
+      "junction_count": 10,
+      "png": "images/256cf7afa92385ca.png",
+      "png_sha256": "1aebd62e8c158e209ba7dd361501a377bc971c462f5035eac7031aecb815c80d",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "256cf7afa92385ca",
+      "seed": 32521,
+      "svg": "diagrams/256cf7afa92385ca.svg",
+      "svg_sha256": "62b21fc3b71800711543aae35ae5ed4988ba6c4b1ec4eb54cd2c13ebbf0cd110",
+      "validation": "validation/256cf7afa92385ca.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_product_groups",
+      "component_count": 53,
+      "components_by_type": {
+        "control_valve": 8,
+        "controller": 5,
+        "exchanger": 8,
+        "inlet": 1,
+        "outlet": 2,
+        "pressure_transmitter": 5,
+        "pump": 8,
+        "valve": 8,
+        "vessel": 8
+      },
+      "connection_count": 70,
+      "connections_by_type": {
+        "control_signal": 10,
+        "measurement_link": 5,
+        "process_pipe": 55,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D2",
+      "generation_seconds": 1.908,
+      "graph": "graphs/2c27829256aaf2df.json",
+      "graph_sha256": "7057156b1bf47bb1e00c0acce939048998586206594757fbe0b4d9caaf54c005",
+      "junction_count": 10,
+      "png": "images/2c27829256aaf2df.png",
+      "png_sha256": "90151e28edb9fcd7f653ced4a0aa2a96626d9b448f34b75fd7bcb2b8a785074b",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "2c27829256aaf2df",
+      "seed": 32618,
+      "svg": "diagrams/2c27829256aaf2df.svg",
+      "svg_sha256": "b66a7d2ae0be4987252f2f79e932dbe03b881bcd85ff0f38127e5b8ae254b9bf",
+      "validation": "validation/2c27829256aaf2df.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "parallel_headers",
+      "component_count": 98,
+      "components_by_type": {
+        "control_valve": 16,
+        "controller": 8,
+        "exchanger": 16,
+        "inlet": 1,
+        "outlet": 1,
+        "pressure_transmitter": 8,
+        "pump": 16,
+        "valve": 16,
+        "vessel": 16
+      },
+      "connection_count": 128,
+      "connections_by_type": {
+        "control_signal": 16,
+        "measurement_link": 8,
+        "process_pipe": 104,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D3",
+      "generation_seconds": 3.9,
+      "graph": "graphs/d270f7f8df204e56.json",
+      "graph_sha256": "95f339cd4be6b570c37af845efe857316a4da1bbea81eec81a95cb0b89a26b10",
+      "junction_count": 16,
+      "png": "images/d270f7f8df204e56.png",
+      "png_sha256": "30ac58960d8795cba31d1d5258718980d695804888e4553aed632e9c9714191d",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "d270f7f8df204e56",
+      "seed": 33433,
+      "svg": "diagrams/d270f7f8df204e56.svg",
+      "svg_sha256": "c4fe75fae05815040cc7820e86060a0084ddb22b07f1d455b54a576b47c64c42",
+      "validation": "validation/d270f7f8df204e56.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_feed_groups",
+      "component_count": 99,
+      "components_by_type": {
+        "control_valve": 16,
+        "controller": 8,
+        "exchanger": 16,
+        "inlet": 2,
+        "outlet": 1,
+        "pressure_transmitter": 8,
+        "pump": 16,
+        "valve": 16,
+        "vessel": 16
+      },
+      "connection_count": 128,
+      "connections_by_type": {
+        "control_signal": 16,
+        "measurement_link": 8,
+        "process_pipe": 104,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D3",
+      "generation_seconds": 4.056,
+      "graph": "graphs/75a2a7fcef33b545.json",
+      "graph_sha256": "1cfcdcde9119941f8b42d9b407c086c994a4899824cc7155b3069f15cfd73e4e",
+      "junction_count": 16,
+      "png": "images/75a2a7fcef33b545.png",
+      "png_sha256": "61f100957cdf911a8c0811536c13cc16695ab9452ad87cc7832923e1f8801b0c",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "75a2a7fcef33b545",
+      "seed": 33530,
+      "svg": "diagrams/75a2a7fcef33b545.svg",
+      "svg_sha256": "5244d68cc3750102f028d07457183d00d98f74e6e93dc9c1c758d2f4e756f24a",
+      "validation": "validation/75a2a7fcef33b545.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_product_groups",
+      "component_count": 99,
+      "components_by_type": {
+        "control_valve": 16,
+        "controller": 8,
+        "exchanger": 16,
+        "inlet": 1,
+        "outlet": 2,
+        "pressure_transmitter": 8,
+        "pump": 16,
+        "valve": 16,
+        "vessel": 16
+      },
+      "connection_count": 128,
+      "connections_by_type": {
+        "control_signal": 16,
+        "measurement_link": 8,
+        "process_pipe": 104,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D3",
+      "generation_seconds": 4.039,
+      "graph": "graphs/1b1ec66e63524974.json",
+      "graph_sha256": "6f224ecda24b3a6ceecb85be6d5da5bfd679ec4dac8f9d4dfdf8d2cd8e787396",
+      "junction_count": 16,
+      "png": "images/1b1ec66e63524974.png",
+      "png_sha256": "04dfe8589e443cd1b7fba468f3e12adb6e4fa0a0f389a7bff39be8f4d264ac0a",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "1b1ec66e63524974",
+      "seed": 33627,
+      "svg": "diagrams/1b1ec66e63524974.svg",
+      "svg_sha256": "d7e8d8154b3194d1f7f504499277ef3e037ab13c8f11bf54c24ed2445768c99a",
+      "validation": "validation/1b1ec66e63524974.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "parallel_headers",
+      "component_count": 158,
+      "components_by_type": {
+        "control_valve": 26,
+        "controller": 12,
+        "exchanger": 27,
+        "inlet": 1,
+        "outlet": 1,
+        "pressure_transmitter": 12,
+        "pump": 26,
+        "valve": 26,
+        "vessel": 27
+      },
+      "connection_count": 204,
+      "connections_by_type": {
+        "control_signal": 24,
+        "measurement_link": 12,
+        "process_pipe": 168,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D4",
+      "generation_seconds": 8.483,
+      "graph": "graphs/a45fd0c0e02350be.json",
+      "graph_sha256": "ae0a6eab3c7ef8f38ea24cdb02a60f1ee9920228b81282e96922b3f77836ef6c",
+      "junction_count": 24,
+      "png": "images/a45fd0c0e02350be.png",
+      "png_sha256": "e07433e141b90ec8beab17b60f0c0a20ae610625c6ef0947f576ca6e09cf7a9b",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "a45fd0c0e02350be",
+      "seed": 34442,
+      "svg": "diagrams/a45fd0c0e02350be.svg",
+      "svg_sha256": "4510a5cec3f22c4b27574637316aa253b11f1e9b3f700824c4c6558400f13820",
+      "validation": "validation/a45fd0c0e02350be.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_feed_groups",
+      "component_count": 159,
+      "components_by_type": {
+        "control_valve": 26,
+        "controller": 12,
+        "exchanger": 27,
+        "inlet": 2,
+        "outlet": 1,
+        "pressure_transmitter": 12,
+        "pump": 26,
+        "valve": 26,
+        "vessel": 27
+      },
+      "connection_count": 204,
+      "connections_by_type": {
+        "control_signal": 24,
+        "measurement_link": 12,
+        "process_pipe": 168,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D4",
+      "generation_seconds": 8.326,
+      "graph": "graphs/dc989f997fd5c131.json",
+      "graph_sha256": "8a2e65f96793e132d9e69030e1b57b02d36a04f5a0ddc8df839330a1e6533ac0",
+      "junction_count": 24,
+      "png": "images/dc989f997fd5c131.png",
+      "png_sha256": "614e630bbc18a3ed10f42e754f2dd8ccefaf5308e5c251738183cc44b4739664",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "dc989f997fd5c131",
+      "seed": 34539,
+      "svg": "diagrams/dc989f997fd5c131.svg",
+      "svg_sha256": "1f5788f3bc2d86103a00d26fa2f578c046628d0a828eb43053c508778fb0f397",
+      "validation": "validation/dc989f997fd5c131.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "answer_type": "boolean",
+      "architecture": "dual_product_groups",
+      "component_count": 159,
+      "components_by_type": {
+        "control_valve": 26,
+        "controller": 12,
+        "exchanger": 27,
+        "inlet": 1,
+        "outlet": 2,
+        "pressure_transmitter": 12,
+        "pump": 26,
+        "valve": 26,
+        "vessel": 27
+      },
+      "connection_count": 204,
+      "connections_by_type": {
+        "control_signal": 24,
+        "measurement_link": 12,
+        "process_pipe": 168,
+        "utility_pipe": 0
+      },
+      "difficulty_band": "D4",
+      "generation_seconds": 8.279,
+      "graph": "graphs/5f04ffb310ff15c5.json",
+      "graph_sha256": "5884ae04ef24edf29e3633d683632bf150ce939b21768c91ad36a55be562d11a",
+      "junction_count": 24,
+      "png": "images/5f04ffb310ff15c5.png",
+      "png_sha256": "88bb61d54cc68fbc4e89154350dfa41de29db97e235ee2b6b83a9e1575fc223a",
+      "question_program": "multi_constraint_route_exists",
+      "request_id": "5f04ffb310ff15c5",
+      "seed": 34636,
+      "svg": "diagrams/5f04ffb310ff15c5.svg",
+      "svg_sha256": "ff26762bce0ebb6ba5c2c4c91e461d7de8a4f3f7ac1cbc72f2e890ec68db621a",
+      "validation": "validation/5f04ffb310ff15c5.json",
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    }
+  ],
+  "render_profile": "industrial_cad",
+  "seed": 31415,
+  "total_generation_seconds": 50.174,
+  "typed_topology_classes": 12,
+  "validation_layers": [
+    "graph",
+    "oracle",
+    "geometry",
+    "image",
+    "visual_quality",
+    "raster"
+  ]
+}

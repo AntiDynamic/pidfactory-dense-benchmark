@@ -1,0 +1,1 @@
+{"attempt": 1, "detail": "base:no_applicable_question_family;alt-a:no_applicable_question_family;alt-b:no_applicable_question_family;alt-c:no_applicable_question_family", "diagram": "parallel_equipment-2533", "pattern": "parallel_equipment", "reason": "layout_infeasible", "requested_capability": "compositional_logic"}

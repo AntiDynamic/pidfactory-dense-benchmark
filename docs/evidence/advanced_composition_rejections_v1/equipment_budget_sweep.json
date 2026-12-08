@@ -1,0 +1,88 @@
+{
+  "description": "Seeded contract-driven process networks with exact route counts, randomized equipment identifiers, a negative constrained-route question and same-image single-exclusion positive controls.",
+  "records": [],
+  "rejected_layout_candidates": [
+    {
+      "conflicting_edges": [
+        "L007"
+      ],
+      "crossings": [
+        {
+          "edge_ids": [
+            "L004",
+            "L007"
+          ],
+          "id": "X@414,593.5",
+          "point": [
+            414.0,
+            593.5
+          ]
+        }
+      ],
+      "reason": "router produced hard segment-contact conflicts",
+      "seed": 516,
+      "status": "rejected"
+    },
+    {
+      "reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "requested": {
+        "equipment_count": [
+          24,
+          28
+        ],
+        "route_count": 8
+      },
+      "seed": 710,
+      "status": "rejected"
+    },
+    {
+      "reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "requested": {
+        "equipment_count": [
+          24,
+          30
+        ],
+        "route_count": 9
+      },
+      "seed": 711,
+      "status": "rejected"
+    },
+    {
+      "reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "requested": {
+        "equipment_count": [
+          30,
+          34
+        ],
+        "route_count": 8
+      },
+      "seed": 712,
+      "status": "rejected"
+    },
+    {
+      "reason": "ValueError: no route set satisfies the interacting-constraint contract: need distinct required-route violations for each exclusion, and an exclusion-free route that omits the required component",
+      "requested": {
+        "equipment_count": [
+          20,
+          24
+        ],
+        "route_count": 9
+      },
+      "seed": 713,
+      "status": "rejected"
+    }
+  ],
+  "rejected_request_count": 4,
+  "render": {
+    "font_size": 26,
+    "png_height_policy": "preserve expanded logical canvas aspect ratio",
+    "png_width": 5000,
+    "svg_canvas": [
+      5000,
+      1000
+    ]
+  },
+  "schema_version": "advanced-composition-showcase-v2",
+  "status": "no_valid_candidates",
+  "topology_class_count": 0
+}

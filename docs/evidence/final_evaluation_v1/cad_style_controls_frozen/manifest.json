@@ -1,0 +1,57 @@
+{
+  "acceptance_fraction": 0.6875,
+  "accepted_capability_counts": {
+    "branch_reasoning": 2,
+    "constrained_reachability": 3,
+    "crossing_junction_discrimination": 1,
+    "direct_connectivity": 2,
+    "directional_reasoning": 1,
+    "symbol_recognition": 2
+  },
+  "accepted_family_count": 11,
+  "accepted_pattern_counts": {
+    "bypass": 1,
+    "exchanger_bypass": 3,
+    "parallel_equipment": 2,
+    "serial_chain": 2,
+    "split_merge": 2,
+    "transfer": 1
+  },
+  "accepted_request_count": 22,
+  "accepted_unique_source_graph_hashes": 11,
+  "candidate_count": 16,
+  "candidate_exact_typed_topology_classes": 12,
+  "dataset_version": "cad-style-controls-v1",
+  "limitations": [
+    "The candidate list is a deterministic complexity/pattern-stratified sample, not a random sample of all generated diagrams.",
+    "Each family compares two renderings of the same saved graph and question; these are not independent structures.",
+    "The source dataset passed hash checks, while exact rerender replay under the current working tree differs from its historical renderer version.",
+    "No model inference or human review is included."
+  ],
+  "median_runtime_seconds_per_accepted_family": 1.5144225300027756,
+  "model_facing_allowlist": [
+    "README.md",
+    "manifest.json",
+    "requests.jsonl",
+    "responses_template.jsonl",
+    "images/*.png"
+  ],
+  "non_model_facing_analysis": [
+    "family map",
+    "rejection records",
+    "contact sheet",
+    "SVG artifacts"
+  ],
+  "rejected_count": 5,
+  "rejection_code_counts": {
+    "canvas_clipping": 4,
+    "undeclared_crossing": 1,
+    "unrelated_edge_contact": 1
+  },
+  "requests_sha256": "6c1bd430460492a4d161d2b02894ea3bcf5a551782712f6d7ef133feb7065afb",
+  "schema_version": "pidfactory-style-control-v1",
+  "seed": 771203,
+  "source_dataset": "docs/evidence/research_v4_common_development_20261203",
+  "status": "validated appearance-control candidate package; not model-evaluated",
+  "total_candidate_runtime_seconds": 23.274
+}

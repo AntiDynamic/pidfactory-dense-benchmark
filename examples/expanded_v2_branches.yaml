@@ -1,0 +1,12 @@
+schema_version: "1.0"
+grammar_profile: expanded_v2
+seed: 22
+count: 1
+max_attempts: 40
+patterns:
+  - parallel_equipment
+families:
+  - branch
+rewrite_steps_min: 0
+rewrite_steps_max: 0
+max_components: 16

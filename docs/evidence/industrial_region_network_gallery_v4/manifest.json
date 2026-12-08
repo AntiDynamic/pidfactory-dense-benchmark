@@ -1,0 +1,188 @@
+{
+  "accepted": 5,
+  "profile": "industrial_region_network_v2",
+  "records": [
+    {
+      "architecture": "separation_recovery",
+      "branch_counts": [
+        2,
+        3
+      ],
+      "component_count": 25,
+      "connection_count": 48,
+      "cross_region_bypasses": 0,
+      "id": "2cfbcd495840c667",
+      "instrument_chains": 2,
+      "junction_count": 18,
+      "mesh_links": 0,
+      "paths": {
+        "graph": "graphs/2cfbcd495840c667.json",
+        "png": "images/2cfbcd495840c667.png",
+        "svg": "diagrams/2cfbcd495840c667.svg",
+        "validation": "validation/2cfbcd495840c667.json"
+      },
+      "png_sha256": "aab1b5562f9d11a89d6baf501f7e1aeb1d95e542aff83c0cb416f373107e3d06",
+      "question": "Does any directed process-piping route from IN-4713 to OUT-1370 pass through VE-1726 while avoiding CO-2708?",
+      "regions": 2,
+      "runtime_seconds": 2.439,
+      "seed": 20261205,
+      "svg_sha256": "bb4a01c3a24c7aa46785dde008f997f7d8fc6808ee9c976ec8d208cf9ad03620",
+      "target_components": 25,
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "architecture": "pump_distribution",
+      "branch_counts": [
+        3,
+        2
+      ],
+      "component_count": 25,
+      "connection_count": 45,
+      "cross_region_bypasses": 0,
+      "id": "149049ad9f577cdd",
+      "instrument_chains": 2,
+      "junction_count": 16,
+      "mesh_links": 0,
+      "paths": {
+        "graph": "graphs/149049ad9f577cdd.json",
+        "png": "images/149049ad9f577cdd.png",
+        "svg": "diagrams/149049ad9f577cdd.svg",
+        "validation": "validation/149049ad9f577cdd.json"
+      },
+      "png_sha256": "e9417c168300bcf1414502c480ec6eca0226adcfc5351a202d6ffd7f981feec3",
+      "question": "Does any directed process-piping route from IN-6782 to OUT-1640 pass through VE-4991 while avoiding CO-9040?",
+      "regions": 2,
+      "runtime_seconds": 2.202,
+      "seed": 20261306,
+      "svg_sha256": "b50e5ce094897794229ff14b2cfe010320f88b7dfddbff7de946cc2ee34b77ed",
+      "target_components": 25,
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "architecture": "heat_recovery",
+      "branch_counts": [
+        3,
+        2
+      ],
+      "component_count": 25,
+      "connection_count": 48,
+      "cross_region_bypasses": 0,
+      "id": "4a9949b32bb86baa",
+      "instrument_chains": 2,
+      "junction_count": 18,
+      "mesh_links": 0,
+      "paths": {
+        "graph": "graphs/4a9949b32bb86baa.json",
+        "png": "images/4a9949b32bb86baa.png",
+        "svg": "diagrams/4a9949b32bb86baa.svg",
+        "validation": "validation/4a9949b32bb86baa.json"
+      },
+      "png_sha256": "873ec60a5c5704bdcbb9d795f1f0963663bd86da5077b878b79d454ee72499c9",
+      "question": "Does any directed process-piping route from IN-4282 to OUT-9638 pass through VE-4780 while avoiding CO-8746?",
+      "regions": 2,
+      "runtime_seconds": 2.084,
+      "seed": 20261407,
+      "svg_sha256": "720b683c3512332466b52e1e1ffc78dbb0b9a7138cc1b218a4813e80c1c00115",
+      "target_components": 25,
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "architecture": "interconnected_regions",
+      "branch_counts": [
+        2,
+        4,
+        2
+      ],
+      "component_count": 25,
+      "connection_count": 64,
+      "cross_region_bypasses": 1,
+      "id": "b1d3aeb86cd665db",
+      "instrument_chains": 2,
+      "junction_count": 31,
+      "mesh_links": 1,
+      "paths": {
+        "graph": "graphs/b1d3aeb86cd665db.json",
+        "png": "images/b1d3aeb86cd665db.png",
+        "svg": "diagrams/b1d3aeb86cd665db.svg",
+        "validation": "validation/b1d3aeb86cd665db.json"
+      },
+      "png_sha256": "447fc8880c51f26d42b613a3ea613eb101630877f8b10d8b161e7099d13450eb",
+      "question": "Does any directed process-piping route from IN-6671 to OUT-1776 pass through VE-8829 while avoiding CO-6988?",
+      "regions": 3,
+      "runtime_seconds": 3.09,
+      "seed": 20261508,
+      "svg_sha256": "1157b1b55584d471bcb657d78120b9cafa3e7ceccce2700ad8b31956b1a3a195",
+      "target_components": 25,
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    },
+    {
+      "architecture": "interconnected_regions",
+      "branch_counts": [
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "component_count": 100,
+      "connection_count": 162,
+      "cross_region_bypasses": 1,
+      "id": "d40ebace6e8188fa",
+      "instrument_chains": 6,
+      "junction_count": 45,
+      "mesh_links": 2,
+      "paths": {
+        "graph": "graphs/d40ebace6e8188fa.json",
+        "png": "images/d40ebace6e8188fa.png",
+        "svg": "diagrams/d40ebace6e8188fa.svg",
+        "validation": "validation/d40ebace6e8188fa.json"
+      },
+      "png_sha256": "050d5a5a4ebd05528c43e7e4a2852368199403de0dc4fa3f43daa93618222107",
+      "question": "Does any directed process-piping route from IN-6503 to OUT-7874 pass through VE-6262 while avoiding CO-6707?",
+      "regions": 5,
+      "runtime_seconds": 5.057,
+      "seed": 20261710,
+      "svg_sha256": "7b18fcab3b3b48f3c53225d8dc89813c45bb3242717d1cb6d6570db2ad371580",
+      "target_components": 100,
+      "validation_layers": {
+        "geometry": true,
+        "graph": true,
+        "image": true,
+        "oracle": true,
+        "raster": true,
+        "visual_quality": true
+      }
+    }
+  ],
+  "requested": 6,
+  "revision": "branch-merge-mesh-v2",
+  "seed_base": 20261205
+}

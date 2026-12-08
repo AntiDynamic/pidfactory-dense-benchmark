@@ -1,0 +1,20 @@
+Selected lines from runs/m19_local_smoke_v2/llama-server.log
+
+0.00.187.003 I cmn common_param: - Vulkan0 : Intel(R) Iris(R) Xe Graphics (8034 MiB, 7376 MiB free)
+0.01.887.238 I load_tensors: offloaded 29/29 layers to GPU
+0.01.887.247 I load_tensors: Vulkan0 model buffer size = 1050.43 MiB
+0.02.656.801 I llama_kv_cache: Vulkan0 KV buffer size = 224.00 MiB
+0.02.722.120 I sched_reserve: Vulkan0 compute buffer size = 86.02 MiB
+0.03.841.699 I mtmd_backends: using Vulkan0 backend
+0.03.968.106 I mtmd_context: Vulkan0 compute buffer size = 355.55 MiB
+0.03.968.116 I mtmd_context: CPU compute buffer size = 24.93 MiB
+0.03.968.126 I srv load_model: loaded multimodal model, '...mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf'
+0.04.717.746 D image_tokens->nx = 50
+0.04.717.763 D image_tokens->ny = 31
+0.29.254.997 I decoding image batch 1/1, n_tokens_batch = 1550
+
+Interpretation:
+- Model layer and multimodal backend use Vulkan0; all 29 text model layers were offloaded.
+- The multimodal runtime also allocates a CPU compute buffer. Logs do not prove that every vision or inference operation executes on GPU.
+- GPU activity counters were sampled by Windows separately; aggregate engine activity is not a normalized whole-device utilization percentage.
+- This excerpt is a compact transcription of the source log; the source log SHA-256 is recorded in docs/LOCAL_VLM_EVALUATION.md.

@@ -1,0 +1,401 @@
+{
+  "seed": 23,
+  "report_type": "exact synthetic heuristic calculation; no model predictions",
+  "real_model_predictions_available": false,
+  "families": [
+    {
+      "family_id": "series_two",
+      "dependency_specification": "(A AND B)",
+      "state_count": 4,
+      "answer_vector": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "baselines": {
+        "always_false": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "always_true": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25
+        },
+        "majority_answer": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "inspect_A_only": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "inspect_B_only": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "forward_count_at_least_1": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 0.5
+        },
+        "forward_count_at_least_2": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "family_id": "parallel_two",
+      "dependency_specification": "(A OR B)",
+      "state_count": 4,
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "baselines": {
+        "always_false": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25
+        },
+        "always_true": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "majority_answer": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "inspect_A_only": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "inspect_B_only": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "forward_count_at_least_1": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "forward_count_at_least_2": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 0.5
+        }
+      }
+    },
+    {
+      "family_id": "shared_and_alternatives",
+      "dependency_specification": "(A AND (B OR C))",
+      "state_count": 8,
+      "answer_vector": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "baselines": {
+        "always_false": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "always_true": {
+          "correct": 3,
+          "total": 8,
+          "accuracy": 0.375
+        },
+        "majority_answer": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "inspect_A_only": {
+          "correct": 7,
+          "total": 8,
+          "accuracy": 0.875
+        },
+        "inspect_B_only": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "inspect_C_only": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "forward_count_at_least_1": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5
+        },
+        "forward_count_at_least_2": {
+          "correct": 7,
+          "total": 8,
+          "accuracy": 0.875
+        },
+        "forward_count_at_least_3": {
+          "correct": 6,
+          "total": 8,
+          "accuracy": 0.75
+        }
+      }
+    },
+    {
+      "family_id": "alternative_with_combined_dependencies",
+      "dependency_specification": "(A OR (B AND C))",
+      "state_count": 8,
+      "answer_vector": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "baselines": {
+        "always_false": {
+          "correct": 3,
+          "total": 8,
+          "accuracy": 0.375
+        },
+        "always_true": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "majority_answer": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "inspect_A_only": {
+          "correct": 7,
+          "total": 8,
+          "accuracy": 0.875
+        },
+        "inspect_B_only": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "inspect_C_only": {
+          "correct": 5,
+          "total": 8,
+          "accuracy": 0.625
+        },
+        "forward_count_at_least_1": {
+          "correct": 6,
+          "total": 8,
+          "accuracy": 0.75
+        },
+        "forward_count_at_least_2": {
+          "correct": 7,
+          "total": 8,
+          "accuracy": 0.875
+        },
+        "forward_count_at_least_3": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5
+        }
+      }
+    }
+  ],
+  "synthetic_prediction_fixtures": [
+    {
+      "fixture": "inspect_A_only",
+      "predictions_are_synthetic": true,
+      "item_accuracy": 0.875,
+      "complete_family_correct": false,
+      "variable_sensitivity": {
+        "A": {
+          "pivotal_contexts": 3,
+          "pivotal_both_correct": 3,
+          "pivotal_accuracy": 1.0,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_both_correct": 0,
+          "answer_preserving_strict_accuracy": 0.0,
+          "answer_preserving_raw_consistent": 0,
+          "answer_preserving_consistency": 0.0
+        },
+        "B": {
+          "pivotal_contexts": 1,
+          "pivotal_both_correct": 0,
+          "pivotal_accuracy": 0.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_both_correct": 3,
+          "answer_preserving_strict_accuracy": 1.0,
+          "answer_preserving_raw_consistent": 3,
+          "answer_preserving_consistency": 1.0
+        },
+        "C": {
+          "pivotal_contexts": 1,
+          "pivotal_both_correct": 0,
+          "pivotal_accuracy": 0.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_both_correct": 3,
+          "answer_preserving_strict_accuracy": 1.0,
+          "answer_preserving_raw_consistent": 3,
+          "answer_preserving_consistency": 1.0
+        }
+      },
+      "closest_heuristics": [
+        {
+          "strategy": "inspect_A_only",
+          "hamming_distance": 0
+        },
+        {
+          "strategy": "forward_count_at_least_2",
+          "hamming_distance": 2
+        },
+        {
+          "strategy": "forward_count_at_least_1",
+          "hamming_distance": 3
+        },
+        {
+          "strategy": "forward_count_at_least_3",
+          "hamming_distance": 3
+        },
+        {
+          "strategy": "always_false",
+          "hamming_distance": 4
+        },
+        {
+          "strategy": "always_true",
+          "hamming_distance": 4
+        },
+        {
+          "strategy": "inspect_B_only",
+          "hamming_distance": 4
+        },
+        {
+          "strategy": "inspect_C_only",
+          "hamming_distance": 4
+        },
+        {
+          "strategy": "majority_answer",
+          "hamming_distance": 4
+        }
+      ]
+    },
+    {
+      "fixture": "oracle_vector_with_one_error_at_all_enabled",
+      "predictions_are_synthetic": true,
+      "item_accuracy": 0.875,
+      "complete_family_correct": false,
+      "variable_sensitivity": {
+        "A": {
+          "pivotal_contexts": 3,
+          "pivotal_both_correct": 2,
+          "pivotal_accuracy": 0.6666666666666666,
+          "answer_preserving_contexts": 1,
+          "answer_preserving_both_correct": 1,
+          "answer_preserving_strict_accuracy": 1.0,
+          "answer_preserving_raw_consistent": 1,
+          "answer_preserving_consistency": 1.0
+        },
+        "B": {
+          "pivotal_contexts": 1,
+          "pivotal_both_correct": 1,
+          "pivotal_accuracy": 1.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_both_correct": 2,
+          "answer_preserving_strict_accuracy": 0.6666666666666666,
+          "answer_preserving_raw_consistent": 2,
+          "answer_preserving_consistency": 0.6666666666666666
+        },
+        "C": {
+          "pivotal_contexts": 1,
+          "pivotal_both_correct": 1,
+          "pivotal_accuracy": 1.0,
+          "answer_preserving_contexts": 3,
+          "answer_preserving_both_correct": 2,
+          "answer_preserving_strict_accuracy": 0.6666666666666666,
+          "answer_preserving_raw_consistent": 2,
+          "answer_preserving_consistency": 0.6666666666666666
+        }
+      },
+      "closest_heuristics": [
+        {
+          "strategy": "always_false",
+          "hamming_distance": 2
+        },
+        {
+          "strategy": "forward_count_at_least_2",
+          "hamming_distance": 2
+        },
+        {
+          "strategy": "inspect_A_only",
+          "hamming_distance": 2
+        },
+        {
+          "strategy": "majority_answer",
+          "hamming_distance": 2
+        },
+        {
+          "strategy": "forward_count_at_least_3",
+          "hamming_distance": 3
+        },
+        {
+          "strategy": "inspect_B_only",
+          "hamming_distance": 4
+        },
+        {
+          "strategy": "inspect_C_only",
+          "hamming_distance": 4
+        },
+        {
+          "strategy": "forward_count_at_least_1",
+          "hamming_distance": 5
+        },
+        {
+          "strategy": "always_true",
+          "hamming_distance": 6
+        }
+      ]
+    }
+  ],
+  "current_prototype_observation": {
+    "family_id": "shared_and_alternatives",
+    "state_count": 8,
+    "single_variable_A_baseline": {
+      "correct": 7,
+      "total": 8,
+      "accuracy": 0.875
+    },
+    "count_at_least_two_baseline": {
+      "correct": 7,
+      "total": 8,
+      "accuracy": 0.875
+    },
+    "interpretation": "An individual accuracy of 87.5% is achievable by simple state-only rules; complete-family and context-specific metrics are needed to distinguish them."
+  },
+  "limitations": [
+    "These are deterministic baselines over intervention states, not observed model behavior.",
+    "The state bits represent declared edge-direction settings; they are not shown to a model.",
+    "No independent training or test split is involved in these exact strategy calculations."
+  ]
+}

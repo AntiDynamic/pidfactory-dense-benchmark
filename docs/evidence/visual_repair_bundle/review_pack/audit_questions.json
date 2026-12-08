@@ -1,0 +1,1405 @@
+[
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "bypass-4891",
+    "graph_hash": "960d6ff7f3695a4ba9f8dcbb09a0688cfb660ef54320fdf4937c6e1a57fff8d9",
+    "image_ref": "diagrams/bypass-4891.png",
+    "oracle_arguments": {
+      "avoid_id": "XV4893",
+      "source_id": "IN4891",
+      "target_id": "OUT4895"
+    },
+    "oracle_edge_ids": [
+      "L002"
+    ],
+    "oracle_program": "exists_path_avoiding",
+    "overlay_ref": "overlays/t-7856c1ce4b41432c.png",
+    "pair_id": "pair-topology-001",
+    "pair_type": "topology_counterfactual",
+    "png_hash": "8b77603a6ba530ef6f9ae21d916ffa87f416649ca9f6e968b600af98b6f6941c",
+    "question": "Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?",
+    "question_family": "bypass",
+    "record_type": "main_task",
+    "reference_answer": true,
+    "solution": "Avoiding XV-4893, a depicted process route still exists between IN-4891 and OUT-4895. This concerns drawn routes only, not valve states.",
+    "svg_hash": "6fcea7a7ce6e59ecae33f2f9dfcd4d056fc8534d61eca75d6670111924219a22",
+    "task_id": "t-7856c1ce4b41432c",
+    "view_box": [
+      41.0,
+      2.938,
+      985.797,
+      616.123
+    ],
+    "visual_component_ids": [
+      "IN4891",
+      "OUT4895",
+      "XV4893"
+    ],
+    "visual_edge_ids": [
+      "L002"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          71.41,
+          527.59,
+          113.61,
+          71.41
+        ],
+        "owner_id": "IN4891"
+      },
+      {
+        "box": [
+          1402.32,
+          527.59,
+          113.61,
+          71.41
+        ],
+        "owner_id": "OUT4895"
+      },
+      {
+        "box": [
+          691.42,
+          607.12,
+          107.12,
+          74.66
+        ],
+        "owner_id": "XV4893"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "crossing-412-rwc8ca3946",
+    "graph_hash": "b8640019b47d23e1e6f51c51843428bdf0200b70d6e7c477d94f855c91356806",
+    "image_ref": "diagrams/crossing-412-rwc8ca3946.png",
+    "oracle_arguments": {
+      "node_a": "V413",
+      "node_b": "CVVW02"
+    },
+    "oracle_edge_ids": [
+      "LW03"
+    ],
+    "oracle_program": "direct_process_connection",
+    "overlay_ref": "overlays/t-bd545b77cd23546a.png",
+    "pair_id": "pair-layout-001",
+    "pair_type": "layout_invariant",
+    "png_hash": "7b158b9785f1bf14e1d5ed440f92128a2c901f35c929682d7f34f9b48eecb716",
+    "question": "Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?",
+    "question_family": "direct",
+    "record_type": "main_task",
+    "reference_answer": true,
+    "solution": "A single depicted process pipe (LW03) joins V413 and CVVW02 directly, without an intermediate component.",
+    "svg_hash": "21185ccf23cd7b188392b10c24fb853b03181f4a2474eb08b9f1ee464f159759",
+    "task_id": "t-bd545b77cd23546a",
+    "view_box": [
+      31.0,
+      54.586,
+      1010.926,
+      631.829
+    ],
+    "visual_component_ids": [
+      "V413",
+      "CVVW02"
+    ],
+    "visual_edge_ids": [
+      "LW03"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          769.2,
+          261.8,
+          120.29,
+          79.14
+        ],
+        "owner_id": "CVVW02"
+      },
+      {
+        "box": [
+          417.83,
+          230.15,
+          174.1,
+          142.44
+        ],
+        "owner_id": "V413"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "exchanger_bypass-8177",
+    "graph_hash": "0ed3bc00846a39cee5c9017f9d0734e6e659fbc0e8e37e11eec82be854fd9b56",
+    "image_ref": "diagrams/exchanger_bypass-8177.png",
+    "oracle_arguments": {
+      "avoid_id": "E8179",
+      "source_id": "IN8177",
+      "target_id": "OUT8181"
+    },
+    "oracle_edge_ids": [
+      "L002"
+    ],
+    "oracle_program": "exists_path_avoiding",
+    "overlay_ref": "overlays/t-6f1d495d60a52764.png",
+    "pair_id": "pair-topology-002",
+    "pair_type": "topology_counterfactual",
+    "png_hash": "d1cd5dd5468795c4b0d9e5355784b7f73a8e96e4aa6efd9233e09d36436f7528",
+    "question": "Is there a depicted process-piping route from IN-8177 to OUT-8181 that does not pass through E-8179?",
+    "question_family": "bypass",
+    "record_type": "main_task",
+    "reference_answer": true,
+    "solution": "Avoiding E-8179, a depicted process route still exists between IN-8177 and OUT-8181. This concerns drawn routes only, not valve states.",
+    "svg_hash": "e327d4e5c70e873601b7d350a1db41a9e46eecd567f54dbc5c5decb3a53ae1be",
+    "task_id": "t-6f1d495d60a52764",
+    "view_box": [
+      41.0,
+      0.0,
+      995.797,
+      622.373
+    ],
+    "visual_component_ids": [
+      "IN8177",
+      "OUT8181",
+      "E8179"
+    ],
+    "visual_edge_ids": [
+      "L002"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          681.26,
+          589.68,
+          176.74,
+          106.05
+        ],
+        "owner_id": "E8179"
+      },
+      {
+        "box": [
+          70.7,
+          527.02,
+          112.47,
+          70.7
+        ],
+        "owner_id": "IN8177"
+      },
+      {
+        "box": [
+          1404.3,
+          527.02,
+          112.47,
+          70.7
+        ],
+        "owner_id": "OUT8181"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      1
+    ],
+    "answer_type": "integer",
+    "diagram_id": "split_merge-6670",
+    "graph_hash": "fa830e5ace1d2710c5ffd6b08a4c9353dca4df33fedb5685c68946661175e077",
+    "image_ref": "diagrams/split_merge-6670.png",
+    "oracle_arguments": {
+      "junction_id": "J6674"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "outgoing_process_degree",
+    "overlay_ref": "overlays/t-013932a50b22350d.png",
+    "pair_id": "pair-layout-002",
+    "pair_type": "layout_invariant",
+    "png_hash": "29e1c390cbb24278b3db8d88c03cccc19bb9bd07ef8890f3c2e59d1055f5b62b",
+    "question": "How many process-pipe branches leave junction J-6674 in the drawn direction?",
+    "question_family": "branch",
+    "record_type": "main_task",
+    "reference_answer": 1,
+    "solution": "Junction J-6674 has 1 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.",
+    "svg_hash": "df24404daa3771e6b0c0e386f713221c45527155c167e3ad5334335982d93e69",
+    "task_id": "t-013932a50b22350d",
+    "view_box": [
+      41.0,
+      42.188,
+      965.797,
+      603.623
+    ],
+    "visual_component_ids": [
+      "J6674"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          1071.86,
+          456.93,
+          39.76,
+          39.76
+        ],
+        "owner_id": "J6674"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      1
+    ],
+    "answer_type": "integer",
+    "diagram_id": "crossing-4461-rwbdd861c2",
+    "graph_hash": "2c57d85636a61d936082e4fb035581cd7732daafaf957c9d3e324ecc48300d4b",
+    "image_ref": "diagrams/crossing-4461-rwbdd861c2.png",
+    "oracle_arguments": {
+      "component_type": "vessel"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "count_components",
+    "overlay_ref": "overlays/t-68fbd0ef2d3c03db.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "282562644648672d7545b49254741a98afa628d20ac61853b0ddaf7f05e1074c",
+    "question": "How many vessels are drawn on this schematic?",
+    "question_family": "count",
+    "record_type": "main_task",
+    "reference_answer": 1,
+    "solution": "The drawing contains 1 depicted vessels.",
+    "svg_hash": "5ae33349b76e15117d7ba6bb4c7f5e8725405f927585a0c9e78a2ed7bff80f5a",
+    "task_id": "t-68fbd0ef2d3c03db",
+    "view_box": [
+      31.0,
+      70.563,
+      1015.797,
+      634.873
+    ],
+    "visual_component_ids": [
+      "V4462"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          415.83,
+          203.88,
+          173.26,
+          141.76
+        ],
+        "owner_id": "V4462"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      2
+    ],
+    "answer_type": "integer",
+    "diagram_id": "split_merge-906",
+    "graph_hash": "733465c912a2f543d3443a6af19d25c329c85639d895e6d3a0abfd6685e95c23",
+    "image_ref": "diagrams/split_merge-906.png",
+    "oracle_arguments": {
+      "junction_id": "J907"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "outgoing_process_degree",
+    "overlay_ref": "overlays/t-876f74e0d7fc76e8.png",
+    "pair_id": "pair-layout-003",
+    "pair_type": "layout_invariant",
+    "png_hash": "23a6adc965f3e34859159c5bb4a034871ff93479c02684c7b6845ff4b5fd8d1c",
+    "question": "How many process-pipe branches leave junction J-907 in the drawn direction?",
+    "question_family": "branch",
+    "record_type": "main_task",
+    "reference_answer": 2,
+    "solution": "Junction J-907 has 2 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.",
+    "svg_hash": "9583ee484e3a1ab598d0b588624f51d32b036cb55d83ee36d0091b60c0b937ec",
+    "task_id": "t-876f74e0d7fc76e8",
+    "view_box": [
+      41.0,
+      43.711,
+      960.926,
+      600.579
+    ],
+    "visual_component_ids": [
+      "J907"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          328.02,
+          456.71,
+          39.96,
+          39.96
+        ],
+        "owner_id": "J907"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      1
+    ],
+    "answer_type": "integer",
+    "diagram_id": "crossing-3069-rw82976e14",
+    "graph_hash": "7702f16d05109cdfe4fddf238285d161e3ebaf071fe0c175227aff534b19e0ca",
+    "image_ref": "diagrams/crossing-3069-rw82976e14.png",
+    "oracle_arguments": {
+      "component_type": "vessel"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "count_components",
+    "overlay_ref": "overlays/t-b77ee14ab5baa03b.png",
+    "pair_id": "pair-layout-004",
+    "pair_type": "layout_invariant",
+    "png_hash": "123c59da4d24b8fddfeb5ad42375b80a271894b5a8f7b6d18c99b51a02d7c491",
+    "question": "How many vessels are drawn on this schematic?",
+    "question_family": "count",
+    "record_type": "main_task",
+    "reference_answer": 1,
+    "solution": "The drawing contains 1 depicted vessels.",
+    "svg_hash": "bc32c5f4fb20fdecd1e76e7cd3125f4dafe50bb0732a9081e8260ff7b1788565",
+    "task_id": "t-b77ee14ab5baa03b",
+    "view_box": [
+      31.0,
+      53.063,
+      1015.797,
+      634.873
+    ],
+    "visual_component_ids": [
+      "V3070"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          415.83,
+          231.44,
+          173.26,
+          141.76
+        ],
+        "owner_id": "V3070"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      "XV-8344"
+    ],
+    "answer_type": "tag",
+    "diagram_id": "transfer-8343-rwa1a96557",
+    "graph_hash": "517704aaab663347f2ad90a832e161b430681ecb8414fc24c2863e61eb883a34",
+    "image_ref": "diagrams/transfer-8343-rwa1a96557.png",
+    "oracle_arguments": {
+      "pump_id": "P8345"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "tag_of_process_predecessor",
+    "overlay_ref": "overlays/t-d2b3a2986e5647e7.png",
+    "pair_id": "pair-layout-005",
+    "pair_type": "layout_invariant",
+    "png_hash": "7b40e6fc2db4f2b881e5af1c2e25ea825685e7ec2d43fb4a7bdab3997b087db8",
+    "question": "What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?",
+    "question_family": "tag",
+    "record_type": "main_task",
+    "reference_answer": "XV-8344",
+    "solution": "The process pipe immediately feeding P-8345 leaves XV-8344.",
+    "svg_hash": "2ee36ef15d0a71d24653c76e2a32b2528170745141b4ec0d0909d252a4109708",
+    "task_id": "t-d2b3a2986e5647e7",
+    "view_box": [
+      71.0,
+      74.813,
+      835.797,
+      522.373
+    ],
+    "visual_component_ids": [
+      "P8345",
+      "XV8344"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          918.88,
+          433.0,
+          149.32,
+          111.03
+        ],
+        "owner_id": "P8345"
+      },
+      {
+        "box": [
+          547.5,
+          444.49,
+          126.35,
+          88.06
+        ],
+        "owner_id": "XV8344"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      "CV-RW15DC"
+    ],
+    "answer_type": "tag",
+    "diagram_id": "crossing-1116-rwc467cbf6",
+    "graph_hash": "93539601e5acb4752b0802b02739da7c9f838698fb658075e7ca09a4719cac1b",
+    "image_ref": "diagrams/crossing-1116-rwc467cbf6.png",
+    "oracle_arguments": {
+      "pump_id": "P1127"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "tag_of_process_predecessor",
+    "overlay_ref": "overlays/t-f16247512efc0895.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "795599bcf01e6a69f7847f00baa40f8688497380fa040c4a4182dac9d571c52f",
+    "question": "What tag is printed on the component directly upstream of pump P-1127 along the depicted process pipe?",
+    "question_family": "tag",
+    "record_type": "main_task",
+    "reference_answer": "CV-RW15DC",
+    "solution": "The process pipe immediately feeding P-1127 leaves CV-RW15DC.",
+    "svg_hash": "b225dc95732ac9bceeb3371e2c3b38a4541f130a2d25a883adb68d62f4a56998",
+    "task_id": "t-f16247512efc0895",
+    "view_box": [
+      31.0,
+      53.063,
+      1015.797,
+      634.873
+    ],
+    "visual_component_ids": [
+      "P1127",
+      "CVVW03"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          253.59,
+          664.6,
+          119.71,
+          78.76
+        ],
+        "owner_id": "CVVW03"
+      },
+      {
+        "box": [
+          441.03,
+          658.3,
+          122.86,
+          91.36
+        ],
+        "owner_id": "P1127"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "split_merge-2484",
+    "graph_hash": "344ad1a2171cc21e8d6d7eaa0625977bbdfea2fb45bd0bb935ee3c750b718429",
+    "image_ref": "diagrams/split_merge-2484.png",
+    "oracle_arguments": {
+      "marker_id": "J2488"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "marker_has_junction",
+    "overlay_ref": "overlays/t-99a54bde30b3bdd1.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "b43eb7fa9a0873f5cde40af83e40b93e67b27abafdd1263c5890502e207b5cde",
+    "question": "Are the process lines joined at the filled-dot junction J-2488?",
+    "question_family": "crossing",
+    "record_type": "main_task",
+    "reference_answer": true,
+    "solution": "J-2488 is an explicit filled-dot process junction.",
+    "svg_hash": "34bde599e55f1bb9ee739344763e18dc333d61b3464a488c8eb8b5effe8cac52",
+    "task_id": "t-99a54bde30b3bdd1",
+    "view_box": [
+      41.0,
+      42.188,
+      965.797,
+      603.623
+    ],
+    "visual_component_ids": [
+      "J2488"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          1071.86,
+          456.93,
+          39.76,
+          39.76
+        ],
+        "owner_id": "J2488"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      false
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "crossing-3761-rwaee8d1f1",
+    "graph_hash": "77f6dc43664fd81f6ef637cba416479cefb3f107f7362d72aa41fddc11fd4307",
+    "image_ref": "diagrams/crossing-3761-rwaee8d1f1.png",
+    "oracle_arguments": {
+      "node_a": "CVVW01",
+      "node_b": "P3772"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "direct_process_connection",
+    "overlay_ref": "overlays/t-249fc2f8bc3fe524.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "0c8d6b84e89f79df33dff1dbb8677c7f2dbe628f14d75a5c3eb639942c3f87ab",
+    "question": "Is CV-RW35AF directly joined to P-3772 by a single drawn process pipe (with no component in between)?",
+    "question_family": "direct",
+    "record_type": "main_task",
+    "reference_answer": false,
+    "solution": "No single depicted process pipe joins CVVW01 and P3772 directly; they are separated by other components or junctions.",
+    "svg_hash": "ff0061e94b4e56fe047e0e3b80f08dcc85b3ac66d41d1619c5daa4792b1ffed2",
+    "task_id": "t-249fc2f8bc3fe524",
+    "view_box": [
+      31.0,
+      53.063,
+      1015.797,
+      634.873
+    ],
+    "visual_component_ids": [
+      "CVVW01",
+      "P3772"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          765.51,
+          262.95,
+          119.71,
+          78.76
+        ],
+        "owner_id": "CVVW01"
+      },
+      {
+        "box": [
+          441.03,
+          658.3,
+          122.86,
+          91.36
+        ],
+        "owner_id": "P3772"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      "PIC-RWB676"
+    ],
+    "answer_type": "tag",
+    "diagram_id": "transfer-7678-rw47a64ab0",
+    "graph_hash": "fc9d28ae9cf718e7362d824a0fce9325e340ff688eda3e1164d908b397e40ecd",
+    "image_ref": "diagrams/transfer-7678-rw47a64ab0.png",
+    "oracle_arguments": {
+      "valve_id": "CVVW01"
+    },
+    "oracle_edge_ids": [
+      "SW02"
+    ],
+    "oracle_program": "control_signal_source",
+    "overlay_ref": "overlays/t-8f454f1abc69475d.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "c89cfa00193ab4d8f042ab44d17cfe796f3cad7bab25a2eebba0712366d3a173",
+    "question": "Which controller sends the blue dashed control signal to valve CV-RW498A?",
+    "question_family": "control",
+    "record_type": "main_task",
+    "reference_answer": "PIC-RWB676",
+    "solution": "The blue dashed control-signal line from controller PIC-RWB676 terminates at CV-RW498A.",
+    "svg_hash": "ac0e01348f60fc04ea1b860d958fa916c93b2e9a4249db03c38a7fc1eb2cd780",
+    "task_id": "t-8f454f1abc69475d",
+    "view_box": [
+      44.597,
+      0.0,
+      862.2,
+      538.875
+    ],
+    "visual_component_ids": [
+      "PICRW01",
+      "CVVW01"
+    ],
+    "visual_edge_ids": [
+      "SW02"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          366.32,
+          565.99,
+          141.03,
+          92.79
+        ],
+        "owner_id": "CVVW01"
+      },
+      {
+        "box": [
+          277.25,
+          154.02,
+          115.05,
+          81.65
+        ],
+        "owner_id": "PICRW01"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "crossing-282-rw6b17c986",
+    "graph_hash": "8c9f776346c0782fadfeda5a5751b98ff405bf405bf77c07cfae56073947ea4a",
+    "image_ref": "diagrams/crossing-282-rw6b17c986.png",
+    "oracle_arguments": {
+      "source_id": "IN282",
+      "target_id": "OUT284"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "reachable_process",
+    "overlay_ref": "overlays/t-f7b444ebf3868b6f.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "c0c6612f782f913de8c5f4a6b1614ca4a3aeda413a14bf8ce7621e7f8081b17c",
+    "question": "Following the drawn design-direction arrows, does a process-piping route exist from IN-282 to OUT-284?",
+    "question_family": "path",
+    "record_type": "main_task",
+    "reference_answer": true,
+    "solution": "The depicted solid process-pipe network does provide a directed route from IN-282 to OUT-284. Signal and measurement lines are not process pipes.",
+    "svg_hash": "de328a23829e5e1965542f793f5a2e2228d69dab909a37dfcfb8720d1bbd3e0a",
+    "task_id": "t-f7b444ebf3868b6f",
+    "view_box": [
+      0.0,
+      62.586,
+      1042.926,
+      651.829
+    ],
+    "visual_component_ids": [
+      "IN282",
+      "OUT284"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          115.06,
+          246.1,
+          107.39,
+          67.5
+        ],
+        "owner_id": "IN282"
+      },
+      {
+        "box": [
+          1112.26,
+          246.1,
+          107.39,
+          67.5
+        ],
+        "owner_id": "OUT284"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "split_merge-4859",
+    "graph_hash": "d4033a40163c2451b5cfed52424db3316693000c53659e1ad3d948d77b528b8e",
+    "image_ref": "diagrams/split_merge-4859.png",
+    "oracle_arguments": {
+      "source_id": "IN4859",
+      "target_id": "OUT4864"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "reachable_process",
+    "overlay_ref": "overlays/t-c5780f36bc6d8c98.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "5b65b37fc09dab842ad45d3b7ba519ce5372b0c25b1b3f94e0af908661966407",
+    "question": "Following the drawn design-direction arrows, does a process-piping route exist from IN-4859 to OUT-4864?",
+    "question_family": "path",
+    "record_type": "main_task",
+    "reference_answer": true,
+    "solution": "The depicted solid process-pipe network does provide a directed route from IN-4859 to OUT-4864. Signal and measurement lines are not process pipes.",
+    "svg_hash": "1191cff5c2f0b647e099eb04464957b9fe31fc3e89832d7440bc0fd9727f10fb",
+    "task_id": "t-c5780f36bc6d8c98",
+    "view_box": [
+      41.0,
+      42.188,
+      965.797,
+      603.623
+    ],
+    "visual_component_ids": [
+      "IN4859",
+      "OUT4864"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          72.89,
+          440.36,
+          115.97,
+          72.89
+        ],
+        "owner_id": "IN4859"
+      },
+      {
+        "box": [
+          1398.22,
+          440.36,
+          115.97,
+          72.89
+        ],
+        "owner_id": "OUT4864"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      "PT-7074"
+    ],
+    "answer_type": "tag",
+    "diagram_id": "measurement_control-7070-rw6977a349",
+    "graph_hash": "5b8ada82031e0404bdfbbad94d104789585f6561ef64eed4861eb6031e13b682",
+    "image_ref": "diagrams/measurement_control-7070-rw6977a349.png",
+    "oracle_arguments": {
+      "vessel_id": "V7070"
+    },
+    "oracle_edge_ids": [
+      "M001"
+    ],
+    "oracle_program": "measurement_target",
+    "overlay_ref": "overlays/t-7bb5542a763b0235.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "d4becb4c77338533fbba215375122a4729ed7f79bf8efc069bf962a514407e27",
+    "question": "Which pressure transmitter is attached to vessel V-7070 by the dotted measurement line?",
+    "question_family": "instrument",
+    "record_type": "main_task",
+    "reference_answer": "PT-7074",
+    "solution": "The green dotted measurement link runs from V-7070 to transmitter PT-7074.",
+    "svg_hash": "9a209e8d4aedc87b5fd602f4adc1480aac92a4fc0d34b8f523d42f06a1fc612a",
+    "task_id": "t-7bb5542a763b0235",
+    "view_box": [
+      51.0,
+      41.688,
+      885.797,
+      553.623
+    ],
+    "visual_component_ids": [
+      "V7070",
+      "PT7074"
+    ],
+    "visual_edge_ids": [
+      "M001"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          399.19,
+          282.34,
+          101.15,
+          79.48
+        ],
+        "owner_id": "PT7074"
+      },
+      {
+        "box": [
+          79.48,
+          547.87,
+          198.69,
+          162.57
+        ],
+        "owner_id": "V7070"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      "PIC-2812"
+    ],
+    "answer_type": "tag",
+    "diagram_id": "measurement_control-2807-rwd8578b98",
+    "graph_hash": "f196b553c40a423acc2a4e6da9617ece9b606da615d857a9841039475123749d",
+    "image_ref": "diagrams/measurement_control-2807-rwd8578b98.png",
+    "oracle_arguments": {
+      "valve_id": "CV2808"
+    },
+    "oracle_edge_ids": [
+      "S002"
+    ],
+    "oracle_program": "control_signal_source",
+    "overlay_ref": "overlays/t-8bb6202ba1706fb1.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "8977e84dd4d630c6593adb74b430e5dd2acbe02331743dcf6ed579ae454e2d11",
+    "question": "Which controller sends the blue dashed control signal to valve CV-2808?",
+    "question_family": "control",
+    "record_type": "main_task",
+    "reference_answer": "PIC-2812",
+    "solution": "The blue dashed control-signal line from controller PIC-2812 terminates at CV-2808.",
+    "svg_hash": "0ebf867218e7d6f279a325414101079bcc30b8be91e0bec3a6886d6d4bb20203",
+    "task_id": "t-8bb6202ba1706fb1",
+    "view_box": [
+      51.0,
+      41.688,
+      885.797,
+      553.623
+    ],
+    "visual_component_ids": [
+      "PIC2812",
+      "CV2808"
+    ],
+    "visual_edge_ids": [
+      "S002"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          597.88,
+          583.99,
+          137.28,
+          90.31
+        ],
+        "owner_id": "CV2808"
+      },
+      {
+        "box": [
+          935.65,
+          192.03,
+          111.99,
+          79.48
+        ],
+        "owner_id": "PIC2812"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "split_merge-3636",
+    "graph_hash": "6319bc8cbbb267c2b28cdb0b680c4d792e7695edca9b60e9f9af036a58fb381f",
+    "image_ref": "diagrams/split_merge-3636.png",
+    "oracle_arguments": {
+      "marker_id": "J3640"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "marker_has_junction",
+    "overlay_ref": "overlays/t-f924199058d67c7c.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "6b8938c4277f864f2605907e7402ae639c5441ad57d2f7b258ec54dbe9e8f5dd",
+    "question": "Are the process lines joined at the filled-dot junction J-3640?",
+    "question_family": "crossing",
+    "record_type": "main_task",
+    "reference_answer": true,
+    "solution": "J-3640 is an explicit filled-dot process junction.",
+    "svg_hash": "412d21468256f7cd98e6b28f79bd4699060a8c7342824b507644bca2e23fd8c2",
+    "task_id": "t-f924199058d67c7c",
+    "view_box": [
+      41.0,
+      42.188,
+      965.797,
+      603.623
+    ],
+    "visual_component_ids": [
+      "J3640"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          1071.86,
+          456.93,
+          39.76,
+          39.76
+        ],
+        "owner_id": "J3640"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      "PT-RW55C0"
+    ],
+    "answer_type": "tag",
+    "diagram_id": "transfer-2915-rw07884b0a",
+    "graph_hash": "f77b25a0b470f19f9fac273fabebad18d727009815376cc64083f3026407f88b",
+    "image_ref": "diagrams/transfer-2915-rw07884b0a.png",
+    "oracle_arguments": {
+      "vessel_id": "V2915"
+    },
+    "oracle_edge_ids": [
+      "MW01"
+    ],
+    "oracle_program": "measurement_target",
+    "overlay_ref": "overlays/t-9dace61666e34a42.png",
+    "pair_id": null,
+    "pair_type": null,
+    "png_hash": "984a3e00445f395cf0ec75ebea44c6ca1db0f3c6ed60a3a8e4b1d1e4934337ca",
+    "question": "Which pressure transmitter is attached to vessel V-2915 by the dotted measurement line?",
+    "question_family": "instrument",
+    "record_type": "main_task",
+    "reference_answer": "PT-RW55C0",
+    "solution": "The green dotted measurement link runs from V-2915 to transmitter PT-RW55C0.",
+    "svg_hash": "7bddfcc9f367915e29ee08d1752b7e7b0d65d9628d57f110f3545de932474e4c",
+    "task_id": "t-9dace61666e34a42",
+    "view_box": [
+      68.098,
+      0.0,
+      841.6,
+      526.0
+    ],
+    "visual_component_ids": [
+      "V2915",
+      "PTRW01"
+    ],
+    "visual_edge_ids": [
+      "MW01"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          140.5,
+          224.33,
+          106.46,
+          83.65
+        ],
+        "owner_id": "PTRW01"
+      },
+      {
+        "box": [
+          89.17,
+          541.83,
+          209.13,
+          171.1
+        ],
+        "owner_id": "V2915"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      false
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "bypass-4891-counterfactual",
+    "graph_hash": "ba7ae8f74ee3be76c268a387b13710752a82caa351f57202aacf9a88e2cceb85",
+    "image_ref": "pairs/bypass-4891-counterfactual.png",
+    "oracle_arguments": {
+      "avoid_id": "XV4893",
+      "source_id": "IN4891",
+      "target_id": "OUT4895"
+    },
+    "oracle_edge_ids": [
+      "L002"
+    ],
+    "oracle_program": "exists_path_avoiding",
+    "overlay_ref": "overlays/t-3348fb7ab51ef9a3-counterfactual.png",
+    "pair_id": "pair-topology-001",
+    "pair_type": "topology_counterfactual",
+    "png_hash": "7731b8f288a9199942e68f0746dfe720479f7add36504b05600d7bb1cce3e5a4",
+    "question": "Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?",
+    "question_family": "bypass",
+    "record_type": "pair_variant",
+    "reference_answer": false,
+    "solution": "Avoiding XV-4893, a depicted process route does not exist between IN-4891 and OUT-4895. This concerns drawn routes only, not valve states.",
+    "svg_hash": "c45a3508d1938af2143ea3437d53be3652754915af6f06e6cb99fecc6215ada1",
+    "task_id": "t-3348fb7ab51ef9a3-counterfactual",
+    "view_box": [
+      41.0,
+      2.938,
+      985.797,
+      616.123
+    ],
+    "visual_component_ids": [
+      "IN4891",
+      "OUT4895",
+      "XV4893"
+    ],
+    "visual_edge_ids": [
+      "L002"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          71.41,
+          527.59,
+          113.61,
+          71.41
+        ],
+        "owner_id": "IN4891"
+      },
+      {
+        "box": [
+          1402.32,
+          527.59,
+          113.61,
+          71.41
+        ],
+        "owner_id": "OUT4895"
+      },
+      {
+        "box": [
+          691.42,
+          607.12,
+          107.12,
+          74.66
+        ],
+        "owner_id": "XV4893"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      true
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "crossing-412-rwc8ca3946-mirror",
+    "graph_hash": "b8640019b47d23e1e6f51c51843428bdf0200b70d6e7c477d94f855c91356806",
+    "image_ref": "pairs/crossing-412-rwc8ca3946-mirror.png",
+    "oracle_arguments": {
+      "node_a": "V413",
+      "node_b": "CVVW02"
+    },
+    "oracle_edge_ids": [
+      "LW03"
+    ],
+    "oracle_program": "direct_process_connection",
+    "overlay_ref": "overlays/t-bd545b77cd23546a-mirror.png",
+    "pair_id": "pair-layout-001",
+    "pair_type": "layout_invariant",
+    "png_hash": "86cd39117222d7198d646bb8d399241cca72dc6e03edd8403334189a323ed5a9",
+    "question": "Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?",
+    "question_family": "direct",
+    "record_type": "pair_variant",
+    "reference_answer": true,
+    "solution": "A single depicted process pipe (LW03) joins V413 and CVVW02 directly, without an intermediate component.",
+    "svg_hash": "69325db8d5c777234170dd34bc287251183648b1b6025529d4098868fa43a5d7",
+    "task_id": "t-bd545b77cd23546a-mirror",
+    "view_box": [
+      31.0,
+      54.586,
+      1010.926,
+      631.829
+    ],
+    "visual_component_ids": [
+      "V413",
+      "CVVW02"
+    ],
+    "visual_edge_ids": [
+      "LW03"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          769.2,
+          673.31,
+          120.29,
+          79.14
+        ],
+        "owner_id": "CVVW02"
+      },
+      {
+        "box": [
+          417.83,
+          641.65,
+          174.1,
+          142.44
+        ],
+        "owner_id": "V413"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      false
+    ],
+    "answer_type": "boolean",
+    "diagram_id": "exchanger_bypass-8177-counterfactual",
+    "graph_hash": "eb4b6169a8c845eab027415d5975d9fb13b244a49b649892c96fcb92dbe79f08",
+    "image_ref": "pairs/exchanger_bypass-8177-counterfactual.png",
+    "oracle_arguments": {
+      "avoid_id": "E8179",
+      "source_id": "IN8177",
+      "target_id": "OUT8181"
+    },
+    "oracle_edge_ids": [
+      "L002"
+    ],
+    "oracle_program": "exists_path_avoiding",
+    "overlay_ref": "overlays/t-7a19002ad824042d-counterfactual.png",
+    "pair_id": "pair-topology-002",
+    "pair_type": "topology_counterfactual",
+    "png_hash": "a737347ef5c611f70e1f62f2e3de1a5f1ae33b59cccc33387931ac9badcdbf5b",
+    "question": "Is there a depicted process-piping route from IN-8177 to OUT-8181 that does not pass through E-8179?",
+    "question_family": "bypass",
+    "record_type": "pair_variant",
+    "reference_answer": false,
+    "solution": "Avoiding E-8179, a depicted process route does not exist between IN-8177 and OUT-8181. This concerns drawn routes only, not valve states.",
+    "svg_hash": "2d5a55a58af02e0f60231ed379c14948da60f6e6c03d9db3b72b6937a516dcc6",
+    "task_id": "t-7a19002ad824042d-counterfactual",
+    "view_box": [
+      41.0,
+      0.0,
+      995.797,
+      622.373
+    ],
+    "visual_component_ids": [
+      "IN8177",
+      "OUT8181",
+      "E8179"
+    ],
+    "visual_edge_ids": [
+      "L002"
+    ],
+    "visual_image_regions": [
+      {
+        "box": [
+          681.26,
+          589.68,
+          176.74,
+          106.05
+        ],
+        "owner_id": "E8179"
+      },
+      {
+        "box": [
+          70.7,
+          527.02,
+          112.47,
+          70.7
+        ],
+        "owner_id": "IN8177"
+      },
+      {
+        "box": [
+          1404.3,
+          527.02,
+          112.47,
+          70.7
+        ],
+        "owner_id": "OUT8181"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      1
+    ],
+    "answer_type": "integer",
+    "diagram_id": "split_merge-6670-mirror",
+    "graph_hash": "fa830e5ace1d2710c5ffd6b08a4c9353dca4df33fedb5685c68946661175e077",
+    "image_ref": "pairs/split_merge-6670-mirror.png",
+    "oracle_arguments": {
+      "junction_id": "J6674"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "outgoing_process_degree",
+    "overlay_ref": "overlays/t-013932a50b22350d-mirror.png",
+    "pair_id": "pair-layout-002",
+    "pair_type": "layout_invariant",
+    "png_hash": "65b72316257941d38832d7513607f25229d3af1025f925ae23f8e91b15ecd92e",
+    "question": "How many process-pipe branches leave junction J-6674 in the drawn direction?",
+    "question_family": "branch",
+    "record_type": "pair_variant",
+    "reference_answer": 1,
+    "solution": "Junction J-6674 has 1 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.",
+    "svg_hash": "7d69f15f22774d75206c6f8ecfb4cc3a48762af793a8db1650fe65cc4ca551ed",
+    "task_id": "t-013932a50b22350d-mirror",
+    "view_box": [
+      41.0,
+      42.188,
+      965.797,
+      603.623
+    ],
+    "visual_component_ids": [
+      "J6674"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          1071.86,
+          606.03,
+          39.76,
+          39.76
+        ],
+        "owner_id": "J6674"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      2
+    ],
+    "answer_type": "integer",
+    "diagram_id": "split_merge-906-mirror",
+    "graph_hash": "733465c912a2f543d3443a6af19d25c329c85639d895e6d3a0abfd6685e95c23",
+    "image_ref": "pairs/split_merge-906-mirror.png",
+    "oracle_arguments": {
+      "junction_id": "J907"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "outgoing_process_degree",
+    "overlay_ref": "overlays/t-876f74e0d7fc76e8-mirror.png",
+    "pair_id": "pair-layout-003",
+    "pair_type": "layout_invariant",
+    "png_hash": "dae8f5a1c51ed4904182ca9e1307eac791f98272b8579fd92b27623ece9ceb67",
+    "question": "How many process-pipe branches leave junction J-907 in the drawn direction?",
+    "question_family": "branch",
+    "record_type": "pair_variant",
+    "reference_answer": 2,
+    "solution": "Junction J-907 has 2 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.",
+    "svg_hash": "ca8f8e4665bfc90b0cb5ee93a4a759e127ba6ce881fd48f1e743629545d46629",
+    "task_id": "t-876f74e0d7fc76e8-mirror",
+    "view_box": [
+      41.0,
+      43.711,
+      960.926,
+      600.579
+    ],
+    "visual_component_ids": [
+      "J907"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          328.02,
+          606.56,
+          39.96,
+          39.96
+        ],
+        "owner_id": "J907"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      1
+    ],
+    "answer_type": "integer",
+    "diagram_id": "crossing-3069-rw82976e14-mirror",
+    "graph_hash": "7702f16d05109cdfe4fddf238285d161e3ebaf071fe0c175227aff534b19e0ca",
+    "image_ref": "pairs/crossing-3069-rw82976e14-mirror.png",
+    "oracle_arguments": {
+      "component_type": "vessel"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "count_components",
+    "overlay_ref": "overlays/t-b77ee14ab5baa03b-mirror.png",
+    "pair_id": "pair-layout-004",
+    "pair_type": "layout_invariant",
+    "png_hash": "3b06de79abf7f0ae97110dc61ffa8112411725eada98547210e004cd874fbd8c",
+    "question": "How many vessels are drawn on this schematic?",
+    "question_family": "count",
+    "record_type": "pair_variant",
+    "reference_answer": 1,
+    "solution": "The drawing contains 1 depicted vessels.",
+    "svg_hash": "1d26c6cbf0e70140f40c5f6c26fc7b2257761ced80d1487a17cdfa326c3ab887",
+    "task_id": "t-b77ee14ab5baa03b-mirror",
+    "view_box": [
+      31.0,
+      53.063,
+      1015.797,
+      634.873
+    ],
+    "visual_component_ids": [
+      "V3070"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          415.83,
+          640.97,
+          173.26,
+          141.76
+        ],
+        "owner_id": "V3070"
+      }
+    ]
+  },
+  {
+    "accepted_answers": [
+      "XV-8344"
+    ],
+    "answer_type": "tag",
+    "diagram_id": "transfer-8343-rwa1a96557-mirror",
+    "graph_hash": "517704aaab663347f2ad90a832e161b430681ecb8414fc24c2863e61eb883a34",
+    "image_ref": "pairs/transfer-8343-rwa1a96557-mirror.png",
+    "oracle_arguments": {
+      "pump_id": "P8345"
+    },
+    "oracle_edge_ids": [],
+    "oracle_program": "tag_of_process_predecessor",
+    "overlay_ref": "overlays/t-d2b3a2986e5647e7-mirror.png",
+    "pair_id": "pair-layout-005",
+    "pair_type": "layout_invariant",
+    "png_hash": "51e134bb7df9ba5391f6192cf0b31180e43bc76a3b35f3efdd01ff488d0a9411",
+    "question": "What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?",
+    "question_family": "tag",
+    "record_type": "pair_variant",
+    "reference_answer": "XV-8344",
+    "solution": "The process pipe immediately feeding P-8345 leaves XV-8344.",
+    "svg_hash": "ee97a646de46026e34e7318f8b76fe9d7871c9c53b148b4051ae89b41dc9b536",
+    "task_id": "t-d2b3a2986e5647e7-mirror",
+    "view_box": [
+      71.0,
+      74.813,
+      835.797,
+      522.373
+    ],
+    "visual_component_ids": [
+      "P8345",
+      "XV8344"
+    ],
+    "visual_edge_ids": [],
+    "visual_image_regions": [
+      {
+        "box": [
+          918.88,
+          605.29,
+          149.32,
+          111.03
+        ],
+        "owner_id": "P8345"
+      },
+      {
+        "box": [
+          547.5,
+          616.78,
+          126.35,
+          88.06
+        ],
+        "owner_id": "XV8344"
+      }
+    ]
+  }
+]

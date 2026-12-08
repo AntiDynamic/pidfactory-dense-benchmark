@@ -1,0 +1,99 @@
+{
+  "schema_version": "advanced-diagnostic-candidate-v1",
+  "status": "assembled development candidate; not model-evaluated or human-reviewed",
+  "seed": 34019,
+  "task_count": 63,
+  "image_condition_requests": 63,
+  "response_formats": {
+    "plain_yes_no": 42,
+    "exact_tag": 15,
+    "yes_no_cannot_determine": 3,
+    "integer": 2,
+    "ordered_tag_sequence": 1
+  },
+  "split_counts": {
+    "development": 47,
+    "holdout": 16
+  },
+  "typed_topology_classes_by_split": {
+    "development": 38,
+    "holdout": 15
+  },
+  "validation_counts": {
+    "graph_backed_records": 60,
+    "current_graph_valid_records": 60,
+    "current_oracle_recomputed_records": 60,
+    "masked_certificate_records": 3,
+    "typed_svg_checked_records": 28,
+    "typed_svg_exact_match_records": 23,
+    "typed_topology_classes_graph_backed": 53,
+    "typed_topology_classes_shared_across_splits": 0
+  },
+  "capability_counts_by_split": {
+    "certified_evidence_sufficiency": {
+      "development": 3
+    },
+    "constrained_reachability": {
+      "holdout": 1,
+      "development": 2
+    },
+    "crossing_junction_discrimination": {
+      "development": 2,
+      "holdout": 1
+    },
+    "direction_intervention": {
+      "development": 26,
+      "holdout": 6
+    },
+    "instrument_control_tracing": {
+      "holdout": 1,
+      "development": 2
+    },
+    "multi_constraint_route_reasoning": {
+      "development": 4
+    },
+    "multi_hop_connectivity": {
+      "development": 2,
+      "holdout": 1
+    },
+    "route_selected_instrumentation": {
+      "holdout": 6,
+      "development": 6
+    }
+  },
+  "source_packages": [
+    "response_collapse_matched_v2",
+    "instrument_signal_families_v4",
+    "research_v4_capability_pilot_20261203",
+    "witness_first_rendered_replay_v4",
+    "masked_answerability_v1"
+  ],
+  "source_commits": {
+    "foundational_dataset": "e9c6c8f7616a4e9d6d5a4243b9d0a3613acf9a20",
+    "signal_family_v4_source": "cfe2b085bb9ce1487e773fe9a76b4113687846fe",
+    "other_archives": "source commits recorded in their manifests and historical Git"
+  },
+  "assembler_script_sha256": "8995d4c33fc789d353d47b450b606a653efbd55a831f94afae63626d31795f9e",
+  "source_manifest_sha256": {
+    "response_collapse_matched_v2": "c434f8cccee55268cf3fe42d34a1e7daefd0da3b42a7a70b291bb361f2dc3ac5",
+    "instrument_signal_families_v4": "30a8922711bc462103e42dcc4a92ab0b10b5b974d3400fa8c69d9c1fe233ddb6",
+    "research_v4_capability_pilot_20261203": "6dfa1d9e6bd421333040a7c5af5bec96ffc74f4df0a1830cd5f3d6283f5e729a",
+    "witness_first_rendered_replay_v4": "5ad043015f885742326c9e1cf665c3228ef48c2bc9393575ee16fea340379667",
+    "masked_answerability_v1": "e18331ab0aaf012443bf1d3cd4cee02e1a46c20d78402eeeb384723a95bfc596"
+  },
+  "validation_policy": {
+    "graphs": "current graph validator and oracle recomputation for graph-backed sources",
+    "saved_assets": "source-declared PNG/SVG hashes checked where supplied; PNG decode checked for all copied images",
+    "typed_svg": "exact reconstruction is recorded per task; incomplete cases remain explicitly unsupported",
+    "answerability": "finite completion certificate and identical masked-image hashes checked",
+    "split": "related source intervention groups and typed-isomorphic graph classes are kept in one split"
+  },
+  "limitations": [
+    "Suite is assembled from distinct archived experiments with different original protocols.",
+    "Matched direction source graphs were available only in the private owner key; this candidate keeps that key private.",
+    "Masked answerability records have no graph object in the public archive; their finite completion and pixel certificates are retained privately.",
+    "No model predictions or independent reviewer responses are included.",
+    "The suite is a development candidate, not a final benchmark or evidence of unseen-topology generalization."
+  ],
+  "request_sha256": "67e60025994b637745cdf9cc16a3843159bc15a04c1544047eeb879a0a78b93b"
+}

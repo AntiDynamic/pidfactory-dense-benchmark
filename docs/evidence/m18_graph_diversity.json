@@ -1,0 +1,986 @@
+{
+  "cross_split_topology": {
+    "cross_split_overlap_count": 5,
+    "cross_split_overlaps": [
+      {
+        "node_count": 6,
+        "split_names": [
+          "expanded_v2",
+          "legacy_v1"
+        ],
+        "topology_class": 1
+      },
+      {
+        "node_count": 6,
+        "split_names": [
+          "expanded_v2",
+          "legacy_v1"
+        ],
+        "topology_class": 2
+      },
+      {
+        "node_count": 6,
+        "split_names": [
+          "expanded_v2",
+          "legacy_v1"
+        ],
+        "topology_class": 4
+      },
+      {
+        "node_count": 8,
+        "split_names": [
+          "expanded_v2",
+          "legacy_v1"
+        ],
+        "topology_class": 5
+      },
+      {
+        "node_count": 8,
+        "split_names": [
+          "expanded_v2",
+          "legacy_v1"
+        ],
+        "topology_class": 19
+      }
+    ],
+    "method": "exact typed MultiDiGraph isomorphism; IDs, tags, layout, and service captions ignored",
+    "per_split": {
+      "expanded_v2": {
+        "class_sizes": [
+          4,
+          4,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "graph_count": 32,
+        "topology_class_count": 22
+      },
+      "legacy_v1": {
+        "class_sizes": [
+          6,
+          5,
+          5,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "graph_count": 32,
+        "topology_class_count": 18
+      }
+    }
+  },
+  "expanded_v2": {
+    "accepted_graphs": 32,
+    "component_count_distribution": {
+      "4": 12,
+      "6": 1,
+      "7": 7,
+      "8": 7,
+      "9": 5
+    },
+    "composition_errors": {},
+    "graph_validation_failures": {},
+    "junction_count_distribution": {
+      "0": 8,
+      "2": 24
+    },
+    "longest_path_edges": [
+      7,
+      4,
+      4,
+      5,
+      4,
+      4,
+      9,
+      7,
+      7,
+      4,
+      4,
+      7,
+      4,
+      6,
+      7,
+      7,
+      5,
+      4,
+      4,
+      5,
+      4,
+      4,
+      8,
+      7,
+      7,
+      4,
+      4,
+      7,
+      4,
+      3,
+      6,
+      7
+    ],
+    "pattern_counts": {
+      "bypass": 4,
+      "crossing": 4,
+      "exchanger_bypass": 4,
+      "measurement_control": 4,
+      "multi_stage": 4,
+      "parallel_equipment": 4,
+      "split_merge": 4,
+      "transfer": 4
+    },
+    "requested": 32,
+    "rewrite_operator_counts": {
+      "insert_equipment_stage": 7,
+      "insert_inline_control_valve": 13,
+      "insert_inline_isolation_valve": 10,
+      "insert_measurement_association": 2,
+      "insert_valve_bypass": 8
+    },
+    "rewrite_rejection_attempts": {
+      "bypass_already_present": 9,
+      "bypass_lane_out_of_bounds": 4,
+      "no_compatible_component_to_component_process_edge": 12,
+      "no_free_control_endpoints": 59,
+      "no_free_measurement_port": 16,
+      "no_legal_bypass_edge": 4,
+      "no_legal_inline_process_edge": 24
+    },
+    "topology": {
+      "hard_negative_examples": [
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-8109",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-329",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-5697",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-5156",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-2900",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-907",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-5733",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-4737",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "bypass-8109",
+          "second": "exchanger_bypass-329",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "bypass-8109",
+          "second": "split_merge-7052",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "bypass-8109",
+          "second": "exchanger_bypass-5156",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "bypass-8109",
+          "second": "split_merge-7038",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        }
+      ],
+      "hard_negative_pairs": 75,
+      "layout_class_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "layout_distinct_graph_count": 32,
+      "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+      "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+      "structural_distributions": {
+        "branch_node_count_histogram": {
+          "0": 5,
+          "1": 24,
+          "2": 3
+        },
+        "cycle_node_count_histogram": {
+          "0": 32
+        },
+        "declared_crossing_count_histogram": {
+          "0": 28,
+          "1": 4
+        },
+        "degree_histogram": {
+          "1": 70,
+          "2": 128,
+          "3": 54
+        },
+        "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+        "longest_path_depth_histogram": {
+          "3": 1,
+          "4": 14,
+          "5": 2,
+          "6": 2,
+          "7": 10,
+          "8": 1,
+          "9": 2
+        }
+      },
+      "tag_distinct_graph_count": 32,
+      "tag_distinct_is_topology_distinct": false,
+      "tag_regularity": {
+        "arithmetic_sequences": [],
+        "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+        "numeric_suffix_fraction": 0.829365,
+        "tags_total": 252,
+        "tags_with_numeric_suffix": 209
+      },
+      "topology_and_layout_distinct_count": 32,
+      "topology_class_sizes": [
+        4,
+        4,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "topology_classes": [
+        {
+          "member_ids": [
+            "transfer-3278-rw81a9ba9c"
+          ],
+          "representative_id": "transfer-3278-rw81a9ba9c",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "split_merge-3766",
+            "split_merge-7052",
+            "split_merge-7038",
+            "split_merge-8789"
+          ],
+          "representative_id": "split_merge-3766",
+          "size": 4
+        },
+        {
+          "member_ids": [
+            "bypass-8109",
+            "bypass-5697",
+            "bypass-2900",
+            "bypass-5733"
+          ],
+          "representative_id": "bypass-8109",
+          "size": 4
+        },
+        {
+          "member_ids": [
+            "measurement_control-6966-rw57567242"
+          ],
+          "representative_id": "measurement_control-6966-rw57567242",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "exchanger_bypass-329",
+            "exchanger_bypass-5156",
+            "exchanger_bypass-907",
+            "exchanger_bypass-4737"
+          ],
+          "representative_id": "exchanger_bypass-329",
+          "size": 4
+        },
+        {
+          "member_ids": [
+            "crossing-5923-rw39e8932c"
+          ],
+          "representative_id": "crossing-5923-rw39e8932c",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "multi_stage-6937-rw5bc73209"
+          ],
+          "representative_id": "multi_stage-6937-rw5bc73209",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "parallel_equipment-4461-rw121c3fe2",
+            "parallel_equipment-1533-rw783a2666"
+          ],
+          "representative_id": "parallel_equipment-4461-rw121c3fe2",
+          "size": 2
+        },
+        {
+          "member_ids": [
+            "transfer-7686-rw1efae3e4"
+          ],
+          "representative_id": "transfer-7686-rw1efae3e4",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "measurement_control-511-rw201c4490"
+          ],
+          "representative_id": "measurement_control-511-rw201c4490",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "crossing-4536-rw97682ee1"
+          ],
+          "representative_id": "crossing-4536-rw97682ee1",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "multi_stage-6132-rw60b19f9d"
+          ],
+          "representative_id": "multi_stage-6132-rw60b19f9d",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "parallel_equipment-7000-rw7cf66cfb"
+          ],
+          "representative_id": "parallel_equipment-7000-rw7cf66cfb",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "transfer-2646-rw9a63165b"
+          ],
+          "representative_id": "transfer-2646-rw9a63165b",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "measurement_control-6743-rw5b90f09b"
+          ],
+          "representative_id": "measurement_control-6743-rw5b90f09b",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "crossing-852-rw71c3d205"
+          ],
+          "representative_id": "crossing-852-rw71c3d205",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "multi_stage-543-rw67c2dc5d"
+          ],
+          "representative_id": "multi_stage-543-rw67c2dc5d",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "transfer-455-rw95152137"
+          ],
+          "representative_id": "transfer-455-rw95152137",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "measurement_control-4105-rw2a41c90c"
+          ],
+          "representative_id": "measurement_control-4105-rw2a41c90c",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "crossing-6148-rw88564371"
+          ],
+          "representative_id": "crossing-6148-rw88564371",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "multi_stage-768-rw939f0509"
+          ],
+          "representative_id": "multi_stage-768-rw939f0509",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "parallel_equipment-276-rw8ca727ab"
+          ],
+          "representative_id": "parallel_equipment-276-rw8ca727ab",
+          "size": 1
+        }
+      ],
+      "topology_distinct_graph_count": 22
+    }
+  },
+  "experiment": "graph-only grammar comparison; not validated benchmark tasks",
+  "legacy_v1": {
+    "accepted_graphs": 32,
+    "component_count_distribution": {
+      "4": 16,
+      "6": 4,
+      "7": 2,
+      "8": 6,
+      "9": 4
+    },
+    "composition_errors": {},
+    "graph_validation_failures": {},
+    "junction_count_distribution": {
+      "0": 10,
+      "2": 22
+    },
+    "longest_path_edges": [
+      5,
+      4,
+      4,
+      7,
+      4,
+      4,
+      7,
+      4,
+      4,
+      7,
+      4,
+      3,
+      5,
+      4,
+      4,
+      7,
+      4,
+      4,
+      6,
+      4,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4,
+      7,
+      4,
+      3,
+      4,
+      4
+    ],
+    "pattern_counts": {
+      "bypass": 5,
+      "crossing": 5,
+      "exchanger_bypass": 5,
+      "measurement_control": 5,
+      "split_merge": 6,
+      "transfer": 6
+    },
+    "requested": 32,
+    "rewrite_operator_counts": {
+      "insert_inline_control_valve": 15,
+      "insert_inline_isolation_valve": 9,
+      "insert_measurement_association": 2,
+      "insert_valve_bypass": 6
+    },
+    "rewrite_rejection_attempts": {
+      "bypass_already_present": 10,
+      "bypass_lane_out_of_bounds": 4,
+      "no_free_control_endpoints": 55,
+      "no_free_measurement_port": 17,
+      "no_legal_bypass_edge": 6,
+      "no_legal_inline_process_edge": 32
+    },
+    "topology": {
+      "hard_negative_examples": [
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-8109",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-329",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-2383",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-3200",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-1419",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-6119",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-7067",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-2704",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "bypass-5733",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "split_merge-3766",
+          "second": "exchanger_bypass-4737",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "bypass-8109",
+          "second": "exchanger_bypass-329",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "first": "bypass-8109",
+          "second": "split_merge-8440",
+          "signature": [
+            4,
+            2,
+            6
+          ]
+        }
+      ],
+      "hard_negative_pairs": 107,
+      "layout_class_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "layout_distinct_graph_count": 32,
+      "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+      "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+      "structural_distributions": {
+        "branch_node_count_histogram": {
+          "0": 8,
+          "1": 19,
+          "2": 5
+        },
+        "cycle_node_count_histogram": {
+          "0": 32
+        },
+        "declared_crossing_count_histogram": {
+          "0": 27,
+          "1": 5
+        },
+        "degree_histogram": {
+          "1": 69,
+          "2": 112,
+          "3": 49
+        },
+        "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+        "longest_path_depth_histogram": {
+          "3": 3,
+          "4": 19,
+          "5": 3,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 3
+        }
+      },
+      "tag_distinct_graph_count": 32,
+      "tag_distinct_is_topology_distinct": false,
+      "tag_regularity": {
+        "arithmetic_sequences": [],
+        "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+        "numeric_suffix_fraction": 0.86087,
+        "tags_total": 230,
+        "tags_with_numeric_suffix": 198
+      },
+      "topology_and_layout_distinct_count": 32,
+      "topology_class_sizes": [
+        6,
+        5,
+        5,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "topology_classes": [
+        {
+          "member_ids": [
+            "transfer-3278-rw52102086"
+          ],
+          "representative_id": "transfer-3278-rw52102086",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "split_merge-3766",
+            "split_merge-8440",
+            "split_merge-8520",
+            "split_merge-8638",
+            "split_merge-8789",
+            "split_merge-5995"
+          ],
+          "representative_id": "split_merge-3766",
+          "size": 6
+        },
+        {
+          "member_ids": [
+            "bypass-8109",
+            "bypass-2383",
+            "bypass-1419",
+            "bypass-7067",
+            "bypass-5733"
+          ],
+          "representative_id": "bypass-8109",
+          "size": 5
+        },
+        {
+          "member_ids": [
+            "measurement_control-6966-rw9d43c676"
+          ],
+          "representative_id": "measurement_control-6966-rw9d43c676",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "exchanger_bypass-329",
+            "exchanger_bypass-3200",
+            "exchanger_bypass-6119",
+            "exchanger_bypass-2704",
+            "exchanger_bypass-4737"
+          ],
+          "representative_id": "exchanger_bypass-329",
+          "size": 5
+        },
+        {
+          "member_ids": [
+            "crossing-5923-rw39e8932c"
+          ],
+          "representative_id": "crossing-5923-rw39e8932c",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "transfer-3353-rw4caf8362"
+          ],
+          "representative_id": "transfer-3353-rw4caf8362",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "measurement_control-8377-rwe81ee0f5"
+          ],
+          "representative_id": "measurement_control-8377-rwe81ee0f5",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "crossing-2959-rw5819fb5f"
+          ],
+          "representative_id": "crossing-2959-rw5819fb5f",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "transfer-4511-rwa336c77e",
+            "transfer-455-rwba5ee536"
+          ],
+          "representative_id": "transfer-4511-rwa336c77e",
+          "size": 2
+        },
+        {
+          "member_ids": [
+            "measurement_control-3108-rw59448b90"
+          ],
+          "representative_id": "measurement_control-3108-rw59448b90",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "crossing-719-rwfa2d1932"
+          ],
+          "representative_id": "crossing-719-rwfa2d1932",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "transfer-7538-rw955c956a"
+          ],
+          "representative_id": "transfer-7538-rw955c956a",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "measurement_control-5040-rw82f41d78"
+          ],
+          "representative_id": "measurement_control-5040-rw82f41d78",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "crossing-2109-rwbdcaafd1"
+          ],
+          "representative_id": "crossing-2109-rwbdcaafd1",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "measurement_control-4105-rw939cfa49"
+          ],
+          "representative_id": "measurement_control-4105-rw939cfa49",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "crossing-6148-rw88564371"
+          ],
+          "representative_id": "crossing-6148-rw88564371",
+          "size": 1
+        },
+        {
+          "member_ids": [
+            "transfer-972-rw9e633838"
+          ],
+          "representative_id": "transfer-972-rw9e633838",
+          "size": 1
+        }
+      ],
+      "topology_distinct_graph_count": 18
+    }
+  },
+  "seed_policy": "seed=42+candidate_index, attempt_index=candidate_index"
+}

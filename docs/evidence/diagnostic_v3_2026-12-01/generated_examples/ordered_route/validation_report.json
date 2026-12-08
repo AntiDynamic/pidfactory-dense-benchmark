@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "7460694a13699f71d00f4dae628b279cf0ed2bc77d15ba9d95d185372da362be",
+    "semantic_hash_recomputed": "7460694a13699f71d00f4dae628b279cf0ed2bc77d15ba9d95d185372da362be"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 1,
+  "run_dir_name": "diagnostic_ordered_route_verified_20261201",
+  "tasks_checked": 1
+}

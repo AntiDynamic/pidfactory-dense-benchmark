@@ -1,0 +1,12 @@
+{
+  "details": {
+    "generator_version": "0.1.0",
+    "semantic_hash_manifest": "0ecd402e9234efce6274e0f76632047e0d8cc7e66d2910a4f8ca8bf1b584d853",
+    "semantic_hash_recomputed": "0ecd402e9234efce6274e0f76632047e0d8cc7e66d2910a4f8ca8bf1b584d853"
+  },
+  "failures": [],
+  "ok": true,
+  "pairs_checked": 5,
+  "run_dir_name": "research_v4_capability_pilot_20261203",
+  "tasks_checked": 12
+}

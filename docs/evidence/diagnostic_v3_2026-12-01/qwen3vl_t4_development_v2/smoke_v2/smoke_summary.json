@@ -1,0 +1,246 @@
+{
+  "accelerate": "1.10.1",
+  "bundle_sha256": "95cc8fc60d9ad5892b62003a942ada9ecf7a0e568d50d2e0cef14a47e456548e",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "gpu_total_memory_bytes": 15637086208,
+  "models": {
+    "2b": {
+      "conditions": {
+        "graph_question": {
+          "answer": true,
+          "cuda_peak_memory_allocated_bytes": 4409598976,
+          "error": null,
+          "input_condition": "graph_question",
+          "latency_ms": 817,
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "native_image_area_pixels": null,
+          "native_image_size": null,
+          "parsed_json": {
+            "answer": true,
+            "confidence": 1.0
+          },
+          "processor_image_area_pixels": null,
+          "processor_image_area_ratio": null,
+          "processor_image_grid_cells": null,
+          "processor_image_grid_thw": null,
+          "processor_image_size_pixels": null,
+          "processor_input_ids_shape": [
+            1,
+            856
+          ],
+          "processor_pixel_values_shape": null,
+          "processor_visual_tokens_estimate": null,
+          "prompt_version": "pidfactory_boolean_json_v2",
+          "raw_response": "{\n  \"answer\": true,\n  \"confidence\": 1.0\n}",
+          "request_id": "item-30140a69efc1c3daca76",
+          "request_sha256": "6c38e6d861c72ae7c453debaaa55d824dc09d4ddf1f9d49f7d3fef099c85e6c7",
+          "status": "ok"
+        },
+        "image_question": {
+          "answer": null,
+          "cuda_peak_memory_allocated_bytes": 4496941056,
+          "error": null,
+          "input_condition": "image_question",
+          "latency_ms": 6209,
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "native_image_area_pixels": 1980000,
+          "native_image_size": [
+            1800,
+            1100
+          ],
+          "parsed_json": {
+            "answer": "true",
+            "confidence": 1
+          },
+          "processor_image_area_pixels": 1024000,
+          "processor_image_area_ratio": 0.517172,
+          "processor_image_grid_cells": 4000,
+          "processor_image_grid_thw": [
+            [
+              1,
+              50,
+              80
+            ]
+          ],
+          "processor_image_size_pixels": [
+            1280,
+            800
+          ],
+          "processor_input_ids_shape": [
+            1,
+            1112
+          ],
+          "processor_patch_size": 16,
+          "processor_pixel_values_shape": [
+            4000,
+            1536
+          ],
+          "processor_visual_tokens_estimate": 1000,
+          "prompt_version": "pidfactory_boolean_json_v2",
+          "raw_response": "```json\n{\"answer\": \"true\", \"confidence\": 1}\n```",
+          "request_id": "item-0a021fe58b7decb29eb5",
+          "request_sha256": "a2752861e32cf751716cd7778e50b9040cfe5666ec15069cdc830e93b3ed672e",
+          "status": "invalid_response"
+        },
+        "question_only": {
+          "answer": null,
+          "cuda_peak_memory_allocated_bytes": 4283103232,
+          "error": null,
+          "input_condition": "question_only",
+          "latency_ms": 644,
+          "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+          "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+          "native_image_area_pixels": null,
+          "native_image_size": null,
+          "parsed_json": {
+            "answer": "true",
+            "confidence": 1.0
+          },
+          "processor_image_area_pixels": null,
+          "processor_image_area_ratio": null,
+          "processor_image_grid_cells": null,
+          "processor_image_grid_thw": null,
+          "processor_image_size_pixels": null,
+          "processor_input_ids_shape": [
+            1,
+            110
+          ],
+          "processor_pixel_values_shape": null,
+          "processor_visual_tokens_estimate": null,
+          "prompt_version": "pidfactory_boolean_json_v2",
+          "raw_response": "{\"answer\": \"true\", \"confidence\": 1.0}",
+          "request_id": "item-ef320516bb0d6e6ed71c",
+          "request_sha256": "3a3fe7866ab9361a8a51c51f0e2dd02b6caaf543feb7c1f8ae87da65a4586de0",
+          "status": "invalid_response"
+        }
+      },
+      "log": "/content/pidfactory_eval_v2/2b/smoke_v2/smoke.log",
+      "returncode": 0,
+      "wall_seconds": 38.107
+    },
+    "4b": {
+      "conditions": {
+        "graph_question": {
+          "answer": true,
+          "cuda_peak_memory_allocated_bytes": 9123026944,
+          "error": null,
+          "input_condition": "graph_question",
+          "latency_ms": 1226,
+          "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+          "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+          "native_image_area_pixels": null,
+          "native_image_size": null,
+          "parsed_json": {
+            "answer": true,
+            "confidence": 1.0
+          },
+          "processor_image_area_pixels": null,
+          "processor_image_area_ratio": null,
+          "processor_image_grid_cells": null,
+          "processor_image_grid_thw": null,
+          "processor_image_size_pixels": null,
+          "processor_input_ids_shape": [
+            1,
+            856
+          ],
+          "processor_pixel_values_shape": null,
+          "processor_visual_tokens_estimate": null,
+          "prompt_version": "pidfactory_boolean_json_v2",
+          "raw_response": "{\n  \"answer\": true,\n  \"confidence\": 1.0\n}",
+          "request_id": "item-30140a69efc1c3daca76",
+          "request_sha256": "6c38e6d861c72ae7c453debaaa55d824dc09d4ddf1f9d49f7d3fef099c85e6c7",
+          "status": "ok"
+        },
+        "image_question": {
+          "answer": true,
+          "cuda_peak_memory_allocated_bytes": 9200530432,
+          "error": null,
+          "input_condition": "image_question",
+          "latency_ms": 5083,
+          "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+          "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+          "native_image_area_pixels": 1980000,
+          "native_image_size": [
+            1800,
+            1100
+          ],
+          "parsed_json": {
+            "answer": true,
+            "confidence": 0.95
+          },
+          "processor_image_area_pixels": 1024000,
+          "processor_image_area_ratio": 0.517172,
+          "processor_image_grid_cells": 4000,
+          "processor_image_grid_thw": [
+            [
+              1,
+              50,
+              80
+            ]
+          ],
+          "processor_image_size_pixels": [
+            1280,
+            800
+          ],
+          "processor_input_ids_shape": [
+            1,
+            1112
+          ],
+          "processor_patch_size": 16,
+          "processor_pixel_values_shape": [
+            4000,
+            1536
+          ],
+          "processor_visual_tokens_estimate": 1000,
+          "prompt_version": "pidfactory_boolean_json_v2",
+          "raw_response": "{\n  \"answer\": true,\n  \"confidence\": 0.95\n}",
+          "request_id": "item-0a021fe58b7decb29eb5",
+          "request_sha256": "a2752861e32cf751716cd7778e50b9040cfe5666ec15069cdc830e93b3ed672e",
+          "status": "ok"
+        },
+        "question_only": {
+          "answer": null,
+          "cuda_peak_memory_allocated_bytes": 8913128448,
+          "error": null,
+          "input_condition": "question_only",
+          "latency_ms": 958,
+          "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+          "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+          "native_image_area_pixels": null,
+          "native_image_size": null,
+          "parsed_json": {
+            "answer": "ABSTAIN",
+            "confidence": null
+          },
+          "processor_image_area_pixels": null,
+          "processor_image_area_ratio": null,
+          "processor_image_grid_cells": null,
+          "processor_image_grid_thw": null,
+          "processor_image_size_pixels": null,
+          "processor_input_ids_shape": [
+            1,
+            110
+          ],
+          "processor_pixel_values_shape": null,
+          "processor_visual_tokens_estimate": null,
+          "prompt_version": "pidfactory_boolean_json_v2",
+          "raw_response": "{\n  \"answer\": \"ABSTAIN\",\n  \"confidence\": null\n}",
+          "request_id": "item-ef320516bb0d6e6ed71c",
+          "request_sha256": "3a3fe7866ab9361a8a51c51f0e2dd02b6caaf543feb7c1f8ae87da65a4586de0",
+          "status": "abstain"
+        }
+      },
+      "log": "/content/pidfactory_eval_v2/4b/smoke_v2/smoke.log",
+      "returncode": 0,
+      "wall_seconds": 60.107
+    }
+  },
+  "phase": "smoke_v2",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "safetensors": "0.6.2",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.1"
+}

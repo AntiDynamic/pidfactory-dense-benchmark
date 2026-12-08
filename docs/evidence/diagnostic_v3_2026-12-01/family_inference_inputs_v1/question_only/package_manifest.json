@@ -1,0 +1,192 @@
+{
+  "generation_settings": {
+    "max_new_tokens": 64,
+    "temperature": 0,
+    "top_p": 1
+  },
+  "input_condition": "question_only",
+  "limitations": [
+    "Development family package; not independently reviewed.",
+    "No model predictions are included.",
+    "Graph condition tests reasoning from supplied structure, not image extraction."
+  ],
+  "package_version": "pidfactory_family_input_v1",
+  "records": [
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-ef320516bb0d6e6ed71c",
+      "request_sha256": "3a3fe7866ab9361a8a51c51f0e2dd02b6caaf543feb7c1f8ae87da65a4586de0"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-3c4fcffd7d09aef70091",
+      "request_sha256": "73a62e53c84565fd6fc78b5971b0e331e3793d6191d419acf40df7bc955f856c"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-466eefee911aa40a99a4",
+      "request_sha256": "d789112316c905a8140143ec314c929b4799f7965960bf7794d472c2f8f96ba0"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-1f23b4e7d4563793841a",
+      "request_sha256": "d26221a7e50dc23d43809351822e66abce996cb061eee94127f9b6c21de1b261"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-54c184016c1e6c16c26a",
+      "request_sha256": "a53e414d36c1b1eecb6829cd7171e0693ec99d6e052d6d42a2b6d919eb7d53bb"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-7f4f007245c9ca020b6e",
+      "request_sha256": "b0ce327025f2f7416ada5bcc5c2844d2603e39dd3bbe05dbb8036e184158c5c1"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-d934bfae0c82cd11f44c",
+      "request_sha256": "07b4d5c51db5e877cc834873a1818278797231a38611d2e63c283b2c863cb629"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-52b3789560ab6da26579",
+      "request_sha256": "51731d6ba08b60bf6de65c368759e7afe038449552417c0d01f9bf020f8fa29a"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-a4e27dbfd3371c9a0be4",
+      "request_sha256": "da75cd7427cfd06d8286590316955a1bdd310adece5af9fdf36379827782af9f"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-3bf395b01cd537618d08",
+      "request_sha256": "7a0332e789ea2ebdf517863594e0f32b3b9f3559087be0542361eafc73962374"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-dab87509502bfbe5cb2e",
+      "request_sha256": "9dfc6fa4b8530b8a6072cab988e75638235554a4cfa29e86363cf4ba22fa3846"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-a74e9f8353f8705426e4",
+      "request_sha256": "b674a0f5f0097e3b4e979801b72bc4e7cd477b078870c1a74674abdb9a2929a0"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-266709a21862dbdece85",
+      "request_sha256": "9341a10f45f6c8785beca74ff39a3235fe256c7fe11f499fcfd0648dcf0286f6"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-64fd48231db3ce37155d",
+      "request_sha256": "702795f349691ab2b6964e5acaa926937d82bdc6f92d28d54a461ddd3d57b41c"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-f8d6a551c4f54923aeae",
+      "request_sha256": "81c421957e36d649ce91af74f55f1f085a737d4aeb6b58e51f4e853cba09bf1a"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-b66f2bcba23650d3f496",
+      "request_sha256": "f403bb0a9db9994620dd62d024f8dd8f1d45b5f9bffa67984b45ed851686d15f"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-4215fa8d951b40af0a2e",
+      "request_sha256": "b1a45c0b0521f2e1427c9641585f62e6e4f8def000103e80dc96eca045aa37a0"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-c2591784ead15a4c62a6",
+      "request_sha256": "ccc2c38e38ac89c92b8ec033f98545cdb98099c4eae95d30fbc7d68edfc8a399"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-d602e778613c5ab036f8",
+      "request_sha256": "29ec41354f81a655a0acaed84230b9083d32fab9bd59363be2e0844994255f1d"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-0b286793fecd9a6edefa",
+      "request_sha256": "9a0b928e93b7a2073ad4dff0a829d1bc88f934cae142e32c72a47d019d6c3e13"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-adb809a2142f8e484e54",
+      "request_sha256": "a102f40c536340b3b6040009c0a5a7d3b7161bd80ac1ff23b939dceae3552352"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-10b641fb71e12cb11c78",
+      "request_sha256": "e9b73b6d4a8bbe0b68bc0f1a704aec45327d65b1a5dad8ec83aa1dc6e8a68bb8"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-df09ead3f89d0902a67c",
+      "request_sha256": "9e40886766999c1c4f598ca73f67bfd85c513c34186ae1135f2aa9baf865af32"
+    },
+    {
+      "graph_evidence_sha256": null,
+      "image_sha256": null,
+      "request_id": "item-3d425fd4f519d5e7228b",
+      "request_sha256": "200b9a72822b92b4ab3ee88e376623cb9aef341194f2207915d05d2b99d5e69c"
+    }
+  ],
+  "request_count": 24,
+  "request_order_sha256": "51c974f2ecff77d1ba34ee04303efe3a94887e6eff43aa3fc7f68aebd8fe4a3b",
+  "response_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "answer": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "const": "ABSTAIN"
+          }
+        ]
+      },
+      "confidence": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "answer",
+      "confidence"
+    ],
+    "type": "object"
+  }
+}

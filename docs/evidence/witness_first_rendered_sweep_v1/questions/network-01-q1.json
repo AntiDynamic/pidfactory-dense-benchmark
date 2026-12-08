@@ -1,0 +1,86 @@
+{
+  "family": "branch",
+  "prompt": "Does any directed process-piping route from IN-5708 to OUT-6608 pass through E-5541 while avoiding XV-7308 and XV-7593?",
+  "answer": false,
+  "answer_type": "boolean",
+  "accepted_answers": [
+    false
+  ],
+  "solution": "Apply every stated component condition to a single directed route.",
+  "program": "multi_constraint_route_exists",
+  "arguments": {
+    "source_id": "IN5708",
+    "target_id": "OUT6608",
+    "required_ids": [
+      "E5811"
+    ],
+    "excluded_ids": [
+      "XV5816",
+      "XV5818"
+    ]
+  },
+  "component_ids": [
+    "E5811",
+    "E5814",
+    "E5815",
+    "E5817",
+    "IN5708",
+    "JC001M",
+    "JC001T",
+    "JC002M",
+    "JC002T",
+    "OUT6608",
+    "P5810",
+    "P5813",
+    "P5820",
+    "P5822",
+    "P5823",
+    "P5824",
+    "P5825",
+    "V5808",
+    "V5809",
+    "V5819",
+    "V5821",
+    "V5826",
+    "XV5812",
+    "XV5816",
+    "XV5818",
+    "XV5827"
+  ],
+  "edge_ids": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "L005",
+    "L006",
+    "L007",
+    "L008",
+    "L009",
+    "L010",
+    "L011",
+    "L012",
+    "L013",
+    "L014",
+    "L015",
+    "L016",
+    "L017",
+    "L018",
+    "L019",
+    "L020",
+    "L021",
+    "L022",
+    "L023",
+    "L024",
+    "L025",
+    "L026",
+    "L027"
+  ],
+  "difficulty": {
+    "relevant_route_count": 3,
+    "required_components": 1,
+    "excluded_components": 2,
+    "constraints": 3,
+    "branching_regions": 2
+  }
+}

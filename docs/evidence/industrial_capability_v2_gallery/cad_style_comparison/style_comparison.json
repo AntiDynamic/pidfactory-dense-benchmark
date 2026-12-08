@@ -1,0 +1,38 @@
+[
+  {
+    "diagram_id": "industrial-dense-1390",
+    "artifact_variant": "industrial-dense-1390",
+    "question": "On a depicted process route from boundary IN-3346 to boundary OUT-6716 that passes through E-4384 and avoids P-4946, which control valve is connected to the controller receiving the measurement from the first vessel downstream of E-4384 on that route?",
+    "reference_answer": "CV-1129",
+    "svg": "docs/evidence/industrial_capability_v2_gallery/cad_style_comparison/diagrams/industrial-dense-1390.svg",
+    "png": "docs/evidence/industrial_capability_v2_gallery/cad_style_comparison/diagrams/industrial-dense-1390.png",
+    "saved_svg_route_validation": "passed",
+    "saved_svg_visual_quality": "passed",
+    "saved_png_validation": "passed",
+    "source_svg": "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/diagrams/industrial-dense-1390.svg"
+  },
+  {
+    "diagram_id": "industrial-dense-3107",
+    "artifact_variant": "industrial-dense-3107",
+    "question": "On a depicted process route from boundary IN-7978 to boundary OUT-9550 that passes through E-4336 and avoids P-8662, which control valve is connected to the controller receiving the measurement from the first vessel downstream of E-4336 on that route?",
+    "reference_answer": "CV-1073",
+    "svg": "docs/evidence/industrial_capability_v2_gallery/cad_style_comparison/diagrams/industrial-dense-3107.svg",
+    "png": "docs/evidence/industrial_capability_v2_gallery/cad_style_comparison/diagrams/industrial-dense-3107.png",
+    "saved_svg_route_validation": "passed",
+    "saved_svg_visual_quality": "passed",
+    "saved_png_validation": "passed",
+    "source_svg": "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/diagrams/industrial-dense-3107.svg"
+  },
+  {
+    "diagram_id": "industrial-dense-8574",
+    "artifact_variant": "industrial-dense-8574",
+    "question": "On a depicted process route from boundary IN-9904 to boundary OUT-5949 that passes through E-2888 and avoids P-5967, which control valve is connected to the controller receiving the measurement from the first vessel downstream of E-2888 on that route?",
+    "reference_answer": "CV-3433",
+    "svg": "docs/evidence/industrial_capability_v2_gallery/cad_style_comparison/diagrams/industrial-dense-8574.svg",
+    "png": "docs/evidence/industrial_capability_v2_gallery/cad_style_comparison/diagrams/industrial-dense-8574.png",
+    "saved_svg_route_validation": "passed",
+    "saved_svg_visual_quality": "passed",
+    "saved_png_validation": "passed",
+    "source_svg": "docs/evidence/industrial_capability_v2_gallery/structural_v2_current/diagrams/industrial-dense-8574.svg"
+  }
+]

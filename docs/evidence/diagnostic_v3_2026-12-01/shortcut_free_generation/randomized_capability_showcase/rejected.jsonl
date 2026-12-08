@@ -1,0 +1,2 @@
+{"attempt": 1, "detail": "base:false_junction;alt-a:false_junction;alt-b:false_junction;alt-c:false_junction", "diagram": "multi_stage-1846-rw701204e0", "pattern": "multi_stage", "reason": "layout_infeasible", "requested_capability": "multi_hop_connectivity"}
+{"attempt": 10, "detail": "base:false_junction;alt-a:false_junction;alt-b:false_junction;alt-c:false_junction", "diagram": "serial_chain-6422-rw32b4bb4d", "pattern": "serial_chain", "reason": "layout_infeasible", "requested_capability": "multi_hop_connectivity"}

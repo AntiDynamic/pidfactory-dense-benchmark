@@ -1,0 +1,456 @@
+<!doctype html><meta charset='utf-8'><title>PIDFactory discriminative synthesis v1</title><style>body{font:16px system-ui;max-width:1200px;margin:2rem auto;padding:0 1rem}article{border-top:1px solid #aaa;padding:1rem 0}img{max-width:100%;height:auto}pre{overflow:auto;background:#eee;padding:1rem}</style><h1>Discriminative candidate suite</h1><p>Internal development evidence. Synthetic solver predictions only; no model results.</p><p>Selected pair coverage: 52/52. Random selection mean: 0.705.</p><article><h2>1. multi_constraint_route_exists</h2><p>Is there a directed process-piping route from IN-2503 to OUT-3403 that passes through E-2608 and avoids XV-2607?</p><a href='task-01.png'><img src='task-01.png' alt='Generated P&amp;ID task 1'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>
+<article><h2>2. multi_constraint_route_exists</h2><p>Is there a directed process-piping route from IN-2505 to OUT-3405 that passes through E-2608 and avoids XV-2610?</p><a href='task-02.png'><img src='task-02.png' alt='Generated P&amp;ID task 2'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>
+<article><h2>3. count_constrained_process_routes</h2><p>How many directed process-piping routes connect IN-812 to OUT-824? Treat only marked junctions as connected.</p><a href='task-03.png'><img src='task-03.png' alt='Generated P&amp;ID task 3'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": true,
+    "answer": 1,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>
+<article><h2>4. multi_constraint_route_exists</h2><p>Is there a directed process-piping route from IN-2504 to OUT-3404 that passes through E-2609 and avoids XV-2606?</p><a href='task-04.png'><img src='task-04.png' alt='Generated P&amp;ID task 4'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>
+<article><h2>5. multi_constraint_route_exists</h2><p>Is there a directed process-piping route from IN-2502 to OUT-3402 that passes through E-2603 and avoids V-2606?</p><a href='task-05.png'><img src='task-05.png' alt='Generated P&amp;ID task 5'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>
+<article><h2>6. count_constrained_process_routes</h2><p>How many directed process-piping routes connect PIC-905 to OUT-903? Measurement and control signal lines are not process pipes.</p><a href='task-06.png'><img src='task-06.png' alt='Generated P&amp;ID task 6'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": 0,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": 1,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>
+<article><h2>7. multi_constraint_route_exists</h2><p>Is there a directed process-piping route from IN-2488 to OUT-3388 that passes through E-2588 and avoids V-2592?</p><a href='task-07.png'><img src='task-07.png' alt='Generated P&amp;ID task 7'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>
+<article><h2>8. multi_constraint_route_exists</h2><p>Is there a directed process-piping route from IN-2471 to OUT-3371 that passes through E-2571 and avoids XV-2576?</p><a href='task-08.png'><img src='task-08.png' alt='Generated P&amp;ID task 8'></a><details><summary>Internal oracle and solver predictions</summary><pre>{
+  "correct_semantic_solver_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "typed executable reference oracle"
+  },
+  "direction_blind_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "treat process edges as undirected"
+  },
+  "reverse_direction_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "reverse every process edge"
+  },
+  "ignore_required_entities_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "drop required-entity predicates"
+  },
+  "ignore_excluded_entities_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop excluded-entity predicates"
+  },
+  "ignore_route_constraints_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "drop all route entity constraints"
+  },
+  "first_enumerated_route_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "evaluate only the first ID-ordered route"
+  },
+  "crossing_as_junction_v1": {
+    "applicable": false,
+    "answer": null,
+    "rationale": "treat each declared unconnected process crossing as a junction"
+  },
+  "edge_type_blind_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "treat measurement and control connections as process pipes"
+  },
+  "constant_true_v1": {
+    "applicable": true,
+    "answer": true,
+    "rationale": "constant YES for Boolean operations"
+  },
+  "constant_false_v1": {
+    "applicable": true,
+    "answer": false,
+    "rationale": "constant NO for Boolean operations"
+  }
+}</pre></details></article>

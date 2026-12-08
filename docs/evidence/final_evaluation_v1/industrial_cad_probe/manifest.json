@@ -1,0 +1,23 @@
+{
+  "component_count": 24,
+  "connection_count": 32,
+  "dataset_version": "industrial-cad-probe-v1",
+  "limitations": [
+    "One validated candidate only; batch generation yield is low and not estimated from this request.",
+    "No real model inference or human review is included."
+  ],
+  "model_facing_allowlist": [
+    "README.md",
+    "manifest.json",
+    "requests.jsonl",
+    "responses_template.jsonl",
+    "images/*.png"
+  ],
+  "primary_capability": "route_selected_instrumentation",
+  "request_count": 1,
+  "requests_sha256": "b22dab219f7312ce1cf147c773cc9400d0170e64415d2dab5a81600e63047529",
+  "schema_version": "pidfactory-eval-requests-v1",
+  "source_manifest_sha256": "6932f151fd96e8219c9c282b6c9edaf1ab0b279cd5370a986ae811021cd98cb2",
+  "status": "single validated supplementary image; no model response",
+  "unique_images": 1
+}

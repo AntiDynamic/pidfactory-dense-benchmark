@@ -1,0 +1,23 @@
+{
+  "family": "path",
+  "prompt": "Is there a directed process-piping route from IN-1225 to OUT-2125?",
+  "answer": true,
+  "answer_type": "boolean",
+  "accepted_answers": [
+    true
+  ],
+  "solution": "A directed process-piping route exists in the depicted graph.",
+  "program": "reachable_process",
+  "arguments": {
+    "source_id": "IN1225",
+    "target_id": "OUT2125"
+  },
+  "component_ids": [
+    "IN1225",
+    "OUT2125"
+  ],
+  "edge_ids": [],
+  "difficulty": {
+    "intervention_variables": 3
+  }
+}

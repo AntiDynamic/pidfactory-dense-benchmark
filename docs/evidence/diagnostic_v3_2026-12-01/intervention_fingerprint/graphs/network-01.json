@@ -1,0 +1,352 @@
+{
+  "id": "shared_parallel-4123",
+  "pattern_id": "shared_parallel",
+  "components": [
+    {
+      "id": "IN4123",
+      "type": "inlet",
+      "tag": "IN-4123",
+      "ports": [
+        {
+          "id": "IN4123.out",
+          "component_id": "IN4123",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "drawing boundary",
+      "attributes": {}
+    },
+    {
+      "id": "P4164",
+      "type": "pump",
+      "tag": "P-4164",
+      "ports": [
+        {
+          "id": "P4164.suction",
+          "component_id": "P4164",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "P4164.discharge",
+          "component_id": "P4164",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "transfer pump",
+      "attributes": {
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "E4196",
+      "type": "exchanger",
+      "tag": "E-4196",
+      "ports": [
+        {
+          "id": "E4196.in",
+          "component_id": "E4196",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        },
+        {
+          "id": "E4196.out",
+          "component_id": "E4196",
+          "role": "process_out",
+          "medium": "process",
+          "side": "right",
+          "occupancy": 1
+        }
+      ],
+      "role": "single-circuit schematic exchanger",
+      "attributes": {
+        "circuits": "1-simplified"
+      }
+    },
+    {
+      "id": "OUT5030",
+      "type": "outlet",
+      "tag": "OUT-5030",
+      "ports": [
+        {
+          "id": "OUT5030.in",
+          "component_id": "OUT5030",
+          "role": "process_in",
+          "medium": "process",
+          "side": "left",
+          "occupancy": 1
+        }
+      ],
+      "role": "drawing boundary",
+      "attributes": {}
+    }
+  ],
+  "junctions": [
+    {
+      "id": "JF001",
+      "tag": "M-4224",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "JF002",
+      "tag": "M-4226",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "JF003",
+      "tag": "M-4230",
+      "kind": "merge",
+      "medium": "process"
+    },
+    {
+      "id": "JF004",
+      "tag": "M-4232",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "JF005",
+      "tag": "M-4236",
+      "kind": "merge",
+      "medium": "process"
+    },
+    {
+      "id": "JF006",
+      "tag": "M-4250",
+      "kind": "tee",
+      "medium": "process"
+    },
+    {
+      "id": "JF007",
+      "tag": "M-4254",
+      "kind": "merge",
+      "medium": "process"
+    }
+  ],
+  "connections": [
+    {
+      "id": "L001",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "IN4123.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF001"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L002",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF002"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF001"
+      },
+      "design_direction": true,
+      "service": "intervention A"
+    },
+    {
+      "id": "L003",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF002"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF004"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L004",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF005"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF004"
+      },
+      "design_direction": true,
+      "service": "intervention B"
+    },
+    {
+      "id": "L005",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF005"
+      },
+      "target": {
+        "kind": "port",
+        "id": "P4164.suction"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L006",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "P4164.discharge"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF003"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L007",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF002"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF006"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L008",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF007"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF006"
+      },
+      "design_direction": true,
+      "service": "intervention C"
+    },
+    {
+      "id": "L009",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF007"
+      },
+      "target": {
+        "kind": "port",
+        "id": "E4196.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L010",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "port",
+        "id": "E4196.out"
+      },
+      "target": {
+        "kind": "junction",
+        "id": "JF003"
+      },
+      "design_direction": true,
+      "service": "process"
+    },
+    {
+      "id": "L011",
+      "kind": "process_pipe",
+      "source": {
+        "kind": "junction",
+        "id": "JF003"
+      },
+      "target": {
+        "kind": "port",
+        "id": "OUT5030.in"
+      },
+      "design_direction": true,
+      "service": "process"
+    }
+  ],
+  "assumptions": [
+    "Three directed junction links are independently reoriented for a synthetic intervention experiment.",
+    "Direction changes describe graph edits only; no valve states or process behavior are modeled.",
+    "The pump and exchanger branches are schematic alternatives, not a physical process design."
+  ],
+  "profile": "synthetic_schematic_v1",
+  "legend_version": "pidfactory-legend-1.0",
+  "layout_key": "base",
+  "metadata": {
+    "layout_hints": {
+      "IN4123": [
+        100.0,
+        550.0
+      ],
+      "JF001": [
+        300.0,
+        550.0
+      ],
+      "JF002": [
+        600.0,
+        550.0
+      ],
+      "JF004": [
+        850.0,
+        360.0
+      ],
+      "JF005": [
+        1150.0,
+        360.0
+      ],
+      "P4164": [
+        1400.0,
+        360.0
+      ],
+      "JF006": [
+        850.0,
+        740.0
+      ],
+      "JF007": [
+        1150.0,
+        740.0
+      ],
+      "E4196": [
+        1400.0,
+        740.0
+      ],
+      "JF003": [
+        1750.0,
+        550.0
+      ],
+      "OUT5030": [
+        2000.0,
+        550.0
+      ]
+    },
+    "route_waypoints": {},
+    "crossing_ids": []
+  }
+}

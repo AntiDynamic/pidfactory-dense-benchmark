@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>PIDFactory question audit gallery</title>
+<style>
+body { font: 14px/1.5 system-ui, sans-serif; margin: 24px; color: #0f172a; }
+.card { border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; margin: 16px 0; }
+.stack { position: relative; width: 640px; max-width: 100%; }
+.stack img { width: 100%; display: block; }
+.stack .overlay { position: absolute; inset: 0; pointer-events: none; }
+pre { background: #f8fafc; padding: 12px; overflow-x: auto; }
+.note { color: #475569; font-size: 12px; }
+</style></head><body>
+<h1>PIDFactory question audit gallery</h1>
+<p class="note">AUDIT ONLY. Never include this page or its overlays in model-facing assets.
+HUMAN_SIGNOFF: PENDING. Reference answers are computed by the local oracle, not by a model.</p>
+<h2>Main tasks</h2><article class="card">
+<h3>t-7856c1ce4b41432c</h3>
+<div class="stack">
+  <img src="../diagrams/bypass-4891.png" alt="model-facing image for t-7856c1ce4b41432c">
+  <img class="overlay" src="../overlays/t-7856c1ce4b41432c.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;avoid_id&quot;: &quot;XV4893&quot;,
+    &quot;source_id&quot;: &quot;IN4891&quot;,
+    &quot;target_id&quot;: &quot;OUT4895&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;L002&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;exists_path_avoiding&quot;,
+  &quot;pair_id&quot;: &quot;pair-topology-001&quot;,
+  &quot;pair_type&quot;: &quot;topology_counterfactual&quot;,
+  &quot;question_family&quot;: &quot;bypass&quot;,
+  &quot;solution&quot;: &quot;Avoiding XV-4893, a depicted process route still exists between IN-4891 and OUT-4895. This concerns drawn routes only, not valve states.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;IN4891&quot;,
+    &quot;OUT4895&quot;,
+    &quot;XV4893&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-bd545b77cd23546a</h3>
+<div class="stack">
+  <img src="../diagrams/crossing-412-rwc8ca3946.png" alt="model-facing image for t-bd545b77cd23546a">
+  <img class="overlay" src="../overlays/t-bd545b77cd23546a.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;node_a&quot;: &quot;V413&quot;,
+    &quot;node_b&quot;: &quot;CVVW02&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;LW03&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;direct_process_connection&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-001&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;direct&quot;,
+  &quot;solution&quot;: &quot;A single depicted process pipe (LW03) joins V413 and CVVW02 directly, without an intermediate component.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;V413&quot;,
+    &quot;CVVW02&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-6f1d495d60a52764</h3>
+<div class="stack">
+  <img src="../diagrams/exchanger_bypass-8177.png" alt="model-facing image for t-6f1d495d60a52764">
+  <img class="overlay" src="../overlays/t-6f1d495d60a52764.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Is there a depicted process-piping route from IN-8177 to OUT-8181 that does not pass through E-8179?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;avoid_id&quot;: &quot;E8179&quot;,
+    &quot;source_id&quot;: &quot;IN8177&quot;,
+    &quot;target_id&quot;: &quot;OUT8181&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;L002&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;exists_path_avoiding&quot;,
+  &quot;pair_id&quot;: &quot;pair-topology-002&quot;,
+  &quot;pair_type&quot;: &quot;topology_counterfactual&quot;,
+  &quot;question_family&quot;: &quot;bypass&quot;,
+  &quot;solution&quot;: &quot;Avoiding E-8179, a depicted process route still exists between IN-8177 and OUT-8181. This concerns drawn routes only, not valve states.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;IN8177&quot;,
+    &quot;OUT8181&quot;,
+    &quot;E8179&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-013932a50b22350d</h3>
+<div class="stack">
+  <img src="../diagrams/split_merge-6670.png" alt="model-facing image for t-013932a50b22350d">
+  <img class="overlay" src="../overlays/t-013932a50b22350d.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> How many process-pipe branches leave junction J-6674 in the drawn direction?</p>
+<p><strong>Reference answer:</strong> 1 &nbsp; <strong>Accepted:</strong> [1]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;integer&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;junction_id&quot;: &quot;J6674&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;outgoing_process_degree&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-002&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;branch&quot;,
+  &quot;solution&quot;: &quot;Junction J-6674 has 1 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;J6674&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-68fbd0ef2d3c03db</h3>
+<div class="stack">
+  <img src="../diagrams/crossing-4461-rwbdd861c2.png" alt="model-facing image for t-68fbd0ef2d3c03db">
+  <img class="overlay" src="../overlays/t-68fbd0ef2d3c03db.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> How many vessels are drawn on this schematic?</p>
+<p><strong>Reference answer:</strong> 1 &nbsp; <strong>Accepted:</strong> [1]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;integer&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;component_type&quot;: &quot;vessel&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;count_components&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;count&quot;,
+  &quot;solution&quot;: &quot;The drawing contains 1 depicted vessels.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;V4462&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-876f74e0d7fc76e8</h3>
+<div class="stack">
+  <img src="../diagrams/split_merge-906.png" alt="model-facing image for t-876f74e0d7fc76e8">
+  <img class="overlay" src="../overlays/t-876f74e0d7fc76e8.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> How many process-pipe branches leave junction J-907 in the drawn direction?</p>
+<p><strong>Reference answer:</strong> 2 &nbsp; <strong>Accepted:</strong> [2]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;integer&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;junction_id&quot;: &quot;J907&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;outgoing_process_degree&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-003&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;branch&quot;,
+  &quot;solution&quot;: &quot;Junction J-907 has 2 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;J907&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-b77ee14ab5baa03b</h3>
+<div class="stack">
+  <img src="../diagrams/crossing-3069-rw82976e14.png" alt="model-facing image for t-b77ee14ab5baa03b">
+  <img class="overlay" src="../overlays/t-b77ee14ab5baa03b.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> How many vessels are drawn on this schematic?</p>
+<p><strong>Reference answer:</strong> 1 &nbsp; <strong>Accepted:</strong> [1]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;integer&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;component_type&quot;: &quot;vessel&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;count_components&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-004&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;count&quot;,
+  &quot;solution&quot;: &quot;The drawing contains 1 depicted vessels.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;V3070&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-d2b3a2986e5647e7</h3>
+<div class="stack">
+  <img src="../diagrams/transfer-8343-rwa1a96557.png" alt="model-facing image for t-d2b3a2986e5647e7">
+  <img class="overlay" src="../overlays/t-d2b3a2986e5647e7.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?</p>
+<p><strong>Reference answer:</strong> &quot;XV-8344&quot; &nbsp; <strong>Accepted:</strong> [&quot;XV-8344&quot;]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;tag&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;pump_id&quot;: &quot;P8345&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;tag_of_process_predecessor&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-005&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;tag&quot;,
+  &quot;solution&quot;: &quot;The process pipe immediately feeding P-8345 leaves XV-8344.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;P8345&quot;,
+    &quot;XV8344&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-f16247512efc0895</h3>
+<div class="stack">
+  <img src="../diagrams/crossing-1116-rwc467cbf6.png" alt="model-facing image for t-f16247512efc0895">
+  <img class="overlay" src="../overlays/t-f16247512efc0895.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> What tag is printed on the component directly upstream of pump P-1127 along the depicted process pipe?</p>
+<p><strong>Reference answer:</strong> &quot;CV-RW15DC&quot; &nbsp; <strong>Accepted:</strong> [&quot;CV-RW15DC&quot;]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;tag&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;pump_id&quot;: &quot;P1127&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;tag_of_process_predecessor&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;tag&quot;,
+  &quot;solution&quot;: &quot;The process pipe immediately feeding P-1127 leaves CV-RW15DC.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;P1127&quot;,
+    &quot;CVVW03&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-99a54bde30b3bdd1</h3>
+<div class="stack">
+  <img src="../diagrams/split_merge-2484.png" alt="model-facing image for t-99a54bde30b3bdd1">
+  <img class="overlay" src="../overlays/t-99a54bde30b3bdd1.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Are the process lines joined at the filled-dot junction J-2488?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;marker_id&quot;: &quot;J2488&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;marker_has_junction&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;crossing&quot;,
+  &quot;solution&quot;: &quot;J-2488 is an explicit filled-dot process junction.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;J2488&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-249fc2f8bc3fe524</h3>
+<div class="stack">
+  <img src="../diagrams/crossing-3761-rwaee8d1f1.png" alt="model-facing image for t-249fc2f8bc3fe524">
+  <img class="overlay" src="../overlays/t-249fc2f8bc3fe524.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Is CV-RW35AF directly joined to P-3772 by a single drawn process pipe (with no component in between)?</p>
+<p><strong>Reference answer:</strong> false &nbsp; <strong>Accepted:</strong> [false]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;node_a&quot;: &quot;CVVW01&quot;,
+    &quot;node_b&quot;: &quot;P3772&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;direct_process_connection&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;direct&quot;,
+  &quot;solution&quot;: &quot;No single depicted process pipe joins CVVW01 and P3772 directly; they are separated by other components or junctions.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;CVVW01&quot;,
+    &quot;P3772&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-8f454f1abc69475d</h3>
+<div class="stack">
+  <img src="../diagrams/transfer-7678-rw47a64ab0.png" alt="model-facing image for t-8f454f1abc69475d">
+  <img class="overlay" src="../overlays/t-8f454f1abc69475d.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Which controller sends the blue dashed control signal to valve CV-RW498A?</p>
+<p><strong>Reference answer:</strong> &quot;PIC-RWB676&quot; &nbsp; <strong>Accepted:</strong> [&quot;PIC-RWB676&quot;]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;tag&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;valve_id&quot;: &quot;CVVW01&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;SW02&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;control_signal_source&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;control&quot;,
+  &quot;solution&quot;: &quot;The blue dashed control-signal line from controller PIC-RWB676 terminates at CV-RW498A.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;PICRW01&quot;,
+    &quot;CVVW01&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-f7b444ebf3868b6f</h3>
+<div class="stack">
+  <img src="../diagrams/crossing-282-rw6b17c986.png" alt="model-facing image for t-f7b444ebf3868b6f">
+  <img class="overlay" src="../overlays/t-f7b444ebf3868b6f.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Following the drawn design-direction arrows, does a process-piping route exist from IN-282 to OUT-284?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;source_id&quot;: &quot;IN282&quot;,
+    &quot;target_id&quot;: &quot;OUT284&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;reachable_process&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;path&quot;,
+  &quot;solution&quot;: &quot;The depicted solid process-pipe network does provide a directed route from IN-282 to OUT-284. Signal and measurement lines are not process pipes.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;IN282&quot;,
+    &quot;OUT284&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-c5780f36bc6d8c98</h3>
+<div class="stack">
+  <img src="../diagrams/split_merge-4859.png" alt="model-facing image for t-c5780f36bc6d8c98">
+  <img class="overlay" src="../overlays/t-c5780f36bc6d8c98.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Following the drawn design-direction arrows, does a process-piping route exist from IN-4859 to OUT-4864?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;source_id&quot;: &quot;IN4859&quot;,
+    &quot;target_id&quot;: &quot;OUT4864&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;reachable_process&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;path&quot;,
+  &quot;solution&quot;: &quot;The depicted solid process-pipe network does provide a directed route from IN-4859 to OUT-4864. Signal and measurement lines are not process pipes.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;IN4859&quot;,
+    &quot;OUT4864&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-7bb5542a763b0235</h3>
+<div class="stack">
+  <img src="../diagrams/measurement_control-7070-rw6977a349.png" alt="model-facing image for t-7bb5542a763b0235">
+  <img class="overlay" src="../overlays/t-7bb5542a763b0235.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Which pressure transmitter is attached to vessel V-7070 by the dotted measurement line?</p>
+<p><strong>Reference answer:</strong> &quot;PT-7074&quot; &nbsp; <strong>Accepted:</strong> [&quot;PT-7074&quot;]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;tag&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;vessel_id&quot;: &quot;V7070&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;M001&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;measurement_target&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;instrument&quot;,
+  &quot;solution&quot;: &quot;The green dotted measurement link runs from V-7070 to transmitter PT-7074.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;V7070&quot;,
+    &quot;PT7074&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-8bb6202ba1706fb1</h3>
+<div class="stack">
+  <img src="../diagrams/measurement_control-2807-rwd8578b98.png" alt="model-facing image for t-8bb6202ba1706fb1">
+  <img class="overlay" src="../overlays/t-8bb6202ba1706fb1.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Which controller sends the blue dashed control signal to valve CV-2808?</p>
+<p><strong>Reference answer:</strong> &quot;PIC-2812&quot; &nbsp; <strong>Accepted:</strong> [&quot;PIC-2812&quot;]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;tag&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;valve_id&quot;: &quot;CV2808&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;S002&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;control_signal_source&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;control&quot;,
+  &quot;solution&quot;: &quot;The blue dashed control-signal line from controller PIC-2812 terminates at CV-2808.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;PIC2812&quot;,
+    &quot;CV2808&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-f924199058d67c7c</h3>
+<div class="stack">
+  <img src="../diagrams/split_merge-3636.png" alt="model-facing image for t-f924199058d67c7c">
+  <img class="overlay" src="../overlays/t-f924199058d67c7c.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Are the process lines joined at the filled-dot junction J-3640?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;marker_id&quot;: &quot;J3640&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;marker_has_junction&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;crossing&quot;,
+  &quot;solution&quot;: &quot;J-3640 is an explicit filled-dot process junction.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;J3640&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-9dace61666e34a42</h3>
+<div class="stack">
+  <img src="../diagrams/transfer-2915-rw07884b0a.png" alt="model-facing image for t-9dace61666e34a42">
+  <img class="overlay" src="../overlays/t-9dace61666e34a42.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Which pressure transmitter is attached to vessel V-2915 by the dotted measurement line?</p>
+<p><strong>Reference answer:</strong> &quot;PT-RW55C0&quot; &nbsp; <strong>Accepted:</strong> [&quot;PT-RW55C0&quot;]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;tag&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;vessel_id&quot;: &quot;V2915&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;MW01&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;measurement_target&quot;,
+  &quot;pair_id&quot;: null,
+  &quot;pair_type&quot;: null,
+  &quot;question_family&quot;: &quot;instrument&quot;,
+  &quot;solution&quot;: &quot;The green dotted measurement link runs from V-2915 to transmitter PT-RW55C0.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;V2915&quot;,
+    &quot;PTRW01&quot;
+  ]
+}</pre></details>
+</article>
+<h2>Pair variants</h2><article class="card">
+<h3>t-3348fb7ab51ef9a3-counterfactual</h3>
+<div class="stack">
+  <img src="../pairs/bypass-4891-counterfactual.png" alt="model-facing image for t-3348fb7ab51ef9a3-counterfactual">
+  <img class="overlay" src="../overlays/t-3348fb7ab51ef9a3-counterfactual.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Is there a depicted process-piping route from IN-4891 to OUT-4895 that does not pass through XV-4893?</p>
+<p><strong>Reference answer:</strong> false &nbsp; <strong>Accepted:</strong> [false]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;avoid_id&quot;: &quot;XV4893&quot;,
+    &quot;source_id&quot;: &quot;IN4891&quot;,
+    &quot;target_id&quot;: &quot;OUT4895&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;L002&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;exists_path_avoiding&quot;,
+  &quot;pair_id&quot;: &quot;pair-topology-001&quot;,
+  &quot;pair_type&quot;: &quot;topology_counterfactual&quot;,
+  &quot;question_family&quot;: &quot;bypass&quot;,
+  &quot;solution&quot;: &quot;Avoiding XV-4893, a depicted process route does not exist between IN-4891 and OUT-4895. This concerns drawn routes only, not valve states.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;IN4891&quot;,
+    &quot;OUT4895&quot;,
+    &quot;XV4893&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-bd545b77cd23546a-mirror</h3>
+<div class="stack">
+  <img src="../pairs/crossing-412-rwc8ca3946-mirror.png" alt="model-facing image for t-bd545b77cd23546a-mirror">
+  <img class="overlay" src="../overlays/t-bd545b77cd23546a-mirror.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Is V-413 directly joined to CV-RW2FC0 by a single drawn process pipe (with no component in between)?</p>
+<p><strong>Reference answer:</strong> true &nbsp; <strong>Accepted:</strong> [true]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;node_a&quot;: &quot;V413&quot;,
+    &quot;node_b&quot;: &quot;CVVW02&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;LW03&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;direct_process_connection&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-001&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;direct&quot;,
+  &quot;solution&quot;: &quot;A single depicted process pipe (LW03) joins V413 and CVVW02 directly, without an intermediate component.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;V413&quot;,
+    &quot;CVVW02&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-7a19002ad824042d-counterfactual</h3>
+<div class="stack">
+  <img src="../pairs/exchanger_bypass-8177-counterfactual.png" alt="model-facing image for t-7a19002ad824042d-counterfactual">
+  <img class="overlay" src="../overlays/t-7a19002ad824042d-counterfactual.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> Is there a depicted process-piping route from IN-8177 to OUT-8181 that does not pass through E-8179?</p>
+<p><strong>Reference answer:</strong> false &nbsp; <strong>Accepted:</strong> [false]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;boolean&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;avoid_id&quot;: &quot;E8179&quot;,
+    &quot;source_id&quot;: &quot;IN8177&quot;,
+    &quot;target_id&quot;: &quot;OUT8181&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [
+    &quot;L002&quot;
+  ],
+  &quot;oracle_program&quot;: &quot;exists_path_avoiding&quot;,
+  &quot;pair_id&quot;: &quot;pair-topology-002&quot;,
+  &quot;pair_type&quot;: &quot;topology_counterfactual&quot;,
+  &quot;question_family&quot;: &quot;bypass&quot;,
+  &quot;solution&quot;: &quot;Avoiding E-8179, a depicted process route does not exist between IN-8177 and OUT-8181. This concerns drawn routes only, not valve states.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;IN8177&quot;,
+    &quot;OUT8181&quot;,
+    &quot;E8179&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-013932a50b22350d-mirror</h3>
+<div class="stack">
+  <img src="../pairs/split_merge-6670-mirror.png" alt="model-facing image for t-013932a50b22350d-mirror">
+  <img class="overlay" src="../overlays/t-013932a50b22350d-mirror.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> How many process-pipe branches leave junction J-6674 in the drawn direction?</p>
+<p><strong>Reference answer:</strong> 1 &nbsp; <strong>Accepted:</strong> [1]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;integer&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;junction_id&quot;: &quot;J6674&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;outgoing_process_degree&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-002&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;branch&quot;,
+  &quot;solution&quot;: &quot;Junction J-6674 has 1 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;J6674&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-876f74e0d7fc76e8-mirror</h3>
+<div class="stack">
+  <img src="../pairs/split_merge-906-mirror.png" alt="model-facing image for t-876f74e0d7fc76e8-mirror">
+  <img class="overlay" src="../overlays/t-876f74e0d7fc76e8-mirror.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> How many process-pipe branches leave junction J-907 in the drawn direction?</p>
+<p><strong>Reference answer:</strong> 2 &nbsp; <strong>Accepted:</strong> [2]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;integer&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;junction_id&quot;: &quot;J907&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;outgoing_process_degree&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-003&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;branch&quot;,
+  &quot;solution&quot;: &quot;Junction J-907 has 2 outgoing drawn process-pipe connection(s); visual crossings without a dot are not counted.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;J907&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-b77ee14ab5baa03b-mirror</h3>
+<div class="stack">
+  <img src="../pairs/crossing-3069-rw82976e14-mirror.png" alt="model-facing image for t-b77ee14ab5baa03b-mirror">
+  <img class="overlay" src="../overlays/t-b77ee14ab5baa03b-mirror.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> How many vessels are drawn on this schematic?</p>
+<p><strong>Reference answer:</strong> 1 &nbsp; <strong>Accepted:</strong> [1]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;integer&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;component_type&quot;: &quot;vessel&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;count_components&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-004&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;count&quot;,
+  &quot;solution&quot;: &quot;The drawing contains 1 depicted vessels.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;V3070&quot;
+  ]
+}</pre></details>
+</article>
+<article class="card">
+<h3>t-d2b3a2986e5647e7-mirror</h3>
+<div class="stack">
+  <img src="../pairs/transfer-8343-rwa1a96557-mirror.png" alt="model-facing image for t-d2b3a2986e5647e7-mirror">
+  <img class="overlay" src="../overlays/t-d2b3a2986e5647e7-mirror.png" alt="audit overlay">
+</div>
+<p><strong>Question:</strong> What tag is printed on the component directly upstream of pump P-8345 along the depicted process pipe?</p>
+<p><strong>Reference answer:</strong> &quot;XV-8344&quot; &nbsp; <strong>Accepted:</strong> [&quot;XV-8344&quot;]</p>
+<p class="note">Amber boxes = question-relevant visible regions; blue lines = oracle support edges. Audit only.</p>
+<details><summary>Oracle program, arguments and source evidence</summary><pre>{
+  &quot;answer_type&quot;: &quot;tag&quot;,
+  &quot;oracle_arguments&quot;: {
+    &quot;pump_id&quot;: &quot;P8345&quot;
+  },
+  &quot;oracle_edge_ids&quot;: [],
+  &quot;oracle_program&quot;: &quot;tag_of_process_predecessor&quot;,
+  &quot;pair_id&quot;: &quot;pair-layout-005&quot;,
+  &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+  &quot;question_family&quot;: &quot;tag&quot;,
+  &quot;solution&quot;: &quot;The process pipe immediately feeding P-8345 leaves XV-8344.&quot;,
+  &quot;visual_component_ids&quot;: [
+    &quot;P8345&quot;,
+    &quot;XV8344&quot;
+  ]
+}</pre></details>
+</article>
+<h2>Stored pair diff records</h2><pre>[
+  {
+    &quot;answer_equal&quot;: false,
+    &quot;base_answer&quot;: true,
+    &quot;base_graph_hash&quot;: &quot;960d6ff7f3695a4ba9f8dcbb09a0688cfb660ef54320fdf4937c6e1a57fff8d9&quot;,
+    &quot;base_image_ref&quot;: &quot;diagrams/bypass-4891.png&quot;,
+    &quot;base_png_hash&quot;: &quot;8b77603a6ba530ef6f9ae21d916ffa87f416649ca9f6e968b600af98b6f6941c&quot;,
+    &quot;base_svg_hash&quot;: &quot;6fcea7a7ce6e59ecae33f2f9dfcd4d056fc8534d61eca75d6670111924219a22&quot;,
+    &quot;base_task_id&quot;: &quot;t-7856c1ce4b41432c&quot;,
+    &quot;base_view_box&quot;: [
+      41.0,
+      2.938,
+      985.797,
+      616.123
+    ],
+    &quot;changed_edge_ids&quot;: [
+      &quot;L004&quot;,
+      &quot;L005&quot;
+    ],
+    &quot;exact_graph_diff&quot;: {
+      &quot;added_component_ids&quot;: [],
+      &quot;added_connections&quot;: [],
+      &quot;added_junction_ids&quot;: [],
+      &quot;removed_component_ids&quot;: [
+        &quot;XV4896&quot;
+      ],
+      &quot;removed_connections&quot;: [
+        {
+          &quot;design_direction&quot;: true,
+          &quot;id&quot;: &quot;L004&quot;,
+          &quot;kind&quot;: &quot;process_pipe&quot;,
+          &quot;service&quot;: &quot;bypass route&quot;,
+          &quot;source&quot;: {
+            &quot;id&quot;: &quot;J4892&quot;,
+            &quot;kind&quot;: &quot;junction&quot;
+          },
+          &quot;target&quot;: {
+            &quot;id&quot;: &quot;XV4896.in&quot;,
+            &quot;kind&quot;: &quot;port&quot;
+          }
+        },
+        {
+          &quot;design_direction&quot;: true,
+          &quot;id&quot;: &quot;L005&quot;,
+          &quot;kind&quot;: &quot;process_pipe&quot;,
+          &quot;service&quot;: &quot;bypass route&quot;,
+          &quot;source&quot;: {
+            &quot;id&quot;: &quot;XV4896.out&quot;,
+            &quot;kind&quot;: &quot;port&quot;
+          },
+          &quot;target&quot;: {
+            &quot;id&quot;: &quot;J4894&quot;,
+            &quot;kind&quot;: &quot;junction&quot;
+          }
+        }
+      ],
+      &quot;removed_junction_ids&quot;: []
+    },
+    &quot;graph_hash_equal&quot;: false,
+    &quot;pair_id&quot;: &quot;pair-topology-001&quot;,
+    &quot;pair_type&quot;: &quot;topology_counterfactual&quot;,
+    &quot;variant_answer&quot;: false,
+    &quot;variant_graph_hash&quot;: &quot;ba7ae8f74ee3be76c268a387b13710752a82caa351f57202aacf9a88e2cceb85&quot;,
+    &quot;variant_image_ref&quot;: &quot;pairs/bypass-4891-counterfactual.png&quot;,
+    &quot;variant_png_hash&quot;: &quot;7731b8f288a9199942e68f0746dfe720479f7add36504b05600d7bb1cce3e5a4&quot;,
+    &quot;variant_svg_hash&quot;: &quot;c45a3508d1938af2143ea3437d53be3652754915af6f06e6cb99fecc6215ada1&quot;,
+    &quot;variant_task_id&quot;: &quot;t-3348fb7ab51ef9a3-counterfactual&quot;,
+    &quot;variant_view_box&quot;: [
+      41.0,
+      2.938,
+      985.797,
+      616.123
+    ]
+  },
+  {
+    &quot;answer_equal&quot;: true,
+    &quot;base_answer&quot;: true,
+    &quot;base_graph_hash&quot;: &quot;b8640019b47d23e1e6f51c51843428bdf0200b70d6e7c477d94f855c91356806&quot;,
+    &quot;base_image_ref&quot;: &quot;diagrams/crossing-412-rwc8ca3946.png&quot;,
+    &quot;base_png_hash&quot;: &quot;7b158b9785f1bf14e1d5ed440f92128a2c901f35c929682d7f34f9b48eecb716&quot;,
+    &quot;base_svg_hash&quot;: &quot;21185ccf23cd7b188392b10c24fb853b03181f4a2474eb08b9f1ee464f159759&quot;,
+    &quot;base_task_id&quot;: &quot;t-bd545b77cd23546a&quot;,
+    &quot;base_view_box&quot;: [
+      31.0,
+      54.586,
+      1010.926,
+      631.829
+    ],
+    &quot;changed_edge_ids&quot;: [],
+    &quot;exact_graph_diff&quot;: {
+      &quot;added_component_ids&quot;: [],
+      &quot;added_connections&quot;: [],
+      &quot;added_junction_ids&quot;: [],
+      &quot;removed_component_ids&quot;: [],
+      &quot;removed_connections&quot;: [],
+      &quot;removed_junction_ids&quot;: []
+    },
+    &quot;graph_hash_equal&quot;: true,
+    &quot;pair_id&quot;: &quot;pair-layout-001&quot;,
+    &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+    &quot;variant_answer&quot;: true,
+    &quot;variant_graph_hash&quot;: &quot;b8640019b47d23e1e6f51c51843428bdf0200b70d6e7c477d94f855c91356806&quot;,
+    &quot;variant_image_ref&quot;: &quot;pairs/crossing-412-rwc8ca3946-mirror.png&quot;,
+    &quot;variant_png_hash&quot;: &quot;86cd39117222d7198d646bb8d399241cca72dc6e03edd8403334189a323ed5a9&quot;,
+    &quot;variant_svg_hash&quot;: &quot;69325db8d5c777234170dd34bc287251183648b1b6025529d4098868fa43a5d7&quot;,
+    &quot;variant_task_id&quot;: &quot;t-bd545b77cd23546a-mirror&quot;,
+    &quot;variant_view_box&quot;: [
+      31.0,
+      54.586,
+      1010.926,
+      631.829
+    ]
+  },
+  {
+    &quot;answer_equal&quot;: false,
+    &quot;base_answer&quot;: true,
+    &quot;base_graph_hash&quot;: &quot;0ed3bc00846a39cee5c9017f9d0734e6e659fbc0e8e37e11eec82be854fd9b56&quot;,
+    &quot;base_image_ref&quot;: &quot;diagrams/exchanger_bypass-8177.png&quot;,
+    &quot;base_png_hash&quot;: &quot;d1cd5dd5468795c4b0d9e5355784b7f73a8e96e4aa6efd9233e09d36436f7528&quot;,
+    &quot;base_svg_hash&quot;: &quot;e327d4e5c70e873601b7d350a1db41a9e46eecd567f54dbc5c5decb3a53ae1be&quot;,
+    &quot;base_task_id&quot;: &quot;t-6f1d495d60a52764&quot;,
+    &quot;base_view_box&quot;: [
+      41.0,
+      0.0,
+      995.797,
+      622.373
+    ],
+    &quot;changed_edge_ids&quot;: [
+      &quot;L004&quot;,
+      &quot;L005&quot;
+    ],
+    &quot;exact_graph_diff&quot;: {
+      &quot;added_component_ids&quot;: [],
+      &quot;added_connections&quot;: [],
+      &quot;added_junction_ids&quot;: [],
+      &quot;removed_component_ids&quot;: [
+        &quot;XV8182&quot;
+      ],
+      &quot;removed_connections&quot;: [
+        {
+          &quot;design_direction&quot;: true,
+          &quot;id&quot;: &quot;L004&quot;,
+          &quot;kind&quot;: &quot;process_pipe&quot;,
+          &quot;service&quot;: &quot;bypass route&quot;,
+          &quot;source&quot;: {
+            &quot;id&quot;: &quot;J8178&quot;,
+            &quot;kind&quot;: &quot;junction&quot;
+          },
+          &quot;target&quot;: {
+            &quot;id&quot;: &quot;XV8182.in&quot;,
+            &quot;kind&quot;: &quot;port&quot;
+          }
+        },
+        {
+          &quot;design_direction&quot;: true,
+          &quot;id&quot;: &quot;L005&quot;,
+          &quot;kind&quot;: &quot;process_pipe&quot;,
+          &quot;service&quot;: &quot;bypass route&quot;,
+          &quot;source&quot;: {
+            &quot;id&quot;: &quot;XV8182.out&quot;,
+            &quot;kind&quot;: &quot;port&quot;
+          },
+          &quot;target&quot;: {
+            &quot;id&quot;: &quot;J8180&quot;,
+            &quot;kind&quot;: &quot;junction&quot;
+          }
+        }
+      ],
+      &quot;removed_junction_ids&quot;: []
+    },
+    &quot;graph_hash_equal&quot;: false,
+    &quot;pair_id&quot;: &quot;pair-topology-002&quot;,
+    &quot;pair_type&quot;: &quot;topology_counterfactual&quot;,
+    &quot;variant_answer&quot;: false,
+    &quot;variant_graph_hash&quot;: &quot;eb4b6169a8c845eab027415d5975d9fb13b244a49b649892c96fcb92dbe79f08&quot;,
+    &quot;variant_image_ref&quot;: &quot;pairs/exchanger_bypass-8177-counterfactual.png&quot;,
+    &quot;variant_png_hash&quot;: &quot;a737347ef5c611f70e1f62f2e3de1a5f1ae33b59cccc33387931ac9badcdbf5b&quot;,
+    &quot;variant_svg_hash&quot;: &quot;2d5a55a58af02e0f60231ed379c14948da60f6e6c03d9db3b72b6937a516dcc6&quot;,
+    &quot;variant_task_id&quot;: &quot;t-7a19002ad824042d-counterfactual&quot;,
+    &quot;variant_view_box&quot;: [
+      41.0,
+      0.0,
+      995.797,
+      622.373
+    ]
+  },
+  {
+    &quot;answer_equal&quot;: true,
+    &quot;base_answer&quot;: 1,
+    &quot;base_graph_hash&quot;: &quot;fa830e5ace1d2710c5ffd6b08a4c9353dca4df33fedb5685c68946661175e077&quot;,
+    &quot;base_image_ref&quot;: &quot;diagrams/split_merge-6670.png&quot;,
+    &quot;base_png_hash&quot;: &quot;29e1c390cbb24278b3db8d88c03cccc19bb9bd07ef8890f3c2e59d1055f5b62b&quot;,
+    &quot;base_svg_hash&quot;: &quot;df24404daa3771e6b0c0e386f713221c45527155c167e3ad5334335982d93e69&quot;,
+    &quot;base_task_id&quot;: &quot;t-013932a50b22350d&quot;,
+    &quot;base_view_box&quot;: [
+      41.0,
+      42.188,
+      965.797,
+      603.623
+    ],
+    &quot;changed_edge_ids&quot;: [],
+    &quot;exact_graph_diff&quot;: {
+      &quot;added_component_ids&quot;: [],
+      &quot;added_connections&quot;: [],
+      &quot;added_junction_ids&quot;: [],
+      &quot;removed_component_ids&quot;: [],
+      &quot;removed_connections&quot;: [],
+      &quot;removed_junction_ids&quot;: []
+    },
+    &quot;graph_hash_equal&quot;: true,
+    &quot;pair_id&quot;: &quot;pair-layout-002&quot;,
+    &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+    &quot;variant_answer&quot;: 1,
+    &quot;variant_graph_hash&quot;: &quot;fa830e5ace1d2710c5ffd6b08a4c9353dca4df33fedb5685c68946661175e077&quot;,
+    &quot;variant_image_ref&quot;: &quot;pairs/split_merge-6670-mirror.png&quot;,
+    &quot;variant_png_hash&quot;: &quot;65b72316257941d38832d7513607f25229d3af1025f925ae23f8e91b15ecd92e&quot;,
+    &quot;variant_svg_hash&quot;: &quot;7d69f15f22774d75206c6f8ecfb4cc3a48762af793a8db1650fe65cc4ca551ed&quot;,
+    &quot;variant_task_id&quot;: &quot;t-013932a50b22350d-mirror&quot;,
+    &quot;variant_view_box&quot;: [
+      41.0,
+      42.188,
+      965.797,
+      603.623
+    ]
+  },
+  {
+    &quot;answer_equal&quot;: true,
+    &quot;base_answer&quot;: 2,
+    &quot;base_graph_hash&quot;: &quot;733465c912a2f543d3443a6af19d25c329c85639d895e6d3a0abfd6685e95c23&quot;,
+    &quot;base_image_ref&quot;: &quot;diagrams/split_merge-906.png&quot;,
+    &quot;base_png_hash&quot;: &quot;23a6adc965f3e34859159c5bb4a034871ff93479c02684c7b6845ff4b5fd8d1c&quot;,
+    &quot;base_svg_hash&quot;: &quot;9583ee484e3a1ab598d0b588624f51d32b036cb55d83ee36d0091b60c0b937ec&quot;,
+    &quot;base_task_id&quot;: &quot;t-876f74e0d7fc76e8&quot;,
+    &quot;base_view_box&quot;: [
+      41.0,
+      43.711,
+      960.926,
+      600.579
+    ],
+    &quot;changed_edge_ids&quot;: [],
+    &quot;exact_graph_diff&quot;: {
+      &quot;added_component_ids&quot;: [],
+      &quot;added_connections&quot;: [],
+      &quot;added_junction_ids&quot;: [],
+      &quot;removed_component_ids&quot;: [],
+      &quot;removed_connections&quot;: [],
+      &quot;removed_junction_ids&quot;: []
+    },
+    &quot;graph_hash_equal&quot;: true,
+    &quot;pair_id&quot;: &quot;pair-layout-003&quot;,
+    &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+    &quot;variant_answer&quot;: 2,
+    &quot;variant_graph_hash&quot;: &quot;733465c912a2f543d3443a6af19d25c329c85639d895e6d3a0abfd6685e95c23&quot;,
+    &quot;variant_image_ref&quot;: &quot;pairs/split_merge-906-mirror.png&quot;,
+    &quot;variant_png_hash&quot;: &quot;dae8f5a1c51ed4904182ca9e1307eac791f98272b8579fd92b27623ece9ceb67&quot;,
+    &quot;variant_svg_hash&quot;: &quot;ca8f8e4665bfc90b0cb5ee93a4a759e127ba6ce881fd48f1e743629545d46629&quot;,
+    &quot;variant_task_id&quot;: &quot;t-876f74e0d7fc76e8-mirror&quot;,
+    &quot;variant_view_box&quot;: [
+      41.0,
+      43.711,
+      960.926,
+      600.579
+    ]
+  },
+  {
+    &quot;answer_equal&quot;: true,
+    &quot;base_answer&quot;: 1,
+    &quot;base_graph_hash&quot;: &quot;7702f16d05109cdfe4fddf238285d161e3ebaf071fe0c175227aff534b19e0ca&quot;,
+    &quot;base_image_ref&quot;: &quot;diagrams/crossing-3069-rw82976e14.png&quot;,
+    &quot;base_png_hash&quot;: &quot;123c59da4d24b8fddfeb5ad42375b80a271894b5a8f7b6d18c99b51a02d7c491&quot;,
+    &quot;base_svg_hash&quot;: &quot;bc32c5f4fb20fdecd1e76e7cd3125f4dafe50bb0732a9081e8260ff7b1788565&quot;,
+    &quot;base_task_id&quot;: &quot;t-b77ee14ab5baa03b&quot;,
+    &quot;base_view_box&quot;: [
+      31.0,
+      53.063,
+      1015.797,
+      634.873
+    ],
+    &quot;changed_edge_ids&quot;: [],
+    &quot;exact_graph_diff&quot;: {
+      &quot;added_component_ids&quot;: [],
+      &quot;added_connections&quot;: [],
+      &quot;added_junction_ids&quot;: [],
+      &quot;removed_component_ids&quot;: [],
+      &quot;removed_connections&quot;: [],
+      &quot;removed_junction_ids&quot;: []
+    },
+    &quot;graph_hash_equal&quot;: true,
+    &quot;pair_id&quot;: &quot;pair-layout-004&quot;,
+    &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+    &quot;variant_answer&quot;: 1,
+    &quot;variant_graph_hash&quot;: &quot;7702f16d05109cdfe4fddf238285d161e3ebaf071fe0c175227aff534b19e0ca&quot;,
+    &quot;variant_image_ref&quot;: &quot;pairs/crossing-3069-rw82976e14-mirror.png&quot;,
+    &quot;variant_png_hash&quot;: &quot;3b06de79abf7f0ae97110dc61ffa8112411725eada98547210e004cd874fbd8c&quot;,
+    &quot;variant_svg_hash&quot;: &quot;1d26c6cbf0e70140f40c5f6c26fc7b2257761ced80d1487a17cdfa326c3ab887&quot;,
+    &quot;variant_task_id&quot;: &quot;t-b77ee14ab5baa03b-mirror&quot;,
+    &quot;variant_view_box&quot;: [
+      31.0,
+      53.063,
+      1015.797,
+      634.873
+    ]
+  },
+  {
+    &quot;answer_equal&quot;: true,
+    &quot;base_answer&quot;: &quot;XV-8344&quot;,
+    &quot;base_graph_hash&quot;: &quot;517704aaab663347f2ad90a832e161b430681ecb8414fc24c2863e61eb883a34&quot;,
+    &quot;base_image_ref&quot;: &quot;diagrams/transfer-8343-rwa1a96557.png&quot;,
+    &quot;base_png_hash&quot;: &quot;7b40e6fc2db4f2b881e5af1c2e25ea825685e7ec2d43fb4a7bdab3997b087db8&quot;,
+    &quot;base_svg_hash&quot;: &quot;2ee36ef15d0a71d24653c76e2a32b2528170745141b4ec0d0909d252a4109708&quot;,
+    &quot;base_task_id&quot;: &quot;t-d2b3a2986e5647e7&quot;,
+    &quot;base_view_box&quot;: [
+      71.0,
+      74.813,
+      835.797,
+      522.373
+    ],
+    &quot;changed_edge_ids&quot;: [],
+    &quot;exact_graph_diff&quot;: {
+      &quot;added_component_ids&quot;: [],
+      &quot;added_connections&quot;: [],
+      &quot;added_junction_ids&quot;: [],
+      &quot;removed_component_ids&quot;: [],
+      &quot;removed_connections&quot;: [],
+      &quot;removed_junction_ids&quot;: []
+    },
+    &quot;graph_hash_equal&quot;: true,
+    &quot;pair_id&quot;: &quot;pair-layout-005&quot;,
+    &quot;pair_type&quot;: &quot;layout_invariant&quot;,
+    &quot;variant_answer&quot;: &quot;XV-8344&quot;,
+    &quot;variant_graph_hash&quot;: &quot;517704aaab663347f2ad90a832e161b430681ecb8414fc24c2863e61eb883a34&quot;,
+    &quot;variant_image_ref&quot;: &quot;pairs/transfer-8343-rwa1a96557-mirror.png&quot;,
+    &quot;variant_png_hash&quot;: &quot;51e134bb7df9ba5391f6192cf0b31180e43bc76a3b35f3efdd01ff488d0a9411&quot;,
+    &quot;variant_svg_hash&quot;: &quot;ee97a646de46026e34e7318f8b76fe9d7871c9c53b148b4051ae89b41dc9b536&quot;,
+    &quot;variant_task_id&quot;: &quot;t-d2b3a2986e5647e7-mirror&quot;,
+    &quot;variant_view_box&quot;: [
+      71.0,
+      74.813,
+      835.797,
+      522.373
+    ]
+  }
+]</pre>
+</body></html>

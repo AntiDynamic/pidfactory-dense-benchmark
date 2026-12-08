@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "seed": 629,
+      "requested": {
+        "route_count": 9,
+        "equipment_count": 25
+      },
+      "status": "rejected_after_render_validation",
+      "failure_codes": [
+        "label_out_of_bounds",
+        "raster_label_unreadable",
+        "label_pipe_occlusion",
+        "raster_text_route_collision"
+      ],
+      "geometry_contacts": [
+        {
+          "label": "X@1684,1229.5",
+          "connection": "L017"
+        },
+        {
+          "label": "X@576,1229.5",
+          "connection": "L016"
+        }
+      ],
+      "action": "rejected without relaxing artifact quality checks"
+    },
+    {
+      "seed": 512,
+      "requested": {
+        "route_count": 9,
+        "equipment_count_range": [18, 24]
+      },
+      "status": "rejected_during_question_construction",
+      "failure": "no route set satisfied the interacting-constraint contract",
+      "required_contract": [
+        "distinct required-route violations for each exclusion",
+        "an exclusion-free route that omits the required component"
+      ]
+    },
+    {
+      "seed": 620,
+      "requested": {
+        "route_count": 12,
+        "equipment_count": 35
+      },
+      "status": "not_attempted",
+      "reason": "the preceding candidate raised a fatal validation error and stopped the batch"
+    }
+  ],
+  "summary": "Only network-01 in the accepted showcase is an emitted artifact; rejected candidates were not silently included."
+}

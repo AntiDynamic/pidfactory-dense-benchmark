@@ -1,0 +1,49 @@
+{
+  "answer_classes": {
+    "false": 16,
+    "true": 16
+  },
+  "capability": "directed route reasoning under answer-changing edge-direction interventions",
+  "condition_counts": {
+    "image_question": 32,
+    "question_only": 32
+  },
+  "image_dimensions": [
+    2500,
+    1400
+  ],
+  "independent_base_graph_instances": 16,
+  "intervention": "one process-edge direction reversal per matched pair",
+  "limitations": [
+    "This is a process-route intervention pilot, not the requested broad eight-capability benchmark.",
+    "It contains four dependency-template classes with four seeded graph instances each; it is not a broad sample of P&ID topologies.",
+    "The same question-only text within a pair neutralizes deterministic wording, tag, equipment-role, constraint-count and question-length cues within that pair; unknown visual shortcuts may remain.",
+    "SVG/PNG artifact validators are not a general independent PNG-to-graph reconstruction pipeline.",
+    "No model predictions or independent human responses are included yet."
+  ],
+  "matched_pair_count": 16,
+  "owner_key_path_local_only": "runs/response_collapse_matched_v2_owner_key.private.json",
+  "pixel_difference_bbox_area_fraction": {
+    "max": 0.00026285714285714286,
+    "median": 9.6e-05,
+    "min": 7.857142857142857e-05
+  },
+  "question_only_pair_baseline": 0.5,
+  "question_only_pair_baseline_method": "Each exact question is repeated twice within a pair with opposite answers; a deterministic question-only prediction must assign the same answer to both and therefore gets one of two correct.",
+  "question_templates": {
+    "dependency-template-1": 8,
+    "dependency-template-2": 8,
+    "dependency-template-3": 8,
+    "dependency-template-4": 8
+  },
+  "request_count": 64,
+  "requests_sha256": "c38eff69a647984050f91df1d4bdfe0f4be044ae849ca1a4b4a104f8241494ab",
+  "same_question_within_each_pair": true,
+  "schema_version": "response-collapse-matched-v2",
+  "seed": 914207,
+  "shortcut_audit_sha256": "a285e285cdc26b704d13a7880fb5afe3ec28e5b9e29956cfa4cf99d99139b358",
+  "status": "exploratory matched-counterfactual development package; human review pending",
+  "task_count": 32,
+  "tasks_sha256": "8d3f3f49fc78f2576a44e589b1c5ca7dab8aea1f6e2276301a88b58d14a366c6",
+  "topology_template_count": 4
+}

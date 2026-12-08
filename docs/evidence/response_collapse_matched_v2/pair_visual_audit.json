@@ -1,0 +1,418 @@
+[
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "6b96a9a5a47428517184",
+    "same_question": true,
+    "task_ids": [
+      "m-65eba37eb46577",
+      "m-235b75cd4a9535"
+    ],
+    "template": "dependency-template-1",
+    "visual_difference": {
+      "changed_pixel_count": 122,
+      "changed_pixel_fraction": 3.485714285714286e-05,
+      "difference_bbox": [
+        353,
+        673,
+        381,
+        685
+      ],
+      "difference_bbox_area_fraction": 9.6e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "8fef5c3166596521a043",
+    "same_question": true,
+    "task_ids": [
+      "m-b41c045c0a6fea",
+      "m-b78ff21d3dbf66"
+    ],
+    "template": "dependency-template-1",
+    "visual_difference": {
+      "changed_pixel_count": 130,
+      "changed_pixel_fraction": 3.7142857142857143e-05,
+      "difference_bbox": [
+        1215,
+        686,
+        1245,
+        699
+      ],
+      "difference_bbox_area_fraction": 0.00011142857142857143,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "1c6545520092ed854024",
+    "same_question": true,
+    "task_ids": [
+      "m-4891636e5de185",
+      "m-309bc3da42c6cf"
+    ],
+    "template": "dependency-template-1",
+    "visual_difference": {
+      "changed_pixel_count": 141,
+      "changed_pixel_fraction": 4.028571428571429e-05,
+      "difference_bbox": [
+        1623,
+        686,
+        1653,
+        699
+      ],
+      "difference_bbox_area_fraction": 0.00011142857142857143,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "e2dd5612e6d1698ed6f6",
+    "same_question": true,
+    "task_ids": [
+      "m-fc200ff71029da",
+      "m-085a293bb7cb4e"
+    ],
+    "template": "dependency-template-1",
+    "visual_difference": {
+      "changed_pixel_count": 130,
+      "changed_pixel_fraction": 3.7142857142857143e-05,
+      "difference_bbox": [
+        412,
+        686,
+        442,
+        699
+      ],
+      "difference_bbox_area_fraction": 0.00011142857142857143,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "fbe9d52286bacc63395b",
+    "same_question": true,
+    "task_ids": [
+      "m-bdb7b3bc32988f",
+      "m-c36fd2588dc58d"
+    ],
+    "template": "dependency-template-2",
+    "visual_difference": {
+      "changed_pixel_count": 303,
+      "changed_pixel_fraction": 8.657142857142857e-05,
+      "difference_bbox": [
+        894,
+        943,
+        940,
+        963
+      ],
+      "difference_bbox_area_fraction": 0.00026285714285714286,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "53c204958c6781feda80",
+    "same_question": true,
+    "task_ids": [
+      "m-5ca6c183fd47e0",
+      "m-b710f87c050c40"
+    ],
+    "template": "dependency-template-2",
+    "visual_difference": {
+      "changed_pixel_count": 215,
+      "changed_pixel_fraction": 6.142857142857143e-05,
+      "difference_bbox": [
+        715,
+        895,
+        753,
+        911
+      ],
+      "difference_bbox_area_fraction": 0.00017371428571428572,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "eb388a5526f868f0b7ae",
+    "same_question": true,
+    "task_ids": [
+      "m-f3bc66ab9974a2",
+      "m-e7ce1340792f92"
+    ],
+    "template": "dependency-template-2",
+    "visual_difference": {
+      "changed_pixel_count": 186,
+      "changed_pixel_fraction": 5.3142857142857146e-05,
+      "difference_bbox": [
+        716,
+        479,
+        752,
+        495
+      ],
+      "difference_bbox_area_fraction": 0.00016457142857142858,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "28d2c36f2edbb71b7e18",
+    "same_question": true,
+    "task_ids": [
+      "m-dc98c879b338a5",
+      "m-4ec280e75ba8d3"
+    ],
+    "template": "dependency-template-2",
+    "visual_difference": {
+      "changed_pixel_count": 268,
+      "changed_pixel_fraction": 7.657142857142857e-05,
+      "difference_bbox": [
+        895,
+        429,
+        940,
+        449
+      ],
+      "difference_bbox_area_fraction": 0.00025714285714285715,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "bc9aaf61de2daa3867b3",
+    "same_question": true,
+    "task_ids": [
+      "m-68a5873aae7b5a",
+      "m-8d9ba7fcf665f9"
+    ],
+    "template": "dependency-template-3",
+    "visual_difference": {
+      "changed_pixel_count": 130,
+      "changed_pixel_fraction": 3.7142857142857143e-05,
+      "difference_bbox": [
+        361,
+        679,
+        389,
+        691
+      ],
+      "difference_bbox_area_fraction": 9.6e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "12e40944cd3993828c99",
+    "same_question": true,
+    "task_ids": [
+      "m-84a02e3e40bbca",
+      "m-0445a108f07e09"
+    ],
+    "template": "dependency-template-3",
+    "visual_difference": {
+      "changed_pixel_count": 95,
+      "changed_pixel_fraction": 2.7142857142857144e-05,
+      "difference_bbox": [
+        1578,
+        840,
+        1603,
+        851
+      ],
+      "difference_bbox_area_fraction": 7.857142857142857e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "4db48cccd4b0a77a850a",
+    "same_question": true,
+    "task_ids": [
+      "m-feb6c44036af4f",
+      "m-1a4a3d183f8cef"
+    ],
+    "template": "dependency-template-3",
+    "visual_difference": {
+      "changed_pixel_count": 96,
+      "changed_pixel_fraction": 2.7428571428571428e-05,
+      "difference_bbox": [
+        1220,
+        840,
+        1245,
+        851
+      ],
+      "difference_bbox_area_fraction": 7.857142857142857e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "cd6d738a810c21588e70",
+    "same_question": true,
+    "task_ids": [
+      "m-67313182130f4e",
+      "m-761309e40ffee7"
+    ],
+    "template": "dependency-template-3",
+    "visual_difference": {
+      "changed_pixel_count": 111,
+      "changed_pixel_fraction": 3.1714285714285715e-05,
+      "difference_bbox": [
+        315,
+        641,
+        341,
+        652
+      ],
+      "difference_bbox_area_fraction": 8.171428571428571e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "137629e57a921f0c3bd3",
+    "same_question": true,
+    "task_ids": [
+      "m-a184f4f1e4af29",
+      "m-94e2e694eecfc6"
+    ],
+    "template": "dependency-template-4",
+    "visual_difference": {
+      "changed_pixel_count": 100,
+      "changed_pixel_fraction": 2.857142857142857e-05,
+      "difference_bbox": [
+        1379,
+        774,
+        1404,
+        785
+      ],
+      "difference_bbox_area_fraction": 7.857142857142857e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "20268a7ca4bc7e9d9ec9",
+    "same_question": true,
+    "task_ids": [
+      "m-a9929ef8f21a8b",
+      "m-3329d63da5dbe2"
+    ],
+    "template": "dependency-template-4",
+    "visual_difference": {
+      "changed_pixel_count": 103,
+      "changed_pixel_fraction": 2.942857142857143e-05,
+      "difference_bbox": [
+        514,
+        840,
+        540,
+        851
+      ],
+      "difference_bbox_area_fraction": 8.171428571428571e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "fb596cbdcc2f5bde1e0c",
+    "same_question": true,
+    "task_ids": [
+      "m-2f931a8e1d3229",
+      "m-0da5de56f1f2b5"
+    ],
+    "template": "dependency-template-4",
+    "visual_difference": {
+      "changed_pixel_count": 92,
+      "changed_pixel_fraction": 2.6285714285714286e-05,
+      "difference_bbox": [
+        448,
+        774,
+        474,
+        785
+      ],
+      "difference_bbox_area_fraction": 8.171428571428571e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  },
+  {
+    "one_reversed_process_connection": true,
+    "opposite_reference_answers": true,
+    "pair_id": "7540e24fa2afd74f1ed5",
+    "same_question": true,
+    "task_ids": [
+      "m-7c7b3b5caf1a9d",
+      "m-e970a210a80bcd"
+    ],
+    "template": "dependency-template-4",
+    "visual_difference": {
+      "changed_pixel_count": 92,
+      "changed_pixel_fraction": 2.6285714285714286e-05,
+      "difference_bbox": [
+        448,
+        774,
+        474,
+        785
+      ],
+      "difference_bbox_area_fraction": 8.171428571428571e-05,
+      "dimensions": [
+        2500,
+        1400
+      ]
+    }
+  }
+]

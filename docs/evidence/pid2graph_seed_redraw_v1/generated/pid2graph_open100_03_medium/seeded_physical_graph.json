@@ -1,0 +1,1206 @@
+{
+  "schema_version": "pidfactory-seed-topology-1",
+  "source_sha256": "2da92f64aaf3dbd611e14585ba23c948307ba1770c4ed945be4adb33f11f67ae",
+  "semantics": "undirected physical-object graph after connector contraction",
+  "crossing_policy": "crossing nodes are barriers and are removed",
+  "direction_policy": "unknown; do not use for directed process questions",
+  "nodes": [
+    {
+      "id": "general13",
+      "class": "general",
+      "center": [
+        332.7607610364862,
+        628.5152550454313
+      ],
+      "tag": "9S-4384"
+    },
+    {
+      "id": "general15",
+      "class": "general",
+      "center": [
+        424.5727413128282,
+        337.14619418190364
+      ],
+      "tag": "HZ-2042"
+    },
+    {
+      "id": "general25",
+      "class": "general",
+      "center": [
+        528.3555843716072,
+        342.2038764077703
+      ],
+      "tag": "FF-5035"
+    },
+    {
+      "id": "general31",
+      "class": "general",
+      "center": [
+        594.5619447374389,
+        337.6475566571845
+      ],
+      "tag": "Z8-4090"
+    },
+    {
+      "id": "general33",
+      "class": "general",
+      "center": [
+        526.9219987098244,
+        446.2089421797381
+      ],
+      "tag": "3N-4660"
+    },
+    {
+      "id": "general37",
+      "class": "general",
+      "center": [
+        1485.6885567058468,
+        913.2529965119595
+      ],
+      "tag": "Z8-9124"
+    },
+    {
+      "id": "general39",
+      "class": "general",
+      "center": [
+        1367.8634080248482,
+        910.5800283042333
+      ],
+      "tag": "UG-904"
+    },
+    {
+      "id": "general40",
+      "class": "general",
+      "center": [
+        1513.7245146607693,
+        990.362959967666
+      ],
+      "tag": "5V-936"
+    },
+    {
+      "id": "general42",
+      "class": "general",
+      "center": [
+        528.982198659756,
+        483.52327241803573
+      ],
+      "tag": "PF-6136"
+    },
+    {
+      "id": "general43",
+      "class": "general",
+      "center": [
+        1302.3404585179458,
+        964.8079902030825
+      ],
+      "tag": "2C-1681"
+    },
+    {
+      "id": "general44",
+      "class": "general",
+      "center": [
+        1305.4111577544695,
+        935.738826464491
+      ],
+      "tag": "SJ-5628"
+    },
+    {
+      "id": "general46",
+      "class": "general",
+      "center": [
+        1273.728731743437,
+        933.9085896017707
+      ],
+      "tag": "7R-8069"
+    },
+    {
+      "id": "general48",
+      "class": "general",
+      "center": [
+        674.8704688896637,
+        418.08157433033796
+      ],
+      "tag": "SS-2927"
+    },
+    {
+      "id": "general49",
+      "class": "general",
+      "center": [
+        678.585804244159,
+        381.6935774666948
+      ],
+      "tag": "SQ-1777"
+    },
+    {
+      "id": "general50",
+      "class": "general",
+      "center": [
+        738.9005815233218,
+        627.234921585334
+      ],
+      "tag": "SD-6832"
+    },
+    {
+      "id": "general52",
+      "class": "general",
+      "center": [
+        747.7853136526262,
+        936.0966751108108
+      ],
+      "tag": "GU-5665"
+    },
+    {
+      "id": "general54",
+      "class": "general",
+      "center": [
+        440.28087249587145,
+        671.4815745371154
+      ],
+      "tag": "S5-2245"
+    },
+    {
+      "id": "general55",
+      "class": "general",
+      "center": [
+        1438.547913340527,
+        950.861718736639
+      ],
+      "tag": "M9-692"
+    },
+    {
+      "id": "general75",
+      "class": "general",
+      "center": [
+        745.4497287897141,
+        1268.0280682703292
+      ],
+      "tag": "6E-7654"
+    },
+    {
+      "id": "general9",
+      "class": "general",
+      "center": [
+        331.87592795427815,
+        530.1211222749453
+      ],
+      "tag": "U8-4610"
+    },
+    {
+      "id": "inlet/outlet16",
+      "class": "inlet/outlet",
+      "center": [
+        1832.4564529186575,
+        613.789645598488
+      ],
+      "tag": "EY-7229"
+    },
+    {
+      "id": "inlet/outlet82",
+      "class": "inlet/outlet",
+      "center": [
+        1833.757727377194,
+        324.2080336186001
+      ],
+      "tag": "EN-5310"
+    },
+    {
+      "id": "inlet/outlet89",
+      "class": "inlet/outlet",
+      "center": [
+        1832.1274867556835,
+        471.92720695086587
+      ],
+      "tag": "8X-4671"
+    },
+    {
+      "id": "instrumentation11",
+      "class": "instrumentation",
+      "center": [
+        911.697784312158,
+        346.72919290511686
+      ],
+      "tag": "CN-2284"
+    },
+    {
+      "id": "instrumentation20",
+      "class": "instrumentation",
+      "center": [
+        679.7547885264969,
+        468.5640724560134
+      ],
+      "tag": "VG-6523"
+    },
+    {
+      "id": "instrumentation28",
+      "class": "instrumentation",
+      "center": [
+        1328.6411132636435,
+        676.5241816971538
+      ],
+      "tag": "8C-1149"
+    },
+    {
+      "id": "instrumentation3",
+      "class": "instrumentation",
+      "center": [
+        566.6973951772477,
+        772.6255842726771
+      ],
+      "tag": "5P-181"
+    },
+    {
+      "id": "instrumentation30",
+      "class": "instrumentation",
+      "center": [
+        694.6980138020092,
+        768.0218822394296
+      ],
+      "tag": "HH-1105"
+    },
+    {
+      "id": "instrumentation32",
+      "class": "instrumentation",
+      "center": [
+        884.451582637035,
+        484.69444439515956
+      ],
+      "tag": "CV-9735"
+    },
+    {
+      "id": "instrumentation34",
+      "class": "instrumentation",
+      "center": [
+        838.9819998834967,
+        595.7335001996096
+      ],
+      "tag": "HB-2705"
+    },
+    {
+      "id": "instrumentation35",
+      "class": "instrumentation",
+      "center": [
+        883.1903578985987,
+        595.3222910454829
+      ],
+      "tag": "HB-9921"
+    },
+    {
+      "id": "instrumentation38",
+      "class": "instrumentation",
+      "center": [
+        764.1970365514301,
+        789.8007036762453
+      ],
+      "tag": "RF-2960"
+    },
+    {
+      "id": "instrumentation41",
+      "class": "instrumentation",
+      "center": [
+        1285.4701743921598,
+        679.7187367385709
+      ],
+      "tag": "9F-4645"
+    },
+    {
+      "id": "instrumentation51",
+      "class": "instrumentation",
+      "center": [
+        1023.826739564981,
+        930.9863671620644
+      ],
+      "tag": "XL-7168"
+    },
+    {
+      "id": "instrumentation53",
+      "class": "instrumentation",
+      "center": [
+        1116.1349635215192,
+        918.5851614878717
+      ],
+      "tag": "TR-7419"
+    },
+    {
+      "id": "instrumentation57",
+      "class": "instrumentation",
+      "center": [
+        469.83602530173346,
+        1117.119973870872
+      ],
+      "tag": "WY-1981"
+    },
+    {
+      "id": "instrumentation59",
+      "class": "instrumentation",
+      "center": [
+        695.4110047038928,
+        1098.3259868989608
+      ],
+      "tag": "TP-5379"
+    },
+    {
+      "id": "instrumentation61",
+      "class": "instrumentation",
+      "center": [
+        478.9300092567969,
+        789.8235094364845
+      ],
+      "tag": "YF-4974"
+    },
+    {
+      "id": "instrumentation62",
+      "class": "instrumentation",
+      "center": [
+        1169.508653073939,
+        759.6776201875093
+      ],
+      "tag": "PT-8154"
+    },
+    {
+      "id": "instrumentation66",
+      "class": "instrumentation",
+      "center": [
+        1424.7378725261765,
+        579.0344320074437
+      ],
+      "tag": "L8-7651"
+    },
+    {
+      "id": "instrumentation68",
+      "class": "instrumentation",
+      "center": [
+        995.4848860495476,
+        1070.523907672498
+      ],
+      "tag": "JS-5275"
+    },
+    {
+      "id": "instrumentation69",
+      "class": "instrumentation",
+      "center": [
+        1208.728571225728,
+        934.598239521476
+      ],
+      "tag": "YP-9606"
+    },
+    {
+      "id": "instrumentation71",
+      "class": "instrumentation",
+      "center": [
+        1036.6557102525267,
+        1072.0169300112814
+      ],
+      "tag": "9K-8369"
+    },
+    {
+      "id": "instrumentation73",
+      "class": "instrumentation",
+      "center": [
+        570.8370520327524,
+        1098.9218178912595
+      ],
+      "tag": "B3-3214"
+    },
+    {
+      "id": "instrumentation74",
+      "class": "instrumentation",
+      "center": [
+        736.4281863341412,
+        359.04180383622065
+      ],
+      "tag": "M3-8231"
+    },
+    {
+      "id": "instrumentation76",
+      "class": "instrumentation",
+      "center": [
+        749.1186280325524,
+        1117.1049048727994
+      ],
+      "tag": "8D-9135"
+    },
+    {
+      "id": "instrumentation78",
+      "class": "instrumentation",
+      "center": [
+        836.1170404686723,
+        482.7908646409235
+      ],
+      "tag": "S4-4413"
+    },
+    {
+      "id": "instrumentation79",
+      "class": "instrumentation",
+      "center": [
+        1480.650695536291,
+        567.4020731851099
+      ],
+      "tag": "KT-4372"
+    },
+    {
+      "id": "instrumentation83",
+      "class": "instrumentation",
+      "center": [
+        489.8485307065041,
+        704.2517994417983
+      ],
+      "tag": "42-3887"
+    },
+    {
+      "id": "instrumentation85",
+      "class": "instrumentation",
+      "center": [
+        531.1073331184359,
+        705.9794097240208
+      ],
+      "tag": "A8-5377"
+    },
+    {
+      "id": "instrumentation87",
+      "class": "instrumentation",
+      "center": [
+        694.9903730502508,
+        359.42640150285155
+      ],
+      "tag": "AG-204"
+    },
+    {
+      "id": "instrumentation88",
+      "class": "instrumentation",
+      "center": [
+        635.4141947658577,
+        282.1681989067855
+      ],
+      "tag": "PW-6169"
+    },
+    {
+      "id": "instrumentation90",
+      "class": "instrumentation",
+      "center": [
+        636.9231314256754,
+        314.3139295992902
+      ],
+      "tag": "G2-493"
+    },
+    {
+      "id": "instrumentation91",
+      "class": "instrumentation",
+      "center": [
+        567.8517233288183,
+        308.9112584594177
+      ],
+      "tag": "GL-4359"
+    },
+    {
+      "id": "pump21",
+      "class": "pump",
+      "center": [
+        661.9095865671541,
+        1223.354560494799
+      ],
+      "tag": "B6-2350"
+    },
+    {
+      "id": "pump45",
+      "class": "pump",
+      "center": [
+        662.0428674019972,
+        888.3427819054541
+      ],
+      "tag": "98-8232"
+    },
+    {
+      "id": "tank14",
+      "class": "tank",
+      "center": [
+        529.1007848866238,
+        395.99993233088674
+      ],
+      "tag": "23-9306"
+    },
+    {
+      "id": "tank18",
+      "class": "tank",
+      "center": [
+        538.1038034863899,
+        577.9503958406558
+      ],
+      "tag": "BS-8930"
+    },
+    {
+      "id": "valve10",
+      "class": "valve",
+      "center": [
+        1396.6227207163795,
+        605.423351186008
+      ],
+      "tag": "2Z-9819"
+    },
+    {
+      "id": "valve12",
+      "class": "valve",
+      "center": [
+        1273.6567436786966,
+        968.1498831164643
+      ],
+      "tag": "DX-3658"
+    },
+    {
+      "id": "valve17",
+      "class": "valve",
+      "center": [
+        762.187397100405,
+        623.6016453620208
+      ],
+      "tag": "PV-1018"
+    },
+    {
+      "id": "valve19",
+      "class": "valve",
+      "center": [
+        495.85327702883103,
+        1132.2411920183954
+      ],
+      "tag": "L4-2016"
+    },
+    {
+      "id": "valve22",
+      "class": "valve",
+      "center": [
+        791.9872271936182,
+        804.6128096612952
+      ],
+      "tag": "Y8-8547"
+    },
+    {
+      "id": "valve23",
+      "class": "valve",
+      "center": [
+        883.9482819761906,
+        376.2625516142963
+      ],
+      "tag": "NL-743"
+    },
+    {
+      "id": "valve24",
+      "class": "valve",
+      "center": [
+        998.8274569675265,
+        958.3687476893101
+      ],
+      "tag": "ZR-9007"
+    },
+    {
+      "id": "valve26",
+      "class": "valve",
+      "center": [
+        1056.3728305902607,
+        928.058335474142
+      ],
+      "tag": "M3-7870"
+    },
+    {
+      "id": "valve27",
+      "class": "valve",
+      "center": [
+        1087.4960896428577,
+        927.2179471728149
+      ],
+      "tag": "LK-4076"
+    },
+    {
+      "id": "valve29",
+      "class": "valve",
+      "center": [
+        1123.4941693765454,
+        887.4506792524118
+      ],
+      "tag": "HZ-7302"
+    },
+    {
+      "id": "valve60",
+      "class": "valve",
+      "center": [
+        778.0550281203834,
+        1134.0866576494464
+      ],
+      "tag": "Y6-1393"
+    },
+    {
+      "id": "valve67",
+      "class": "valve",
+      "center": [
+        505.0596275737722,
+        808.1937877908738
+      ],
+      "tag": "8N-4806"
+    },
+    {
+      "id": "valve77",
+      "class": "valve",
+      "center": [
+        822.9655361626855,
+        1143.5503333513516
+      ],
+      "tag": "JP-7094"
+    },
+    {
+      "id": "valve8",
+      "class": "valve",
+      "center": [
+        693.0936700115935,
+        415.384114837929
+      ],
+      "tag": "VD-4804"
+    },
+    {
+      "id": "valve86",
+      "class": "valve",
+      "center": [
+        847.3131855438519,
+        818.7814372283902
+      ],
+      "tag": "X4-812"
+    }
+  ],
+  "edges": [
+    {
+      "id": "SE00001",
+      "source": "general13",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "general13",
+        "connector204",
+        "connector205",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00002",
+      "source": "general15",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "general15",
+        "connector242",
+        "connector241",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00003",
+      "source": "general25",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "general25",
+        "connector107",
+        "connector106",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00004",
+      "source": "general31",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "general31",
+        "connector257",
+        "connector256",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00005",
+      "source": "general33",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "general33",
+        "connector135",
+        "connector136",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00006",
+      "source": "general33",
+      "target": "general42",
+      "label": "solid",
+      "path_ids": [
+        "general33",
+        "connector215",
+        "connector214",
+        "general42"
+      ]
+    },
+    {
+      "id": "SE00007",
+      "source": "general37",
+      "target": "general55",
+      "label": "solid",
+      "path_ids": [
+        "general37",
+        "connector277",
+        "connector278",
+        "general55"
+      ]
+    },
+    {
+      "id": "SE00008",
+      "source": "general39",
+      "target": "general55",
+      "label": "solid",
+      "path_ids": [
+        "general39",
+        "connector153",
+        "connector154",
+        "general55"
+      ]
+    },
+    {
+      "id": "SE00009",
+      "source": "general40",
+      "target": "general55",
+      "label": "solid",
+      "path_ids": [
+        "general40",
+        "connector138",
+        "connector137",
+        "general55"
+      ]
+    },
+    {
+      "id": "SE00010",
+      "source": "general42",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "general42",
+        "connector160",
+        "connector159",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00011",
+      "source": "general43",
+      "target": "valve12",
+      "label": "solid",
+      "path_ids": [
+        "general43",
+        "connector133",
+        "connector134",
+        "valve12"
+      ]
+    },
+    {
+      "id": "SE00012",
+      "source": "general43",
+      "target": "general55",
+      "label": "solid",
+      "path_ids": [
+        "general43",
+        "connector268",
+        "connector269",
+        "general55"
+      ]
+    },
+    {
+      "id": "SE00013",
+      "source": "general44",
+      "target": "general55",
+      "label": "solid",
+      "path_ids": [
+        "general44",
+        "connector195",
+        "connector196",
+        "general55"
+      ]
+    },
+    {
+      "id": "SE00014",
+      "source": "general44",
+      "target": "general46",
+      "label": "solid",
+      "path_ids": [
+        "general44",
+        "connector200",
+        "connector199",
+        "general46"
+      ]
+    },
+    {
+      "id": "SE00015",
+      "source": "general48",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "general48",
+        "connector223",
+        "connector222",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00016",
+      "source": "general48",
+      "target": "valve8",
+      "label": "solid",
+      "path_ids": [
+        "general48",
+        "connector249",
+        "connector250",
+        "valve8"
+      ]
+    },
+    {
+      "id": "SE00017",
+      "source": "general49",
+      "target": "valve23",
+      "label": "solid",
+      "path_ids": [
+        "general49",
+        "connector273",
+        "connector272",
+        "valve23"
+      ]
+    },
+    {
+      "id": "SE00018",
+      "source": "general49",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "general49",
+        "connector279",
+        "connector280",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00019",
+      "source": "general50",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "general50",
+        "connector142",
+        "connector143",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00020",
+      "source": "general54",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "general54",
+        "connector201",
+        "connector202",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00021",
+      "source": "general9",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "general9",
+        "connector173",
+        "connector174",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00022",
+      "source": "instrumentation11",
+      "target": "valve23",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation11",
+        "connector198",
+        "connector197",
+        "valve23"
+      ]
+    },
+    {
+      "id": "SE00023",
+      "source": "instrumentation20",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation20",
+        "connector103",
+        "connector102",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00024",
+      "source": "instrumentation38",
+      "target": "valve22",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation38",
+        "connector244",
+        "connector243",
+        "valve22"
+      ]
+    },
+    {
+      "id": "SE00025",
+      "source": "instrumentation38",
+      "target": "valve22",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation38",
+        "valve22"
+      ]
+    },
+    {
+      "id": "SE00026",
+      "source": "instrumentation51",
+      "target": "valve24",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation51",
+        "connector248",
+        "connector247",
+        "valve24"
+      ]
+    },
+    {
+      "id": "SE00027",
+      "source": "instrumentation51",
+      "target": "valve24",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation51",
+        "valve24"
+      ]
+    },
+    {
+      "id": "SE00028",
+      "source": "instrumentation53",
+      "target": "valve29",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation53",
+        "connector139",
+        "connector140",
+        "valve29"
+      ]
+    },
+    {
+      "id": "SE00029",
+      "source": "instrumentation57",
+      "target": "valve19",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation57",
+        "connector239",
+        "connector240",
+        "valve19"
+      ]
+    },
+    {
+      "id": "SE00030",
+      "source": "instrumentation57",
+      "target": "valve19",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation57",
+        "valve19"
+      ]
+    },
+    {
+      "id": "SE00031",
+      "source": "instrumentation61",
+      "target": "valve67",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation61",
+        "connector219",
+        "connector220",
+        "valve67"
+      ]
+    },
+    {
+      "id": "SE00032",
+      "source": "instrumentation61",
+      "target": "valve67",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation61",
+        "valve67"
+      ]
+    },
+    {
+      "id": "SE00033",
+      "source": "instrumentation66",
+      "target": "valve10",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation66",
+        "connector231",
+        "connector230",
+        "valve10"
+      ]
+    },
+    {
+      "id": "SE00034",
+      "source": "instrumentation66",
+      "target": "valve10",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation66",
+        "valve10"
+      ]
+    },
+    {
+      "id": "SE00035",
+      "source": "instrumentation76",
+      "target": "valve60",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation76",
+        "connector246",
+        "connector245",
+        "valve60"
+      ]
+    },
+    {
+      "id": "SE00036",
+      "source": "instrumentation76",
+      "target": "valve60",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation76",
+        "valve60"
+      ]
+    },
+    {
+      "id": "SE00037",
+      "source": "instrumentation87",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation87",
+        "connector99",
+        "connector98",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00038",
+      "source": "instrumentation88",
+      "target": "instrumentation90",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation88",
+        "instrumentation90"
+      ]
+    },
+    {
+      "id": "SE00039",
+      "source": "instrumentation90",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation90",
+        "connector235",
+        "connector234",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00040",
+      "source": "instrumentation91",
+      "target": "tank14",
+      "label": "solid",
+      "path_ids": [
+        "instrumentation91",
+        "connector185",
+        "connector186",
+        "tank14"
+      ]
+    },
+    {
+      "id": "SE00041",
+      "source": "tank14",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "tank14",
+        "connector114",
+        "connector113",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00042",
+      "source": "tank14",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "tank14",
+        "connector211",
+        "connector212",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00043",
+      "source": "tank14",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "tank14",
+        "connector237",
+        "connector236",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00044",
+      "source": "tank14",
+      "target": "tank18",
+      "label": "solid",
+      "path_ids": [
+        "tank14",
+        "connector261",
+        "connector262",
+        "tank18"
+      ]
+    },
+    {
+      "id": "SE00045",
+      "source": "valve22",
+      "target": "valve86",
+      "label": "solid",
+      "path_ids": [
+        "valve22",
+        "connector110",
+        "connector111",
+        "valve86"
+      ]
+    },
+    {
+      "id": "SE00046",
+      "source": "valve60",
+      "target": "valve77",
+      "label": "solid",
+      "path_ids": [
+        "valve60",
+        "connector179",
+        "connector178",
+        "valve77"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "assumptions": [
+    "A small X marks a non-connected visual crossing.",
+    "No process relationship exists between route A and route B."
+  ],
+  "components": [
+    {
+      "attributes": {},
+      "id": "IN812",
+      "ports": [
+        {
+          "component_id": "IN812",
+          "id": "IN812.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "IN-812",
+      "type": "inlet"
+    },
+    {
+      "attributes": {},
+      "id": "V813",
+      "ports": [
+        {
+          "component_id": "V813",
+          "id": "V813.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "V813",
+          "id": "V813.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "buffer vessel",
+      "tag": "V-813",
+      "type": "vessel"
+    },
+    {
+      "attributes": {},
+      "id": "OUT814",
+      "ports": [
+        {
+          "component_id": "OUT814",
+          "id": "OUT814.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "OUT-814",
+      "type": "outlet"
+    },
+    {
+      "attributes": {},
+      "id": "IN822",
+      "ports": [
+        {
+          "component_id": "IN822",
+          "id": "IN822.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "IN-822",
+      "type": "inlet"
+    },
+    {
+      "attributes": {
+        "state": "unknown"
+      },
+      "id": "P823",
+      "ports": [
+        {
+          "component_id": "P823",
+          "id": "P823.suction",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "P823",
+          "id": "P823.discharge",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "transfer pump",
+      "tag": "P-823",
+      "type": "pump"
+    },
+    {
+      "attributes": {},
+      "id": "OUT824",
+      "ports": [
+        {
+          "component_id": "OUT824",
+          "id": "OUT824.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "OUT-824",
+      "type": "outlet"
+    }
+  ],
+  "connections": [
+    {
+      "design_direction": true,
+      "id": "L001",
+      "kind": "process_pipe",
+      "service": "route A",
+      "source": {
+        "id": "IN812.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "V813.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L002",
+      "kind": "process_pipe",
+      "service": "route A",
+      "source": {
+        "id": "V813.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUT814.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L003",
+      "kind": "process_pipe",
+      "service": "route B",
+      "source": {
+        "id": "IN822.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "P823.suction",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L004",
+      "kind": "process_pipe",
+      "service": "route B",
+      "source": {
+        "id": "P823.discharge",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUT824.in",
+        "kind": "port"
+      }
+    }
+  ],
+  "id": "crossing-812",
+  "junctions": [],
+  "layout_key": "base",
+  "legend_version": "pidfactory-legend-1.0",
+  "metadata": {
+    "crossing_ids": [
+      "X-832"
+    ],
+    "layout_hints": {
+      "IN812": [
+        110,
+        245
+      ],
+      "IN822": [
+        110,
+        500
+      ],
+      "OUT814": [
+        760,
+        245
+      ],
+      "OUT824": [
+        960,
+        500
+      ],
+      "P823": [
+        350,
+        500
+      ],
+      "V813": [
+        350,
+        245
+      ]
+    },
+    "route_waypoints": {
+      "L004": [
+        [
+          600,
+          500
+        ],
+        [
+          600,
+          150
+        ],
+        [
+          850,
+          150
+        ],
+        [
+          850,
+          500
+        ]
+      ]
+    }
+  },
+  "pattern_id": "crossing",
+  "profile": "synthetic_schematic_v1"
+}

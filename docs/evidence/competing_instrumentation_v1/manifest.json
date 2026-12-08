@@ -1,0 +1,83 @@
+{
+  "component_count_per_instance": 11,
+  "generator_source_commit": "dd66ce6c31516f27ff85dfb0ad3531f6cc4215fe",
+  "independent_seeded_instances": 3,
+  "instances": [
+    {
+      "all_artifact_layers_passed": true,
+      "component_count": 11,
+      "connection_count": 15,
+      "diagram": "network-01.png",
+      "graph": "network-01.graph.json",
+      "instrument_chain_count": 2,
+      "instrument_links_checked_by": [
+        "typed graph validation",
+        "SVG geometry",
+        "line style and PNG corroboration"
+      ],
+      "instrument_svg_reconstruction": "not_supported_by_current_independent_parser",
+      "png_raster_corroboration_supported": true,
+      "process_route_count": 2,
+      "process_svg_reconstruction_complete": true,
+      "process_svg_relationships_match": true,
+      "question": "network-01.question.json",
+      "reference_answer": "CV-1005",
+      "reference_program": "route_instrument_control_valve",
+      "seed": 23,
+      "svg": "network-01.svg"
+    },
+    {
+      "all_artifact_layers_passed": true,
+      "component_count": 11,
+      "connection_count": 15,
+      "diagram": "network-02.png",
+      "graph": "network-02.graph.json",
+      "instrument_chain_count": 2,
+      "instrument_links_checked_by": [
+        "typed graph validation",
+        "SVG geometry",
+        "line style and PNG corroboration"
+      ],
+      "instrument_svg_reconstruction": "not_supported_by_current_independent_parser",
+      "png_raster_corroboration_supported": true,
+      "process_route_count": 2,
+      "process_svg_reconstruction_complete": true,
+      "process_svg_relationships_match": true,
+      "question": "network-02.question.json",
+      "reference_answer": "CV-1105",
+      "reference_program": "route_instrument_control_valve",
+      "seed": 41,
+      "svg": "network-02.svg"
+    },
+    {
+      "all_artifact_layers_passed": true,
+      "component_count": 11,
+      "connection_count": 15,
+      "diagram": "network-03.png",
+      "graph": "network-03.graph.json",
+      "instrument_chain_count": 2,
+      "instrument_links_checked_by": [
+        "typed graph validation",
+        "SVG geometry",
+        "line style and PNG corroboration"
+      ],
+      "instrument_svg_reconstruction": "not_supported_by_current_independent_parser",
+      "png_raster_corroboration_supported": true,
+      "process_route_count": 2,
+      "process_svg_reconstruction_complete": true,
+      "process_svg_relationships_match": true,
+      "question": "network-03.question.json",
+      "reference_answer": "CV-1203",
+      "reference_program": "route_instrument_control_valve",
+      "seed": 88,
+      "svg": "network-03.svg"
+    }
+  ],
+  "instrument_chains_per_instance": 2,
+  "process_route_count_per_instance": 2,
+  "schema_version": "competing-instrumentation-v1",
+  "seed_count": 3,
+  "status": "generated and validation-gated showcase; human review pending",
+  "topology_classes": 1,
+  "verification_limit": "The independent SVG reconstruction covers process piping only. Instrument edges are checked against the typed graph, rendered geometry and raster visibility, not independently reconstructed from pixels."
+}

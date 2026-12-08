@@ -1,0 +1,1305 @@
+{
+  "seed": 23,
+  "generator": "make_dependency_intervention_family",
+  "family_count": 4,
+  "variant_count": 24,
+  "families": [
+    {
+      "family_id": "series_two",
+      "dependency": "(A AND B)",
+      "variables": [
+        "A",
+        "B"
+      ],
+      "question": "Is there a directed process-piping route from IN-1023 to OUT-1923?",
+      "operation": "reachable_process",
+      "complete_state_count": 4,
+      "answer_vector": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "dependency_certificate": {
+        "pivotal_contexts": {
+          "A": [
+            {
+              "B": true
+            }
+          ],
+          "B": [
+            {
+              "A": true
+            }
+          ]
+        },
+        "minimal_changes_from_all_false_to_true": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "minimal_changes_from_all_true_to_false": [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ]
+        ],
+        "scope": "Only the 2 declared edge-direction interventions in this family."
+      },
+      "variants": [
+        {
+          "stem": "series_two-state-00",
+          "state": {
+            "A": false,
+            "B": false
+          },
+          "answer": false,
+          "graph_hash": "21529e43283f71f9704c91c05062864a2f3f18b36bf472eded384c3964cb7ffe",
+          "png_sha256": "09658ac650dd0873fd0392a0358473cd2b6f6d4a5be42efad951e66fb70ea0e5",
+          "svg_sha256": "190c80344b640e48495bf5b4f3842feccc8c618a664ad5a6decbf55ec8752193",
+          "components": 6,
+          "junctions": 4,
+          "connections": 9,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 4,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "series_two-state-01",
+          "state": {
+            "A": false,
+            "B": true
+          },
+          "answer": false,
+          "graph_hash": "a4e28fb21985e21aaa7d54b7bc6f86c5757186797e1d2f85b85807c7b74251a7",
+          "png_sha256": "844136283fa091e1e7c7af33ded8482ca15f75867ea7f3241eda6da84af57656",
+          "svg_sha256": "da7bfd8a7666a3cc0b13d2a170c51b2af1db90669f33e3d566e704ed1181cedc",
+          "components": 6,
+          "junctions": 4,
+          "connections": 9,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 4,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "series_two-state-10",
+          "state": {
+            "A": true,
+            "B": false
+          },
+          "answer": false,
+          "graph_hash": "e6d94e6dd70d8ee34ae5d13501a5f162d41d3594f7c4991e4c85285a59c606af",
+          "png_sha256": "49bb0ca308234185b79ccab8303b805b53f17d0f361d35465f3db057fb115a95",
+          "svg_sha256": "c2982f40e7508c8c8227863761f477f8c25f80915abb182a48c87b4e9e963dca",
+          "components": 6,
+          "junctions": 4,
+          "connections": 9,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 4,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "series_two-state-11",
+          "state": {
+            "A": true,
+            "B": true
+          },
+          "answer": true,
+          "graph_hash": "98330b226b23b3f46e0037b856397735026c801c0e3ddd5b86e5c11898a98b22",
+          "png_sha256": "6b502ebe781189ce4cb27d74d566497f6c48db9bd2492278de1faafd3a7ce6fa",
+          "svg_sha256": "834f13bad433a66e871c740ee653024063eaa2d9fa3bdab9b54fd52c531b6e2f",
+          "components": 6,
+          "junctions": 4,
+          "connections": 9,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 4,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        }
+      ]
+    },
+    {
+      "family_id": "parallel_two",
+      "dependency": "(A OR B)",
+      "variables": [
+        "A",
+        "B"
+      ],
+      "question": "Is there a directed process-piping route from IN-1124 to OUT-2024?",
+      "operation": "reachable_process",
+      "complete_state_count": 4,
+      "answer_vector": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "dependency_certificate": {
+        "pivotal_contexts": {
+          "A": [
+            {
+              "B": false
+            }
+          ],
+          "B": [
+            {
+              "A": false
+            }
+          ]
+        },
+        "minimal_changes_from_all_false_to_true": [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ]
+        ],
+        "minimal_changes_from_all_true_to_false": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "scope": "Only the 2 declared edge-direction interventions in this family."
+      },
+      "variants": [
+        {
+          "stem": "parallel_two-state-00",
+          "state": {
+            "A": false,
+            "B": false
+          },
+          "answer": false,
+          "graph_hash": "1e5f1f4f787c00bfaecd5ba4e81f901719fc1381cf4dd94d0e1f354a4d6a1454",
+          "png_sha256": "9173c418d605d90b961bb1ceeecd95ccc00dcba90318a4919b68b573dc93246c",
+          "svg_sha256": "5151ea569d83a8aadc5ff9412eda39b97754f9e2fb28a5a531dccb0267b23318",
+          "components": 5,
+          "junctions": 6,
+          "connections": 11,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 10,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "parallel_two-state-01",
+          "state": {
+            "A": false,
+            "B": true
+          },
+          "answer": true,
+          "graph_hash": "14b56974c10724210fab1a01bc7b721aac4fc4512ce845f76b5495b9c8b5cb56",
+          "png_sha256": "d26b737bed6b4d0e29ab21bb5f4fa212b946f945add90217961ac14c592c09b9",
+          "svg_sha256": "0b80335bf592a3389536d683e354992dccbe62f441d16da27af99ffb9a7db9d1",
+          "components": 5,
+          "junctions": 6,
+          "connections": 11,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 10,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "parallel_two-state-10",
+          "state": {
+            "A": true,
+            "B": false
+          },
+          "answer": true,
+          "graph_hash": "b5c6b01b4f177ca6a95bc81a3c4a4811e1f099c795a3196c8d3e2b3a0b9470eb",
+          "png_sha256": "47d10f3327423c5d668f91102de5baedd19ac39854076221cdbf3d5daed5f0d1",
+          "svg_sha256": "39e6b12e7b1c964c936123a8e3e3b602922f47ef5f0744069b24b54235e32f59",
+          "components": 5,
+          "junctions": 6,
+          "connections": 11,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 10,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "parallel_two-state-11",
+          "state": {
+            "A": true,
+            "B": true
+          },
+          "answer": true,
+          "graph_hash": "b65afa2b0b78959325ff7537ba0c811d9e70565a60a94abbbd72fc84ec6bf460",
+          "png_sha256": "eb3616a4b911e9dda797ff096c0701a75f419e50ec2b0157708a098e34de4b85",
+          "svg_sha256": "0b019e6be7ccdad739036badec9258e23b203b8e04a408089c06739ef8203043",
+          "components": 5,
+          "junctions": 6,
+          "connections": 11,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 10,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        }
+      ]
+    },
+    {
+      "family_id": "shared_and_alternatives",
+      "dependency": "(A AND (B OR C))",
+      "variables": [
+        "A",
+        "B",
+        "C"
+      ],
+      "question": "Is there a directed process-piping route from IN-1225 to OUT-2125?",
+      "operation": "reachable_process",
+      "complete_state_count": 8,
+      "answer_vector": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "dependency_certificate": {
+        "pivotal_contexts": {
+          "A": [
+            {
+              "B": false,
+              "C": true
+            },
+            {
+              "B": true,
+              "C": false
+            },
+            {
+              "B": true,
+              "C": true
+            }
+          ],
+          "B": [
+            {
+              "A": true,
+              "C": false
+            }
+          ],
+          "C": [
+            {
+              "A": true,
+              "B": false
+            }
+          ]
+        },
+        "minimal_changes_from_all_false_to_true": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ],
+        "minimal_changes_from_all_true_to_false": [
+          [
+            "A"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "scope": "Only the 3 declared edge-direction interventions in this family."
+      },
+      "variants": [
+        {
+          "stem": "shared_and_alternatives-state-000",
+          "state": {
+            "A": false,
+            "B": false,
+            "C": false
+          },
+          "answer": false,
+          "graph_hash": "181953b14f6c42d7eb07a517bca52f5ad44164ca9eb1f2d3b2c83ef0dae01f28",
+          "png_sha256": "f7242cb57f016325971852e508514d2f4c0d670e57166640888726041d502100",
+          "svg_sha256": "15b08a97efb506b29ccac86e8bcd7e1cbc48c2dbd8b98bbf147c31957477f6bb",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "shared_and_alternatives-state-001",
+          "state": {
+            "A": false,
+            "B": false,
+            "C": true
+          },
+          "answer": false,
+          "graph_hash": "166ca7dd209911e0f2ff1de7d40620c544916a88edd2b59b7571e4f435da9b8d",
+          "png_sha256": "3942e591e8b04326edd0494a891c761636066485f460ce422a6460f3721ceff8",
+          "svg_sha256": "a08240a763e0e9cdeae188a397ebcdc66925264ca334af8e5dab490d2d292acc",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "shared_and_alternatives-state-010",
+          "state": {
+            "A": false,
+            "B": true,
+            "C": false
+          },
+          "answer": false,
+          "graph_hash": "0c946f5108b69ad0271ea1b7b0dcd55da94adb643b5aa8151bce4f6c9a9adfb3",
+          "png_sha256": "53e2bf65b89cc176d692be9207c59fcef3f355fbf31e4e6e335432b068e5beaa",
+          "svg_sha256": "5682b4f3815ab51e6822bac7632fa6cd0d5fc322492a5620acaf7e500dcc6f43",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "shared_and_alternatives-state-011",
+          "state": {
+            "A": false,
+            "B": true,
+            "C": true
+          },
+          "answer": false,
+          "graph_hash": "63227e1ffedea706686042bd0745c1bb2f7a4220cc4a79eb5cbf65abb5b5aa64",
+          "png_sha256": "7042a38cdf5a55baab7fe9f0f16f84b3fee85450e0e4a2165217c3356da691d1",
+          "svg_sha256": "d6d9b81d71aac21241cc556ceebc53c22ca299a7ca275fa5ad09ef1766b13880",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "shared_and_alternatives-state-100",
+          "state": {
+            "A": true,
+            "B": false,
+            "C": false
+          },
+          "answer": false,
+          "graph_hash": "f47bcabe9f84b527d40aca76e069080f7135fb49342e8103a186c67bebf5d04e",
+          "png_sha256": "0f73f7e8612680877479fc19b615f3fab5199f96005dc66fa41dce2916316936",
+          "svg_sha256": "bd149024c57ce4fe347694680a833d92008c0454242f503ae45b8101ab9de050",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "shared_and_alternatives-state-101",
+          "state": {
+            "A": true,
+            "B": false,
+            "C": true
+          },
+          "answer": true,
+          "graph_hash": "8cf59d6f95a08dcaf8943550742807c575e363cf82fab3b0134f88e5714b1144",
+          "png_sha256": "a73d3c98fbe0798703505a796bcad057bfb248f242565793130275c28732f4e4",
+          "svg_sha256": "3e01da970cd0cb00b885f26c331fac648281039d0e8d51c2601a056d720fb1d3",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "shared_and_alternatives-state-110",
+          "state": {
+            "A": true,
+            "B": true,
+            "C": false
+          },
+          "answer": true,
+          "graph_hash": "8eb31565889ea2c2775ad66dbeeb1b1f8750a3d4ef2b31057f5749bb551b0f22",
+          "png_sha256": "af7a445155041dcb681c55b4af4570c2f45a5528856ad50406ef024c63c00740",
+          "svg_sha256": "accc3c95bc2e72321c45054129ae8aee8166d0be3508cc528794de6419f28767",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "shared_and_alternatives-state-111",
+          "state": {
+            "A": true,
+            "B": true,
+            "C": true
+          },
+          "answer": true,
+          "graph_hash": "ebe77b8b341f916e2b13ecbc3c632670b0f6c111a2e4ca42f150f164c1cda06f",
+          "png_sha256": "f3cd98cd7c6269dd8e73f38b20e2eede063c86ac47eeba7dbbda0660262de567",
+          "svg_sha256": "66b8f90c24644992d03f8d2c7b4e721b19b44f6243910bb3966050fbef492df1",
+          "components": 6,
+          "junctions": 8,
+          "connections": 14,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        }
+      ]
+    },
+    {
+      "family_id": "alternative_with_combined_dependencies",
+      "dependency": "(A OR (B AND C))",
+      "variables": [
+        "A",
+        "B",
+        "C"
+      ],
+      "question": "Is there a directed process-piping route from IN-1326 to OUT-2226?",
+      "operation": "reachable_process",
+      "complete_state_count": 8,
+      "answer_vector": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "dependency_certificate": {
+        "pivotal_contexts": {
+          "A": [
+            {
+              "B": false,
+              "C": false
+            },
+            {
+              "B": false,
+              "C": true
+            },
+            {
+              "B": true,
+              "C": false
+            }
+          ],
+          "B": [
+            {
+              "A": false,
+              "C": true
+            }
+          ],
+          "C": [
+            {
+              "A": false,
+              "B": true
+            }
+          ]
+        },
+        "minimal_changes_from_all_false_to_true": [
+          [
+            "A"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "minimal_changes_from_all_true_to_false": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ],
+        "scope": "Only the 3 declared edge-direction interventions in this family."
+      },
+      "variants": [
+        {
+          "stem": "alternative_with_combined_dependencies-state-000",
+          "state": {
+            "A": false,
+            "B": false,
+            "C": false
+          },
+          "answer": false,
+          "graph_hash": "a3335a6dbdb7429aefa078520944eaa8a03a0e6c6e6846c82a69cba1eb8de153",
+          "png_sha256": "307892566b7ac8037aff383f4b1f02601affb8156e9cbed2eaf86cc3ac9ff11c",
+          "svg_sha256": "ebfcc488c572bdc18f16a2d2d7317c0829eedf5fbab2a69994dd8fe57c82412e",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "alternative_with_combined_dependencies-state-001",
+          "state": {
+            "A": false,
+            "B": false,
+            "C": true
+          },
+          "answer": false,
+          "graph_hash": "a391a62d1b8939b60e703beeedaa16fc0b4017a8e86e3f552971f78ec374aa24",
+          "png_sha256": "6b5928fb8a85b52e0f01db1b0ab1e5efbd2ceca8487064adc630f5c7fbf0bbb8",
+          "svg_sha256": "ce01ec5730cf6923841b500a3913ed5b469231db8542943f070bc3b9f27cf7fc",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "alternative_with_combined_dependencies-state-010",
+          "state": {
+            "A": false,
+            "B": true,
+            "C": false
+          },
+          "answer": false,
+          "graph_hash": "51b1107aaf6e7bd4e5b87eec2e16c2c2445a91741c7051dac95108ddd3682553",
+          "png_sha256": "16793c3dd4e7e02c242e77669312c38aa9b5f3ea2df34838827de1ce70cf68ea",
+          "svg_sha256": "449999cd3ab06f7015e9c355d5355aa8a1fde466aded730918b4e2691312f31c",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "alternative_with_combined_dependencies-state-011",
+          "state": {
+            "A": false,
+            "B": true,
+            "C": true
+          },
+          "answer": true,
+          "graph_hash": "5dcd1a6dcc4d40be4243f829fea3ed0ed2ac558ca8b313eb3deac7d5c8fa25bb",
+          "png_sha256": "a4507cf306f9e7ff5c9fa6dfc597b34f7897080b9c9bc21e7c12d400ed2c1b1a",
+          "svg_sha256": "f0c493bea0b4201cda5ed84429780f62e62818933b8e09e36b3a96a58cab6a42",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "alternative_with_combined_dependencies-state-100",
+          "state": {
+            "A": true,
+            "B": false,
+            "C": false
+          },
+          "answer": true,
+          "graph_hash": "9ec1c9b1c4d2c7d38bde2289086a6b47e7acade3e33affd163c8208d797f44f4",
+          "png_sha256": "19ea3003706885b5c718403321aa24c60f1dbeeeaf728a8a25107149b5d7efeb",
+          "svg_sha256": "47c53b8ee32dc6ef60eee8b607995948fe8c1be78611cae299d9c98f960dccdd",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "alternative_with_combined_dependencies-state-101",
+          "state": {
+            "A": true,
+            "B": false,
+            "C": true
+          },
+          "answer": true,
+          "graph_hash": "549eaa4ad16147d3266f6adc66d71dcffe853a3f8605f0746f23738ae2be9dc3",
+          "png_sha256": "3425a70897a659f3a22c8604f9e6b530a38f86b0c7eccf735447aca13fda2d9f",
+          "svg_sha256": "97e254f216be6de373bdf9000519910ffd82db70a6c6f0d0aadf500430f3b366",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "alternative_with_combined_dependencies-state-110",
+          "state": {
+            "A": true,
+            "B": true,
+            "C": false
+          },
+          "answer": true,
+          "graph_hash": "5a3b1d380e327a54d34eaf5a551faabff3899e3efae3dbcc47798a9127f04a0b",
+          "png_sha256": "43505181bd00c8d010b96ccc7a093ba18192cff35453fc349b2ca01290460525",
+          "svg_sha256": "157acad95a67aae70339fe29f844d2412fa7ea33a0c94cd55fd44c66e12b08de",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        },
+        {
+          "stem": "alternative_with_combined_dependencies-state-111",
+          "state": {
+            "A": true,
+            "B": true,
+            "C": true
+          },
+          "answer": true,
+          "graph_hash": "9fcaa9d84a4a788d28e0cc5ff9e2cd8e9a448ec3d75dd93db1991f59243fe2ea",
+          "png_sha256": "a046aae3b90362058032646803f7152213e65037f58ddbbeca39860d3832d64e",
+          "svg_sha256": "3eb1f699207dab02148c74499594e6e98235da52293e91104ded58c0eda474e9",
+          "components": 7,
+          "junctions": 8,
+          "connections": 15,
+          "visual_quality_fatal_count": 0,
+          "raw_segment_contacts": 12,
+          "validation": {
+            "graph": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "oracle": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "geometry": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "image": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "visual_quality": {
+              "ok": true,
+              "failed_codes": []
+            },
+            "raster": {
+              "ok": true,
+              "failed_codes": []
+            }
+          },
+          "saved_svg_errors": []
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "These are synthetic development examples, not independently reviewed benchmark items.",
+    "All families currently use direction reversal on junction-to-junction process edges.",
+    "Different formulas are graph-compiled, but model behavior has not been evaluated."
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "claim": "image-independent shortcut screen; passing does not prove visual necessity",
+  "exact_question_only_baseline": {
+    "accuracy_on_repeated_question_groups": 0.894737,
+    "answer_conflict_groups": 2,
+    "coverage": 0.188119,
+    "interpretation": "Accuracy is only a resubstitution lookup score over repeated exact question strings; singleton strings are unscored. Distinct-answer groups are the direct test of deterministic question-only ambiguity. This is not a held-out classifier or a model result.",
+    "repeated_question_groups": 7,
+    "tasks_in_repeated_question_groups": 19,
+    "unique_questions": 89
+  },
+  "findings": [],
+  "flags_by_code": {},
+  "majority_baseline": {
+    "branch": {
+      "majority_answer": "int:1",
+      "majority_fraction": 0.416667,
+      "majority_hits": 5,
+      "tasks": 12,
+      "trivial_baseline": false
+    },
+    "bypass": {
+      "majority_answer": "bool:False",
+      "majority_fraction": 0.5,
+      "majority_hits": 6,
+      "tasks": 12,
+      "trivial_baseline": false
+    },
+    "control": {
+      "majority_answer": "str:'PIC-6207'",
+      "majority_fraction": 0.166667,
+      "majority_hits": 2,
+      "tasks": 12,
+      "trivial_baseline": false
+    },
+    "count": {
+      "majority_answer": "int:1",
+      "majority_fraction": 0.75,
+      "majority_hits": 9,
+      "tasks": 12,
+      "trivial_baseline": false
+    },
+    "crossing": {
+      "majority_answer": "bool:True",
+      "majority_fraction": 0.545455,
+      "majority_hits": 6,
+      "tasks": 11,
+      "trivial_baseline": false
+    },
+    "direct": {
+      "majority_answer": "bool:False",
+      "majority_fraction": 0.545455,
+      "majority_hits": 6,
+      "tasks": 11,
+      "trivial_baseline": false
+    },
+    "instrument": {
+      "majority_answer": "str:'PT-2224'",
+      "majority_fraction": 0.1,
+      "majority_hits": 1,
+      "tasks": 10,
+      "trivial_baseline": false
+    },
+    "path": {
+      "majority_answer": "int:4",
+      "majority_fraction": 0.6,
+      "majority_hits": 6,
+      "tasks": 10,
+      "trivial_baseline": false
+    },
+    "tag": {
+      "majority_answer": "str:'XV-4864'",
+      "majority_fraction": 0.181818,
+      "majority_hits": 2,
+      "tasks": 11,
+      "trivial_baseline": false
+    }
+  },
+  "matched_family_contracts": [
+    {
+      "answer_classes": [
+        "str:'XV-4864'"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-001",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "int:1"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-002",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "int:1"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-003",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "bool:False"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-004",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "str:'PIC-6207'"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-005",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    }
+  ],
+  "ok": true,
+  "schema_version": "2.0",
+  "tasks_screened": 101
+}

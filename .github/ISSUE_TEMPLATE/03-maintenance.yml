@@ -1,0 +1,22 @@
+name: Maintenance / tech debt
+description: Specific cleanup or dependency maintenance
+labels: ["maintenance"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Problem, impact and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and excluded changes
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Acceptance criteria and test plan
+    validations:
+      required: true

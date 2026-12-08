@@ -1,0 +1,94 @@
+{
+  "claim": "image-independent shortcut screen; passing does not prove visual necessity",
+  "exact_question_only_baseline": {
+    "accuracy_on_repeated_question_groups": 1.0,
+    "answer_conflict_groups": 0,
+    "coverage": 0.588235,
+    "interpretation": "Accuracy is only a resubstitution lookup score over repeated exact question strings; singleton strings are unscored. Distinct-answer groups are the direct test of deterministic question-only ambiguity. This is not a held-out classifier or a model result.",
+    "repeated_question_groups": 5,
+    "tasks_in_repeated_question_groups": 10,
+    "unique_questions": 12
+  },
+  "findings": [],
+  "flags_by_code": {},
+  "majority_baseline": {
+    "bypass": {
+      "majority_answer": "bool:True",
+      "majority_fraction": 0.75,
+      "majority_hits": 3,
+      "tasks": 4,
+      "trivial_baseline": false
+    },
+    "crossing": {
+      "majority_answer": "bool:False",
+      "majority_fraction": 0.6,
+      "majority_hits": 3,
+      "tasks": 5,
+      "trivial_baseline": false
+    },
+    "instrument": {
+      "majority_answer": "str:'PT-8224'",
+      "majority_fraction": 0.5,
+      "majority_hits": 2,
+      "tasks": 4,
+      "trivial_baseline": false
+    },
+    "path": {
+      "majority_answer": "str:'E-RW35A7 > V-9435 > P-9447 > V-4120 > E-2970'",
+      "majority_fraction": 0.5,
+      "majority_hits": 2,
+      "tasks": 4,
+      "trivial_baseline": false
+    }
+  },
+  "matched_family_contracts": [
+    {
+      "answer_classes": [
+        "bool:True"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-001",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "str:'E-RW35A7 > V-9435 > P-9447 > V-4120 > E-2970'"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-002",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "bool:True"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-003",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "str:'PT-8224'"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-004",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    },
+    {
+      "answer_classes": [
+        "bool:False"
+      ],
+      "identical_question": true,
+      "pair_id": "pair-layout-005",
+      "pair_type": "layout_invariant",
+      "variants": 2
+    }
+  ],
+  "ok": true,
+  "schema_version": "2.0",
+  "tasks_screened": 17
+}

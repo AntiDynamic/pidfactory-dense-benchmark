@@ -1,0 +1,855 @@
+{
+  "aggregate": {
+    "authorized_port_contacts": 40,
+    "classified_fatal_violations": 0,
+    "declared_crossings": 0,
+    "fatal_counts_by_code": {},
+    "images": 2,
+    "raw_box_segment_contacts": 0,
+    "raw_segment_pair_intersections": 24,
+    "zero_fatal": true
+  },
+  "images": [
+    {
+      "authorized_port_contacts": 20,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "nested_network-2127",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P5192",
+          "detail": "L001 terminates on declared port P5192.discharge",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            857.1044792245477,
+            396.2927342295903
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1246",
+          "detail": "L001 terminates on declared port XV1246.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1115.9487096375872,
+            396.2927342295903
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P5192",
+          "detail": "L002 terminates on declared port P5192.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            778.8492467740939,
+            396.2927342295903
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1246",
+          "detail": "L003 terminates on declared port XV1246.out",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1182.164675557202,
+            396.2927342295903
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2751",
+          "detail": "L004 terminates on declared port P2751.discharge",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1328.642418349077,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8524",
+          "detail": "L004 terminates on declared port V8524.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1565.4146601222449,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2751",
+          "detail": "L005 terminates on declared port P2751.suction",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1250.387185898623,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8524",
+          "detail": "L006 terminates on declared port V8524.out",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1675.7746033216026,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV4664",
+          "detail": "L007 terminates on declared port XV4664.out",
+          "edge_id": "L007",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1322.6227850836574,
+            958.125471365212
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E5691",
+          "detail": "L007 terminates on declared port E5691.in",
+          "edge_id": "L007",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1565.4146601222449,
+            958.125471365212
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV4664",
+          "detail": "L008 terminates on declared port XV4664.in",
+          "edge_id": "L008",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1256.4068191640426,
+            958.125471365212
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E5691",
+          "detail": "L009 terminates on declared port E5691.out",
+          "edge_id": "L009",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1675.7746033216026,
+            958.125471365212
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E3056",
+          "detail": "L010 terminates on declared port E3056.out",
+          "edge_id": "L010",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            873.1568345989998,
+            817.6672870813065
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E3056",
+          "detail": "L011 terminates on declared port E3056.in",
+          "edge_id": "L011",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            762.7968913996419,
+            817.6672870813065
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8475",
+          "detail": "L013 terminates on declared port V8475.out",
+          "edge_id": "L013",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            401.6188954744706,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV5200",
+          "detail": "L014 terminates on declared port XV5200.in",
+          "edge_id": "L014",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2199.4826974131015,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN1630",
+          "detail": "L015 terminates on declared port IN1630.out",
+          "edge_id": "L015",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            125.71903747607581,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8475",
+          "detail": "L015 terminates on declared port V8475.in",
+          "edge_id": "L015",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            291.2589522751127,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV5200",
+          "detail": "L016 terminates on declared port XV5200.out",
+          "edge_id": "L016",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2265.698663332716,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT5124",
+          "detail": "L016 terminates on declared port OUT5124.in",
+          "edge_id": "L016",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2463.343288880657,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN1630",
+          "detail": "double bar of IN-1630 meets port IN1630.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            125.71903747607581,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT5124",
+          "detail": "double bar of OUT-5124 meets port OUT5124.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2463.343288880657,
+            677.2091027974011
+          ],
+          "rendered_svg": "diagrams/nested_network-2127.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.0032722109032537,
+      "pixel_scale_y": 1.0032727448850387,
+      "png_height": 1450,
+      "png_width": 2600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 12,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/nested_network-2127.svg",
+      "svg_height": 1500.0,
+      "svg_width": 2700.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 20,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "nested_network-2127",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P5192",
+          "detail": "L001 terminates on declared port P5192.discharge",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            857.1044792245477,
+            958.125471365212
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1246",
+          "detail": "L001 terminates on declared port XV1246.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1115.9487096375872,
+            958.125471365212
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P5192",
+          "detail": "L002 terminates on declared port P5192.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            778.8492467740939,
+            958.125471365212
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1246",
+          "detail": "L003 terminates on declared port XV1246.out",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1182.164675557202,
+            958.125471365212
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2751",
+          "detail": "L004 terminates on declared port P2751.discharge",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1328.642418349077,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8524",
+          "detail": "L004 terminates on declared port V8524.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1565.4146601222449,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2751",
+          "detail": "L005 terminates on declared port P2751.suction",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1250.387185898623,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8524",
+          "detail": "L006 terminates on declared port V8524.out",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1675.7746033216026,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV4664",
+          "detail": "L007 terminates on declared port XV4664.out",
+          "edge_id": "L007",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1322.6227850836574,
+            396.2927342295903
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E5691",
+          "detail": "L007 terminates on declared port E5691.in",
+          "edge_id": "L007",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1565.4146601222449,
+            396.2927342295903
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV4664",
+          "detail": "L008 terminates on declared port XV4664.in",
+          "edge_id": "L008",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1256.4068191640426,
+            396.2927342295903
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E5691",
+          "detail": "L009 terminates on declared port E5691.out",
+          "edge_id": "L009",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1675.7746033216026,
+            396.2927342295903
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E3056",
+          "detail": "L010 terminates on declared port E3056.out",
+          "edge_id": "L010",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            873.1568345989998,
+            536.7509185134957
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E3056",
+          "detail": "L011 terminates on declared port E3056.in",
+          "edge_id": "L011",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            762.7968913996419,
+            536.7509185134957
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8475",
+          "detail": "L013 terminates on declared port V8475.out",
+          "edge_id": "L013",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            401.6188954744706,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV5200",
+          "detail": "L014 terminates on declared port XV5200.in",
+          "edge_id": "L014",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2199.4826974131015,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN1630",
+          "detail": "L015 terminates on declared port IN1630.out",
+          "edge_id": "L015",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            125.71903747607581,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V8475",
+          "detail": "L015 terminates on declared port V8475.in",
+          "edge_id": "L015",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            291.2589522751127,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV5200",
+          "detail": "L016 terminates on declared port XV5200.out",
+          "edge_id": "L016",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2265.698663332716,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT5124",
+          "detail": "L016 terminates on declared port OUT5124.in",
+          "edge_id": "L016",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2463.343288880657,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN1630",
+          "detail": "double bar of IN-1630 meets port IN1630.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            125.71903747607581,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT5124",
+          "detail": "double bar of OUT-5124 meets port OUT5124.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            2463.343288880657,
+            677.2091027974011
+          ],
+          "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.0032722109032537,
+      "pixel_scale_y": 1.0032727448850387,
+      "png_height": 1450,
+      "png_width": 2600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 12,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "pairs/nested_network-2127-mirror.svg",
+      "svg_height": 1500.0,
+      "svg_width": 2700.0,
+      "violations": []
+    }
+  ],
+  "pixel_scale": {
+    "max_x": 1.0032722109032537,
+    "max_y": 1.0032727448850387,
+    "min_x": 1.0032722109032537,
+    "min_y": 1.0032727448850387
+  },
+  "pixel_scale_method": "per-diagram saved SVG viewBox at delivered PNG size",
+  "profile": "benchmark_clean",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,27 @@
+{
+  "phase": "internvl35_smoke_v2",
+  "bundle_sha256": "d50131e31f54219fbcff7ac0fed0ad183aaa9b980444f1754d1036ceb6ae8b9f",
+  "torch_version": "2.11.0+cu130",
+  "cuda_version": "13.0",
+  "transformers_version": "4.57.1",
+  "accelerate_version": "1.15.0",
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "gpu_devices": [
+    {
+      "name": "Tesla T4",
+      "total_memory_bytes": 15636037632
+    },
+    {
+      "name": "Tesla T4",
+      "total_memory_bytes": 15636037632
+    }
+  ],
+  "model_id": "OpenGVLab/InternVL3_5-8B-Instruct",
+  "model_revision": "27506812aa9914804018996329e895977ee2d0c8",
+  "precision": "float16",
+  "quantization": null,
+  "device_map": "auto",
+  "attention_implementation": "eager",
+  "remote_code_revision_pinned": true,
+  "request_limit_per_condition": 2
+}

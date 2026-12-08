@@ -1,0 +1,8 @@
+{
+  "failed_stage": "adapter response parsing after model.generate",
+  "owner_key_excluded": true,
+  "parent_package_requests_sha256": "c38eff69a647984050f91df1d4bdfe0f4be044ae849ca1a4b4a104f8241494ab",
+  "request_count": 2,
+  "requests_sha256": "5b1e232449a438196ac1f2dbca184d0465545411f7fe5a4679c636533f40e654",
+  "schema_version": "matched-v2-colab-smoke-subset-v1"
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "verification_scope": "clean horizontal serial process chains only",
+  "parser_inputs": [
+    "PNG bytes",
+    "candidate visible tag spellings"
+  ],
+  "parser_did_not_receive": [
+    "semantic graph",
+    "SVG",
+    "coordinates",
+    "answer key"
+  ],
+  "question": "Which equipment tags form the directed process route from IN-880 to OUT-885?",
+  "answer": [
+    "IN-880",
+    "V-881",
+    "P-882",
+    "V-883",
+    "E-884",
+    "OUT-885"
+  ],
+  "png_sha256": "6ee7052e2a5aada77b2720553374a7cba0c5ede42866b835450a358b3a2e4075",
+  "svg_sha256": "3af068c3e5e77b37191488b31c8c929a3b7c59f5a1da001071f5c5db7f2f4a4d",
+  "graph_sha256": "330c352574390d6979a6094d0fc14b5af8f2aa3cdd290c2ec16007940d686da7",
+  "raster_reconstruction": {
+    "status": "fully_reconstructed",
+    "image_size": [
+      1600,
+      1000
+    ],
+    "recovered_tags": [
+      "IN-880",
+      "V-881",
+      "P-882",
+      "V-883",
+      "E-884",
+      "OUT-885"
+    ],
+    "tag_match_confidence": {
+      "IN-880": 0.8410329222679138,
+      "V-881": 0.886793851852417,
+      "P-882": 0.910163938999176,
+      "V-883": 0.8577874302864075,
+      "E-884": 0.8697395920753479,
+      "OUT-885": 0.8305620551109314
+    },
+    "recovered_process_edges": [
+      {
+        "source": "IN-880",
+        "target": "V-881",
+        "arrow_score": 58.962
+      },
+      {
+        "source": "V-881",
+        "target": "P-882",
+        "arrow_score": 58.962
+      },
+      {
+        "source": "P-882",
+        "target": "V-883",
+        "arrow_score": 58.962
+      },
+      {
+        "source": "V-883",
+        "target": "E-884",
+        "arrow_score": 61.053
+      },
+      {
+        "source": "E-884",
+        "target": "OUT-885",
+        "arrow_score": 58.486
+      }
+    ],
+    "route_row": 491,
+    "issues": [],
+    "exact_edge_match_to_semantic_graph": true
+  },
+  "independent_svg_check": {
+    "complete": true,
+    "relationships_match": true,
+    "issues": []
+  },
+  "raster_mutations": [
+    {
+      "mutation": "remove first arrowhead, restore continuous pipe stroke",
+      "png": "mutations/first_arrow_erased_pipe_preserved.png",
+      "expected": "abstain because direction is not visible",
+      "observed_status": "unsupported",
+      "issues": [
+        "arrow direction is not independently visible between IN-880 and V-881"
+      ]
+    },
+    {
+      "mutation": "change one background pixel outside diagram evidence",
+      "png": "mutations/harmless_background_pixel.png",
+      "expected": "preserve reconstruction",
+      "observed_status": "fully_reconstructed",
+      "issues": []
+    }
+  ],
+  "graph_validation": {
+    "ok": true
+  },
+  "limitations": [
+    "The raster parser intentionally abstains on branches, crossings, bends, instrument lines, and damaged images.",
+    "Tag spellings are supplied as candidate visible text; raster OCR is template matching for the controlled font vocabulary.",
+    "This evidence does not establish general P&ID raster parsing."
+  ]
+}

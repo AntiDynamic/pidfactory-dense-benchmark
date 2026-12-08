@@ -1,0 +1,4431 @@
+{
+  "aggregate": {
+    "authorized_port_contacts": 184,
+    "classified_fatal_violations": 0,
+    "declared_crossings": 7,
+    "fatal_counts_by_code": {},
+    "images": 17,
+    "raw_box_segment_contacts": 0,
+    "raw_segment_pair_intersections": 7,
+    "zero_fatal": true
+  },
+  "images": [
+    {
+      "authorized_port_contacts": 8,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 1,
+      "diagram_id": "crossing-1445",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN1170",
+          "detail": "L001 terminates on declared port IN1170.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1662",
+          "detail": "L001 terminates on declared port V1662.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            419.61965073136616,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1662",
+          "detail": "L002 terminates on declared port V1662.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            590.5631422521805,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT6747",
+          "detail": "L002 terminates on declared port OUT6747.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1087.8532994036402,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN1427",
+          "detail": "L003 terminates on declared port IN1427.out",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1198",
+          "detail": "L003 terminates on declared port P1198.suction",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            444.4841585889392,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1198",
+          "detail": "L004 terminates on declared port P1198.discharge",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            565.6986343946076,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT5146",
+          "detail": "L004 terminates on declared port OUT5146.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1398.6596476233028,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN1170",
+          "detail": "double bar of IN-1170 meets port IN1170.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT6747",
+          "detail": "double bar of OUT-6747 meets port OUT6747.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1087.8532994036402,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN1427",
+          "detail": "double bar of IN-1427 meets port IN1427.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT5146",
+          "detail": "double bar of OUT-5146 meets port OUT5146.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1398.6596476233028,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "declared_nonjunction_crossing",
+          "component_id": "",
+          "detail": "declared crossing M-9325 is drawn as not connected",
+          "edge_id": "L002,L004",
+          "exemption_reason": "declared_crossing_convention_with_rendered_marker",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            893.5993317663514,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-1445.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.554031741098312,
+      "pixel_scale_y": 1.5540377786583992,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/crossing-1445.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 8,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 1,
+      "diagram_id": "crossing-2069",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN3842",
+          "detail": "L001 terminates on declared port IN3842.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1779",
+          "detail": "L001 terminates on declared port V1779.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            419.61965073136616,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1779",
+          "detail": "L002 terminates on declared port V1779.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            590.5631422521805,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT9722",
+          "detail": "L002 terminates on declared port OUT9722.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1087.8532994036402,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN8996",
+          "detail": "L003 terminates on declared port IN8996.out",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2337",
+          "detail": "L003 terminates on declared port P2337.suction",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            444.4841585889392,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2337",
+          "detail": "L004 terminates on declared port P2337.discharge",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            565.6986343946076,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT3958",
+          "detail": "L004 terminates on declared port OUT3958.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1398.6596476233028,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN3842",
+          "detail": "double bar of IN-3842 meets port IN3842.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT9722",
+          "detail": "double bar of OUT-9722 meets port OUT9722.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1087.8532994036402,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN8996",
+          "detail": "double bar of IN-8996 meets port IN8996.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT3958",
+          "detail": "double bar of OUT-3958 meets port OUT3958.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1398.6596476233028,
+            707.4648204697856
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "declared_nonjunction_crossing",
+          "component_id": "",
+          "detail": "declared crossing M-3986 is drawn as not connected",
+          "edge_id": "L002,L004",
+          "exemption_reason": "declared_crossing_convention_with_rendered_marker",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            893.5993317663514,
+            311.1851869118938
+          ],
+          "rendered_svg": "diagrams/crossing-2069.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.554031741098312,
+      "pixel_scale_y": 1.5540377786583992,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/crossing-2069.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "exchanger_bypass-1946",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN8198",
+          "detail": "L001 terminates on declared port IN8198.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            190.2097902097902,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E6584",
+          "detail": "L002 terminates on declared port E6584.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            681.5031993502248,
+            633.9294911923421
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E6584",
+          "detail": "L003 terminates on declared port E6584.out",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            855.8331187226371,
+            633.9294911923421
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV4888",
+          "detail": "L004 terminates on declared port XV4888.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            716.3691832247073,
+            316.96474559617104
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV4888",
+          "detail": "L005 terminates on declared port XV4888.out",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            820.9671348481546,
+            316.96474559617104
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT3203",
+          "detail": "L006 terminates on declared port OUT3203.in",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1394.671051328275,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN8198",
+          "detail": "double bar of IN-8198 meets port IN8198.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            190.2097902097902,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT3203",
+          "detail": "double bar of OUT-3203 meets port OUT3203.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1394.671051328275,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.5848174488401117,
+      "pixel_scale_y": 1.5848237279808552,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/exchanger_bypass-1946.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "exchanger_bypass-5440",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN4141",
+          "detail": "L001 terminates on declared port IN4141.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            190.2097902097902,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E4660",
+          "detail": "L002 terminates on declared port E4660.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            681.5031993502248,
+            633.9294911923421
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E4660",
+          "detail": "L003 terminates on declared port E4660.out",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            855.8331187226371,
+            633.9294911923421
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV9957",
+          "detail": "L004 terminates on declared port XV9957.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            716.3691832247073,
+            316.96474559617104
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV9957",
+          "detail": "L005 terminates on declared port XV9957.out",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            820.9671348481546,
+            316.96474559617104
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT9231",
+          "detail": "L006 terminates on declared port OUT9231.in",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1394.671051328275,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN4141",
+          "detail": "double bar of IN-4141 meets port IN4141.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            190.2097902097902,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT9231",
+          "detail": "double bar of OUT-9231 meets port OUT9231.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1394.671051328275,
+            554.6883047932994
+          ],
+          "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.5848174488401117,
+      "pixel_scale_y": 1.5848237279808552,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/exchanger_bypass-5440.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "measurement_control-5194",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V2410",
+          "detail": "L001 terminates on declared port V2410.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            275.7521632667678,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV8351",
+          "detail": "L001 terminates on declared port CV8351.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            592.6880911772737,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV8351",
+          "detail": "L002 terminates on declared port CV8351.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            728.7735743478864,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P3431",
+          "detail": "L002 terminates on declared port P3431.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            949.0171852687464,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P3431",
+          "detail": "L003 terminates on declared port P3431.discharge",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1088.6838653649015,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT5988",
+          "detail": "L003 terminates on declared port OUT5988.in",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V2410",
+          "detail": "M001 terminates on declared port V2410.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            177.26924781435076,
+            547.4499214823277
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT4935",
+          "detail": "M001 terminates on declared port PT4935.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            445.8590172300337,
+            363.01844493825126
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT4935",
+          "detail": "S001 terminates on declared port PT4935.out",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            495.99577418762783,
+            323.62531402592424
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC7730",
+          "detail": "S001 terminates on declared port PIC7730.in",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            927.5300037154918,
+            234.09547104336286
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC7730",
+          "detail": "S002 terminates on declared port PIC7730.out",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1038.5471084073074,
+            234.09547104336286
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV8351",
+          "detail": "S002 terminates on declared port CV8351.signal",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            660.7308327625801,
+            583.2618586753523
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT5988",
+          "detail": "double bar of OUT-5988 meets port OUT5988.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-5194.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.7905984627712197,
+      "pixel_scale_y": 1.7905968596512276,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/measurement_control-5194.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 14,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "measurement_control-6710-rwd08ff719",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V3957",
+          "detail": "L001 terminates on declared port V3957.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            275.7521632667678,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV9212",
+          "detail": "L001 terminates on declared port CV9212.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            592.6880911772737,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV9212",
+          "detail": "L002 terminates on declared port CV9212.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            728.7735743478864,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8161",
+          "detail": "L002 terminates on declared port P8161.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            949.0171852687464,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8161",
+          "detail": "LW01 terminates on declared port P8161.discharge",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1088.6838653649015,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRW01",
+          "detail": "LW01 terminates on declared port XVRW01.in",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1165.679599264064,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRW01",
+          "detail": "LW02 terminates on declared port XVRW01.out",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1283.8590978069644,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT1126",
+          "detail": "LW02 terminates on declared port OUT1126.in",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V3957",
+          "detail": "M001 terminates on declared port V3957.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            177.26924781435076,
+            547.4499214823277
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT1051",
+          "detail": "M001 terminates on declared port PT1051.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            445.8590172300337,
+            363.01844493825126
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT1051",
+          "detail": "S001 terminates on declared port PT1051.out",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            495.99577418762783,
+            323.62531402592424
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC3533",
+          "detail": "S001 terminates on declared port PIC3533.in",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            927.5300037154918,
+            234.09547104336286
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC3533",
+          "detail": "S002 terminates on declared port PIC3533.out",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1038.5471084073074,
+            234.09547104336286
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV9212",
+          "detail": "S002 terminates on declared port CV9212.signal",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            660.7308327625801,
+            583.2618586753523
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT1126",
+          "detail": "double bar of OUT-1126 meets port OUT1126.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.7905984627712197,
+      "pixel_scale_y": 1.7905968596512276,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/measurement_control-6710-rwd08ff719.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "measurement_control-7926",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V2713",
+          "detail": "L001 terminates on declared port V2713.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            275.7521632667678,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV5503",
+          "detail": "L001 terminates on declared port CV5503.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            592.6880911772737,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV5503",
+          "detail": "L002 terminates on declared port CV5503.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            728.7735743478864,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1280",
+          "detail": "L002 terminates on declared port P1280.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            949.0171852687464,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1280",
+          "detail": "L003 terminates on declared port P1280.discharge",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1088.6838653649015,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT5070",
+          "detail": "L003 terminates on declared port OUT5070.in",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V2713",
+          "detail": "M001 terminates on declared port V2713.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            177.26924781435076,
+            547.4499214823277
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT5157",
+          "detail": "M001 terminates on declared port PT5157.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            445.8590172300337,
+            363.01844493825126
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT5157",
+          "detail": "S001 terminates on declared port PT5157.out",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            495.99577418762783,
+            323.62531402592424
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC7580",
+          "detail": "S001 terminates on declared port PIC7580.in",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            927.5300037154918,
+            234.09547104336286
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC7580",
+          "detail": "S002 terminates on declared port PIC7580.out",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1038.5471084073074,
+            234.09547104336286
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV5503",
+          "detail": "S002 terminates on declared port CV5503.signal",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            660.7308327625801,
+            583.2618586753523
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT5070",
+          "detail": "double bar of OUT-5070 meets port OUT5070.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            628.026780166633
+          ],
+          "rendered_svg": "diagrams/measurement_control-7926.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.7905984627712197,
+      "pixel_scale_y": 1.7905968596512276,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/measurement_control-7926.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 10,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "multi_stage-3879",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN7774",
+          "detail": "L001 terminates on declared port IN7774.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            173.65371184809078,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V4040",
+          "detail": "L001 terminates on declared port V4040.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            286.90613261858476,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V4040",
+          "detail": "L002 terminates on declared port V4040.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            453.00968308197594,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1978",
+          "detail": "L002 terminates on declared port P1978.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            575.3222975141094,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1978",
+          "detail": "L003 terminates on declared port P1978.discharge",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            693.1048151154231,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V7225",
+          "detail": "L003 terminates on declared port V7225.in",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            807.867268162857,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V7225",
+          "detail": "L004 terminates on declared port V7225.out",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            973.9708186262482,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E9912",
+          "detail": "L004 terminates on declared port E9912.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1064.5727552426433,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E9912",
+          "detail": "L005 terminates on declared port E9912.out",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1230.6763057060346,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT6224",
+          "detail": "L005 terminates on declared port OUT6224.in",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1396.7798561694258,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN7774",
+          "detail": "double bar of IN-7774 meets port IN7774.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            173.65371184809078,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT6224",
+          "detail": "double bar of OUT-6224 meets port OUT6224.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1396.7798561694258,
+            490.9405271542579
+          ],
+          "rendered_svg": "diagrams/multi_stage-3879.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.5100322769399197,
+      "pixel_scale_y": 1.510037977455133,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/multi_stage-3879.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 18,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 2,
+      "diagram_id": "serial_chain-1097-rwbaf2ef89",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN5266",
+          "detail": "L001 terminates on declared port IN5266.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            155.98772444429375,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1890",
+          "detail": "L001 terminates on declared port XV1890.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            289.82067063418054,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1890",
+          "detail": "L002 terminates on declared port XV1890.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            379.34406031525344,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E1396",
+          "detail": "L002 terminates on declared port E1396.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            442.64342675641615,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V3268",
+          "detail": "L004 terminates on declared port V3268.out",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            861.3235219315351,
+            344.53057708871665
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P7166",
+          "detail": "L004 terminates on declared port P7166.suction",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            873.0791185563223,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1458",
+          "detail": "L006 terminates on declared port XV1458.out",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1370.431283451172,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT9262",
+          "detail": "L006 terminates on declared port OUT9262.in",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1417.4536699503215,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E1396",
+          "detail": "LW01 terminates on declared port E1396.out",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            591.849076224871,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CVVW01",
+          "detail": "LW01 terminates on declared port CVVW01.in",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            622.1423444502846,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CVVW01",
+          "detail": "LW02 terminates on declared port CVVW01.out",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            725.2298840830352,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V3268",
+          "detail": "LW02 terminates on declared port V3268.in",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            712.1178724630802,
+            344.53057708871665
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P7166",
+          "detail": "LW03 terminates on declared port P7166.discharge",
+          "edge_id": "LW03",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            978.8794881794086,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW04 terminates on declared port XVRWM01.in",
+          "edge_id": "LW04",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1081.0627511487141,
+            344.53057708871665
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW05 terminates on declared port XVRWM01.out",
+          "edge_id": "LW05",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1170.586140829787,
+            344.53057708871665
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW06 terminates on declared port XVRWB01.in",
+          "edge_id": "LW06",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1081.0627511487141,
+            250.93762504493142
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW07 terminates on declared port XVRWB01.out",
+          "edge_id": "LW07",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1170.586140829787,
+            250.93762504493142
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV1458",
+          "detail": "LW08 terminates on declared port XV1458.in",
+          "edge_id": "LW08",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1280.907893770099,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN5266",
+          "detail": "double bar of IN-5266 meets port IN5266.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            155.98772444429375,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT9262",
+          "detail": "double bar of OUT-9262 meets port OUT9262.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1417.4536699503215,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "declared_nonjunction_crossing",
+          "component_id": "",
+          "detail": "declared crossing M-4424 is drawn as not connected",
+          "edge_id": "LW03,LW06",
+          "exemption_reason": "declared_crossing_convention_with_rendered_marker",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1014.1467301921025,
+            474.7468581931135
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "declared_nonjunction_crossing",
+          "component_id": "",
+          "detail": "declared crossing M-2686 is drawn as not connected",
+          "edge_id": "LW05,LW07",
+          "exemption_reason": "declared_crossing_convention_with_rendered_marker",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1190.7062965914422,
+            344.53057708871665
+          ],
+          "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.3564149951677718,
+      "pixel_scale_y": 1.356419594837467,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 2,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/serial_chain-1097-rwbaf2ef89.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 20,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 2,
+      "diagram_id": "serial_chain-2771-rwe60d982c",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V4360",
+          "detail": "L002 terminates on declared port V4360.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            402.2222222222222,
+            338.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P6940",
+          "detail": "L002 terminates on declared port P6940.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            499.1111111111111,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P6940",
+          "detail": "L003 terminates on declared port P6940.discharge",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            603.1111111111111,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV5395",
+          "detail": "L003 terminates on declared port XV5395.in",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            729.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E3715",
+          "detail": "L005 terminates on declared port E3715.out",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1068.8888888888887,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1969",
+          "detail": "L005 terminates on declared port V1969.in",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1144.4444444444443,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1969",
+          "detail": "L006 terminates on declared port V1969.out",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1291.1111111111109,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT4510",
+          "detail": "L006 terminates on declared port OUT4510.in",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1393.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN8907",
+          "detail": "LW01 terminates on declared port IN8907.out",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            104.0,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW02 terminates on declared port XVRWM01.in",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            173.77777777777774,
+            594.6666666666666
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW03 terminates on declared port XVRWM01.out",
+          "edge_id": "LW03",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            261.7777777777777,
+            594.6666666666666
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW04 terminates on declared port XVRWB01.in",
+          "edge_id": "LW04",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            131.1111111111111,
+            246.66666666666666
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW05 terminates on declared port XVRWB01.out",
+          "edge_id": "LW05",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            219.1111111111111,
+            246.66666666666666
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V4360",
+          "detail": "LW06 terminates on declared port V4360.in",
+          "edge_id": "LW06",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            255.55555555555554,
+            338.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV5395",
+          "detail": "LW07 terminates on declared port XV5395.out",
+          "edge_id": "LW07",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            817.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRW01",
+          "detail": "LW07 terminates on declared port XVRW01.in",
+          "edge_id": "LW07",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            797.7777777777776,
+            381.3333333333333
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRW01",
+          "detail": "LW08 terminates on declared port XVRW01.out",
+          "edge_id": "LW08",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            885.7777777777776,
+            381.3333333333333
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "E3715",
+          "detail": "LW08 terminates on declared port E3715.in",
+          "edge_id": "LW08",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            922.2222222222222,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1969",
+          "detail": "MW01 terminates on declared port V1969.meas",
+          "edge_id": "MW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1217.7777777777776,
+            406.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PTRW01",
+          "detail": "MW01 terminates on declared port PTRW01.meas",
+          "edge_id": "MW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1217.7777777777776,
+            242.66666666666666
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN8907",
+          "detail": "double bar of IN-8907 meets port IN8907.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            104.0,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT4510",
+          "detail": "double bar of OUT-4510 meets port OUT4510.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1393.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "declared_nonjunction_crossing",
+          "component_id": "",
+          "detail": "declared crossing M-6686 is drawn as not connected",
+          "edge_id": "LW05,LW06",
+          "exemption_reason": "declared_crossing_convention_with_rendered_marker",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            253.77777777777774,
+            338.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "declared_nonjunction_crossing",
+          "component_id": "",
+          "detail": "declared crossing M-2055 is drawn as not connected",
+          "edge_id": "LW05,LW06",
+          "exemption_reason": "declared_crossing_convention_with_rendered_marker",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            253.77777777777774,
+            418.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.3333333333333333,
+      "pixel_scale_y": 1.3333333333333333,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 2,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/serial_chain-2771-rwe60d982c.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "serial_chain-6902-rw00c30fd6",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8437",
+          "detail": "LW01 terminates on declared port P8437.discharge",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1025.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW02 terminates on declared port XVRWM01.in",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1262.6666666666665,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW03 terminates on declared port XVRWM01.out",
+          "edge_id": "LW03",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1350.6666666666665,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW04 terminates on declared port XVRWB01.in",
+          "edge_id": "LW04",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1262.6666666666665,
+            246.66666666666666
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW05 terminates on declared port XVRWB01.out",
+          "edge_id": "LW05",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1350.6666666666665,
+            246.66666666666666
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT6411",
+          "detail": "LW06 terminates on declared port OUT6411.in",
+          "edge_id": "LW06",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1496.0,
+            338.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN3759",
+          "detail": "LW07 terminates on declared port IN3759.out",
+          "edge_id": "LW07",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            153.33333333333331,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "EQRW01",
+          "detail": "LW07 terminates on declared port EQRW01.in",
+          "edge_id": "LW07",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            466.66666666666663,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "EQRW01",
+          "detail": "LW09 terminates on declared port EQRW01.out",
+          "edge_id": "LW09",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            613.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CVVW01",
+          "detail": "LW09 terminates on declared port CVVW01.in",
+          "edge_id": "LW09",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            706.0,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CVVW01",
+          "detail": "LW10 terminates on declared port CVVW01.out",
+          "edge_id": "LW10",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            807.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8437",
+          "detail": "LW10 terminates on declared port P8437.suction",
+          "edge_id": "LW10",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            921.3333333333333,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN3759",
+          "detail": "double bar of IN-3759 meets port IN3759.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            153.33333333333331,
+            466.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT6411",
+          "detail": "double bar of OUT-6411 meets port OUT6411.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1496.0,
+            338.66666666666663
+          ],
+          "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.3333333333333333,
+      "pixel_scale_y": 1.3333333333333333,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/serial_chain-6902-rw00c30fd6.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "split_merge-5391",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN6952",
+          "detail": "L001 terminates on declared port IN6952.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            196.03563578973376,
+            477.1337803294486
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV6874",
+          "detail": "L002 terminates on declared port XV6874.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            672.9761927852533,
+            297.4642090047122
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1320",
+          "detail": "L003 terminates on declared port P1320.suction",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            663.1760443538384,
+            673.1369490473429
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV6874",
+          "detail": "L004 terminates on declared port XV6874.out",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            780.7778255308158,
+            297.4642090047122
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1320",
+          "detail": "L005 terminates on declared port P1320.discharge",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            790.5779739622307,
+            673.1369490473429
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT7008",
+          "detail": "L006 terminates on declared port OUT7008.in",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1388.3870282785324,
+            477.1337803294486
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN6952",
+          "detail": "double bar of IN-6952 meets port IN6952.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            196.03563578973376,
+            477.1337803294486
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT7008",
+          "detail": "double bar of OUT-7008 meets port OUT7008.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1388.3870282785324,
+            477.1337803294486
+          ],
+          "rendered_svg": "diagrams/split_merge-5391.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.633358071902464,
+      "pixel_scale_y": 1.6333597393157855,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "diagrams/split_merge-5391.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 8,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 1,
+      "diagram_id": "crossing-2069",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN3842",
+          "detail": "L001 terminates on declared port IN3842.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            637.5331204301576
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1779",
+          "detail": "L001 terminates on declared port V1779.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            419.61965073136616,
+            637.5331204301576
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V1779",
+          "detail": "L002 terminates on declared port V1779.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            590.5631422521805,
+            637.5331204301576
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT9722",
+          "detail": "L002 terminates on declared port OUT9722.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1087.8532994036402,
+            637.5331204301576
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN8996",
+          "detail": "L003 terminates on declared port IN8996.out",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            241.25348687226585
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2337",
+          "detail": "L003 terminates on declared port P2337.suction",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            444.4841585889392,
+            241.25348687226585
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P2337",
+          "detail": "L004 terminates on declared port P2337.discharge",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            565.6986343946076,
+            241.25348687226585
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT3958",
+          "detail": "L004 terminates on declared port OUT3958.in",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1398.6596476233028,
+            241.25348687226585
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN3842",
+          "detail": "double bar of IN-3842 meets port IN3842.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            637.5331204301576
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT9722",
+          "detail": "double bar of OUT-9722 meets port OUT9722.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1087.8532994036402,
+            637.5331204301576
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN8996",
+          "detail": "double bar of IN-8996 meets port IN8996.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            186.5148895666194,
+            241.25348687226585
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT3958",
+          "detail": "double bar of OUT-3958 meets port OUT3958.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1398.6596476233028,
+            241.25348687226585
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "declared_nonjunction_crossing",
+          "component_id": "",
+          "detail": "declared crossing M-3986 is drawn as not connected",
+          "edge_id": "L002,L004",
+          "exemption_reason": "declared_crossing_convention_with_rendered_marker",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            893.5993317663514,
+            637.5331204301576
+          ],
+          "rendered_svg": "pairs/crossing-2069-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.554031741098312,
+      "pixel_scale_y": 1.5540377786583992,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 1,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "pairs/crossing-2069-mirror.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 14,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "measurement_control-6710-rwd08ff719",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V3957",
+          "detail": "L001 terminates on declared port V3957.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            275.7521632667678,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV9212",
+          "detail": "L001 terminates on declared port CV9212.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            592.6880911772737,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV9212",
+          "detail": "L002 terminates on declared port CV9212.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            728.7735743478864,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8161",
+          "detail": "L002 terminates on declared port P8161.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            949.0171852687464,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8161",
+          "detail": "LW01 terminates on declared port P8161.discharge",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1088.6838653649015,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRW01",
+          "detail": "LW01 terminates on declared port XVRW01.in",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1165.679599264064,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRW01",
+          "detail": "LW02 terminates on declared port XVRW01.out",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1283.8590978069644,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT1126",
+          "detail": "LW02 terminates on declared port OUT1126.in",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V3957",
+          "detail": "M001 terminates on declared port V3957.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            177.26924781435076,
+            221.09036605171605
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT1051",
+          "detail": "M001 terminates on declared port PT1051.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            445.8590172300337,
+            645.461821789057
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT1051",
+          "detail": "S001 terminates on declared port PT1051.out",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            495.99577418762783,
+            606.06869087673
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC3533",
+          "detail": "S001 terminates on declared port PIC3533.in",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            927.5300037154918,
+            695.5985338592914
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC3533",
+          "detail": "S002 terminates on declared port PIC3533.out",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1038.5471084073074,
+            695.5985338592914
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV9212",
+          "detail": "S002 terminates on declared port CV9212.signal",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            660.7308327625801,
+            256.9023032447406
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT1126",
+          "detail": "double bar of OUT-1126 meets port OUT1126.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.7905984627712197,
+      "pixel_scale_y": 1.7905968596512276,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "pairs/measurement_control-6710-rwd08ff719-mirror.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "measurement_control-7926",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V2713",
+          "detail": "L001 terminates on declared port V2713.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            275.7521632667678,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV5503",
+          "detail": "L001 terminates on declared port CV5503.in",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            592.6880911772737,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV5503",
+          "detail": "L002 terminates on declared port CV5503.out",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            728.7735743478864,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1280",
+          "detail": "L002 terminates on declared port P1280.suction",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            949.0171852687464,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1280",
+          "detail": "L003 terminates on declared port P1280.discharge",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1088.6838653649015,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT5070",
+          "detail": "L003 terminates on declared port OUT5070.in",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "V2713",
+          "detail": "M001 terminates on declared port V2713.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            177.26924781435076,
+            221.09036605171605
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT5157",
+          "detail": "M001 terminates on declared port PT5157.meas",
+          "edge_id": "M001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            445.8590172300337,
+            645.461821789057
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PT5157",
+          "detail": "S001 terminates on declared port PT5157.out",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            495.99577418762783,
+            606.06869087673
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC7580",
+          "detail": "S001 terminates on declared port PIC7580.in",
+          "edge_id": "S001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            927.5300037154918,
+            695.5985338592914
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "PIC7580",
+          "detail": "S002 terminates on declared port PIC7580.out",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1038.5471084073074,
+            695.5985338592914
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CV5503",
+          "detail": "S002 terminates on declared port CV5503.signal",
+          "edge_id": "S002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            660.7308327625801,
+            256.9023032447406
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT5070",
+          "detail": "double bar of OUT-5070 meets port OUT5070.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1368.0172255572118,
+            301.6672247360213
+          ],
+          "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.7905984627712197,
+      "pixel_scale_y": 1.7905968596512276,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "pairs/measurement_control-7926-mirror.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 12,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "serial_chain-6902-rw00c30fd6",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8437",
+          "detail": "LW01 terminates on declared port P8437.discharge",
+          "edge_id": "LW01",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1025.3333333333333,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW02 terminates on declared port XVRWM01.in",
+          "edge_id": "LW02",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1262.6666666666665,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWM01",
+          "detail": "LW03 terminates on declared port XVRWM01.out",
+          "edge_id": "LW03",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1350.6666666666665,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW04 terminates on declared port XVRWB01.in",
+          "edge_id": "LW04",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1262.6666666666665,
+            753.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XVRWB01",
+          "detail": "LW05 terminates on declared port XVRWB01.out",
+          "edge_id": "LW05",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1350.6666666666665,
+            753.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT6411",
+          "detail": "LW06 terminates on declared port OUT6411.in",
+          "edge_id": "LW06",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1496.0,
+            405.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN3759",
+          "detail": "LW07 terminates on declared port IN3759.out",
+          "edge_id": "LW07",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            153.33333333333331,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "EQRW01",
+          "detail": "LW07 terminates on declared port EQRW01.in",
+          "edge_id": "LW07",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            466.66666666666663,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "EQRW01",
+          "detail": "LW09 terminates on declared port EQRW01.out",
+          "edge_id": "LW09",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            613.3333333333333,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CVVW01",
+          "detail": "LW09 terminates on declared port CVVW01.in",
+          "edge_id": "LW09",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            706.0,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "CVVW01",
+          "detail": "LW10 terminates on declared port CVVW01.out",
+          "edge_id": "LW10",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            807.3333333333333,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P8437",
+          "detail": "LW10 terminates on declared port P8437.suction",
+          "edge_id": "LW10",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            921.3333333333333,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN3759",
+          "detail": "double bar of IN-3759 meets port IN3759.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            153.33333333333331,
+            533.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT6411",
+          "detail": "double bar of OUT-6411 meets port OUT6411.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1496.0,
+            405.3333333333333
+          ],
+          "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.3333333333333333,
+      "pixel_scale_y": 1.3333333333333333,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "pairs/serial_chain-6902-rw00c30fd6-mirror.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    },
+    {
+      "authorized_port_contacts": 6,
+      "classified_fatal_count": 0,
+      "classified_warning_count": 0,
+      "declared_crossings": 0,
+      "diagram_id": "split_merge-5391",
+      "exemptions": [
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "IN6952",
+          "detail": "L001 terminates on declared port IN6952.out",
+          "edge_id": "L001",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            196.03563578973376,
+            503.2675361585012
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV6874",
+          "detail": "L002 terminates on declared port XV6874.in",
+          "edge_id": "L002",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            672.9761927852533,
+            682.9371074832376
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1320",
+          "detail": "L003 terminates on declared port P1320.suction",
+          "edge_id": "L003",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            663.1760443538384,
+            307.2643674406069
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "XV6874",
+          "detail": "L004 terminates on declared port XV6874.out",
+          "edge_id": "L004",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            780.7778255308158,
+            682.9371074832376
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "P1320",
+          "detail": "L005 terminates on declared port P1320.discharge",
+          "edge_id": "L005",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            790.5779739622307,
+            307.2643674406069
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "authorized_port_contact",
+          "component_id": "OUT7008",
+          "detail": "L006 terminates on declared port OUT7008.in",
+          "edge_id": "L006",
+          "exemption_reason": "authorized_port_endpoint_contact",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1388.3870282785324,
+            503.2675361585012
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "IN6952",
+          "detail": "double bar of IN-6952 meets port IN6952.out at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            196.03563578973376,
+            503.2675361585012
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        },
+        {
+          "bounding_boxes": [],
+          "clearance": 0.0,
+          "code": "visible_terminal_contact",
+          "component_id": "OUT7008",
+          "detail": "double bar of OUT-7008 meets port OUT7008.in at the outer bar",
+          "edge_id": "",
+          "exemption_reason": "visible_bar_meets_declared_port",
+          "label_id": "",
+          "other_id": "",
+          "pixel_location": [
+            1388.3870282785324,
+            503.2675361585012
+          ],
+          "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+          "segments": [],
+          "severity": "info"
+        }
+      ],
+      "pixel_scale_x": 1.633358071902464,
+      "pixel_scale_y": 1.6333597393157855,
+      "png_height": 1000,
+      "png_width": 1600,
+      "raw_box_segment_contacts": 0,
+      "raw_segment_pair_intersections": 0,
+      "render_profile": "benchmark_clean",
+      "rendered_svg": "pairs/split_merge-5391-mirror.svg",
+      "svg_height": 750.0,
+      "svg_width": 1200.0,
+      "violations": []
+    }
+  ],
+  "pixel_scale": {
+    "max_x": 1.7905984627712197,
+    "max_y": 1.7905968596512276,
+    "min_x": 1.3333333333333333,
+    "min_y": 1.3333333333333333
+  },
+  "pixel_scale_method": "per-diagram saved SVG viewBox at delivered PNG size",
+  "profile": "benchmark_clean",
+  "schema_version": "1.0"
+}

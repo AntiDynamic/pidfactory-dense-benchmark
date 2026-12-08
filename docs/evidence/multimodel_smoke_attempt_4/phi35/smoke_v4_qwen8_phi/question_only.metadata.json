@@ -1,0 +1,81 @@
+{
+  "condition": "question_only",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 64
+  },
+  "model_id": "microsoft/Phi-3.5-vision-instruct",
+  "model_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+  "precision": "float16",
+  "processor_num_crops": 1,
+  "prompt_version": "pidfactory_boolean_json_v2_phi_chat_v1",
+  "quantization": null,
+  "request_order_sha256": "51c974f2ecff77d1ba34ee04303efe3a94887e6eff43aa3fc7f68aebd8fe4a3b",
+  "runtime": {
+    "cuda_version": "13.0",
+    "device_map": "auto",
+    "gpu_devices": [
+      {
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      },
+      {
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      }
+    ],
+    "model_architecture": "Phi-3.5 Vision",
+    "model_device_map": {
+      "lm_head": 1,
+      "model.embed_dropout": 0,
+      "model.embed_tokens": 0,
+      "model.layers.0": 0,
+      "model.layers.1": 0,
+      "model.layers.10": 0,
+      "model.layers.11": 0,
+      "model.layers.12": 0,
+      "model.layers.13": 0,
+      "model.layers.14": 1,
+      "model.layers.15": 1,
+      "model.layers.16": 1,
+      "model.layers.17": 1,
+      "model.layers.18": 1,
+      "model.layers.19": 1,
+      "model.layers.2": 0,
+      "model.layers.20": 1,
+      "model.layers.21": 1,
+      "model.layers.22": 1,
+      "model.layers.23": 1,
+      "model.layers.24": 1,
+      "model.layers.25": 1,
+      "model.layers.26": 1,
+      "model.layers.27": 1,
+      "model.layers.28": 1,
+      "model.layers.29": 1,
+      "model.layers.3": 0,
+      "model.layers.30": 1,
+      "model.layers.31": 1,
+      "model.layers.4": 0,
+      "model.layers.5": 0,
+      "model.layers.6": 0,
+      "model.layers.7": 0,
+      "model.layers.8": 0,
+      "model.layers.9": 0,
+      "model.norm": 1,
+      "model.vision_embed_tokens": 0
+    },
+    "model_license": "mit",
+    "model_settings": {
+      "attention_implementation": "eager",
+      "cache_compatibility": "Cache.seen_tokens aliases get_seq_length and get_max_length aliases get_max_cache_shape; get_usable_length aliases get_seq_length for pinned code",
+      "image_processor": "Phi-3.5 Vision HD cropper; num_crops=1",
+      "precision": "float16",
+      "quantization": null,
+      "reviewed_remote_code_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+      "trust_remote_code": true
+    },
+    "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "torch_version": "2.11.0+cu130",
+    "transformers_version": "4.57.1"
+  }
+}

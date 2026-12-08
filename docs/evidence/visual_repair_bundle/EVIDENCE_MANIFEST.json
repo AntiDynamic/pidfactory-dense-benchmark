@@ -1,0 +1,331 @@
+{
+  "artifacts": {
+    "docs/evidence/visual_repair_bundle/AI_VISUAL_REVIEW_REQUEST.md": "6465f89441956bb2c02ff8089e6f4eb9dd3d59fbaaff39a2c42d0b6177cf605b",
+    "docs/evidence/visual_repair_bundle/EXACT_QUESTIONS_AND_ANSWERS.md": "86f145840c7eea9b9680c62f3bddf826edf951afa62461bf83b16cc29c84a545",
+    "docs/evidence/visual_repair_bundle/audit_questions.csv": "5487bf35ab537af9da904f2882bda02f346a9391aa4f1d6ac84d358b0c0f69dd",
+    "docs/evidence/visual_repair_bundle/audit_questions.json": "b264f18c5c32e62ea73a7968a76269a1e036be7de141ddda3215360259cff76b",
+    "runs/m14_main42/diversity.json": "e5aec7ff3d1299fae06480d8c1c3b6a909cb452baed5ca9d0213f5c98b3b5619",
+    "runs/m14_main42/manifest.json": "e57f90f32cbab9c58d41c0a7d0fac3881ea4beb7116515a008ba7f4140d2c4dd",
+    "runs/m14_main42/pairs.jsonl": "9d4806621a5c8f6ea2c8254b1aac8cc340c3f7c9addf3839925b29694150fe70",
+    "runs/m14_main42/review_pack/audit_questions.csv": "5487bf35ab537af9da904f2882bda02f346a9391aa4f1d6ac84d358b0c0f69dd",
+    "runs/m14_main42/review_pack/audit_questions.json": "b264f18c5c32e62ea73a7968a76269a1e036be7de141ddda3215360259cff76b",
+    "runs/m14_main42/review_pack/contact_sheet.png": "d7aed5b0ad51163b02b6168aa6ac8432ff32f2f0399939c0cba08c0f8ef9a438",
+    "runs/m14_main42/shortcuts.json": "ac85c158682a3f008bdb68e57604a402d5b18a3940183d0473ba3acb5dd1e936",
+    "runs/m14_main42/tasks.jsonl": "0ecd911bab11bf0ea6b0ad2420e841165ca1fef12c5332d1ef931998443d68e3",
+    "runs/m14_main42/validation_report.json": "ac3502caa9eb7c9f29b5e019e90bad914d1d1b603c2b74293ae70c4a5b45bed7"
+  },
+  "canonical": {
+    "content_includes_timestamps": false,
+    "render_hash": "10f445ec8b6a0e577db3c08dd687e229bad2905c0adce4df1ad099fff40aaaed",
+    "semantic_hash": "51a4824e18ff460f0a9aa66c1cb62a3d394032cf872c58924d179e2990fe1c6c"
+  },
+  "claim": "offline regeneration and review evidence; no human, domain, standards, real-VLM or spend claim",
+  "commands": [
+    {
+      "command": "uv sync --locked --dev; uv run ruff check .; uv run ruff format --check .; uv run mypy",
+      "elapsed_seconds": 1.37,
+      "exit_code": 0,
+      "name": "sync_lint_types",
+      "status": "COMPLETED"
+    },
+    {
+      "command": "uv run pytest -q tests/unit/test_reviewpack.py",
+      "elapsed_seconds": 1.88,
+      "exit_code": 0,
+      "name": "targeted_visual_tests",
+      "status": "COMPLETED"
+    },
+    {
+      "command": "uv run pytest -q (visual/quota suite)",
+      "elapsed_seconds": 871.05,
+      "exit_code": 0,
+      "name": "targeted_m10_m14_suite",
+      "status": "COMPLETED_BEFORE_FINAL_REVIEWPACK_FIX"
+    },
+    {
+      "command": "uv run pytest -q",
+      "elapsed_seconds": null,
+      "exit_code": null,
+      "name": "full_pytest",
+      "status": "INTERRUPTED_BY_OWNER_REQUEST"
+    },
+    {
+      "command": "uv run pidfactory doctor",
+      "elapsed_seconds": 1.99,
+      "exit_code": 0,
+      "name": "doctor"
+    },
+    {
+      "command": "uv run pidfactory self-test",
+      "elapsed_seconds": 3.99,
+      "exit_code": 0,
+      "name": "self-test"
+    },
+    {
+      "command": "uv run pidfactory demo --offline --seed 42 --out runs/demo_final",
+      "elapsed_seconds": 105.59,
+      "exit_code": 0,
+      "name": "offline_demo"
+    },
+    {
+      "command": "uv run pidfactory generate --seed 42 --count 18 --balance-families --out runs/m14_main42",
+      "elapsed_seconds": 65.65,
+      "exit_code": 0,
+      "name": "generate_final",
+      "status": "COMPLETED"
+    },
+    {
+      "command": "uv run pidfactory validate --run runs/m14_main42",
+      "elapsed_seconds": 52.53,
+      "exit_code": 0,
+      "name": "validate_final",
+      "status": "COMPLETED"
+    },
+    {
+      "command": "uv run pidfactory analyze-diversity --run runs/m14_main42",
+      "elapsed_seconds": 1.79,
+      "exit_code": 0,
+      "name": "analyze_diversity_final",
+      "status": "COMPLETED"
+    },
+    {
+      "command": "uv run pidfactory review-pack --run runs/m14_main42",
+      "elapsed_seconds": 17.66,
+      "exit_code": 0,
+      "name": "review_pack_final",
+      "status": "COMPLETED"
+    },
+    {
+      "command": "uv run pidfactory screen-shortcuts --run runs/m14_main42",
+      "elapsed_seconds": 1.8,
+      "exit_code": 0,
+      "name": "screen_shortcuts_final",
+      "status": "COMPLETED"
+    }
+  ],
+  "counts": {
+    "accepted": 18,
+    "attempts": 48,
+    "complexity_bands": {
+      "hard": 6,
+      "moderate": 12
+    },
+    "crossing_reconciliations": {
+      "crossings_removed": 5,
+      "unchanged": 13
+    },
+    "family_counts": {
+      "branch": 2,
+      "bypass": 2,
+      "control": 2,
+      "count": 2,
+      "crossing": 2,
+      "direct": 2,
+      "instrument": 2,
+      "path": 2,
+      "tag": 2
+    },
+    "layout_keys": {
+      "base": 18
+    },
+    "max_attempts": 200,
+    "pattern_counts": {
+      "bypass": 1,
+      "crossing": 6,
+      "exchanger_bypass": 1,
+      "measurement_control": 2,
+      "split_merge": 5,
+      "transfer": 3
+    },
+    "reject_reason_counts": {
+      "family_quota_miss": 29,
+      "layout_infeasible": 1
+    },
+    "rejected": 30,
+    "rewrite_operator_counts": {
+      "attach_control_loop": 2,
+      "insert_inline_control_valve": 14,
+      "insert_inline_isolation_valve": 4,
+      "insert_measurement_association": 2,
+      "insert_valve_bypass": 1
+    },
+    "rewrite_step_counts": {
+      "1": 6,
+      "2": 8,
+      "3": 4
+    }
+  },
+  "diversity": {
+    "hard_negative_pairs": 17,
+    "layout_class_sizes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "layout_distinct_graph_count": 18,
+    "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+    "structural_distributions": {
+      "branch_node_count_histogram": {
+        "0": 6,
+        "1": 12
+      },
+      "cycle_node_count_histogram": {
+        "0": 18
+      },
+      "declared_crossing_count_histogram": {
+        "0": 17,
+        "1": 1
+      },
+      "degree_histogram": {
+        "1": 44,
+        "2": 64,
+        "3": 20
+      },
+      "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+      "longest_path_depth_histogram": {
+        "3": 2,
+        "4": 11,
+        "5": 2,
+        "6": 2,
+        "7": 1
+      }
+    },
+    "tag_distinct_graph_count": 18,
+    "tag_regularity": {
+      "arithmetic_sequences": [],
+      "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+      "numeric_suffix_fraction": 0.898438,
+      "tags_total": 128,
+      "tags_with_numeric_suffix": 115
+    },
+    "topology_and_layout_distinct_count": 18,
+    "topology_class_sizes": [
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "topology_distinct_graph_count": 14
+  },
+  "exact_question_records": 25,
+  "final_run": "runs/m14_main42",
+  "gate_execution": "PARTIAL; full pytest and remaining CLI gates stopped at owner request for immediate push",
+  "limitations": [
+    "Full pytest and the remaining CLI gate sequence were interrupted at the owner's request; VISUAL_AUTOMATED is not PASS.",
+    "No image-capable reviewer was available to the current agent or the separate subagent; the blind image-only review is blocked and no disagreement rate is claimed.",
+    "No post-repair visual inspection of every supported pattern was performed; owner manual review is pending.",
+    "Structural, raster-mask and saved-byte checks are not human or accredited visual approval.",
+    "Mock evaluation, multiseed/holdout and report were not rerun to completion in this final pass.",
+    "No ISO, ISA, PIP or DEXPI conformity, process-safety, industrial-deployment or VLM-difficulty claim is made."
+  ],
+  "main_question_records": 18,
+  "pair_question_records": 7,
+  "pairs": {
+    "by_type": {
+      "layout_invariant": 5,
+      "topology_counterfactual": 2
+    },
+    "total": 7
+  },
+  "pixel_scale": {
+    "max_x": 1.9143404439116196,
+    "max_y": 1.914340901999146,
+    "min_x": 1.5341393957408453,
+    "min_y": 1.5341446913224175
+  },
+  "quota": {
+    "achieved": {
+      "branch": 2,
+      "bypass": 2,
+      "control": 2,
+      "count": 2,
+      "crossing": 2,
+      "direct": 2,
+      "instrument": 2,
+      "path": 2,
+      "tag": 2
+    },
+    "enabled": true,
+    "families_met": 9,
+    "targets": {
+      "branch": 2,
+      "bypass": 2,
+      "control": 2,
+      "count": 2,
+      "crossing": 2,
+      "direct": 2,
+      "instrument": 2,
+      "path": 2,
+      "tag": 2
+    }
+  },
+  "review_pack_aggregate": {
+    "clipped_labels": 0,
+    "images": 25,
+    "labels_measured": 170,
+    "low_contrast_labels": 0,
+    "pair_question_records": 7,
+    "question_records": 25
+  },
+  "schema_version": "1.0",
+  "shortcuts": {
+    "findings": [],
+    "ok": true,
+    "tasks_screened": 25
+  },
+  "source_head_before_commit": "e8aefb5ec714387d055112c97728d42c2cd28872",
+  "started_gates_all_ok": true,
+  "statuses": {
+    "AI_VISUAL_REVIEW": "COMPLETED_WITH_BLOCKERS",
+    "BLIND_IMAGE_ONLY_REVIEW": "BLOCKED_NO_IMAGE_CAPABLE_REVIEWER",
+    "DOMAIN_EXPERT_SIGNOFF": "PENDING",
+    "HUMAN_SIGNOFF": "PENDING",
+    "LIVE_VLM_EVALUATION": "NOT_STARTED",
+    "VISUAL_AUTOMATED": "PENDING_FINAL_GATES"
+  },
+  "validation_report": {
+    "details": {
+      "generator_version": "0.1.0",
+      "semantic_hash_manifest": "51a4824e18ff460f0a9aa66c1cb62a3d394032cf872c58924d179e2990fe1c6c",
+      "semantic_hash_recomputed": "51a4824e18ff460f0a9aa66c1cb62a3d394032cf872c58924d179e2990fe1c6c"
+    },
+    "failures": [],
+    "ok": true,
+    "pairs_checked": 7,
+    "run_dir_name": "m14_main42",
+    "tasks_checked": 18
+  },
+  "visual_quality": {
+    "authorized_port_contacts": 234,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 25,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  }
+}

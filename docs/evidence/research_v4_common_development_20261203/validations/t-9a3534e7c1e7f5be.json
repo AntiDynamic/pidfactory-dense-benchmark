@@ -1,0 +1,532 @@
+{
+  "accepted": true,
+  "complexity": {
+    "band": "moderate",
+    "component_count": 4,
+    "connection_count": 6,
+    "crossing_count": 0,
+    "instrument_count": 0,
+    "junction_count": 2,
+    "label_density": 6,
+    "longest_path_truncated": false,
+    "longest_process_path_edges": 4,
+    "max_process_out_degree": 2,
+    "path_multiplicity": 2,
+    "path_multiplicity_truncated": false,
+    "process_edge_count": 6,
+    "route_length": 1496.0,
+    "score": 16,
+    "signal_edge_count": 0
+  },
+  "diagram_id": "split_merge-5566",
+  "layers": {
+    "geometry": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "components_within_canvas",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "labels_within_canvas",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "rendered=0 declared=0",
+          "name": "crossings_match_declaration",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "pattern declares no crossing markers",
+          "name": "crossing_markers_labeled",
+          "status": "skipped"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "svg_contains_all_tags",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "line_styles_distinguishable",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "markers=2 junctions=2",
+          "name": "junctions_have_markers",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "pattern declares no crossing markers",
+          "name": "crossing_markers_rendered",
+          "status": "skipped"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "svg_has_viewbox",
+          "status": "passed"
+        }
+      ],
+      "layer": "geometry",
+      "ok": true
+    },
+    "graph": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "",
+          "name": "unique_ids",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "unique_tags",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "unique_port_ids",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "no_dangling_endpoints",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "compatible_port_media",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "connection_port_roles_match_direction",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "measurement_link_is_vessel_to_pressure_transmitter",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "port_occupancy_matches_connections",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "junctions_are_referenced",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "components_on_process_network",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "process_components_connected",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "legend_declared",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "question_references_exist",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "question_scope_supported",
+          "status": "passed"
+        }
+      ],
+      "layer": "graph",
+      "ok": true
+    },
+    "image": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "",
+          "name": "png_decodes",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "expected=(1600, 1000) actual=(1600, 1000)",
+          "name": "png_expected_size",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "distinct=1303",
+          "name": "png_not_blank",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "raster_labels_in_frame",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "raster_labels_have_contrast",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "counts=[16865, 39, 111] required=(True, False, False)",
+          "name": "raster_line_styles_distinguishable",
+          "status": "passed"
+        }
+      ],
+      "layer": "image",
+      "ok": true
+    },
+    "oracle": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "",
+          "name": "oracle_program_known",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "oracle_arguments_valid",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "recomputed=True stored=True",
+          "name": "oracle_answer_matches",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "recomputed=boolean stored=boolean",
+          "name": "oracle_answer_type_matches",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "program=exists_path_avoiding family=bypass",
+          "name": "oracle_family_matches",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "accepted_answers_consistent",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "oracle_component_references_exist",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "oracle_edge_references_exist",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "[]",
+          "name": "oracle_evidence_declared",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "answer_type_declared",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "solution_grounded",
+          "status": "passed"
+        }
+      ],
+      "layer": "oracle",
+      "ok": true
+    },
+    "raster": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "overlap_pixels=0;labels=",
+          "name": "raster_text_route_clear",
+          "status": "passed"
+        }
+      ],
+      "layer": "raster",
+      "ok": true
+    },
+    "visual_quality": {
+      "checks": [
+        {
+          "code": "",
+          "detail": "fatal=0 raw_box_contacts=0 authorized=6",
+          "name": "visual_quality_fatal_free",
+          "status": "passed"
+        },
+        {
+          "code": "",
+          "detail": "",
+          "name": "visual_quality_report_complete",
+          "status": "passed"
+        }
+      ],
+      "layer": "visual_quality",
+      "ok": true
+    }
+  },
+  "layout_diagnostics": {
+    "astar_expansions": 0,
+    "astar_fallbacks": [],
+    "candidate_evaluations": 271,
+    "candidate_rejections": 0,
+    "hard_conflict_edges": [],
+    "label_conflicts": [],
+    "label_retries": 10,
+    "routing_work_units": 271,
+    "stale_waypoints_discarded": []
+  },
+  "rewrite_history": [],
+  "rewrite_rejected_attempts": [
+    {
+      "added_component_ids": [],
+      "added_connection_ids": [],
+      "added_junction_ids": [],
+      "attempt_index": 44,
+      "destination_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "engineering_assumptions": [
+        "Inline isolation valve inserted on a depicted pipe; no valve state implied."
+      ],
+      "operator": "insert_inline_isolation_valve",
+      "operator_version": "1.0.0",
+      "parameters": {},
+      "postcondition_checks": [],
+      "precondition_checks": [
+        "edge.kind == process_pipe",
+        "source.role == process_out",
+        "target.role == process_in"
+      ],
+      "rejection_reason": "no_legal_inline_process_edge",
+      "removed_component_ids": [],
+      "removed_connection_ids": [],
+      "rewrite_index": 0,
+      "rule_profile": "educational_synthetic_v1",
+      "seed": 20261204,
+      "source_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "status": "rejected"
+    },
+    {
+      "added_component_ids": [],
+      "added_connection_ids": [],
+      "added_junction_ids": [],
+      "attempt_index": 44,
+      "destination_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "engineering_assumptions": [
+        "Dotted measurement link added to an unoccupied typed measurement port."
+      ],
+      "operator": "insert_measurement_association",
+      "operator_version": "1.0.0",
+      "parameters": {},
+      "postcondition_checks": [],
+      "precondition_checks": [
+        "port.role == measurement",
+        "port.occupancy == 0",
+        "owner has layout hint"
+      ],
+      "rejection_reason": "no_free_measurement_port",
+      "removed_component_ids": [],
+      "removed_connection_ids": [],
+      "rewrite_index": 0,
+      "rule_profile": "educational_synthetic_v1",
+      "seed": 20261204,
+      "source_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "status": "rejected"
+    },
+    {
+      "added_component_ids": [],
+      "added_connection_ids": [],
+      "added_junction_ids": [],
+      "attempt_index": 44,
+      "destination_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "engineering_assumptions": [
+        "Inserted item is a schematic equipment symbol for topology reasoning only.",
+        "No equipment duty, sizing, state, or design suitability is implied."
+      ],
+      "operator": "insert_equipment_stage",
+      "operator_version": "1.0.0",
+      "parameters": {},
+      "postcondition_checks": [],
+      "precondition_checks": [
+        "process pipe directly joins PROCESS_OUT to PROCESS_IN component ports",
+        "source and target components have layout hints",
+        "component limit permits one addition"
+      ],
+      "rejection_reason": "no_compatible_component_to_component_process_edge",
+      "removed_component_ids": [],
+      "removed_connection_ids": [],
+      "rewrite_index": 0,
+      "rule_profile": "educational_synthetic_v1",
+      "seed": 20261204,
+      "source_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "status": "rejected"
+    },
+    {
+      "added_component_ids": [],
+      "added_connection_ids": [],
+      "added_junction_ids": [],
+      "attempt_index": 44,
+      "destination_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "engineering_assumptions": [
+        "Control valve symbol inserted symbolically; no control tuning implied."
+      ],
+      "operator": "insert_inline_control_valve",
+      "operator_version": "1.0.0",
+      "parameters": {},
+      "postcondition_checks": [],
+      "precondition_checks": [
+        "legal process pipe",
+        "no existing junction on the split"
+      ],
+      "rejection_reason": "no_legal_inline_process_edge",
+      "removed_component_ids": [],
+      "removed_connection_ids": [],
+      "rewrite_index": 0,
+      "rule_profile": "educational_synthetic_v1",
+      "seed": 20261204,
+      "source_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "status": "rejected"
+    },
+    {
+      "added_component_ids": [],
+      "added_connection_ids": [],
+      "added_junction_ids": [],
+      "attempt_index": 44,
+      "destination_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "engineering_assumptions": [
+        "Bypass is a depicted alternative route only; no valve open/closed state is implied.",
+        "Both routes join at an explicit merge junction."
+      ],
+      "operator": "insert_valve_bypass",
+      "operator_version": "1.0.0",
+      "parameters": {},
+      "postcondition_checks": [],
+      "precondition_checks": [
+        "legal process pipe between two components",
+        "no existing bypass route",
+        "both owners have layout hints"
+      ],
+      "rejection_reason": "no_legal_bypass_edge",
+      "removed_component_ids": [],
+      "removed_connection_ids": [],
+      "rewrite_index": 0,
+      "rule_profile": "educational_synthetic_v1",
+      "seed": 20261204,
+      "source_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "status": "rejected"
+    },
+    {
+      "added_component_ids": [],
+      "added_connection_ids": [],
+      "added_junction_ids": [],
+      "attempt_index": 44,
+      "destination_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "engineering_assumptions": [
+        "Symbolic control loop; no controller tuning or plant state is inferred."
+      ],
+      "operator": "attach_control_loop",
+      "operator_version": "1.0.0",
+      "parameters": {},
+      "postcondition_checks": [],
+      "precondition_checks": [
+        "free signal_out",
+        "free control-valve signal_in",
+        "distinct owners"
+      ],
+      "rejection_reason": "no_free_control_endpoints",
+      "removed_component_ids": [],
+      "removed_connection_ids": [],
+      "rewrite_index": 0,
+      "rule_profile": "educational_synthetic_v1",
+      "seed": 20261204,
+      "source_graph_hash": "c5f25ac82b51e1af7a15abb69f665ec753dd37239ace8f6e11d7cc5db9f069f7",
+      "status": "rejected"
+    }
+  ],
+  "task": {
+    "checks": [
+      {
+        "code": "",
+        "detail": "",
+        "name": "question_nonempty",
+        "status": "passed"
+      },
+      {
+        "code": "",
+        "detail": "diagrams/split_merge-5566.png",
+        "name": "no_answer_in_filename",
+        "status": "passed"
+      },
+      {
+        "code": "",
+        "detail": "[]",
+        "name": "no_metadata_in_question",
+        "status": "passed"
+      },
+      {
+        "code": "",
+        "detail": "[]",
+        "name": "boolean_question_not_leading",
+        "status": "passed"
+      },
+      {
+        "code": "",
+        "detail": "split_merge-5566|exists_path_avoiding|Is there a depicted process-piping route from IN-4251 to OUT-9752 that does not pass through XV-5859?",
+        "name": "not_near_duplicate",
+        "status": "passed"
+      }
+    ],
+    "layer": "task",
+    "ok": true
+  },
+  "task_id": "t-9a3534e7c1e7f5be"
+}

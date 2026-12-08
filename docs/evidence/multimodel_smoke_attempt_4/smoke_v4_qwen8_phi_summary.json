@@ -1,0 +1,87 @@
+{
+  "phase": "smoke_v4_qwen8_phi",
+  "started_unix": 1796190281.3314757,
+  "models": {
+    "phi35": {
+      "returncode": 0,
+      "conditions": {
+        "image_question": [
+          {
+            "answer": false,
+            "cuda_peak_memory_allocated_bytes": 4175310848,
+            "error": null,
+            "input_condition": "image_question",
+            "latency_ms": 5245,
+            "model_id": "microsoft/Phi-3.5-vision-instruct",
+            "model_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+            "native_image_size": [
+              1800,
+              1100
+            ],
+            "parsed_json": {
+              "answer": false,
+              "confidence": 1
+            },
+            "processor_pixel_values_shape": [
+              1,
+              2,
+              3,
+              336,
+              336
+            ],
+            "raw_response": "{\n  \"answer\": false,\n  \"confidence\": 1\n}",
+            "request_id": "item-0a021fe58b7decb29eb5",
+            "request_sha256": "a2752861e32cf751716cd7778e50b9040cfe5666ec15069cdc830e93b3ed672e",
+            "status": "ok"
+          }
+        ],
+        "question_only": [
+          {
+            "answer": false,
+            "cuda_peak_memory_allocated_bytes": 4065505280,
+            "error": null,
+            "input_condition": "question_only",
+            "latency_ms": 1373,
+            "model_id": "microsoft/Phi-3.5-vision-instruct",
+            "model_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+            "native_image_size": null,
+            "parsed_json": {
+              "answer": false,
+              "confidence": 1
+            },
+            "processor_pixel_values_shape": null,
+            "raw_response": "{\n  \"answer\": false,\n  \"confidence\": 1\n}",
+            "request_id": "item-ef320516bb0d6e6ed71c",
+            "request_sha256": "3a3fe7866ab9361a8a51c51f0e2dd02b6caaf543feb7c1f8ae87da65a4586de0",
+            "status": "ok"
+          }
+        ],
+        "graph_question": [
+          {
+            "answer": false,
+            "cuda_peak_memory_allocated_bytes": 4519015936,
+            "error": null,
+            "input_condition": "graph_question",
+            "latency_ms": 1853,
+            "model_id": "microsoft/Phi-3.5-vision-instruct",
+            "model_revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a",
+            "native_image_size": null,
+            "parsed_json": {
+              "answer": false,
+              "confidence": 1
+            },
+            "processor_pixel_values_shape": null,
+            "raw_response": "{\n  \"answer\": false,\n  \"confidence\": 1\n}",
+            "request_id": "item-30140a69efc1c3daca76",
+            "request_sha256": "6c38e6d861c72ae7c453debaaa55d824dc09d4ddf1f9d49f7d3fef099c85e6c7",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    "qwen3vl_8b": {
+      "returncode": 1
+    }
+  },
+  "finished_unix": 1796190394.1600404
+}

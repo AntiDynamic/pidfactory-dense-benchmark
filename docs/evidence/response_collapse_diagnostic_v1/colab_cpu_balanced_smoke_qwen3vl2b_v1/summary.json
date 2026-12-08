@@ -1,0 +1,69 @@
+{
+  "balanced_tasks": 2,
+  "by_representation": {
+    "adjacency_list": {
+      "n": 2,
+      "raw_responses": [
+        "{\"answer\": true}",
+        "{\"answer\": false}"
+      ],
+      "semantic_correct": 2,
+      "strict_correct": 2,
+      "strict_valid": 2
+    },
+    "directed_edge_list": {
+      "n": 2,
+      "raw_responses": [
+        "{\"answer\": true}",
+        "{\"answer\": false}"
+      ],
+      "semantic_correct": 2,
+      "strict_correct": 2,
+      "strict_valid": 2
+    },
+    "image": {
+      "n": 2,
+      "raw_responses": [
+        "```json\n{\"answer\": true}\n```",
+        "```json\n{\"answer\": false}\n```"
+      ],
+      "semantic_correct": 2,
+      "strict_correct": 0,
+      "strict_valid": 0
+    },
+    "typed_graph_json": {
+      "n": 2,
+      "raw_responses": [
+        "{\"answer\": true}",
+        "{\"answer\": false}"
+      ],
+      "semantic_correct": 2,
+      "strict_correct": 2,
+      "strict_valid": 2
+    }
+  },
+  "distinct_task_count": 2,
+  "evidence_representations": [
+    "adjacency_list",
+    "directed_edge_list",
+    "image",
+    "typed_graph_json"
+  ],
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "negative_task_count": 1,
+  "note": "Only two isolated arrow-direction tasks, one positive and one negative. Correct answers across this small probe show this model/setting can distinguish this elementary pair; they do not explain the earlier complex-family response collapse or estimate general accuracy.",
+  "positive_task_count": 1,
+  "precision": "float32",
+  "requests": 8,
+  "response_distribution": {
+    "False": 4,
+    "True": 4
+  },
+  "runtime_device": "cpu",
+  "semantic_correct": 8,
+  "semantic_valid_responses": 8,
+  "status": "completed genuine Colab model smoke; exploratory only",
+  "strict_correct": 6,
+  "strict_valid_responses": 6
+}

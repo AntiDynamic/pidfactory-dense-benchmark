@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-12-01",
+  "repository": {
+    "url": "https://github.com/priyanshuchawda/pidfactory-visual-benchmark",
+    "path": "/home/anti/Projects/pidfactory-visual-benchmark",
+    "default_branch": "main",
+    "default_remote_head": "ba5f207c55f9fddd48821edb34263f6e06424198",
+    "development_branch": "feature/m18-compositional-grammar",
+    "head": "8d2cffb5d476ff86687d71e1a2735128d6ceb4a5",
+    "reported_checkpoint_match": true,
+    "working_tree_before_audit_files": "clean",
+    "commits_ahead_of_origin_main": 19,
+    "runs_directory": "absent",
+    "venv_directory": "absent"
+  },
+  "environment": {
+    "os": "Omarchy 4.5.0, Arch-based Linux, kernel 7.2.15-4-omarchy, x86_64",
+    "cpu": "Intel Core i5-1135G7, 4 cores/8 threads",
+    "ram_total_gib": 7.4,
+    "ram_available_at_audit_gib": 3.1,
+    "gpu": "Intel Iris Xe integrated graphics (TigerLake-LP GT2); shared memory; dedicated VRAM not reported",
+    "nvidia_cuda": "not available: nvidia-smi and nvcc missing",
+    "vulkan": "not verified: vulkaninfo unavailable; DRM devices exist",
+    "disk_total_gib": 475,
+    "disk_available_gib": 345,
+    "python": "3.13.15",
+    "git": "2.56.0",
+    "uv": "0.13.10",
+    "docker": "29.9.2",
+    "vscode_cli": "1.147.0 installed; VS Code not running/detectable"
+  },
+  "requested_documents": {
+    "present": [
+      "README.md",
+      "AGENTS.md",
+      "CONTRIBUTING.md",
+      "pyproject.toml",
+      "uv.lock",
+      "docs/handoff/README.md",
+      "docs/handoff/EVALUATION_RUNBOOK.md",
+      "docs/handoff/EVIDENCE.md",
+      "docs/handoff/PLATFORMS.md",
+      "docs/handoff/REPOSITORY_MAP.md",
+      "docs/handoff/TEST_RELEASE.md",
+      "docs/handoff/WORK_PLAN.md",
+      "docs/VISUAL_REASONING_ANALYSIS.md",
+      "docs/MODEL_COMPARISON_M19_2.md",
+      "docs/ENGINEERING_REFERENCE.md"
+    ],
+    "missing": []
+  },
+  "artifacts": {
+    "tracked_selected_evidence": "present; files and sizes inventoried under docs/evidence",
+    "m14_source_run_runs/m14_main42": "missing",
+    "m15_original_review_material": "partial only: prompts/bundles/status tracked; completed independent responses not found in runs (runs absent)",
+    "m19_1_run_outputs": "missing from checkout; summaries are documentation only",
+    "m19_2_run_outputs_and_attempt_snapshots": "missing from checkout; summaries/frozen selection files are tracked",
+    "m19_3_model_predictions": "not applicable/not run per handoff; source images are unavailable here",
+    "original_png_svg_dataset": "partial: selected review PNG/SVG evidence is tracked; full source run dataset missing",
+    "qwen_gguf_and_projector_weights": "not found in checked model/cache locations",
+    "llama_cpp_runtime_binary_and_logs": "not found in checkout; historical reports refer to machine-local runtime/logs",
+    "qwen_transformers_weights": "not found in checked model/cache locations; no download performed",
+    "unrelated_model_weight_found": "fashn-vton model.safetensors under Projects/streetfit; unrelated to PIDFactory"
+  },
+  "hash_checks": [
+    {
+      "path": "docs/evidence/m19_3/frozen_inputs.json",
+      "observed_sha256": "d69401d793f07af55a449599d13cf90a271ffbafaae8093b0331cb06e5aaa067",
+      "documented_sha256": "d99ffff3a69497c008cbaf3522ada7270ae80f575eaa84e6bea041c6724cd71f",
+      "match": false
+    },
+    {
+      "path": "docs/evidence/m19_2/frozen_comparison_rotate3.json",
+      "observed_sha256": "0a4c949e416e1b6f2c82df4e2348db5d1fe0cbececae3ae24a369f4a38bdda4c",
+      "documented_sha256": "185f83e7e7a99272d5872ade8494c091dfadf7b0c6abbf700e5107616885e7d5",
+      "match": false
+    }
+  ],
+  "network_auth": {
+    "private_clone_succeeded": true,
+    "gh_cli_saved_auth_status": "invalid credential reported; no token read or exposed"
+  },
+  "phase_1_limits": [
+    "No dependencies installed; no tests or project commands run.",
+    "No models downloaded, no inference, no cloud session, no paid API call.",
+    "No historical run was regenerated or modified.",
+    "Hardware memory/disk readings are point-in-time observations."
+  ]
+}

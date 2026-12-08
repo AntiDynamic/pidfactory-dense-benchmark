@@ -1,0 +1,95 @@
+{
+  "model_id": "OpenGVLab/InternVL3_5-8B-Instruct",
+  "model_key": "internvl35_8b",
+  "model_revision": "27506812aa9914804018996329e895977ee2d0c8",
+  "results": [
+    {
+      "condition": "image_question",
+      "output": "/kaggle/working/pidfactory_internvl35_v2/internvl35_8b/internvl35_smoke_v2/image_question.jsonl",
+      "selected": 2
+    },
+    {
+      "condition": "question_only",
+      "output": "/kaggle/working/pidfactory_internvl35_v2/internvl35_8b/internvl35_smoke_v2/question_only.jsonl",
+      "selected": 2
+    },
+    {
+      "condition": "graph_question",
+      "output": "/kaggle/working/pidfactory_internvl35_v2/internvl35_8b/internvl35_smoke_v2/graph_question.jsonl",
+      "selected": 2
+    }
+  ],
+  "runtime": {
+    "cuda_version": "13.0",
+    "device_map": "auto",
+    "gpu_devices": [
+      {
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      },
+      {
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      }
+    ],
+    "model_architecture": "InternVL3.5",
+    "model_device_map": {
+      "language_model.lm_head": 1,
+      "language_model.model.embed_tokens": 0,
+      "language_model.model.layers.0": 0,
+      "language_model.model.layers.1": 0,
+      "language_model.model.layers.10": 0,
+      "language_model.model.layers.11": 0,
+      "language_model.model.layers.12": 0,
+      "language_model.model.layers.13": 0,
+      "language_model.model.layers.14": 0,
+      "language_model.model.layers.15": 0,
+      "language_model.model.layers.16": 1,
+      "language_model.model.layers.17": 1,
+      "language_model.model.layers.18": 1,
+      "language_model.model.layers.19": 1,
+      "language_model.model.layers.2": 0,
+      "language_model.model.layers.20": 1,
+      "language_model.model.layers.21": 1,
+      "language_model.model.layers.22": 1,
+      "language_model.model.layers.23": 1,
+      "language_model.model.layers.24": 1,
+      "language_model.model.layers.25": 1,
+      "language_model.model.layers.26": 1,
+      "language_model.model.layers.27": 1,
+      "language_model.model.layers.28": 1,
+      "language_model.model.layers.29": 1,
+      "language_model.model.layers.3": 0,
+      "language_model.model.layers.30": 1,
+      "language_model.model.layers.31": 1,
+      "language_model.model.layers.32": 1,
+      "language_model.model.layers.33": 1,
+      "language_model.model.layers.34": 1,
+      "language_model.model.layers.35": 1,
+      "language_model.model.layers.4": 0,
+      "language_model.model.layers.5": 0,
+      "language_model.model.layers.6": 0,
+      "language_model.model.layers.7": 0,
+      "language_model.model.layers.8": 0,
+      "language_model.model.layers.9": 0,
+      "language_model.model.norm": 1,
+      "language_model.model.rotary_emb": 1,
+      "mlp1": 1,
+      "vision_model": 0
+    },
+    "model_license": "apache-2.0",
+    "model_settings": {
+      "attention_implementation": "eager",
+      "image_processor": "publisher dynamic 448px tiles plus thumbnail",
+      "image_processor_max_grid_tiles": 4,
+      "image_processor_thumbnail": "enabled when the selected grid has multiple tiles",
+      "precision": "float16",
+      "quantization": null,
+      "reviewed_remote_code_revision": "27506812aa9914804018996329e895977ee2d0c8",
+      "trust_remote_code": true
+    },
+    "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "torch_version": "2.11.0+cu130",
+    "transformers_version": "4.57.1"
+  }
+}

@@ -1,0 +1,6493 @@
+{
+  "assumptions": [
+    "Original synthetic process-network benchmark schematic, not a plant design.",
+    "Process routes traverse only declared port transitions and process pipes.",
+    "Measurement and control signals are separate from process connectivity.",
+    "Shared headers are directed in the displayed direction."
+  ],
+  "components": [
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET0",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET0",
+          "id": "INLET0.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-9966",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET1",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET1",
+          "id": "INLET1.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-2969",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET2",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET2",
+          "id": "INLET2.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-5218",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET3",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET3",
+          "id": "INLET3.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-9491",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET4",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET4",
+          "id": "INLET4.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-5204",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET5",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET5",
+          "id": "INLET5.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-4758",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET6",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET6",
+          "id": "INLET6.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-3495",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "INLET7",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "INLET7",
+          "id": "INLET7.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "feed boundary",
+      "tag": "IN-5351",
+      "type": "inlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET0",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET0",
+          "id": "OUTLET0.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-4233",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET1",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET1",
+          "id": "OUTLET1.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-2992",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET2",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET2",
+          "id": "OUTLET2.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-1617",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET3",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET3",
+          "id": "OUTLET3.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-3390",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET4",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET4",
+          "id": "OUTLET4.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-5848",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET5",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET5",
+          "id": "OUTLET5.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-1103",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET6",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET6",
+          "id": "OUTLET6.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-7256",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "OUTLET7",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "OUTLET7",
+          "id": "OUTLET7.process",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "product boundary",
+      "tag": "OUT-6024",
+      "type": "outlet",
+      "width": 72.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1001",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1001",
+          "medium": "process",
+          "source_port_id": "EQ1001.in",
+          "target_port_id": "EQ1001.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1001",
+          "id": "EQ1001.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1001",
+          "id": "EQ1001.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1001",
+          "id": "EQ1001.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-7346",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1002",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1002",
+          "medium": "process",
+          "source_port_id": "EQ1002.in",
+          "target_port_id": "EQ1002.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1002",
+          "id": "EQ1002.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1002",
+          "id": "EQ1002.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-1570",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1003",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1003",
+          "medium": "process",
+          "source_port_id": "EQ1003.in",
+          "target_port_id": "EQ1003.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1003",
+          "id": "EQ1003.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1003",
+          "id": "EQ1003.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-6980",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1004",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1004",
+          "medium": "process",
+          "source_port_id": "EQ1004.in",
+          "target_port_id": "EQ1004.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1004",
+          "id": "EQ1004.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1004",
+          "id": "EQ1004.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-4490",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1005",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1005",
+          "medium": "process",
+          "source_port_id": "EQ1005.in",
+          "target_port_id": "EQ1005.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1005",
+          "id": "EQ1005.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1005",
+          "id": "EQ1005.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-3542",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1006",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1006",
+          "medium": "process",
+          "source_port_id": "EQ1006.in",
+          "target_port_id": "EQ1006.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1006",
+          "id": "EQ1006.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1006",
+          "id": "EQ1006.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-5751",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1007",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1007",
+          "medium": "process",
+          "source_port_id": "EQ1007.in",
+          "target_port_id": "EQ1007.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1007",
+          "id": "EQ1007.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1007",
+          "id": "EQ1007.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-4631",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1008",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1008",
+          "medium": "process",
+          "source_port_id": "EQ1008.in",
+          "target_port_id": "EQ1008.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1008",
+          "id": "EQ1008.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1008",
+          "id": "EQ1008.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-1103",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1009",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1009",
+          "medium": "process",
+          "source_port_id": "EQ1009.in",
+          "target_port_id": "EQ1009.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1009",
+          "id": "EQ1009.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1009",
+          "id": "EQ1009.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-3000",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1010",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1010",
+          "medium": "process",
+          "source_port_id": "EQ1010.in",
+          "target_port_id": "EQ1010.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1010",
+          "id": "EQ1010.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1010",
+          "id": "EQ1010.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1010",
+          "id": "EQ1010.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-8504",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT00",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT00",
+          "id": "PT00.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT00",
+          "id": "PT00.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-5119",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC00",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC00",
+          "id": "PIC00.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC00",
+          "id": "PIC00.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-4388",
+      "type": "controller",
+      "width": 70.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1011",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1011",
+          "medium": "process",
+          "source_port_id": "EQ1011.in",
+          "target_port_id": "EQ1011.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1011",
+          "id": "EQ1011.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1011",
+          "id": "EQ1011.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-6680",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1012",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1012",
+          "medium": "process",
+          "source_port_id": "EQ1012.in",
+          "target_port_id": "EQ1012.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1012",
+          "id": "EQ1012.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1012",
+          "id": "EQ1012.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-3171",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1013",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1013",
+          "medium": "process",
+          "source_port_id": "EQ1013.in",
+          "target_port_id": "EQ1013.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1013",
+          "id": "EQ1013.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1013",
+          "id": "EQ1013.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-6358",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1014",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1014",
+          "medium": "process",
+          "source_port_id": "EQ1014.in",
+          "target_port_id": "EQ1014.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1014",
+          "id": "EQ1014.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1014",
+          "id": "EQ1014.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-8627",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1015",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1015",
+          "medium": "process",
+          "source_port_id": "EQ1015.in",
+          "target_port_id": "EQ1015.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1015",
+          "id": "EQ1015.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1015",
+          "id": "EQ1015.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1015",
+          "id": "EQ1015.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-5437",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1016",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1016",
+          "medium": "process",
+          "source_port_id": "EQ1016.in",
+          "target_port_id": "EQ1016.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1016",
+          "id": "EQ1016.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1016",
+          "id": "EQ1016.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-6464",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1017",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1017",
+          "medium": "process",
+          "source_port_id": "EQ1017.in",
+          "target_port_id": "EQ1017.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1017",
+          "id": "EQ1017.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1017",
+          "id": "EQ1017.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-9195",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1018",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1018",
+          "medium": "process",
+          "source_port_id": "EQ1018.in",
+          "target_port_id": "EQ1018.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1018",
+          "id": "EQ1018.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1018",
+          "id": "EQ1018.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-4068",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1019",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1019",
+          "medium": "process",
+          "source_port_id": "EQ1019.in",
+          "target_port_id": "EQ1019.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1019",
+          "id": "EQ1019.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1019",
+          "id": "EQ1019.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1019",
+          "id": "EQ1019.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-7063",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1020",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1020",
+          "medium": "process",
+          "source_port_id": "EQ1020.in",
+          "target_port_id": "EQ1020.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1020",
+          "id": "EQ1020.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1020",
+          "id": "EQ1020.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-4984",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT01",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT01",
+          "id": "PT01.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT01",
+          "id": "PT01.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-4086",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC01",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC01",
+          "id": "PIC01.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC01",
+          "id": "PIC01.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-4420",
+      "type": "controller",
+      "width": 70.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1021",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1021",
+          "medium": "process",
+          "source_port_id": "EQ1021.in",
+          "target_port_id": "EQ1021.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1021",
+          "id": "EQ1021.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1021",
+          "id": "EQ1021.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-3391",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1022",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1022",
+          "medium": "process",
+          "source_port_id": "EQ1022.in",
+          "target_port_id": "EQ1022.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1022",
+          "id": "EQ1022.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1022",
+          "id": "EQ1022.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-1866",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1023",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1023",
+          "medium": "process",
+          "source_port_id": "EQ1023.in",
+          "target_port_id": "EQ1023.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1023",
+          "id": "EQ1023.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1023",
+          "id": "EQ1023.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-8268",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1024",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1024",
+          "medium": "process",
+          "source_port_id": "EQ1024.in",
+          "target_port_id": "EQ1024.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1024",
+          "id": "EQ1024.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1024",
+          "id": "EQ1024.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1024",
+          "id": "EQ1024.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-8726",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1025",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1025",
+          "medium": "process",
+          "source_port_id": "EQ1025.in",
+          "target_port_id": "EQ1025.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1025",
+          "id": "EQ1025.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1025",
+          "id": "EQ1025.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-5889",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1026",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1026",
+          "medium": "process",
+          "source_port_id": "EQ1026.in",
+          "target_port_id": "EQ1026.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1026",
+          "id": "EQ1026.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1026",
+          "id": "EQ1026.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-7182",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1027",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1027",
+          "medium": "process",
+          "source_port_id": "EQ1027.in",
+          "target_port_id": "EQ1027.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1027",
+          "id": "EQ1027.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1027",
+          "id": "EQ1027.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-5838",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1028",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1028",
+          "medium": "process",
+          "source_port_id": "EQ1028.in",
+          "target_port_id": "EQ1028.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1028",
+          "id": "EQ1028.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1028",
+          "id": "EQ1028.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1028",
+          "id": "EQ1028.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-6130",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1029",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1029",
+          "medium": "process",
+          "source_port_id": "EQ1029.in",
+          "target_port_id": "EQ1029.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1029",
+          "id": "EQ1029.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1029",
+          "id": "EQ1029.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-1101",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1030",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1030",
+          "medium": "process",
+          "source_port_id": "EQ1030.in",
+          "target_port_id": "EQ1030.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1030",
+          "id": "EQ1030.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1030",
+          "id": "EQ1030.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-3282",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT02",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT02",
+          "id": "PT02.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT02",
+          "id": "PT02.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-6872",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC02",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC02",
+          "id": "PIC02.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC02",
+          "id": "PIC02.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-4929",
+      "type": "controller",
+      "width": 70.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1031",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1031",
+          "medium": "process",
+          "source_port_id": "EQ1031.in",
+          "target_port_id": "EQ1031.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1031",
+          "id": "EQ1031.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1031",
+          "id": "EQ1031.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-6234",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1032",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1032",
+          "medium": "process",
+          "source_port_id": "EQ1032.in",
+          "target_port_id": "EQ1032.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1032",
+          "id": "EQ1032.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1032",
+          "id": "EQ1032.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-2904",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1033",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1033",
+          "medium": "process",
+          "source_port_id": "EQ1033.in",
+          "target_port_id": "EQ1033.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1033",
+          "id": "EQ1033.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1033",
+          "id": "EQ1033.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1033",
+          "id": "EQ1033.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-6588",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1034",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1034",
+          "medium": "process",
+          "source_port_id": "EQ1034.in",
+          "target_port_id": "EQ1034.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1034",
+          "id": "EQ1034.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1034",
+          "id": "EQ1034.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-6138",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1035",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1035",
+          "medium": "process",
+          "source_port_id": "EQ1035.in",
+          "target_port_id": "EQ1035.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1035",
+          "id": "EQ1035.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1035",
+          "id": "EQ1035.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-7613",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1036",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1036",
+          "medium": "process",
+          "source_port_id": "EQ1036.in",
+          "target_port_id": "EQ1036.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1036",
+          "id": "EQ1036.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1036",
+          "id": "EQ1036.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-4666",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1037",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1037",
+          "medium": "process",
+          "source_port_id": "EQ1037.in",
+          "target_port_id": "EQ1037.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1037",
+          "id": "EQ1037.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1037",
+          "id": "EQ1037.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1037",
+          "id": "EQ1037.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-5784",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1038",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1038",
+          "medium": "process",
+          "source_port_id": "EQ1038.in",
+          "target_port_id": "EQ1038.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1038",
+          "id": "EQ1038.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1038",
+          "id": "EQ1038.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-4237",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1039",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1039",
+          "medium": "process",
+          "source_port_id": "EQ1039.in",
+          "target_port_id": "EQ1039.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1039",
+          "id": "EQ1039.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1039",
+          "id": "EQ1039.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-5875",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1040",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1040",
+          "medium": "process",
+          "source_port_id": "EQ1040.in",
+          "target_port_id": "EQ1040.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1040",
+          "id": "EQ1040.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1040",
+          "id": "EQ1040.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-2012",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT03",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT03",
+          "id": "PT03.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT03",
+          "id": "PT03.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-6488",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC03",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC03",
+          "id": "PIC03.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC03",
+          "id": "PIC03.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-7892",
+      "type": "controller",
+      "width": 70.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1041",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1041",
+          "medium": "process",
+          "source_port_id": "EQ1041.in",
+          "target_port_id": "EQ1041.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1041",
+          "id": "EQ1041.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1041",
+          "id": "EQ1041.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-5665",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1042",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1042",
+          "medium": "process",
+          "source_port_id": "EQ1042.in",
+          "target_port_id": "EQ1042.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1042",
+          "id": "EQ1042.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1042",
+          "id": "EQ1042.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1042",
+          "id": "EQ1042.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-8209",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1043",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1043",
+          "medium": "process",
+          "source_port_id": "EQ1043.in",
+          "target_port_id": "EQ1043.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1043",
+          "id": "EQ1043.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1043",
+          "id": "EQ1043.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-9717",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1044",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1044",
+          "medium": "process",
+          "source_port_id": "EQ1044.in",
+          "target_port_id": "EQ1044.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1044",
+          "id": "EQ1044.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1044",
+          "id": "EQ1044.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-9327",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1045",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1045",
+          "medium": "process",
+          "source_port_id": "EQ1045.in",
+          "target_port_id": "EQ1045.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1045",
+          "id": "EQ1045.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1045",
+          "id": "EQ1045.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-8092",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1046",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1046",
+          "medium": "process",
+          "source_port_id": "EQ1046.in",
+          "target_port_id": "EQ1046.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1046",
+          "id": "EQ1046.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1046",
+          "id": "EQ1046.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1046",
+          "id": "EQ1046.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-2220",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1047",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1047",
+          "medium": "process",
+          "source_port_id": "EQ1047.in",
+          "target_port_id": "EQ1047.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1047",
+          "id": "EQ1047.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1047",
+          "id": "EQ1047.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-5852",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1048",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1048",
+          "medium": "process",
+          "source_port_id": "EQ1048.in",
+          "target_port_id": "EQ1048.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1048",
+          "id": "EQ1048.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1048",
+          "id": "EQ1048.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-8294",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1049",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1049",
+          "medium": "process",
+          "source_port_id": "EQ1049.in",
+          "target_port_id": "EQ1049.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1049",
+          "id": "EQ1049.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1049",
+          "id": "EQ1049.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-5220",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1050",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1050",
+          "medium": "process",
+          "source_port_id": "EQ1050.in",
+          "target_port_id": "EQ1050.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1050",
+          "id": "EQ1050.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1050",
+          "id": "EQ1050.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-8497",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT04",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT04",
+          "id": "PT04.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT04",
+          "id": "PT04.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-2896",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC04",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC04",
+          "id": "PIC04.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC04",
+          "id": "PIC04.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-1276",
+      "type": "controller",
+      "width": 70.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1051",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1051",
+          "medium": "process",
+          "source_port_id": "EQ1051.in",
+          "target_port_id": "EQ1051.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1051",
+          "id": "EQ1051.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1051",
+          "id": "EQ1051.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-1723",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1052",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1052",
+          "medium": "process",
+          "source_port_id": "EQ1052.in",
+          "target_port_id": "EQ1052.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1052",
+          "id": "EQ1052.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1052",
+          "id": "EQ1052.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-6300",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1053",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1053",
+          "medium": "process",
+          "source_port_id": "EQ1053.in",
+          "target_port_id": "EQ1053.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1053",
+          "id": "EQ1053.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1053",
+          "id": "EQ1053.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-2354",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1054",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1054",
+          "medium": "process",
+          "source_port_id": "EQ1054.in",
+          "target_port_id": "EQ1054.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1054",
+          "id": "EQ1054.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1054",
+          "id": "EQ1054.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-4449",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1055",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1055",
+          "medium": "process",
+          "source_port_id": "EQ1055.in",
+          "target_port_id": "EQ1055.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1055",
+          "id": "EQ1055.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1055",
+          "id": "EQ1055.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-8170",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1056",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1056",
+          "medium": "process",
+          "source_port_id": "EQ1056.in",
+          "target_port_id": "EQ1056.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1056",
+          "id": "EQ1056.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1056",
+          "id": "EQ1056.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1056",
+          "id": "EQ1056.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-7180",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1057",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1057",
+          "medium": "process",
+          "source_port_id": "EQ1057.in",
+          "target_port_id": "EQ1057.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1057",
+          "id": "EQ1057.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1057",
+          "id": "EQ1057.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-3185",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1058",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1058",
+          "medium": "process",
+          "source_port_id": "EQ1058.in",
+          "target_port_id": "EQ1058.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1058",
+          "id": "EQ1058.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1058",
+          "id": "EQ1058.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-7414",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1059",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1059",
+          "medium": "process",
+          "source_port_id": "EQ1059.in",
+          "target_port_id": "EQ1059.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1059",
+          "id": "EQ1059.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1059",
+          "id": "EQ1059.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-7060",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1060",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1060",
+          "medium": "process",
+          "source_port_id": "EQ1060.in",
+          "target_port_id": "EQ1060.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1060",
+          "id": "EQ1060.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1060",
+          "id": "EQ1060.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1060",
+          "id": "EQ1060.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-6317",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT05",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT05",
+          "id": "PT05.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT05",
+          "id": "PT05.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-5773",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC05",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC05",
+          "id": "PIC05.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC05",
+          "id": "PIC05.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-5339",
+      "type": "controller",
+      "width": 70.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1061",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1061",
+          "medium": "process",
+          "source_port_id": "EQ1061.in",
+          "target_port_id": "EQ1061.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1061",
+          "id": "EQ1061.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1061",
+          "id": "EQ1061.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-7009",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1062",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1062",
+          "medium": "process",
+          "source_port_id": "EQ1062.in",
+          "target_port_id": "EQ1062.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1062",
+          "id": "EQ1062.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1062",
+          "id": "EQ1062.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-1481",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1063",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1063",
+          "medium": "process",
+          "source_port_id": "EQ1063.in",
+          "target_port_id": "EQ1063.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1063",
+          "id": "EQ1063.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1063",
+          "id": "EQ1063.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-9913",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1064",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1064",
+          "medium": "process",
+          "source_port_id": "EQ1064.in",
+          "target_port_id": "EQ1064.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1064",
+          "id": "EQ1064.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1064",
+          "id": "EQ1064.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-3888",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1065",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1065",
+          "medium": "process",
+          "source_port_id": "EQ1065.in",
+          "target_port_id": "EQ1065.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1065",
+          "id": "EQ1065.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1065",
+          "id": "EQ1065.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1065",
+          "id": "EQ1065.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-6753",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1066",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1066",
+          "medium": "process",
+          "source_port_id": "EQ1066.in",
+          "target_port_id": "EQ1066.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1066",
+          "id": "EQ1066.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1066",
+          "id": "EQ1066.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-2542",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1067",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1067",
+          "medium": "process",
+          "source_port_id": "EQ1067.in",
+          "target_port_id": "EQ1067.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1067",
+          "id": "EQ1067.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1067",
+          "id": "EQ1067.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-7160",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1068",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1068",
+          "medium": "process",
+          "source_port_id": "EQ1068.in",
+          "target_port_id": "EQ1068.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1068",
+          "id": "EQ1068.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1068",
+          "id": "EQ1068.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-1038",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1069",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1069",
+          "medium": "process",
+          "source_port_id": "EQ1069.in",
+          "target_port_id": "EQ1069.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1069",
+          "id": "EQ1069.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1069",
+          "id": "EQ1069.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1069",
+          "id": "EQ1069.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-9178",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1070",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1070",
+          "medium": "process",
+          "source_port_id": "EQ1070.in",
+          "target_port_id": "EQ1070.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1070",
+          "id": "EQ1070.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1070",
+          "id": "EQ1070.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-8761",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT06",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT06",
+          "id": "PT06.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT06",
+          "id": "PT06.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-3026",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC06",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC06",
+          "id": "PIC06.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC06",
+          "id": "PIC06.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-1587",
+      "type": "controller",
+      "width": 70.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1071",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1071",
+          "medium": "process",
+          "source_port_id": "EQ1071.in",
+          "target_port_id": "EQ1071.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1071",
+          "id": "EQ1071.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1071",
+          "id": "EQ1071.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-5333",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1072",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1072",
+          "medium": "process",
+          "source_port_id": "EQ1072.in",
+          "target_port_id": "EQ1072.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1072",
+          "id": "EQ1072.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1072",
+          "id": "EQ1072.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-2495",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1073",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1073",
+          "medium": "process",
+          "source_port_id": "EQ1073.in",
+          "target_port_id": "EQ1073.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1073",
+          "id": "EQ1073.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1073",
+          "id": "EQ1073.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-3033",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1074",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1074",
+          "medium": "process",
+          "source_port_id": "EQ1074.in",
+          "target_port_id": "EQ1074.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1074",
+          "id": "EQ1074.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1074",
+          "id": "EQ1074.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1074",
+          "id": "EQ1074.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-9692",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1075",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1075",
+          "medium": "process",
+          "source_port_id": "EQ1075.in",
+          "target_port_id": "EQ1075.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1075",
+          "id": "EQ1075.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1075",
+          "id": "EQ1075.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-3766",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 62.0,
+      "id": "EQ1076",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1076",
+          "medium": "process",
+          "source_port_id": "EQ1076.in",
+          "target_port_id": "EQ1076.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1076",
+          "id": "EQ1076.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1076",
+          "id": "EQ1076.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "parallel-train transfer pump",
+      "tag": "PU-9438",
+      "type": "pump",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 46.0,
+      "id": "EQ1077",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1077",
+          "medium": "process",
+          "source_port_id": "EQ1077.in",
+          "target_port_id": "EQ1077.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1077",
+          "id": "EQ1077.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1077",
+          "id": "EQ1077.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "isolation valve",
+      "tag": "VA-7989",
+      "type": "valve",
+      "width": 66.0
+    },
+    {
+      "attributes": {},
+      "height": 54.0,
+      "id": "EQ1078",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1078",
+          "medium": "process",
+          "source_port_id": "EQ1078.in",
+          "target_port_id": "EQ1078.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1078",
+          "id": "EQ1078.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1078",
+          "id": "EQ1078.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "EQ1078",
+          "id": "EQ1078.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "instrumented control valve",
+      "tag": "CO-2735",
+      "type": "control_valve",
+      "width": 84.0
+    },
+    {
+      "attributes": {},
+      "height": 82.0,
+      "id": "EQ1079",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1079",
+          "medium": "process",
+          "source_port_id": "EQ1079.in",
+          "target_port_id": "EQ1079.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1079",
+          "id": "EQ1079.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1079",
+          "id": "EQ1079.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process vessel",
+      "tag": "VE-1079",
+      "type": "vessel",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 70.0,
+      "id": "EQ1080",
+      "internal_transitions": [
+        {
+          "circuit_id": "process",
+          "id": "TR1080",
+          "medium": "process",
+          "source_port_id": "EQ1080.in",
+          "target_port_id": "EQ1080.out"
+        }
+      ],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1080",
+          "id": "EQ1080.in",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": "process",
+          "component_id": "EQ1080",
+          "id": "EQ1080.out",
+          "medium": "process",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "process heat exchanger",
+      "tag": "EX-2175",
+      "type": "exchanger",
+      "width": 116.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PT07",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PT07",
+          "id": "PT07.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PT07",
+          "id": "PT07.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-6156",
+      "type": "pressure_transmitter",
+      "width": 60.0
+    },
+    {
+      "attributes": {},
+      "height": 44.0,
+      "id": "PIC07",
+      "internal_transitions": [],
+      "orientation": 0,
+      "ports": [
+        {
+          "circuit_id": null,
+          "component_id": "PIC07",
+          "id": "PIC07.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "circuit_id": null,
+          "component_id": "PIC07",
+          "id": "PIC07.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "offset": 0.0,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-4135",
+      "type": "controller",
+      "width": 70.0
+    }
+  ],
+  "connections": [
+    {
+      "design_direction": true,
+      "id": "P00IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET0.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1001.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1001.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1002.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1002.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1003.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1003.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1004.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1004.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1005.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1005.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1006.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1006.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1007.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1007.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1008.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1008.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1009.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1009.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1010.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P00OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1010.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET0.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET1.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1011.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1011.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1012.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1012.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1013.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1013.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1014.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1014.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1015.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1015.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1016.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1016.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1017.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1017.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1018.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1018.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1019.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1019.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1020.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P01OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1020.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET1.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET2.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1021.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1021.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1022.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1022.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1023.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1023.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1024.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1024.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1025.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1025.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1026.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1026.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1027.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1027.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1028.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1028.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1029.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1029.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1030.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P02OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1030.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET2.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET3.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1031.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1031.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1032.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1032.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1033.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1033.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1034.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1034.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1035.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1035.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1036.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1036.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1037.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1037.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1038.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1038.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1039.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1039.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1040.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P03OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1040.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET3.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET4.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1041.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1041.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1042.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1042.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1043.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1043.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1044.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1044.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1045.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1045.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1046.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1046.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1047.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1047.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1048.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1048.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1049.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1049.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1050.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P04OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1050.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET4.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET5.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1051.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1051.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1052.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1052.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1053.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1053.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1054.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1054.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1055.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1055.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1056.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1056.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1057.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1057.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1058.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1058.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1059.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1059.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1060.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P05OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1060.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET5.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET6.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1061.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1061.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1062.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1062.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1063.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1063.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1064.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1064.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1065.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1065.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1066.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1066.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1067.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1067.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1068.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1068.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1069.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1069.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1070.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P06OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1070.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET6.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07IN",
+      "kind": "process_pipe",
+      "service": "independent train feed",
+      "source": {
+        "id": "INLET7.process",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1071.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L00",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1071.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1072.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L01",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1072.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1073.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L02",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1073.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1074.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L03",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1074.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1075.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L04",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1075.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1076.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L05",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1076.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1077.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L06",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1077.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1078.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L07",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1078.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1079.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07L08",
+      "kind": "process_pipe",
+      "service": "process train",
+      "source": {
+        "id": "EQ1079.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1080.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "P07OUT",
+      "kind": "process_pipe",
+      "service": "independent train product",
+      "source": {
+        "id": "EQ1080.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUTLET7.process",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M00",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1001.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT00.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S00A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT00.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC00.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S00B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC00.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1010.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M01",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1015.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT01.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S01A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT01.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC01.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S01B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC01.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1019.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M02",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1024.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT02.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S02A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT02.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC02.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S02B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC02.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1028.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M03",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1033.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT03.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S03A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT03.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC03.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S03B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC03.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1037.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M04",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1042.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT04.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S04A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT04.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC04.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S04B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC04.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1046.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M05",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1056.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT05.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S05A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT05.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC05.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S05B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC05.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1060.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M06",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1065.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT06.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S06A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT06.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC06.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S06B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC06.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1069.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M07",
+      "kind": "measurement_link",
+      "service": "measurement association",
+      "source": {
+        "id": "EQ1074.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT07.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S07A",
+      "kind": "control_signal",
+      "service": "measurement signal",
+      "source": {
+        "id": "PT07.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC07.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S07B",
+      "kind": "control_signal",
+      "service": "control signal",
+      "source": {
+        "id": "PIC07.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "EQ1078.signal",
+        "kind": "port"
+      }
+    }
+  ],
+  "id": "industrial-scale-33530",
+  "junctions": [],
+  "layout_key": "base",
+  "legend_version": "pidfactory-legend-1.0",
+  "metadata": {
+    "architecture": "independent_trains",
+    "crossing_ids": [],
+    "equipment_per_train": 10,
+    "feed_groups": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "grammar_profile": "industrial_scale_v1",
+    "instrumentation_chains": [
+      {
+        "control_valve_id": "EQ1010",
+        "controller_id": "PIC00",
+        "train_index": 0,
+        "transmitter_id": "PT00",
+        "vessel_id": "EQ1001"
+      },
+      {
+        "control_valve_id": "EQ1019",
+        "controller_id": "PIC01",
+        "train_index": 1,
+        "transmitter_id": "PT01",
+        "vessel_id": "EQ1015"
+      },
+      {
+        "control_valve_id": "EQ1028",
+        "controller_id": "PIC02",
+        "train_index": 2,
+        "transmitter_id": "PT02",
+        "vessel_id": "EQ1024"
+      },
+      {
+        "control_valve_id": "EQ1037",
+        "controller_id": "PIC03",
+        "train_index": 3,
+        "transmitter_id": "PT03",
+        "vessel_id": "EQ1033"
+      },
+      {
+        "control_valve_id": "EQ1046",
+        "controller_id": "PIC04",
+        "train_index": 4,
+        "transmitter_id": "PT04",
+        "vessel_id": "EQ1042"
+      },
+      {
+        "control_valve_id": "EQ1060",
+        "controller_id": "PIC05",
+        "train_index": 5,
+        "transmitter_id": "PT05",
+        "vessel_id": "EQ1056"
+      },
+      {
+        "control_valve_id": "EQ1069",
+        "controller_id": "PIC06",
+        "train_index": 6,
+        "transmitter_id": "PT06",
+        "vessel_id": "EQ1065"
+      },
+      {
+        "control_valve_id": "EQ1078",
+        "controller_id": "PIC07",
+        "train_index": 7,
+        "transmitter_id": "PT07",
+        "vessel_id": "EQ1074"
+      }
+    ],
+    "layout_engine": "procedural_train_header_v1",
+    "layout_hints": {
+      "EQ1001": [
+        560.0,
+        320.0
+      ],
+      "EQ1002": [
+        735.0,
+        320.0
+      ],
+      "EQ1003": [
+        910.0,
+        320.0
+      ],
+      "EQ1004": [
+        1085.0,
+        320.0
+      ],
+      "EQ1005": [
+        1260.0,
+        320.0
+      ],
+      "EQ1006": [
+        1435.0,
+        320.0
+      ],
+      "EQ1007": [
+        1610.0,
+        320.0
+      ],
+      "EQ1008": [
+        1785.0,
+        320.0
+      ],
+      "EQ1009": [
+        1960.0,
+        320.0
+      ],
+      "EQ1010": [
+        2135.0,
+        320.0
+      ],
+      "EQ1011": [
+        560.0,
+        550.0
+      ],
+      "EQ1012": [
+        735.0,
+        550.0
+      ],
+      "EQ1013": [
+        910.0,
+        550.0
+      ],
+      "EQ1014": [
+        1085.0,
+        550.0
+      ],
+      "EQ1015": [
+        1260.0,
+        550.0
+      ],
+      "EQ1016": [
+        1435.0,
+        550.0
+      ],
+      "EQ1017": [
+        1610.0,
+        550.0
+      ],
+      "EQ1018": [
+        1785.0,
+        550.0
+      ],
+      "EQ1019": [
+        1960.0,
+        550.0
+      ],
+      "EQ1020": [
+        2135.0,
+        550.0
+      ],
+      "EQ1021": [
+        560.0,
+        780.0
+      ],
+      "EQ1022": [
+        735.0,
+        780.0
+      ],
+      "EQ1023": [
+        910.0,
+        780.0
+      ],
+      "EQ1024": [
+        1085.0,
+        780.0
+      ],
+      "EQ1025": [
+        1260.0,
+        780.0
+      ],
+      "EQ1026": [
+        1435.0,
+        780.0
+      ],
+      "EQ1027": [
+        1610.0,
+        780.0
+      ],
+      "EQ1028": [
+        1785.0,
+        780.0
+      ],
+      "EQ1029": [
+        1960.0,
+        780.0
+      ],
+      "EQ1030": [
+        2135.0,
+        780.0
+      ],
+      "EQ1031": [
+        560.0,
+        1010.0
+      ],
+      "EQ1032": [
+        735.0,
+        1010.0
+      ],
+      "EQ1033": [
+        910.0,
+        1010.0
+      ],
+      "EQ1034": [
+        1085.0,
+        1010.0
+      ],
+      "EQ1035": [
+        1260.0,
+        1010.0
+      ],
+      "EQ1036": [
+        1435.0,
+        1010.0
+      ],
+      "EQ1037": [
+        1610.0,
+        1010.0
+      ],
+      "EQ1038": [
+        1785.0,
+        1010.0
+      ],
+      "EQ1039": [
+        1960.0,
+        1010.0
+      ],
+      "EQ1040": [
+        2135.0,
+        1010.0
+      ],
+      "EQ1041": [
+        560.0,
+        1240.0
+      ],
+      "EQ1042": [
+        735.0,
+        1240.0
+      ],
+      "EQ1043": [
+        910.0,
+        1240.0
+      ],
+      "EQ1044": [
+        1085.0,
+        1240.0
+      ],
+      "EQ1045": [
+        1260.0,
+        1240.0
+      ],
+      "EQ1046": [
+        1435.0,
+        1240.0
+      ],
+      "EQ1047": [
+        1610.0,
+        1240.0
+      ],
+      "EQ1048": [
+        1785.0,
+        1240.0
+      ],
+      "EQ1049": [
+        1960.0,
+        1240.0
+      ],
+      "EQ1050": [
+        2135.0,
+        1240.0
+      ],
+      "EQ1051": [
+        560.0,
+        1470.0
+      ],
+      "EQ1052": [
+        735.0,
+        1470.0
+      ],
+      "EQ1053": [
+        910.0,
+        1470.0
+      ],
+      "EQ1054": [
+        1085.0,
+        1470.0
+      ],
+      "EQ1055": [
+        1260.0,
+        1470.0
+      ],
+      "EQ1056": [
+        1435.0,
+        1470.0
+      ],
+      "EQ1057": [
+        1610.0,
+        1470.0
+      ],
+      "EQ1058": [
+        1785.0,
+        1470.0
+      ],
+      "EQ1059": [
+        1960.0,
+        1470.0
+      ],
+      "EQ1060": [
+        2135.0,
+        1470.0
+      ],
+      "EQ1061": [
+        560.0,
+        1700.0
+      ],
+      "EQ1062": [
+        735.0,
+        1700.0
+      ],
+      "EQ1063": [
+        910.0,
+        1700.0
+      ],
+      "EQ1064": [
+        1085.0,
+        1700.0
+      ],
+      "EQ1065": [
+        1260.0,
+        1700.0
+      ],
+      "EQ1066": [
+        1435.0,
+        1700.0
+      ],
+      "EQ1067": [
+        1610.0,
+        1700.0
+      ],
+      "EQ1068": [
+        1785.0,
+        1700.0
+      ],
+      "EQ1069": [
+        1960.0,
+        1700.0
+      ],
+      "EQ1070": [
+        2135.0,
+        1700.0
+      ],
+      "EQ1071": [
+        560.0,
+        1930.0
+      ],
+      "EQ1072": [
+        735.0,
+        1930.0
+      ],
+      "EQ1073": [
+        910.0,
+        1930.0
+      ],
+      "EQ1074": [
+        1085.0,
+        1930.0
+      ],
+      "EQ1075": [
+        1260.0,
+        1930.0
+      ],
+      "EQ1076": [
+        1435.0,
+        1930.0
+      ],
+      "EQ1077": [
+        1610.0,
+        1930.0
+      ],
+      "EQ1078": [
+        1785.0,
+        1930.0
+      ],
+      "EQ1079": [
+        1960.0,
+        1930.0
+      ],
+      "EQ1080": [
+        2135.0,
+        1930.0
+      ],
+      "INLET0": [
+        130.0,
+        320.0
+      ],
+      "INLET1": [
+        130.0,
+        550.0
+      ],
+      "INLET2": [
+        130.0,
+        780.0
+      ],
+      "INLET3": [
+        130.0,
+        1010.0
+      ],
+      "INLET4": [
+        130.0,
+        1240.0
+      ],
+      "INLET5": [
+        130.0,
+        1470.0
+      ],
+      "INLET6": [
+        130.0,
+        1700.0
+      ],
+      "INLET7": [
+        130.0,
+        1930.0
+      ],
+      "OUTLET0": [
+        2610.0,
+        320.0
+      ],
+      "OUTLET1": [
+        2610.0,
+        550.0
+      ],
+      "OUTLET2": [
+        2610.0,
+        780.0
+      ],
+      "OUTLET3": [
+        2610.0,
+        1010.0
+      ],
+      "OUTLET4": [
+        2610.0,
+        1240.0
+      ],
+      "OUTLET5": [
+        2610.0,
+        1470.0
+      ],
+      "OUTLET6": [
+        2610.0,
+        1700.0
+      ],
+      "OUTLET7": [
+        2610.0,
+        1930.0
+      ],
+      "PIC00": [
+        2040.0,
+        210.0
+      ],
+      "PIC01": [
+        1865.0,
+        440.0
+      ],
+      "PIC02": [
+        1690.0,
+        670.0
+      ],
+      "PIC03": [
+        1515.0,
+        900.0
+      ],
+      "PIC04": [
+        1340.0,
+        1130.0
+      ],
+      "PIC05": [
+        2040.0,
+        1360.0
+      ],
+      "PIC06": [
+        1865.0,
+        1590.0
+      ],
+      "PIC07": [
+        1690.0,
+        1820.0
+      ],
+      "PT00": [
+        560.0,
+        210.0
+      ],
+      "PT01": [
+        1260.0,
+        440.0
+      ],
+      "PT02": [
+        1085.0,
+        670.0
+      ],
+      "PT03": [
+        910.0,
+        900.0
+      ],
+      "PT04": [
+        735.0,
+        1130.0
+      ],
+      "PT05": [
+        1435.0,
+        1360.0
+      ],
+      "PT06": [
+        1260.0,
+        1590.0
+      ],
+      "PT07": [
+        1085.0,
+        1820.0
+      ]
+    },
+    "product_groups": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "requested_scale": 112,
+    "route_waypoints": {},
+    "train_count": 8
+  },
+  "pattern_id": "industrial_scale_v1",
+  "profile": "synthetic_schematic_v1",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,29 @@
+{
+  "cuda": null,
+  "device_map": {
+    "": "cpu"
+  },
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 64
+  },
+  "gpu_devices": [],
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "package_sha256": "bdfc8c5162bb0f183d1a1c9d69c54bebdef6fed22f8970c6ffce8e7252c38e43",
+  "precision": "float32",
+  "processor_max_pixels": 1048576,
+  "processor_min_pixels": 50176,
+  "quantization": null,
+  "runtime_device": "cpu",
+  "selection_contract": {
+    "level": null,
+    "limit": 4,
+    "representation": null,
+    "response_format": null,
+    "selected_request_ids_sha256": "33974d24b2620c7fbd1ff115fef6847f830536c80ea593fb921bfcd2e560ea90"
+  },
+  "source_commit": "dcc6bf9",
+  "torch": "2.14.1+cpu",
+  "transformers": "4.57.1"
+}

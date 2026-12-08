@@ -1,0 +1,53 @@
+{
+  "balance_families": false,
+  "count": 12,
+  "debug_overlays": false,
+  "families": [
+    "path",
+    "bypass",
+    "crossing",
+    "instrument",
+    "control"
+  ],
+  "font_size": 14,
+  "grammar_profile": "diagnostic_v3",
+  "image_height": 1000,
+  "image_profile": "benchmark_clean",
+  "image_width": 1600,
+  "max_attempts": 360,
+  "max_components": 40,
+  "output_dir": "runs/research_v4_capability_pilot_20261203",
+  "patterns": [
+    "transfer",
+    "split_merge",
+    "bypass",
+    "measurement_control",
+    "exchanger_bypass",
+    "crossing",
+    "multi_stage",
+    "parallel_equipment",
+    "serial_chain"
+  ],
+  "rewrite_operators": [
+    "insert_inline_isolation_valve",
+    "insert_measurement_association",
+    "insert_inline_control_valve",
+    "attach_control_loop",
+    "insert_valve_bypass",
+    "insert_equipment_stage"
+  ],
+  "rewrite_steps_max": 3,
+  "rewrite_steps_min": 0,
+  "schema_version": "1.0",
+  "seed": 20261203,
+  "svg_height": 750,
+  "svg_width": 1200,
+  "target_capabilities": [
+    "crossing_junction_discrimination",
+    "multi_hop_connectivity",
+    "constrained_reachability",
+    "instrument_control_tracing"
+  ],
+  "target_path_lengths": [],
+  "target_programs": []
+}

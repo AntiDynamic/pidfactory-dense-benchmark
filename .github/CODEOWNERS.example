@@ -1,0 +1,6 @@
+# Rename to .github/CODEOWNERS only after replacing OWNER with a real GitHub username or team.
+# GitHub does not enforce review automatically unless CODEOWNERS review is required in repo rules.
+* @OWNER
+/.github/workflows/ @OWNER
+/AGENTS.md @OWNER
+/docs/SECURITY.md @OWNER

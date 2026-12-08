@@ -1,0 +1,16 @@
+{
+  "profile": "industrial_dense_v3 + industrial_cad",
+  "attempt_index": 0,
+  "seeds": [620, 621, 622, 623, 624],
+  "accepted": [620],
+  "rejected": {
+    "621": "visual_quality:false_junction",
+    "622": "visual_quality:false_junction",
+    "623": "visual_quality:false_junction",
+    "624": "visual_quality:unrelated_edge_contact"
+  },
+  "acceptance_count": 1,
+  "attempt_count": 5,
+  "acceptance_fraction": 0.2,
+  "interpretation": "Exploratory fixed seed probe only; not a general generation-yield estimate. Seed 620 artifacts are archived under ../industrial_cad_seed620/."
+}

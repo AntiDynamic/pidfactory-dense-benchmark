@@ -1,0 +1,22 @@
+[
+  {
+    "opaque_request_id": "item-0a021fe58b7decb29eb5",
+    "label": "False negative",
+    "question": "Is there a directed process-piping route from IN-1326 to OUT-2226?",
+    "reference_answer": true,
+    "model_answer": false,
+    "raw_response": "{\n  \"answer\": false,\n  \"confidence\": 1\n}",
+    "image": "phi_false_negative.png",
+    "observation": "Visible route directions appear to contradict the response; this is an author visual inspection, not an independent reconstruction."
+  },
+  {
+    "opaque_request_id": "item-83c2a3f26299b6702332",
+    "label": "False positive",
+    "question": "Is there a directed process-piping route from IN-1124 to OUT-2024?",
+    "reference_answer": false,
+    "model_answer": true,
+    "raw_response": "{\n  \"answer\": true,\n  \"confidence\": 1\n}",
+    "image": "phi_false_positive.png",
+    "observation": "Visible route directions appear to contradict the response; this is an author visual inspection, not an independent reconstruction."
+  }
+]

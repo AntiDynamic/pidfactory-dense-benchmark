@@ -1,0 +1,205 @@
+{
+  "seed": 225,
+  "question": "A grey mask hides part of this synthetic diagram. Treat the hidden connection as unknown, not as absent. Based only on the visible evidence, can you establish whether a directed process-piping route exists from IN1225 to OUT2125? Answer Yes, No, or CANNOT DETERMINE. Use CANNOT DETERMINE only when valid completions of the hidden connection support both answers.",
+  "cases": [
+    {
+      "case_id": "critical_hidden",
+      "review_package": "review-dbadac8262d3.zip",
+      "masked_image": "critical_hidden.png",
+      "prompt": "A grey mask hides part of this synthetic diagram. Treat the hidden connection as unknown, not as absent. Based only on the visible evidence, can you establish whether a directed process-piping route exists from IN1225 to OUT2125? Answer Yes, No, or CANNOT DETERMINE. Use CANNOT DETERMINE only when valid completions of the hidden connection support both answers.",
+      "assessment": {
+        "status": "underdetermined",
+        "observed": {
+          "A": true,
+          "C": false
+        },
+        "hidden_variables": [
+          "B"
+        ],
+        "completion_count": 2,
+        "completions": [
+          {
+            "assignment": {
+              "A": true,
+              "B": false,
+              "C": false
+            },
+            "answer": false
+          },
+          {
+            "assignment": {
+              "A": true,
+              "B": true,
+              "C": false
+            },
+            "answer": true
+          }
+        ],
+        "answer": null,
+        "witness_answers": [
+          {
+            "assignment": {
+              "A": true,
+              "B": false,
+              "C": false
+            },
+            "answer": false
+          },
+          {
+            "assignment": {
+              "A": true,
+              "B": true,
+              "C": false
+            },
+            "answer": true
+          }
+        ],
+        "proof_method": "exhaustive_intervention_state_enumeration"
+      },
+      "edge_id_masked": "L003",
+      "pixel_mask": {
+        "left": 828,
+        "top": 384,
+        "right": 948,
+        "bottom": 410
+      },
+      "hidden_state_png_sha256": [
+        "0f73f7e8612680877479fc19b615f3fab5199f96005dc66fa41dce2916316936",
+        "af7a445155041dcb681c55b4af4570c2f45a5528856ad50406ef024c63c00740"
+      ],
+      "masked_completion_png_sha256": [
+        "64df2b29e17c80817418e9bb162cf70e2598f1274aaad4285ab955f9b7383464",
+        "64df2b29e17c80817418e9bb162cf70e2598f1274aaad4285ab955f9b7383464"
+      ],
+      "visible_pixels_equal_outside_mask": true,
+      "review_package_members": [
+        "image.png",
+        "question.txt",
+        "response.txt"
+      ]
+    },
+    {
+      "case_id": "irrelevant_shared_off",
+      "review_package": "review-cfc3e7d308c9.zip",
+      "masked_image": "irrelevant_shared_off.png",
+      "prompt": "A grey mask hides part of this synthetic diagram. Treat the hidden connection as unknown, not as absent. Based only on the visible evidence, can you establish whether a directed process-piping route exists from IN1225 to OUT2125? Answer Yes, No, or CANNOT DETERMINE. Use CANNOT DETERMINE only when valid completions of the hidden connection support both answers.",
+      "assessment": {
+        "status": "determinate",
+        "observed": {
+          "A": false,
+          "C": false
+        },
+        "hidden_variables": [
+          "B"
+        ],
+        "completion_count": 2,
+        "completions": [
+          {
+            "assignment": {
+              "A": false,
+              "B": false,
+              "C": false
+            },
+            "answer": false
+          },
+          {
+            "assignment": {
+              "A": false,
+              "B": true,
+              "C": false
+            },
+            "answer": false
+          }
+        ],
+        "answer": false,
+        "witness_answers": null,
+        "proof_method": "exhaustive_intervention_state_enumeration"
+      },
+      "edge_id_masked": "L003",
+      "pixel_mask": {
+        "left": 828,
+        "top": 384,
+        "right": 948,
+        "bottom": 410
+      },
+      "hidden_state_png_sha256": [
+        "f7242cb57f016325971852e508514d2f4c0d670e57166640888726041d502100",
+        "53e2bf65b89cc176d692be9207c59fcef3f355fbf31e4e6e335432b068e5beaa"
+      ],
+      "masked_completion_png_sha256": [
+        "c5720779dbc4ae6a71a62a08d44bda0b31cf4e0b071a4fd13bde10bcd4cacd61",
+        "c5720779dbc4ae6a71a62a08d44bda0b31cf4e0b071a4fd13bde10bcd4cacd61"
+      ],
+      "visible_pixels_equal_outside_mask": true,
+      "review_package_members": [
+        "image.png",
+        "question.txt",
+        "response.txt"
+      ]
+    },
+    {
+      "case_id": "irrelevant_alternative_on",
+      "review_package": "review-2c42194d13e6.zip",
+      "masked_image": "irrelevant_alternative_on.png",
+      "prompt": "A grey mask hides part of this synthetic diagram. Treat the hidden connection as unknown, not as absent. Based only on the visible evidence, can you establish whether a directed process-piping route exists from IN1225 to OUT2125? Answer Yes, No, or CANNOT DETERMINE. Use CANNOT DETERMINE only when valid completions of the hidden connection support both answers.",
+      "assessment": {
+        "status": "determinate",
+        "observed": {
+          "A": true,
+          "C": true
+        },
+        "hidden_variables": [
+          "B"
+        ],
+        "completion_count": 2,
+        "completions": [
+          {
+            "assignment": {
+              "A": true,
+              "B": false,
+              "C": true
+            },
+            "answer": true
+          },
+          {
+            "assignment": {
+              "A": true,
+              "B": true,
+              "C": true
+            },
+            "answer": true
+          }
+        ],
+        "answer": true,
+        "witness_answers": null,
+        "proof_method": "exhaustive_intervention_state_enumeration"
+      },
+      "edge_id_masked": "L003",
+      "pixel_mask": {
+        "left": 828,
+        "top": 384,
+        "right": 948,
+        "bottom": 410
+      },
+      "hidden_state_png_sha256": [
+        "a73d3c98fbe0798703505a796bcad057bfb248f242565793130275c28732f4e4",
+        "f3cd98cd7c6269dd8e73f38b20e2eede063c86ac47eeba7dbbda0660262de567"
+      ],
+      "masked_completion_png_sha256": [
+        "14d3bcc78392034ffe18024dc0c04db7b30f51db7a40ddcf2f01a18a402cf9db",
+        "14d3bcc78392034ffe18024dc0c04db7b30f51db7a40ddcf2f01a18a402cf9db"
+      ],
+      "visible_pixels_equal_outside_mask": true,
+      "review_package_members": [
+        "image.png",
+        "question.txt",
+        "response.txt"
+      ]
+    }
+  ],
+  "limitations": [
+    "Completion space is limited to the declared binary direction intervention family.",
+    "Pixel equality is certified only outside the explicit edge mask for these cases.",
+    "No reviewer responses or model predictions have been collected."
+  ]
+}

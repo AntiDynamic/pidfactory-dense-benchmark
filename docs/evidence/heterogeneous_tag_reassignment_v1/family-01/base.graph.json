@@ -1,0 +1,597 @@
+{
+  "assumptions": [
+    "Two directed process alternatives contain separate measured vessels and control valves.",
+    "Measurement links are green dotted signal associations, not process pipes.",
+    "Blue dashed control signals connect transmitters through controllers to control valves.",
+    "Each process branch has a separate depicted measurement and control chain.",
+    "This is a symbolic diagram relationship, not a claim about controller behavior or plant operation."
+  ],
+  "components": [
+    {
+      "attributes": {},
+      "id": "IN2100",
+      "ports": [
+        {
+          "component_id": "IN2100",
+          "id": "IN2100.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "IN-2100",
+      "type": "inlet"
+    },
+    {
+      "attributes": {},
+      "id": "V2102",
+      "ports": [
+        {
+          "component_id": "V2102",
+          "id": "V2102.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "V2102",
+          "id": "V2102.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "V2102",
+          "id": "V2102.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "buffer vessel",
+      "tag": "V-2102",
+      "type": "vessel"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "CV2103",
+      "ports": [
+        {
+          "component_id": "CV2103",
+          "id": "CV2103.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "CV2103",
+          "id": "CV2103.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "CV2103",
+          "id": "CV2103.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "control valve",
+      "tag": "CV-2103",
+      "type": "control_valve"
+    },
+    {
+      "attributes": {},
+      "id": "V2104",
+      "ports": [
+        {
+          "component_id": "V2104",
+          "id": "V2104.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "V2104",
+          "id": "V2104.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "V2104",
+          "id": "V2104.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "top"
+        }
+      ],
+      "role": "buffer vessel",
+      "tag": "V-2104",
+      "type": "vessel"
+    },
+    {
+      "attributes": {
+        "current_state": "unknown"
+      },
+      "id": "CV2105",
+      "ports": [
+        {
+          "component_id": "CV2105",
+          "id": "CV2105.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "CV2105",
+          "id": "CV2105.out",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        },
+        {
+          "component_id": "CV2105",
+          "id": "CV2105.signal",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "top"
+        }
+      ],
+      "role": "control valve",
+      "tag": "CV-2105",
+      "type": "control_valve"
+    },
+    {
+      "attributes": {
+        "state": "unknown"
+      },
+      "id": "P2110",
+      "ports": [
+        {
+          "component_id": "P2110",
+          "id": "P2110.suction",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        },
+        {
+          "component_id": "P2110",
+          "id": "P2110.discharge",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_out",
+          "side": "right"
+        }
+      ],
+      "role": "transfer pump",
+      "tag": "P-2110",
+      "type": "pump"
+    },
+    {
+      "attributes": {},
+      "id": "OUT2109",
+      "ports": [
+        {
+          "component_id": "OUT2109",
+          "id": "OUT2109.in",
+          "medium": "process",
+          "occupancy": 1,
+          "role": "process_in",
+          "side": "left"
+        }
+      ],
+      "role": "drawing boundary",
+      "tag": "OUT-2109",
+      "type": "outlet"
+    },
+    {
+      "attributes": {},
+      "id": "PT2111",
+      "ports": [
+        {
+          "component_id": "PT2111",
+          "id": "PT2111.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "component_id": "PT2111",
+          "id": "PT2111.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-2111",
+      "type": "pressure_transmitter"
+    },
+    {
+      "attributes": {},
+      "id": "PT2112",
+      "ports": [
+        {
+          "component_id": "PT2112",
+          "id": "PT2112.meas",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "measurement",
+          "side": "bottom"
+        },
+        {
+          "component_id": "PT2112",
+          "id": "PT2112.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "pressure transmitter",
+      "tag": "PT-2112",
+      "type": "pressure_transmitter"
+    },
+    {
+      "attributes": {},
+      "id": "PIC2113",
+      "ports": [
+        {
+          "component_id": "PIC2113",
+          "id": "PIC2113.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "component_id": "PIC2113",
+          "id": "PIC2113.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-2113",
+      "type": "controller"
+    },
+    {
+      "attributes": {},
+      "id": "PIC2114",
+      "ports": [
+        {
+          "component_id": "PIC2114",
+          "id": "PIC2114.in",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_in",
+          "side": "left"
+        },
+        {
+          "component_id": "PIC2114",
+          "id": "PIC2114.out",
+          "medium": "signal",
+          "occupancy": 1,
+          "role": "signal_out",
+          "side": "right"
+        }
+      ],
+      "role": "indicating controller",
+      "tag": "PIC-2114",
+      "type": "controller"
+    }
+  ],
+  "connections": [
+    {
+      "design_direction": true,
+      "id": "L001",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "IN2100.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "J2101",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L002",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "J2101",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "V2102.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L003",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "V2102.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2103.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L004",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "CV2103.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "J2108",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L005",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "J2101",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "V2104.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L006",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "V2104.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2105.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L007",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "CV2105.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "J2108",
+        "kind": "junction"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L008",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "J2108",
+        "kind": "junction"
+      },
+      "target": {
+        "id": "P2110.suction",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "L009",
+      "kind": "process_pipe",
+      "service": "process",
+      "source": {
+        "id": "P2110.discharge",
+        "kind": "port"
+      },
+      "target": {
+        "id": "OUT2109.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M001",
+      "kind": "measurement_link",
+      "service": "measurement",
+      "source": {
+        "id": "V2102.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT2111.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": false,
+      "id": "M002",
+      "kind": "measurement_link",
+      "service": "measurement",
+      "source": {
+        "id": "V2104.meas",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PT2112.meas",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S001",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PT2111.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC2113.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S002",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PIC2114.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2105.signal",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S003",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PT2112.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "PIC2114.in",
+        "kind": "port"
+      }
+    },
+    {
+      "design_direction": true,
+      "id": "S004",
+      "kind": "control_signal",
+      "service": "control",
+      "source": {
+        "id": "PIC2113.out",
+        "kind": "port"
+      },
+      "target": {
+        "id": "CV2103.signal",
+        "kind": "port"
+      }
+    }
+  ],
+  "id": "competing_instrumentation-2100",
+  "junctions": [
+    {
+      "id": "J2101",
+      "kind": "tee",
+      "medium": "process",
+      "tag": "J-2101"
+    },
+    {
+      "id": "J2108",
+      "kind": "merge",
+      "medium": "process",
+      "tag": "J-2108"
+    }
+  ],
+  "layout_key": "base",
+  "legend_version": "pidfactory-legend-1.0",
+  "metadata": {
+    "crossing_ids": [],
+    "layout_hints": {
+      "CV2103": [
+        770,
+        285
+      ],
+      "CV2105": [
+        770,
+        575
+      ],
+      "IN2100": [
+        90,
+        430
+      ],
+      "J2101": [
+        320,
+        430
+      ],
+      "J2108": [
+        1030,
+        430
+      ],
+      "OUT2109": [
+        1470,
+        430
+      ],
+      "P2110": [
+        1220,
+        430
+      ],
+      "PIC2113": [
+        770,
+        125
+      ],
+      "PIC2114": [
+        770,
+        735
+      ],
+      "PT2111": [
+        500,
+        125
+      ],
+      "PT2112": [
+        500,
+        735
+      ],
+      "V2102": [
+        500,
+        285
+      ],
+      "V2104": [
+        500,
+        575
+      ]
+    },
+    "route_waypoints": {}
+  },
+  "pattern_id": "competing_instrumentation",
+  "profile": "synthetic_schematic_v1"
+}

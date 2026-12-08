@@ -1,0 +1,23 @@
+schema_version: "1.0"
+seed: 31012
+count: 2
+max_attempts: 80
+grammar_profile: diagnostic_v3
+patterns:
+  - nested_network
+families:
+  - branch
+image_width: 2600
+image_height: 1450
+svg_width: 2700
+svg_height: 1500
+font_size: 16
+rewrite_steps_min: 0
+rewrite_steps_max: 0
+max_components: 16
+rewrite_operators:
+  - insert_inline_isolation_valve
+target_capabilities:
+  - compositional_logic
+target_programs:
+  - reachable_requiring_avoiding

@@ -1,0 +1,18 @@
+schema_version: "1.0"
+seed: 620
+count: 3
+max_attempts: 36
+grammar_profile: industrial_dense_v2
+patterns:
+  - industrial_dense_v2
+families:
+  - instrument
+rewrite_steps_min: 0
+rewrite_steps_max: 0
+max_components: 40
+svg_width: 2600
+svg_height: 1400
+image_width: 2600
+image_height: 1400
+font_size: 14
+image_profile: benchmark_clean

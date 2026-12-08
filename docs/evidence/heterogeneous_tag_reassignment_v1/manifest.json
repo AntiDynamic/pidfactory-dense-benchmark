@@ -1,0 +1,111 @@
+{
+  "answer_changing_families": 3,
+  "answer_preserving_families": 0,
+  "families": [
+    {
+      "answer_changed": true,
+      "changed_pixels": 206,
+      "family_id": "tag-swap-01",
+      "independent_instrument_pixel_reconstruction": "not_supported",
+      "process_svg_reconstruction_supported": true,
+      "question_identical": true,
+      "reassigned_component_ids": [
+        "CV2103",
+        "CV2105"
+      ],
+      "route_topology_identical": true,
+      "seed": 230,
+      "states": [
+        {
+          "artifacts_validated": true,
+          "graph_hash": "42ba158533ada64770d2e926ccc51b08072cee9a4ae39b3464063d026fa3d898",
+          "png_raster_corroboration_supported": true,
+          "process_svg_reconstruction_matches": true,
+          "reference_answer": "CV-2105",
+          "state": "base"
+        },
+        {
+          "artifacts_validated": true,
+          "graph_hash": "ee56c84c49c91e2bb79920826aad81307c92023a1d18293cce89022609c05f1e",
+          "png_raster_corroboration_supported": true,
+          "process_svg_reconstruction_matches": true,
+          "reference_answer": "CV-2103",
+          "state": "swapped"
+        }
+      ],
+      "unexpected_changed_pixels_outside_tag_labels": 0
+    },
+    {
+      "answer_changed": true,
+      "changed_pixels": 206,
+      "family_id": "tag-swap-02",
+      "independent_instrument_pixel_reconstruction": "not_supported",
+      "process_svg_reconstruction_supported": true,
+      "question_identical": true,
+      "reassigned_component_ids": [
+        "CV2203",
+        "CV2205"
+      ],
+      "route_topology_identical": true,
+      "seed": 410,
+      "states": [
+        {
+          "artifacts_validated": true,
+          "graph_hash": "5488bff1ac99ad53266e2a82e34a4af9c96310ed3e7f5cf7eb818a5f91b81d22",
+          "png_raster_corroboration_supported": true,
+          "process_svg_reconstruction_matches": true,
+          "reference_answer": "CV-2203",
+          "state": "base"
+        },
+        {
+          "artifacts_validated": true,
+          "graph_hash": "a0610781127f4af9fcbe5eb69fb0c83de147f7a08688d923a150f564d7aa74e0",
+          "png_raster_corroboration_supported": true,
+          "process_svg_reconstruction_matches": true,
+          "reference_answer": "CV-2205",
+          "state": "swapped"
+        }
+      ],
+      "unexpected_changed_pixels_outside_tag_labels": 0
+    },
+    {
+      "answer_changed": true,
+      "changed_pixels": 206,
+      "family_id": "tag-swap-03",
+      "independent_instrument_pixel_reconstruction": "not_supported",
+      "process_svg_reconstruction_supported": true,
+      "question_identical": true,
+      "reassigned_component_ids": [
+        "CV2303",
+        "CV2305"
+      ],
+      "route_topology_identical": true,
+      "seed": 880,
+      "states": [
+        {
+          "artifacts_validated": true,
+          "graph_hash": "ad47eeb84574118e8bbf1ee6e2631fba68a1268b5e28d29b9dd8087f12b5e3ef",
+          "png_raster_corroboration_supported": true,
+          "process_svg_reconstruction_matches": true,
+          "reference_answer": "CV-2303",
+          "state": "base"
+        },
+        {
+          "artifacts_validated": true,
+          "graph_hash": "cf3a038f24413b40f307987b0525c0d32d333a79503b5b5612480fadeb2733d5",
+          "png_raster_corroboration_supported": true,
+          "process_svg_reconstruction_matches": true,
+          "reference_answer": "CV-2305",
+          "state": "swapped"
+        }
+      ],
+      "unexpected_changed_pixels_outside_tag_labels": 0
+    }
+  ],
+  "family_count": 3,
+  "generator_source_commit": "ea40eb46f6f6ce73fba7a5f82d007f35898090fc",
+  "schema_version": "heterogeneous-tag-reassignment-v1",
+  "states_per_family": 2,
+  "topology_classes": 1,
+  "verification_scope": "Process edges are independently reconstructed from serialized SVG and corroborated against PNG pixels. Current independent parser does not reconstruct measurement/control associations from pixels."
+}

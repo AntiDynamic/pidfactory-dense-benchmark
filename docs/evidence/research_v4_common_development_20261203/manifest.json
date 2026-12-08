@@ -1,0 +1,1104 @@
+{
+  "canonical": {
+    "content_includes_timestamps": false,
+    "render_hash": "2f3c9593911310b2649c90b1e9797081825e150fa742a2040def6c63ed960b2d",
+    "semantic_hash": "70aa17c3cbad1fdf24c7a8cdc6882e779c81ae2dd0ebf09b2ec76fe99be2830f"
+  },
+  "config": {
+    "balance_families": true,
+    "count": 96,
+    "debug_overlays": false,
+    "families": [
+      "count",
+      "tag",
+      "direct",
+      "path",
+      "bypass",
+      "branch",
+      "instrument",
+      "control",
+      "crossing"
+    ],
+    "font_size": 14,
+    "grammar_profile": "diagnostic_v3",
+    "image_height": 1000,
+    "image_profile": "benchmark_clean",
+    "image_width": 1600,
+    "max_attempts": 3000,
+    "max_components": 40,
+    "output_dir": "runs/research_v4_common_candidate_replay_20261203",
+    "patterns": [
+      "transfer",
+      "split_merge",
+      "bypass",
+      "measurement_control",
+      "exchanger_bypass",
+      "crossing",
+      "multi_stage",
+      "parallel_equipment",
+      "serial_chain"
+    ],
+    "rewrite_operators": [
+      "insert_inline_isolation_valve",
+      "insert_measurement_association",
+      "insert_inline_control_valve",
+      "attach_control_loop",
+      "insert_valve_bypass",
+      "insert_equipment_stage"
+    ],
+    "rewrite_steps_max": 3,
+    "rewrite_steps_min": 0,
+    "schema_version": "1.0",
+    "seed": 20261204,
+    "svg_height": 750,
+    "svg_width": 1200,
+    "target_capabilities": [],
+    "target_path_lengths": [],
+    "target_programs": []
+  },
+  "counterfactual_changed_edge_ids": [],
+  "counts": {
+    "accepted": 96,
+    "attempts": 244,
+    "boolean_answer_counts": {
+      "branch": {
+        "false": 1,
+        "true": 2
+      },
+      "bypass": {
+        "false": 5,
+        "true": 6
+      },
+      "crossing": {
+        "false": 5,
+        "true": 6
+      },
+      "direct": {
+        "false": 6,
+        "true": 5
+      },
+      "path": {
+        "false": 1,
+        "true": 2
+      }
+    },
+    "boolean_quota_misses": {
+      "branch": 0,
+      "bypass": 0,
+      "crossing": 0,
+      "direct": 0,
+      "path": 0
+    },
+    "boolean_quota_relaxed": {},
+    "capability_counts": {},
+    "complexity_bands": {
+      "easy": 2,
+      "hard": 28,
+      "moderate": 66
+    },
+    "crossing_reconciliations": {
+      "crossings_removed": 3,
+      "unchanged": 93
+    },
+    "family_counts": {
+      "branch": 11,
+      "bypass": 11,
+      "control": 11,
+      "count": 11,
+      "crossing": 11,
+      "direct": 11,
+      "instrument": 10,
+      "path": 10,
+      "tag": 10
+    },
+    "layout_keys": {
+      "base": 96
+    },
+    "max_attempts": 3000,
+    "pattern_counts": {
+      "bypass": 10,
+      "crossing": 10,
+      "exchanger_bypass": 10,
+      "measurement_control": 20,
+      "multi_stage": 8,
+      "parallel_equipment": 9,
+      "serial_chain": 6,
+      "split_merge": 12,
+      "transfer": 11
+    },
+    "reject_reason_counts": {
+      "family_quota_miss": 130,
+      "layout_infeasible": 17,
+      "near_duplicate": 1
+    },
+    "rejected": 148,
+    "rewrite_operator_counts": {
+      "attach_control_loop": 3,
+      "insert_equipment_stage": 15,
+      "insert_inline_control_valve": 26,
+      "insert_inline_isolation_valve": 12,
+      "insert_measurement_association": 10,
+      "insert_valve_bypass": 8
+    },
+    "rewrite_step_counts": {
+      "0": 33,
+      "1": 26,
+      "2": 19,
+      "3": 18
+    }
+  },
+  "diversity": {
+    "distinct_graphs": 96,
+    "distinct_patterns": 9,
+    "distinct_question_families": 9,
+    "hard_negative_examples": [
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-c9bb42f4ad0b0441",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-5f92b049288e7c93",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-c055d1ce39ac6216",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-fde38dc6cf797775",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-a9dd680803c0b944",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-d3b1f588edf335c7",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-d3ac9cc6f58eec4a",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-3c62bd4596250d90",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-6597d0ba29fdbc89",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-9a3534e7c1e7f5be",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-04e84fdcb49b471b",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "first": "t-dee946be827172ee",
+        "second": "t-9d31d77cd86e6246",
+        "signature": [
+          4,
+          2,
+          6
+        ]
+      }
+    ],
+    "hard_negative_pairs": 398,
+    "layout_class_sizes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "layout_distinct_graph_count": 96,
+    "layout_signature_method": "20px-quantized layout_hints plus layout_key; visual arrangement proxy, not an isomorphism proof or a VLM-difficulty measurement",
+    "method": "invariant WL-4 prefilter + exact NetworkX typed MultiDiGraph isomorphism with parallel-edge attribute multiset matching",
+    "structural_distributions": {
+      "branch_node_count_histogram": {
+        "0": 20,
+        "1": 73,
+        "2": 3
+      },
+      "cycle_node_count_histogram": {
+        "0": 96
+      },
+      "declared_crossing_count_histogram": {
+        "0": 88,
+        "1": 4,
+        "2": 4
+      },
+      "degree_histogram": {
+        "1": 193,
+        "2": 343,
+        "3": 125
+      },
+      "limitation": "Typed graph proxies only; path depth is undefined for cyclic projections and is not calibrated to VLM difficulty.",
+      "longest_path_depth_histogram": {
+        "2": 4,
+        "3": 5,
+        "4": 37,
+        "5": 25,
+        "6": 10,
+        "7": 9,
+        "8": 4,
+        "9": 2
+      }
+    },
+    "tag_distinct_graph_count": 96,
+    "tag_distinct_is_topology_distinct": false,
+    "tag_regularity": {
+      "arithmetic_sequences": [],
+      "limitation": "No arithmetic sequence is evidence that tag numbers cannot encode other nonvisual cues; this is a deterministic screen, not a VLM test.",
+      "numeric_suffix_fraction": 0.944024,
+      "tags_total": 661,
+      "tags_with_numeric_suffix": 624
+    },
+    "topology_and_layout_distinct_count": 96,
+    "topology_class_sizes": [
+      12,
+      10,
+      10,
+      8,
+      5,
+      4,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "topology_classes": [
+      {
+        "member_ids": [
+          "t-b1f6b851ab7a16a2",
+          "t-d235771b1371adb7"
+        ],
+        "representative_id": "t-b1f6b851ab7a16a2",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-dee946be827172ee",
+          "t-12687cd62541edab",
+          "t-dd7666b09b8774b6",
+          "t-69902b96f2c25423",
+          "t-5c401d2fb34ef9f0",
+          "t-83e3cac81582f7c7",
+          "t-0260906b4d3e73fd",
+          "t-2382adf00b230a5d",
+          "t-c0c075bb491f6928",
+          "t-0caa456bf6c37dcd"
+        ],
+        "representative_id": "t-dee946be827172ee",
+        "size": 10
+      },
+      {
+        "member_ids": [
+          "t-1343c7fbdfe4ad62",
+          "t-9d8c90a2da251797",
+          "t-8755d8933a39492f",
+          "t-49f7a31a3cdae4a0"
+        ],
+        "representative_id": "t-1343c7fbdfe4ad62",
+        "size": 4
+      },
+      {
+        "member_ids": [
+          "t-c9bb42f4ad0b0441",
+          "t-c055d1ce39ac6216",
+          "t-a9dd680803c0b944",
+          "t-d3ac9cc6f58eec4a",
+          "t-6597d0ba29fdbc89",
+          "t-04e84fdcb49b471b",
+          "t-685bffa9411869a5",
+          "t-2c6215e1681ecec0",
+          "t-1b8d27418ccbdd9e",
+          "t-fb51a96b726e3066"
+        ],
+        "representative_id": "t-c9bb42f4ad0b0441",
+        "size": 10
+      },
+      {
+        "member_ids": [
+          "t-827de3f9577d739d"
+        ],
+        "representative_id": "t-827de3f9577d739d",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-fed422b6c7558bd2",
+          "t-6ac951cb4393df1a"
+        ],
+        "representative_id": "t-fed422b6c7558bd2",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-9b77b4667a5630f2"
+        ],
+        "representative_id": "t-9b77b4667a5630f2",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-5f92b049288e7c93",
+          "t-fde38dc6cf797775",
+          "t-d3b1f588edf335c7",
+          "t-3c62bd4596250d90",
+          "t-9a3534e7c1e7f5be",
+          "t-9d31d77cd86e6246",
+          "t-d6e6d7ca9224ebc9",
+          "t-aaa8a5aaee289b37",
+          "t-dc99df9c6ea8e4bb",
+          "t-22362e64c5a0213d",
+          "t-2d62ff9179a62e1f",
+          "t-1fc91d00fb1c859d"
+        ],
+        "representative_id": "t-5f92b049288e7c93",
+        "size": 12
+      },
+      {
+        "member_ids": [
+          "t-98db61498ab0eb1f"
+        ],
+        "representative_id": "t-98db61498ab0eb1f",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-b3bceae1e7d7b734"
+        ],
+        "representative_id": "t-b3bceae1e7d7b734",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-52960b21b2172103"
+        ],
+        "representative_id": "t-52960b21b2172103",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-03f8f229cc745bf9"
+        ],
+        "representative_id": "t-03f8f229cc745bf9",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-405571f9513374f9",
+          "t-d9b84f078fe22b06",
+          "t-60f606979c000285",
+          "t-fbb39fa3d8ad8258",
+          "t-7527a7865ffb73e4"
+        ],
+        "representative_id": "t-405571f9513374f9",
+        "size": 5
+      },
+      {
+        "member_ids": [
+          "t-80d7591e73fd3a59"
+        ],
+        "representative_id": "t-80d7591e73fd3a59",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-efc0881fbf34ca0e",
+          "t-fddf5cedc70e44ba"
+        ],
+        "representative_id": "t-efc0881fbf34ca0e",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-4a653a46cfa86919"
+        ],
+        "representative_id": "t-4a653a46cfa86919",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-a56645dec58732ea"
+        ],
+        "representative_id": "t-a56645dec58732ea",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-df705408b1f6ffc2"
+        ],
+        "representative_id": "t-df705408b1f6ffc2",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-16142168098f939e"
+        ],
+        "representative_id": "t-16142168098f939e",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-e5893fb726e903a1",
+          "t-a442a4a16aa37b41"
+        ],
+        "representative_id": "t-e5893fb726e903a1",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-29b5aaed698dc136"
+        ],
+        "representative_id": "t-29b5aaed698dc136",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-5221450bbc26d7f7",
+          "t-1381cd42b606ed8f"
+        ],
+        "representative_id": "t-5221450bbc26d7f7",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-b55463b2d37a49d5"
+        ],
+        "representative_id": "t-b55463b2d37a49d5",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-aaf4264448eb1bce"
+        ],
+        "representative_id": "t-aaf4264448eb1bce",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-b76896153356ebf8"
+        ],
+        "representative_id": "t-b76896153356ebf8",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-1bedc50e82033695"
+        ],
+        "representative_id": "t-1bedc50e82033695",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-cee26fc0054beb83",
+          "t-a39aca56393b1d57",
+          "t-458933fb1c102f44",
+          "t-2c50cadbb271021d",
+          "t-56b532d92b42112d",
+          "t-28e8bf50eafd2f9f",
+          "t-e68ad151af0e501a",
+          "t-a5ee33d6114bc058"
+        ],
+        "representative_id": "t-cee26fc0054beb83",
+        "size": 8
+      },
+      {
+        "member_ids": [
+          "t-64c8a6c6eebff6c4",
+          "t-8711ed431943410d"
+        ],
+        "representative_id": "t-64c8a6c6eebff6c4",
+        "size": 2
+      },
+      {
+        "member_ids": [
+          "t-ab354c3fb2d6904b"
+        ],
+        "representative_id": "t-ab354c3fb2d6904b",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-fd5b1d96c75dae54"
+        ],
+        "representative_id": "t-fd5b1d96c75dae54",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-ed686d48e18e3319"
+        ],
+        "representative_id": "t-ed686d48e18e3319",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-6e5fa0b424dce9d7"
+        ],
+        "representative_id": "t-6e5fa0b424dce9d7",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-29c98d818ee23d65"
+        ],
+        "representative_id": "t-29c98d818ee23d65",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-b7b13a8ca7af7249"
+        ],
+        "representative_id": "t-b7b13a8ca7af7249",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-245f5d03bdf13a06"
+        ],
+        "representative_id": "t-245f5d03bdf13a06",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-37b10512dae6d8eb"
+        ],
+        "representative_id": "t-37b10512dae6d8eb",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-f6c7e4099f47001f"
+        ],
+        "representative_id": "t-f6c7e4099f47001f",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-cdffe1c7509b8377",
+          "t-a90ce24063d70dae",
+          "t-bd4989324df52e64"
+        ],
+        "representative_id": "t-cdffe1c7509b8377",
+        "size": 3
+      },
+      {
+        "member_ids": [
+          "t-e4518fa1196b30dd"
+        ],
+        "representative_id": "t-e4518fa1196b30dd",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-2910734b840ab212"
+        ],
+        "representative_id": "t-2910734b840ab212",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-32c3a770063195bc"
+        ],
+        "representative_id": "t-32c3a770063195bc",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-62c62c63f2afc172"
+        ],
+        "representative_id": "t-62c62c63f2afc172",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-2a858301ae004da4"
+        ],
+        "representative_id": "t-2a858301ae004da4",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-3438894ce813582c"
+        ],
+        "representative_id": "t-3438894ce813582c",
+        "size": 1
+      },
+      {
+        "member_ids": [
+          "t-c060cc113332f47c"
+        ],
+        "representative_id": "t-c060cc113332f47c",
+        "size": 1
+      }
+    ],
+    "topology_distinct_graph_count": 45
+  },
+  "environment": {
+    "cairosvg": "2.9.1",
+    "generator_version": "0.1.0",
+    "networkx": "3.7",
+    "pillow": "13.0.0",
+    "platform": "Linux-7.2.15-4-omarchy-x86_64-with-glibc2.44",
+    "pydantic": "2.14.4",
+    "python": "3.13.15",
+    "pyyaml": "6.0.4",
+    "rich": "14.3.4",
+    "svgwrite": "1.4.3",
+    "typer": "0.29.2"
+  },
+  "family_quota": {
+    "achieved": {
+      "branch": 11,
+      "bypass": 11,
+      "control": 11,
+      "count": 11,
+      "crossing": 11,
+      "direct": 11,
+      "instrument": 10,
+      "path": 10,
+      "tag": 10
+    },
+    "enabled": true,
+    "families_met": 9,
+    "targets": {
+      "branch": 11,
+      "bypass": 11,
+      "control": 11,
+      "count": 11,
+      "crossing": 11,
+      "direct": 11,
+      "instrument": 10,
+      "path": 10,
+      "tag": 10
+    }
+  },
+  "generator_version": "0.1.0",
+  "layout_diagnostics": {
+    "astar_expansions": 276,
+    "astar_fallbacks_count": 1,
+    "candidate_evaluations": 26157,
+    "candidate_rejections": 27,
+    "hard_conflict_edges_count": 0,
+    "label_conflicts_count": 0,
+    "label_retries": 1454,
+    "routing_work_units": 26433,
+    "stale_waypoints_discarded_count": 19
+  },
+  "manifest_sha256": "8a1956f445e113386e26c0c38ffc62112b680e02e4ebe1f5a9d8117fd26b5a33",
+  "pairs": [
+    {
+      "answer_equal": true,
+      "base_answer": "XV-4864",
+      "base_graph_hash": "b364865d0496598c0745dbe5490e01bc5757ca41ac59632b99c820818e1b453f",
+      "base_image_ref": "diagrams/transfer-677.png",
+      "base_png_hash": "77e0ea586cb8cc43f095eac93afc7af7ca7c4dc4d2c0297b8245736fece9339f",
+      "base_svg_hash": "966541a84366aa05bb14dcf4d13d5db9aa6599020562a4cb73de18bb0e403905",
+      "base_task_id": "t-b1f6b851ab7a16a2",
+      "base_view_box": [
+        71.0,
+        72.389,
+        843.556,
+        527.223
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-001",
+      "pair_type": "layout_invariant",
+      "variant_answer": "XV-4864",
+      "variant_graph_hash": "b364865d0496598c0745dbe5490e01bc5757ca41ac59632b99c820818e1b453f",
+      "variant_image_ref": "pairs/transfer-677-mirror.png",
+      "variant_png_hash": "77e0ea586cb8cc43f095eac93afc7af7ca7c4dc4d2c0297b8245736fece9339f",
+      "variant_svg_hash": "e01aae7550fc09e446e2f2a9fc54e3e906cd4edaba37378eebbcab3eb2a5ca0c",
+      "variant_task_id": "t-b1f6b851ab7a16a2-mirror",
+      "variant_view_box": [
+        71.0,
+        162.389,
+        843.556,
+        527.223
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": 1,
+      "base_graph_hash": "90ea3653f8a4c69b64d528f4885a696d83fb3ca8930858be1db82fb9ecd41c8c",
+      "base_image_ref": "diagrams/bypass-6797.png",
+      "base_png_hash": "0e17beb255771a34e11d186c5ca6ed44f9705494fc23c00510fb17d4fe87b611",
+      "base_svg_hash": "b98465623c4fdceb98acc3b8e5e9041da673270e5a25c8974b220aac319dc342",
+      "base_task_id": "t-dee946be827172ee",
+      "base_view_box": [
+        34.98,
+        0.0,
+        999.577,
+        624.735
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-002",
+      "pair_type": "layout_invariant",
+      "variant_answer": 1,
+      "variant_graph_hash": "90ea3653f8a4c69b64d528f4885a696d83fb3ca8930858be1db82fb9ecd41c8c",
+      "variant_image_ref": "pairs/bypass-6797-mirror.png",
+      "variant_png_hash": "500c9f69007021d4a9094e9332d8c99d7354af51b11d09f8fde797f9bea98fb9",
+      "variant_svg_hash": "37661163ea9cbaa63b567af8183872b85d40a6feb90dbb4fadc8cae538390018",
+      "variant_task_id": "t-dee946be827172ee-mirror",
+      "variant_view_box": [
+        34.98,
+        125.265,
+        999.577,
+        624.735
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": 1,
+      "base_graph_hash": "fa4eb942616caac7f6a01bf4c0d531a562e16b97e6055a36e44455784a2e9ec0",
+      "base_image_ref": "diagrams/crossing-3763.png",
+      "base_png_hash": "678f8d3289923dd94c15f49146be88f5b4bef9a045025fc88617434987aa89d1",
+      "base_svg_hash": "deb1422a8b1ec95ce7e35a6746764dc1b41b096443a8a15dd773fbb51d3b69f5",
+      "base_task_id": "t-1343c7fbdfe4ad62",
+      "base_view_box": [
+        24.98,
+        44.757,
+        1029.577,
+        643.485
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-003",
+      "pair_type": "layout_invariant",
+      "variant_answer": 1,
+      "variant_graph_hash": "fa4eb942616caac7f6a01bf4c0d531a562e16b97e6055a36e44455784a2e9ec0",
+      "variant_image_ref": "pairs/crossing-3763-mirror.png",
+      "variant_png_hash": "cfe310f5196181ba92869a0c5d7cf91ece4234c12fa651b59f3c06c473d6aa63",
+      "variant_svg_hash": "e023e5f6f4b6c55657c9ec9e684ca8c4f8e25d528230e9d94b6714ccab0c4991",
+      "variant_task_id": "t-1343c7fbdfe4ad62-mirror",
+      "variant_view_box": [
+        24.98,
+        94.757,
+        1029.577,
+        643.485
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": false,
+      "base_graph_hash": "28e2d61ad5a3c77c6c1b879eb1a84b5026b729640cec8e99c8e1f8dc296a6829",
+      "base_image_ref": "diagrams/exchanger_bypass-6031.png",
+      "base_png_hash": "5745fb10778cc11a81de7dcd05d68c72e420465e594973bf0539fddf9f759c07",
+      "base_svg_hash": "7502dd0eb757a5e265d5f3269942b0a3ca0179630219535105f6476c1fe9ee0d",
+      "base_task_id": "t-c9bb42f4ad0b0441",
+      "base_view_box": [
+        34.98,
+        0.0,
+        1009.577,
+        630.985
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-004",
+      "pair_type": "layout_invariant",
+      "variant_answer": false,
+      "variant_graph_hash": "28e2d61ad5a3c77c6c1b879eb1a84b5026b729640cec8e99c8e1f8dc296a6829",
+      "variant_image_ref": "pairs/exchanger_bypass-6031-mirror.png",
+      "variant_png_hash": "a5efcc657a1ac6c08fcee801b11b06ae27c659a0070eba1367d188bf96c68e66",
+      "variant_svg_hash": "897bd5a7dfac17c6c83d88f6eac28abe6f76630d7eb3cb770232049052e37978",
+      "variant_task_id": "t-c9bb42f4ad0b0441-mirror",
+      "variant_view_box": [
+        34.98,
+        119.015,
+        1009.577,
+        630.985
+      ]
+    },
+    {
+      "answer_equal": true,
+      "base_answer": "PIC-6207",
+      "base_graph_hash": "3b1f33f250273ad530d88a580846a10cc31b8a35ed221f727e0d19745310605b",
+      "base_image_ref": "diagrams/measurement_control-6592-rwcb55c068.png",
+      "base_png_hash": "4d956f5f43976cb7fa1a971d6ed8ec52950b6b20d363ca171a443ed1137d409d",
+      "base_svg_hash": "4d48f2f86886faf45c5e025a3e3b50d1507e6baeef4c264199c9327d52ced2e8",
+      "base_task_id": "t-827de3f9577d739d",
+      "base_view_box": [
+        51.0,
+        0.0,
+        1043.556,
+        652.223
+      ],
+      "changed_edge_ids": [],
+      "exact_graph_diff": {
+        "added_component_ids": [],
+        "added_connections": [],
+        "added_junction_ids": [],
+        "removed_component_ids": [],
+        "removed_connections": [],
+        "removed_junction_ids": []
+      },
+      "graph_hash_equal": true,
+      "pair_id": "pair-layout-005",
+      "pair_type": "layout_invariant",
+      "variant_answer": "PIC-6207",
+      "variant_graph_hash": "3b1f33f250273ad530d88a580846a10cc31b8a35ed221f727e0d19745310605b",
+      "variant_image_ref": "pairs/measurement_control-6592-rwcb55c068-mirror.png",
+      "variant_png_hash": "92bf25a6f46a12fa26a255f0aa46845fdc848066aeef088698379ffd1c8cbde5",
+      "variant_svg_hash": "66b042460dab788166dbbeaa56663e24b8232a4ce439cb286e79a6e5e6803295",
+      "variant_task_id": "t-827de3f9577d739d-mirror",
+      "variant_view_box": [
+        51.0,
+        97.777,
+        1043.556,
+        652.223
+      ]
+    }
+  ],
+  "rewrites": {
+    "complexity_bands": {
+      "easy": 2,
+      "hard": 28,
+      "moderate": 66
+    },
+    "operator_counts": {
+      "attach_control_loop": 3,
+      "insert_equipment_stage": 15,
+      "insert_inline_control_valve": 26,
+      "insert_inline_isolation_valve": 12,
+      "insert_measurement_association": 10,
+      "insert_valve_bypass": 8
+    },
+    "rule_profile": "educational_synthetic_v1",
+    "steps_histogram": {
+      "0": 33,
+      "1": 26,
+      "2": 19,
+      "3": 18
+    }
+  },
+  "schema_version": "1.0",
+  "visual_quality": {
+    "authorized_port_contacts": 1002,
+    "classified_fatal_violations": 0,
+    "fatal_counts_by_code": {},
+    "images": 101,
+    "raw_box_segment_contacts": 0,
+    "zero_fatal": true
+  }
+}

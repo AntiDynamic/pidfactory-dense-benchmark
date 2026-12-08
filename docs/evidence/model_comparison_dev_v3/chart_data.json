@@ -1,0 +1,140 @@
+{
+  "limitations": [
+    "All results use the same 24 assigned items and four intervention graph families.",
+    "The strict and semantic scores differ when a model violates the response schema.",
+    "This small development set is unreviewed by independent human annotators.",
+    "The models are not independent graph-family samples; all share the same four families."
+  ],
+  "model_metadata": {
+    "Phi-3.5-Vision": {
+      "model_id": "microsoft/Phi-3.5-vision-instruct",
+      "revision": "12b77fb40b63a2c73c68243d3f767aab688a1b2a"
+    },
+    "Qwen3-VL-2b": {
+      "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203"
+    },
+    "Qwen3-VL-4b": {
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+    },
+    "Qwen3-VL-8B": {
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+    },
+    "SmolVLM2-2.2B": {
+      "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "revision": "be92141c8d0ceb98596a923c308ac2bbb4a7c466"
+    }
+  },
+  "models": {
+    "Phi-3.5-Vision": {
+      "graph_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      },
+      "image_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5833333333333334,
+        "strict": 0.5833333333333334
+      },
+      "question_only": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      }
+    },
+    "Qwen3-VL-2b": {
+      "graph_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      },
+      "image_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.0
+      },
+      "question_only": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5833333333333334,
+        "strict": 0.0
+      }
+    },
+    "Qwen3-VL-4b": {
+      "graph_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      },
+      "image_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      },
+      "question_only": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.0,
+        "strict": 0.0
+      }
+    },
+    "Qwen3-VL-8B": {
+      "graph_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      },
+      "image_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      },
+      "question_only": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      }
+    },
+    "SmolVLM2-2.2B": {
+      "graph_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.041666666666666664
+      },
+      "image_question": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.0
+      },
+      "question_only": {
+        "graph_families": 4,
+        "requests": 24,
+        "semantic": 0.5,
+        "strict": 0.5
+      }
+    }
+  },
+  "schema_version": 1,
+  "source_contracts": {
+    "phi": "full 72-request Kaggle run; strict contract valid for all responses",
+    "qwen": "preserved Qwen development v2 report; original scoring retained",
+    "smol_semantic": "supplementary relaxed_v1 exact YES/NO or unquoted answer object",
+    "smol_strict": "frozen strict Boolean JSON schema"
+  },
+  "status": "exploratory; independent human review pending"
+}
