@@ -26,6 +26,27 @@ GEMINI_MODELS = {
     "gemini-3.1-pro-preview": (2.0, 12.0),
 }
 
+JUDGE_CONFIGS: dict[str, dict[str, Any]] = {
+    "nested_composition": {
+        "label": "Nested compositional challenge",
+        "description": "Recommended challenge: long route questions that combine required and avoided equipment constraints.",
+        "default_count": 2,
+        "max_count": 2,
+    },
+    "industrial_dense_v3": {
+        "label": "Dense industrial instrument tracing",
+        "description": "High-resolution industrial sheets with compositional route and instrument/control reasoning.",
+        "default_count": 1,
+        "max_count": 1,
+    },
+    "capability_image_showcase": {
+        "label": "Reasoning variety sampler",
+        "description": "Crossing and junction decisions, route counting, and constrained reachability.",
+        "default_count": 3,
+        "max_count": 3,
+    },
+}
+
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = ROOT / "runs"
 STUDIO = ROOT / "studio"
@@ -73,6 +94,26 @@ def _run_summary(path: Path) -> dict[str, Any]:
             except (OSError, json.JSONDecodeError):
                 continue
             evaluations.append({"name": folder.name, **metrics})
+    validation_status = "not_run"
+    validation_path = path / "validation_report.json"
+    if validation_path.is_file():
+        try:
+            validation = json.loads(validation_path.read_text(encoding="utf-8"))
+            validation_status = "passed" if validation.get("ok") is True else "failed"
+        except (OSError, json.JSONDecodeError):
+            validation_status = "failed"
+    config = manifest.get("config", {})
+    grammar_profile = config.get("grammar_profile", manifest.get("grammar_profile", "legacy_v1"))
+    target_capabilities = set(config.get("target_capabilities", []))
+    patterns = set(config.get("patterns", []))
+    if grammar_profile == "industrial_dense_v3":
+        profile_label = JUDGE_CONFIGS["industrial_dense_v3"]["label"]
+    elif "nested_network" in patterns and "compositional_logic" in target_capabilities:
+        profile_label = JUDGE_CONFIGS["nested_composition"]["label"]
+    elif {"crossing_junction_discrimination", "multi_hop_connectivity"} <= target_capabilities:
+        profile_label = JUDGE_CONFIGS["capability_image_showcase"]["label"]
+    else:
+        profile_label = grammar_profile
     return {
         "name": path.name,
         "created_at": datetime.fromtimestamp(path.stat().st_mtime).isoformat(timespec="minutes"),
@@ -80,10 +121,10 @@ def _run_summary(path: Path) -> dict[str, Any]:
             "accepted", manifest.get("counts", {}).get("tasks", 0)
         ),
         "seed": manifest.get("config", {}).get("seed", manifest.get("seed")),
-        "profile": manifest.get("config", {}).get(
-            "grammar_profile", manifest.get("grammar_profile", "legacy_v1")
-        ),
-        "has_validation": (path / "validation_report.json").is_file(),
+        "profile": profile_label,
+        "grammar_profile": grammar_profile,
+        "has_validation": validation_status == "passed",
+        "validation_status": validation_status,
         "has_report": (path / "report" / "index.html").is_file(),
         "evaluations": evaluations,
     }
@@ -157,19 +198,19 @@ def _job(operation: str, run_name: str, fn: Any) -> str:
 
 
 def _seed_judge_demo() -> None:
-    """Create one validated public sample after boot when the ephemeral disk is empty."""
+    """Create a validated, varied judge sample after boot if it is not already present."""
     try:
         with _runs_lock:
-            if any(path.is_dir() and (path / "manifest.json").is_file() for path in RUNS.iterdir()):
+            run_path = _run_path("judge_compositional_demo")
+            if (run_path / "manifest.json").is_file():
                 return
             from pidfactory.cli import validate_impl
             from pidfactory.config import load_config
             from pidfactory.report import build_report
             from pidfactory.tasks import generate_run
 
-            run_path = _run_path("judge_demo")
-            config_path = ROOT / "examples" / "industrial_dense_v3.yaml"
-            cfg = load_config(config_path, seed=620, count=1, output_dir=str(run_path))
+            config_path = ROOT / "examples" / "nested_composition.yaml"
+            cfg = load_config(config_path, seed=31012, count=2, output_dir=str(run_path))
             generated = generate_run(cfg, run_path)
             validation = validate_impl(run_path)
             if not validation.get("ok", True):
@@ -219,10 +260,11 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, _json_bytes(_provider_status()))
             return
         if path == "/api/configs":
-            configs = sorted((ROOT / "examples").glob("*.yaml"))
             self._send(
                 200,
-                _json_bytes([{"id": p.stem, "path": str(p.relative_to(ROOT))} for p in configs]),
+                _json_bytes(
+                    [{"id": config_id, **metadata} for config_id, metadata in JUDGE_CONFIGS.items()]
+                ),
             )
             return
         if path == "/api/runs":
@@ -234,6 +276,35 @@ class Handler(BaseHTTPRequestHandler):
             ]
             self._send(200, _json_bytes(data))
             return
+        if path.startswith("/api/runs/") and "/tasks/" in path and path.endswith("/answer"):
+            run_name, _, task_id = (
+                path.removeprefix("/api/runs/").removesuffix("/answer").partition("/tasks/")
+            )
+            try:
+                run_path = _run_path(run_name)
+                if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,79}", task_id):
+                    raise ValueError("Invalid task id.")
+                from pidfactory.tasks import load_tasks
+
+                task = next(
+                    (item for item in load_tasks(run_path) if item.task_id == task_id), None
+                )
+                if task is None:
+                    self._send(404, _json_bytes({"error": "Task not found."}))
+                else:
+                    self._send(
+                        200,
+                        _json_bytes(
+                            {
+                                "answer": task.answer,
+                                "answer_type": task.answer_type,
+                                "solution": task.solution,
+                            }
+                        ),
+                    )
+            except Exception as exc:
+                self._send(400, _json_bytes({"error": str(exc)}))
+            return
         if path.startswith("/api/runs/") and path.endswith("/tasks"):
             run_name = path.removeprefix("/api/runs/").removesuffix("/tasks").strip("/")
             try:
@@ -241,6 +312,39 @@ class Handler(BaseHTTPRequestHandler):
                 from pidfactory.tasks import load_tasks
 
                 tasks = load_tasks(run_path)
+                evaluations_by_task: dict[str, list[dict[str, Any]]] = {}
+                evaluation_root = run_path / "evaluations"
+                if evaluation_root.is_dir():
+                    for evaluation_dir in sorted(
+                        (item for item in evaluation_root.iterdir() if item.is_dir()),
+                        key=lambda item: item.name,
+                    ):
+                        response_path = evaluation_dir / "responses.jsonl"
+                        if not response_path.is_file():
+                            continue
+                        try:
+                            response_rows = [
+                                json.loads(line)
+                                for line in response_path.read_text(encoding="utf-8").splitlines()
+                                if line.strip()
+                            ]
+                        except (OSError, json.JSONDecodeError):
+                            continue
+                        for result in response_rows:
+                            if not isinstance(result, dict):
+                                continue
+                            task_id = result.get("task_id")
+                            if isinstance(task_id, str):
+                                evaluations_by_task.setdefault(task_id, []).append(
+                                    {
+                                        "model": result.get("model", "Unknown model"),
+                                        "state": result.get("state", "unknown"),
+                                        "answer": result.get("parsed_answer"),
+                                        "latency_ms": result.get("latency_ms"),
+                                        "token_usage": result.get("token_usage", {}),
+                                        "estimated_cost_usd": result.get("estimated_cost_usd"),
+                                    }
+                                )
                 rows = []
                 for task in tasks:
                     image_path = (run_path / task.image_ref).resolve()
@@ -251,9 +355,12 @@ class Handler(BaseHTTPRequestHandler):
                             "task_id": task.task_id,
                             "question": task.question,
                             "family": str(task.question_family),
+                            "capabilities": task.capability_ids,
                             "difficulty": task.difficulty,
+                            "complexity": task.provenance.get("complexity", {}),
                             "image": f"/files/runs/{run_name}/{task.image_ref.replace(chr(92), '/')}",
                             "graph_hash": str(task.provenance.get("graph_hash", ""))[:12],
+                            "evaluations": evaluations_by_task.get(task.task_id, []),
                         }
                     )
                 self._send(200, _json_bytes(rows))
@@ -326,15 +433,18 @@ class Handler(BaseHTTPRequestHandler):
             data = self._body()
             if self.path == "/api/generate":
                 config_id = str(data.get("config", "config"))
-                if not re.fullmatch(r"[A-Za-z0-9_-]+", config_id):
-                    raise ValueError("Choose a listed example config.")
+                config_metadata = JUDGE_CONFIGS.get(config_id)
+                if config_metadata is None:
+                    raise ValueError("Choose one of the judge benchmark profiles.")
                 config_path = ROOT / "examples" / f"{config_id}.yaml"
                 if not config_path.is_file():
-                    raise ValueError("Choose a listed example config.")
+                    raise ValueError("The selected judge profile is not installed.")
                 seed = int(data.get("seed", 42))
-                count = int(data.get("count", 12))
-                if seed < 0 or count < 1 or count > 10:
-                    raise ValueError("Seed must be non-negative and count must be from 1 to 10.")
+                count = int(data.get("count", config_metadata["default_count"]))
+                if seed < 0 or count < 1 or count > config_metadata["max_count"]:
+                    raise ValueError(
+                        f"For {config_metadata['label']}, choose 1 to {config_metadata['max_count']} tasks."
+                    )
                 run_name = str(
                     data.get("run_name") or f"studio_{datetime.now():%Y%m%d_%H%M%S}_s{seed}"
                 )
@@ -360,7 +470,8 @@ class Handler(BaseHTTPRequestHandler):
                         return {
                             "accepted": result.manifest["counts"]["accepted"],
                             "attempts": result.manifest["counts"]["attempts"],
-                            "validated": validation.get("ok", True),
+                            "validated": validation.get("ok") is True,
+                            "family_counts": result.manifest["counts"].get("family_counts", {}),
                             "run": run_name,
                         }
                     finally:

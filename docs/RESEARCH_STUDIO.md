@@ -72,13 +72,25 @@ model-facing package.
 
 A Render Blueprint is provided in `render.yaml`. It binds to Render's `PORT`,
 serves on `0.0.0.0`, and exposes `/healthz` for service health checks. The
-Studio defaults to the dense industrial CAD v3 profile. The Studio is public
-with no login or access code. Judges can optionally enter provider keys in the
-top-bar API key menu; keys remain in page memory and are sent only with an
-evaluation request. A supplied key takes precedence and is never silently
-replaced by the server key after an authentication failure. Public generation
-is limited to 10 tasks per request, and cloud evaluation to five tasks, with
-one question selected by default.
+Studio is public with no login or access code. Its home screen has optional
+Gemini and OpenAI key fields; keys remain in page memory and are sent only with
+an evaluation request. A supplied key takes precedence and is never silently
+replaced by the server key after an authentication failure. Judges can reveal
+each task's oracle answer and recorded solution on demand. Those fields are
+served by a separate endpoint and are not included in model-evaluation inputs.
+
+The public generator offers three reviewed presets: the recommended nested
+compositional challenge for long required/avoided-equipment routes; a dense
+industrial v3 profile for multi-constraint route and instrument/control
+tracing; and a reasoning-variety sampler for crossing/junction, route-counting,
+and constrained-reachability questions. The startup sample contains two nested
+compositional questions and is generated and validated offline. The nested
+profile and three-task variety sampler have explicit per-profile task limits.
+The full-resolution diagram opens from each task card.
+Structural metrics describe graph features and are not human-calibrated
+difficulty ratings. The judge sample is generated offline on service startup;
+it does not require an AI provider key. Public cloud evaluation allows at most
+five tasks per request, with one question selected by default.
 
 OpenAI evaluation supports GPT-4o mini and GPT-5.5; OpenAI usage is paid.
 Gemini supports Gemini 3.1 Flash-Lite, Gemini 3 Flash Preview and Gemini 3.1

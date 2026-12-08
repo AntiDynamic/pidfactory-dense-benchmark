@@ -39,14 +39,14 @@
         <div class="generation-layout">
           <section class="card form-card"><div class="section-title"><span class="step-number">01</span><div><h2>Generation settings</h2><p>Each run saves the complete configuration for replay.</p></div></div>
             <form id="generate-form">
-              <label class="field">Benchmark profile<select id="config" required><option value="">Loading reviewed profiles…</option></select><small>Profiles define graph patterns, question families, and structural variation.</small></label>
-              <div class="form-row"><label class="field">Random seed<input id="seed" type="number" min="0" step="1" value="42" required><small>Reuse a seed to reproduce the same run.</small></label><label class="field">Task count<input id="count" type="number" min="1" max="50" step="1" value="12" required><small>Generate 1–50 varied diagrams.</small></label></div>
+              <label class="field">Judge benchmark profile<select id="config" required><option value="">Loading judge profiles…</option></select><small id="config-description">Choose a benchmark profile to see its question coverage and task limit.</small></label>
+              <div class="form-row"><label class="field">Random seed<input id="seed" type="number" min="0" step="1" value="620" required><small>Reuse a seed to reproduce the same run.</small></label><label class="field">Task count<input id="count" type="number" min="1" max="3" step="1" value="3" required><small id="count-description">This profile generates up to 3 tasks per run.</small></label></div>
               <label class="field">Run name <span class="optional">optional</span><input id="run-name" type="text" maxlength="80" placeholder="Auto-named from date and seed"><small>Use letters, numbers, dashes, dots, or underscores.</small></label>
-              <div class="form-note"><span class="note-icon">i</span><p><strong>Industrial CAD v3 is the current dense image profile.</strong> Questions are derived from each generated graph; saved seeds make runs reproducible. Difficulty fields are structural proxies, not human-calibrated levels.</p></div>
+              <div class="form-note"><span class="note-icon">i</span><p><strong>Generation and reference answers are produced locally in Python without AI.</strong> Every saved run is independently validated. Structural complexity values describe graph features; they are not human-calibrated difficulty ratings.</p></div>
               <button class="button primary submit-button" id="generate-button" type="submit">Generate diagrams &amp; questions <span>→</span></button>
             </form>
           </section>
-          <aside class="card profile-card"><div class="eyebrow">WHAT YOU GET</div><h2>A complete benchmark package</h2><div class="deliverable"><span>01</span><div><strong>Industrial CAD diagrams</strong><small>Dense v3 process sheets</small></div><b>✓</b></div><div class="deliverable"><span>02</span><div><strong>Graph-grounded questions</strong><small>Seeded structural variation</small></div><b>✓</b></div><div class="deliverable"><span>03</span><div><strong>Reference answers</strong><small>Derived by the task oracle</small></div><b>✓</b></div><div class="deliverable"><span>04</span><div><strong>Model comparisons</strong><small>Saved evaluation metrics</small></div><b>✓</b></div><div class="profile-tip"><span>↳</span><p>Choose <strong>industrial_dense_v3</strong> for the current realistic diagram renderer. Change the seed for new reproducible drawings and questions.</p></div></aside>
+          <aside class="card profile-card"><div class="eyebrow">QUESTION COVERAGE</div><h2>Choose the reasoning you want to inspect</h2><div class="deliverable"><span>01</span><div><strong>Nested compositional challenge</strong><small>Long routes · required and avoided equipment</small></div><b>✓</b></div><div class="deliverable"><span>02</span><div><strong>Dense industrial instrument tracing</strong><small>Route constraints · measurement/control links</small></div><b>✓</b></div><div class="deliverable"><span>03</span><div><strong>Reasoning variety sampler</strong><small>Crossings · route counting · constraints</small></div><b>✓</b></div><div class="profile-tip"><span>↳</span><p>Open any generated diagram at full resolution. Reveal its ground-truth answer and oracle explanation only when you choose.</p></div></aside>
         </div>
         <div id="generation-result" class="card result-card" hidden></div>
       </section>
@@ -60,5 +60,6 @@
     </div>
   </main>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="diagram-dialog" id="diagram-dialog" aria-label="Full-resolution process diagram"><form method="dialog"><button class="dialog-close" aria-label="Close diagram">×</button></form><div class="diagram-dialog-scroll"><img id="diagram-dialog-image" alt="Full-resolution generated process diagram"></div><p>Scroll to inspect the full-resolution diagram. Press Escape to close.</p></dialog>
 </body>
 </html>
