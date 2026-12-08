@@ -74,9 +74,9 @@ def test_openai_sends_only_prompt_schema_and_validated_image() -> None:
     assert "test-secret-value" not in serialized
     assert response.parsed_answer == 2
     assert response.token_usage == {"input": 1200, "output": 8}
-    assert response.estimated_cost_usd == pytest.approx(0.00624)
-    assert payload["model"] == "gpt-5.5"
-    assert payload["reasoning"] == {"effort": "low"}
+    assert response.estimated_cost_usd == pytest.approx(0.0001848)
+    assert payload["model"] == "gpt-4o-mini"
+    assert "reasoning" not in payload
     assert "temperature" not in payload
     openai_schema = payload["text"]["format"]["schema"]
     assert openai_schema["properties"]["answer"]["anyOf"][1] == {
@@ -84,7 +84,7 @@ def test_openai_sends_only_prompt_schema_and_validated_image() -> None:
         "enum": ["ABSTAIN"],
     }
     assert '"const"' not in json.dumps(openai_schema)
-    assert adapter.generation_settings == {"reasoning_effort": "low"}
+    assert adapter.generation_settings == {}
     assert "max_output_tokens" not in payload
     assert response.performance["image_preprocessing"].startswith("original validated PNG")
     assert "test-secret-value" not in json.dumps(adapter.metadata)
@@ -113,19 +113,19 @@ def test_gemini_inline_image_and_response_usage() -> None:
     parts = payload["contents"][0]["parts"]
     assert base64.b64decode(parts[0]["inline_data"]["data"]) == b"validated-png-bytes"
     assert payload["generationConfig"]["responseMimeType"] == "application/json"
-    assert payload["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "LOW"}
+    assert payload["generationConfig"]["thinkingConfig"] == {"thinkingBudget": 128}
     assert "maxOutputTokens" not in payload["generationConfig"]
     assert "temperature" not in payload["generationConfig"]
-    assert captured["url"].endswith("/gemini-3.1-pro-preview:generateContent")
+    assert captured["url"].endswith("/gemini-2.5-flash:generateContent")
     assert captured["headers"]["x-goog-api-key"] == "test-secret-value"
     assert response.status == "abstain"
     assert response.parsed_answer is None
     assert response.token_usage == {"input": 900, "output": 6}
-    assert response.estimated_cost_usd == pytest.approx(0.001872)
-    assert adapter.model == "gemini-3.1-pro-preview"
-    assert adapter.generation_settings == {"thinking_level": "low"}
+    assert response.estimated_cost_usd == pytest.approx(0.000285)
+    assert adapter.model == "gemini-2.5-flash"
+    assert adapter.generation_settings == {"thinking_budget": 128}
     assert adapter.metadata["billable"] is True
-    assert "Paid model" in adapter.metadata["billing_tier_note"]
+    assert "eligible Google projects" in adapter.metadata["billing_tier_note"]
     preflight = preflight_evaluation([], adapter=adapter, max_usd=2.0)
     assert preflight["network_allowed"] is True
     assert preflight["spend_allowed"] is True

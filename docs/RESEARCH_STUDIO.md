@@ -78,9 +78,9 @@ provider keys from the browser. The Blueprint creates a random
 `STUDIO_ACCESS_TOKEN` for protected generation and evaluation actions. Share
 that access code only with intended users.
 
-OpenAI evaluation uses GPT-5.5 and a $2 per-run cap, at most five tasks from
-the selected run. Gemini uses Gemini 3.1 Pro Preview with the same $2 cap and
-task limit. Both models are paid. Cloud requests send images and questions to
+OpenAI evaluation uses GPT-4o mini and a $2 per-run cap, at most five tasks from
+the selected run. Gemini uses Gemini 2.5 Flash with the same $2 cap and
+task limit. Gemini may have free-tier quota on eligible projects. Cloud requests send images and questions to
 the provider. Public run views expose questions and generated
 diagrams, while answer-bearing reports and private run files are not served.
 

@@ -413,12 +413,12 @@ def evaluate(
             if provider == "gemini" and (not allow_network or not allow_spend):
                 raise ProviderError(
                     "live_provider_not_permitted",
-                    "Gemini 3.1 Pro Preview requires --allow-network and --allow-spend; use --max-usd to cap cost.",
+                    "Gemini 2.5 Flash requires --allow-network and --allow-spend; use --max-usd to cap cost.",
                 )
             if provider == "gemini" and reasoning_effort != "low":
                 raise ProviderError(
                     "provider_settings_invalid",
-                    "--reasoning-effort applies only to OpenAI; Gemini uses its configured thinking level.",
+                    "--reasoning-effort applies only to OpenAI; Gemini uses its configured thinking budget.",
                 )
             _load_project_env()
             if provider == "openai":

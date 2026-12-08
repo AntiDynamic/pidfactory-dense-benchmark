@@ -79,8 +79,8 @@ def _provider_status() -> dict[str, Any]:
         "auth_required": bool(os.environ.get("STUDIO_ACCESS_TOKEN")),
         "openai_configured": bool(os.environ.get("OPENAI_API_KEY", "").strip()),
         "gemini_configured": bool((os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")).strip()),
-        "openai_model": "gpt-5.5",
-        "gemini_model": "gemini-3.1-pro-preview",
+        "openai_model": os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),
+        "gemini_model": os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
     }
 
 
@@ -287,11 +287,13 @@ class Handler(BaseHTTPRequestHandler):
                         tasks = load_tasks(run_path)[:count]
                         eval_path = run_path / "evaluations" / f"studio_{provider}_{datetime.now():%Y%m%d_%H%M%S}"
                         if provider == "openai":
-                            adapter = OpenAIResponsesAdapter(model="gpt-5.5", api_key=os.environ["OPENAI_API_KEY"], allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=128)
+                            model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
+                            adapter = OpenAIResponsesAdapter(model=model, api_key=os.environ["OPENAI_API_KEY"], allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
                             result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
                         else:
                             key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
-                            adapter = GeminiGenerateContentAdapter(model="gemini-3.1-pro-preview", api_key=key, allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=128)
+                            model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+                            adapter = GeminiGenerateContentAdapter(model=model, api_key=key, allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
                             result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
                     eval_root = run_path / "evaluations"
                     eval_dirs = sorted(path for path in eval_root.iterdir() if path.is_dir()) if eval_root.is_dir() else []

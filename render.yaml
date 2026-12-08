@@ -11,6 +11,10 @@ services:
         value: 3.13.5
       - key: STUDIO_ACCESS_TOKEN
         generateValue: true
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
       - key: OPENAI_API_KEY
         sync: false
       - key: GEMINI_API_KEY

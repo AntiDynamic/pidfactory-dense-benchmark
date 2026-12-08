@@ -21,7 +21,7 @@ PIDFactory is a programmable Visual Task Factory for building reproducible, grap
 - **Data and reproducibility:** JSON/JSONL, CSV, seeded generation, private reference answers and benchmark manifests.
 - **Engineering:** Git, GitHub, automated tests, command-line workflows and a web-based research interface.
 
-The documented cloud adapters use OpenAI Responses (`gpt-5.5`) and Gemini Developer API (`gemini-3.1-pro-preview`), with explicit network and spend opt-ins and incremental result persistence. See the [cloud evaluation guide](CLOUD_VLM_SMOKE.md) for configuration and billing constraints. Never commit API credentials.
+The cloud adapters default to OpenAI Responses (`gpt-4o-mini`) and Gemini Developer API (`gemini-2.5-flash`), with explicit network and spend opt-ins and incremental result persistence. See the [cloud evaluation guide](CLOUD_VLM_SMOKE.md) for configuration and billing constraints. Never commit API credentials.
 
 ## Evaluation philosophy
 
