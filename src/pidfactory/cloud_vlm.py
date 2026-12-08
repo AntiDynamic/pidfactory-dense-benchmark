@@ -341,8 +341,8 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
     def _request_body(self, request: ModelFacingRequest) -> dict[str, Any]:
         parts: list[dict[str, Any]] = [
             {
-                "inline_data": {
-                    "mime_type": "image/png",
+                "inlineData": {
+                    "mimeType": "image/png",
                     "data": base64.b64encode(request.image_bytes or b"").decode("ascii"),
                 }
             },

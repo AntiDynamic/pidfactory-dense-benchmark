@@ -111,7 +111,9 @@ def test_gemini_inline_image_and_response_usage() -> None:
     payload = captured["body"]
     assert isinstance(payload, dict)
     parts = payload["contents"][0]["parts"]
-    assert base64.b64decode(parts[0]["inline_data"]["data"]) == b"validated-png-bytes"
+    assert base64.b64decode(parts[0]["inlineData"]["data"]) == b"validated-png-bytes"
+    assert parts[0]["inlineData"]["mimeType"] == "image/png"
+    assert "inline_data" not in json.dumps(payload)
     assert payload["generationConfig"]["responseMimeType"] == "application/json"
     assert payload["generationConfig"]["thinkingConfig"] == {"thinkingBudget": 128}
     assert "maxOutputTokens" not in payload["generationConfig"]
