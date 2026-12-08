@@ -67,9 +67,13 @@ def _run_summary(path: Path) -> dict[str, Any]:
     return {
         "name": path.name,
         "created_at": datetime.fromtimestamp(path.stat().st_mtime).isoformat(timespec="minutes"),
-        "task_count": manifest.get("counts", {}).get("accepted", manifest.get("counts", {}).get("tasks", 0)),
+        "task_count": manifest.get("counts", {}).get(
+            "accepted", manifest.get("counts", {}).get("tasks", 0)
+        ),
         "seed": manifest.get("config", {}).get("seed", manifest.get("seed")),
-        "profile": manifest.get("config", {}).get("grammar_profile", manifest.get("grammar_profile", "legacy_v1")),
+        "profile": manifest.get("config", {}).get(
+            "grammar_profile", manifest.get("grammar_profile", "legacy_v1")
+        ),
         "has_validation": (path / "validation_report.json").is_file(),
         "has_report": (path / "report" / "index.html").is_file(),
         "evaluations": evaluations,
@@ -85,8 +89,16 @@ def _provider_status() -> dict[str, Any]:
         "auth_required": bool(os.environ.get("STUDIO_ACCESS_TOKEN")),
         "openai_configured": bool(session_keys.get("openai") or openai_env),
         "gemini_configured": bool(session_keys.get("gemini") or gemini_env),
-        "openai_key_source": "session" if session_keys.get("openai") else "server" if openai_env else "",
-        "gemini_key_source": "session" if session_keys.get("gemini") else "server" if gemini_env else "",
+        "openai_key_source": "session"
+        if session_keys.get("openai")
+        else "server"
+        if openai_env
+        else "",
+        "gemini_key_source": "session"
+        if session_keys.get("gemini")
+        else "server"
+        if gemini_env
+        else "",
         "openai_model": os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),
         "gemini_model": os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
     }
@@ -105,7 +117,14 @@ def _provider_key(provider: str) -> str:
 def _job(operation: str, run_name: str, fn: Any) -> str:
     job_id = uuid.uuid4().hex[:12]
     with _jobs_lock:
-        _jobs[job_id] = {"id": job_id, "operation": operation, "run": run_name, "state": "queued", "message": "Queued", "started_at": datetime.now().isoformat(timespec="seconds")}
+        _jobs[job_id] = {
+            "id": job_id,
+            "operation": operation,
+            "run": run_name,
+            "state": "queued",
+            "message": "Queued",
+            "started_at": datetime.now().isoformat(timespec="seconds"),
+        }
 
     def work() -> None:
         with _jobs_lock:
@@ -117,7 +136,11 @@ def _job(operation: str, run_name: str, fn: Any) -> str:
                 _jobs[job_id].update(state="complete", message="Complete", result=result)
         except Exception as exc:  # Surface backend diagnostics in the UI and console.
             with _jobs_lock:
-                _jobs[job_id].update(state="failed", message=str(exc) or type(exc).__name__, error_type=type(exc).__name__)
+                _jobs[job_id].update(
+                    state="failed",
+                    message=str(exc) or type(exc).__name__,
+                    error_type=type(exc).__name__,
+                )
 
     _executor.submit(work)
     return job_id
@@ -129,7 +152,9 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, fmt: str, *args: Any) -> None:
         print(f"[studio] {self.address_string()} {fmt % args}")
 
-    def _send(self, status: int, body: bytes, content_type: str = "application/json; charset=utf-8") -> None:
+    def _send(
+        self, status: int, body: bytes, content_type: str = "application/json; charset=utf-8"
+    ) -> None:
         self.send_response(status)
         self.send_header("Content-Type", content_type)
         self.send_header("Content-Length", str(len(body)))
@@ -165,11 +190,18 @@ class Handler(BaseHTTPRequestHandler):
             return
         if path == "/api/configs":
             configs = sorted((ROOT / "examples").glob("*.yaml"))
-            self._send(200, _json_bytes([{"id": p.stem, "path": str(p.relative_to(ROOT))} for p in configs]))
+            self._send(
+                200,
+                _json_bytes([{"id": p.stem, "path": str(p.relative_to(ROOT))} for p in configs]),
+            )
             return
         if path == "/api/runs":
             RUNS.mkdir(exist_ok=True)
-            data = [_run_summary(p) for p in sorted(RUNS.iterdir(), key=lambda item: item.stat().st_mtime, reverse=True) if p.is_dir() and (p / "manifest.json").is_file()]
+            data = [
+                _run_summary(p)
+                for p in sorted(RUNS.iterdir(), key=lambda item: item.stat().st_mtime, reverse=True)
+                if p.is_dir() and (p / "manifest.json").is_file()
+            ]
             self._send(200, _json_bytes(data))
             return
         if path.startswith("/api/runs/") and path.endswith("/tasks"):
@@ -184,7 +216,16 @@ class Handler(BaseHTTPRequestHandler):
                     image_path = (run_path / task.image_ref).resolve()
                     if run_path.resolve() not in image_path.parents or not image_path.is_file():
                         continue
-                    rows.append({"task_id": task.task_id, "question": task.question, "family": str(task.question_family), "difficulty": task.difficulty, "image": f"/files/runs/{run_name}/{task.image_ref.replace(chr(92), '/')}", "graph_hash": str(task.provenance.get("graph_hash", ""))[:12]})
+                    rows.append(
+                        {
+                            "task_id": task.task_id,
+                            "question": task.question,
+                            "family": str(task.question_family),
+                            "difficulty": task.difficulty,
+                            "image": f"/files/runs/{run_name}/{task.image_ref.replace(chr(92), '/')}",
+                            "graph_hash": str(task.provenance.get("graph_hash", ""))[:12],
+                        }
+                    )
                 self._send(200, _json_bytes(rows))
             except Exception as exc:
                 self._send(400, _json_bytes({"error": str(exc)}))
@@ -207,7 +248,14 @@ class Handler(BaseHTTPRequestHandler):
             if not safe_asset or ROOT.resolve() not in target.parents or not target.is_file():
                 self._send(404, b"Not found", "text/plain; charset=utf-8")
                 return
-            mime_by_suffix = {".png": "image/png", ".svg": "image/svg+xml", ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8"}
+            mime_by_suffix = {
+                ".png": "image/png",
+                ".svg": "image/svg+xml",
+                ".html": "text/html; charset=utf-8",
+                ".css": "text/css; charset=utf-8",
+                ".js": "text/javascript; charset=utf-8",
+                ".json": "application/json; charset=utf-8",
+            }
             mime = mime_by_suffix.get(target.suffix.lower(), "application/octet-stream")
             self._send(200, target.read_bytes(), mime)
             return
@@ -219,7 +267,11 @@ class Handler(BaseHTTPRequestHandler):
             if STUDIO.resolve() not in target.parents or not target.is_file():
                 self._send(404, b"Not found", "text/plain; charset=utf-8")
                 return
-            mime = "text/css; charset=utf-8" if target.suffix == ".css" else "text/javascript; charset=utf-8"
+            mime = (
+                "text/css; charset=utf-8"
+                if target.suffix == ".css"
+                else "text/javascript; charset=utf-8"
+            )
             self._send(200, target.read_bytes(), mime)
             return
         self._send(404, b"Not found", "text/plain; charset=utf-8")
@@ -241,7 +293,9 @@ class Handler(BaseHTTPRequestHandler):
                 count = int(data.get("count", 12))
                 if seed < 0 or count < 1 or count > 50:
                     raise ValueError("Seed must be non-negative and count must be from 1 to 50.")
-                run_name = str(data.get("run_name") or f"studio_{datetime.now():%Y%m%d_%H%M%S}_s{seed}")
+                run_name = str(
+                    data.get("run_name") or f"studio_{datetime.now():%Y%m%d_%H%M%S}_s{seed}"
+                )
                 output = _run_path(run_name)
                 if output.exists():
                     raise ValueError(f"runs/{run_name} already exists. Choose another run name.")
@@ -255,11 +309,18 @@ class Handler(BaseHTTPRequestHandler):
                         from pidfactory.report import build_report
                         from pidfactory.tasks import generate_run
 
-                        cfg = load_config(config_path, seed=seed, count=count, output_dir=str(output))
+                        cfg = load_config(
+                            config_path, seed=seed, count=count, output_dir=str(output)
+                        )
                         result = generate_run(cfg, output)
                         validation = validate_impl(output)
                         build_report(output, eval_dirs=[])
-                        return {"accepted": result.manifest["counts"]["accepted"], "attempts": result.manifest["counts"]["attempts"], "validated": validation.get("ok", True), "run": run_name}
+                        return {
+                            "accepted": result.manifest["counts"]["accepted"],
+                            "attempts": result.manifest["counts"]["attempts"],
+                            "validated": validation.get("ok", True),
+                            "run": run_name,
+                        }
                     finally:
                         _runs_lock.release()
 
@@ -268,7 +329,14 @@ class Handler(BaseHTTPRequestHandler):
                 return
             if self.path == "/api/provider-key":
                 if not os.environ.get("STUDIO_ACCESS_TOKEN"):
-                    self._send(403, _json_bytes({"error": "Provider key entry requires a configured workspace access code."}))
+                    self._send(
+                        403,
+                        _json_bytes(
+                            {
+                                "error": "Provider key entry requires a configured workspace access code."
+                            }
+                        ),
+                    )
                     return
                 provider = str(data.get("provider", ""))
                 if provider not in {"openai", "gemini"}:
@@ -280,7 +348,9 @@ class Handler(BaseHTTPRequestHandler):
                     else:
                         key = data.get("key")
                         if not isinstance(key, str) or not key.strip() or len(key) > 8192:
-                            raise ValueError("Enter a valid provider key (maximum 8192 characters).")
+                            raise ValueError(
+                                "Enter a valid provider key (maximum 8192 characters)."
+                            )
                         _provider_keys[provider] = key.strip()
                         message = "Temporary key saved in server memory."
                 self._send(200, _json_bytes({"message": message, "status": _provider_status()}))
@@ -290,7 +360,11 @@ class Handler(BaseHTTPRequestHandler):
                 run_path = _run_path(run_name)
                 if not (run_path / "manifest.json").is_file():
                     raise ValueError("Select a run with a manifest first.")
-                operation = "Validate saved artifacts" if self.path == "/api/validate" else "Mock evaluation"
+                operation = (
+                    "Validate saved artifacts"
+                    if self.path == "/api/validate"
+                    else "Mock evaluation"
+                )
                 if self.path == "/api/evaluate-model":
                     provider = str(data.get("provider", ""))
                     if provider not in {"openai", "gemini"}:
@@ -300,7 +374,9 @@ class Handler(BaseHTTPRequestHandler):
                         raise ValueError("Cloud evaluations are limited to 10 tasks per run.")
                     available = _provider_status()[f"{provider}_configured"]
                     if not available:
-                        raise ValueError(f"{provider.upper()} credentials are not configured on the server.")
+                        raise ValueError(
+                            f"{provider.upper()} credentials are not configured on the server."
+                        )
                     operation = f"{provider.upper()} evaluation"
 
                 def inspect_run() -> dict[str, Any]:
@@ -312,8 +388,15 @@ class Handler(BaseHTTPRequestHandler):
                     if self.path == "/api/validate":
                         result = validate_impl(run_path)
                     elif self.path == "/api/evaluate":
-                        eval_path = run_path / "evaluations" / f"studio_mock_{datetime.now():%Y%m%d_%H%M%S}"
-                        result = evaluate_tasks(load_tasks(run_path), out_dir=eval_path, adapter=MockAdapter(), run_dir=run_path).metrics
+                        eval_path = (
+                            run_path / "evaluations" / f"studio_mock_{datetime.now():%Y%m%d_%H%M%S}"
+                        )
+                        result = evaluate_tasks(
+                            load_tasks(run_path),
+                            out_dir=eval_path,
+                            adapter=MockAdapter(),
+                            run_dir=run_path,
+                        ).metrics
                     else:
                         from pidfactory.cloud_vlm import (
                             GeminiGenerateContentAdapter,
@@ -322,18 +405,58 @@ class Handler(BaseHTTPRequestHandler):
                         from pidfactory.tasks import load_tasks
 
                         tasks = load_tasks(run_path)[:count]
-                        eval_path = run_path / "evaluations" / f"studio_{provider}_{datetime.now():%Y%m%d_%H%M%S}"
+                        eval_path = (
+                            run_path
+                            / "evaluations"
+                            / f"studio_{provider}_{datetime.now():%Y%m%d_%H%M%S}"
+                        )
                         if provider == "openai":
                             model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
-                            adapter = OpenAIResponsesAdapter(model=model, api_key=_provider_key(provider), allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
-                            result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
+                            adapter = OpenAIResponsesAdapter(
+                                model=model,
+                                api_key=_provider_key(provider),
+                                allow_network=True,
+                                allow_spend=True,
+                                max_usd=2.0,
+                                request_timeout=120,
+                                max_tokens=256,
+                            )
+                            result = evaluate_tasks(
+                                tasks,
+                                out_dir=eval_path,
+                                adapter=adapter,
+                                run_dir=run_path,
+                                max_usd=2.0,
+                                include_pairs=False,
+                                total_timeout_seconds=600,
+                            ).metrics
                         else:
                             key = _provider_key(provider)
                             model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-                            adapter = GeminiGenerateContentAdapter(model=model, api_key=key, allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
-                            result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
+                            adapter = GeminiGenerateContentAdapter(
+                                model=model,
+                                api_key=key,
+                                allow_network=True,
+                                allow_spend=True,
+                                max_usd=2.0,
+                                request_timeout=120,
+                                max_tokens=256,
+                            )
+                            result = evaluate_tasks(
+                                tasks,
+                                out_dir=eval_path,
+                                adapter=adapter,
+                                run_dir=run_path,
+                                max_usd=2.0,
+                                include_pairs=False,
+                                total_timeout_seconds=600,
+                            ).metrics
                     eval_root = run_path / "evaluations"
-                    eval_dirs = sorted(path for path in eval_root.iterdir() if path.is_dir()) if eval_root.is_dir() else []
+                    eval_dirs = (
+                        sorted(path for path in eval_root.iterdir() if path.is_dir())
+                        if eval_root.is_dir()
+                        else []
+                    )
                     report_path = build_report(run_path, eval_dirs=eval_dirs)
                     return {"result": result, "report": str(report_path.relative_to(ROOT))}
 

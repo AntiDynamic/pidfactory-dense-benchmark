@@ -308,7 +308,9 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
     billable = True
     input_price_per_million = 0.30
     output_price_per_million = 2.50
-    billing_tier_note = "Gemini 2.5 Flash is free on eligible Google projects and paid on billed projects."
+    billing_tier_note = (
+        "Gemini 2.5 Flash is free on eligible Google projects and paid on billed projects."
+    )
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)
