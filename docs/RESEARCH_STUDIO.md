@@ -72,11 +72,18 @@ model-facing package.
 
 A Render Blueprint is provided in `render.yaml`. It binds to Render's `PORT`,
 serves on `0.0.0.0`, and exposes `/healthz` for service health checks. The
-Studio defaults to the dense industrial CAD v3 profile. Cloud evaluation uses
-server-side `OPENAI_API_KEY` and `GEMINI_API_KEY` variables; it never accepts
-provider keys from the browser. The Blueprint creates a random
-`STUDIO_ACCESS_TOKEN` for protected generation and evaluation actions. Share
-that access code only with intended users.
+Studio defaults to the dense industrial CAD v3 profile. Cloud evaluation reads
+`OPENAI_API_KEY` and `GEMINI_API_KEY` from server environment variables. The
+Provider keys panel also accepts temporary keys over HTTPS when
+`STUDIO_ACCESS_TOKEN` is configured. Enter that workspace token in the access
+code field before saving a key; if `/api/status` reports auth disabled, set
+`STUDIO_ACCESS_TOKEN` in the Render service Environment settings and redeploy
+before using the panel. These keys remain in server process memory only, are
+never returned to the browser, and disappear when the process
+restarts or redeploys. For durable configuration, add them as secret
+environment variables in the Render Dashboard. The Blueprint creates a random
+`STUDIO_ACCESS_TOKEN` for protected generation, evaluation and temporary key
+updates. Share that access code only with intended users.
 
 OpenAI evaluation uses GPT-4o mini and a $2 per-run cap, at most five tasks from
 the selected run. Gemini uses Gemini 2.5 Flash with the same $2 cap and
