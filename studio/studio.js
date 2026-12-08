@@ -40,8 +40,19 @@ async function loadStatus() {
   state.providers = await api('/api/status');
   const openaiReady = state.providers.openai_configured || Boolean(state.apiKeys.openai);
   const geminiReady = state.providers.gemini_configured || Boolean(state.apiKeys.gemini);
-  $('#provider-status').innerHTML = `<i></i> Gemini ${geminiReady ? 'ready' : 'key needed'} · OpenAI ${openaiReady ? 'ready' : 'key needed'}`;
+  const hasKeys = openaiReady || geminiReady;
+  $('#provider-status').innerHTML = `<i></i> ${hasKeys ? 'AI keys available' : 'Add an API key to run AI'}`;
   $('#provider-status').classList.toggle('configured', openaiReady || geminiReady);
+  const selector = $('#model-choice');
+  if (selector) {
+    const selected = selector.value;
+    selector.querySelectorAll('option').forEach((item) => {
+      const [provider, model] = item.value.split('|');
+      const available = state.providers[`${provider}_configured`] || Boolean(state.apiKeys[provider]);
+      item.textContent = `${model}${provider === 'gemini' ? (model === 'gemini-3.1-pro-preview' ? ' · paid' : ' · free tier if eligible') : ' · paid'}${available ? ' · key available' : ' · add key'}`;
+    });
+    selector.value = selected;
+  }
 }
 
 async function loadRuns() {
@@ -101,8 +112,13 @@ async function renderRunDetail() {
     $('#run-detail').innerHTML = '<div class="empty-state"><div class="empty-mark">↗</div><h2>Select a run to inspect</h2><p>Questions, diagrams, validation status, and saved evaluation scores appear here.</p></div>';
     return;
   }
-  const options = (state.providers.models || []).map((model) => `<option value="${escapeHtml(model.provider)}|${escapeHtml(model.id)}">${escapeHtml(model.label)}${model.available || state.apiKeys[model.provider] ? '' : ' · needs key'}</option>`).join('');
-  $('#run-detail').innerHTML = `<div class="detail-top"><div><div class="eyebrow">GENERATION RUN · ${escapeHtml(run.profile)}</div><h2>${escapeHtml(run.name)}</h2><p>Created ${escapeHtml(run.created_at)} · configured seed ${escapeHtml(run.seed ?? '—')}</p></div><div class="detail-actions"><button class="small-button" data-action="validate">✓ Validate saved run</button><select id="model-choice" aria-label="Select AI model">${options}</select><select id="eval-count" aria-label="Evaluation task count"><option value="1">1 question</option><option value="3">3 questions</option><option value="5">5 questions</option></select><button class="small-button cloud-action" data-action="live">Run AI evaluation</button></div></div><div class="provider-note">Gemini models may have a free tier on eligible projects. OpenAI usage is paid. Leave optional keys blank to use a server key when configured. Live evaluation sends diagram images and questions to the selected provider.</div><div class="detail-stats"><div class="detail-stat"><span>Accepted tasks</span><strong>${escapeHtml(run.task_count)}</strong></div><div class="detail-stat"><span>Saved validation</span><strong>${run.has_validation ? 'Passed' : 'Pending'}</strong></div><div class="detail-stat"><span>Evaluations</span><strong>${(run.evaluations || []).length}</strong></div></div><div class="eval-heading">Evaluation comparison</div><div id="detail-evaluations"></div><div class="task-browser-title"><strong>Generated questions &amp; diagrams</strong><span>Difficulty shown as raw structural factors</span></div><div id="run-tasks" class="task-grid compact"><div class="empty-inline">Loading saved tasks…</div></div>`;
+  const models = state.providers.models || [];
+  const preferred = models.find((model) => model.id === 'gemini-3.1-flash-lite');
+  const alternatives = models.filter((model) => model !== preferred);
+  const option = (model) => `<option value="${escapeHtml(model.provider)}|${escapeHtml(model.id)}">${escapeHtml(model.label)}${model.available || state.apiKeys[model.provider] ? ' · key available' : ' · add key'}</option>`;
+  const options = `${preferred ? `<optgroup label="Recommended · lower-cost Gemini">${option(preferred)}</optgroup>` : ''}<optgroup label="Other available models">${alternatives.map(option).join('')}</optgroup>`;
+  $('#run-detail').innerHTML = `<div class="detail-top"><div><div class="eyebrow">GENERATION RUN · ${escapeHtml(run.profile)}</div><h2>${escapeHtml(run.name)}</h2><p>Created ${escapeHtml(run.created_at)} · configured seed ${escapeHtml(run.seed ?? '—')}</p></div><div class="detail-actions"><button class="small-button" data-action="validate">✓ Validate saved run</button><select id="model-choice" aria-label="Select AI model">${options}</select><select id="eval-count" aria-label="Evaluation task count"><option value="1">1 question · recommended</option><option value="3">3 questions</option><option value="5">5 questions</option></select><button class="small-button cloud-action" data-action="live">Run AI evaluation</button></div></div><div class="provider-note"><strong>Recommended first:</strong> Gemini 3.1 Flash-Lite is the lower-cost option and may have free-tier access on eligible Google projects; quota and billing eligibility vary. Gemini 3 Flash is another fast option. GPT-4o mini and GPT-5.5 use paid OpenAI API access. Choose one question for a quick first check. Keys entered above stay in this page and take precedence over server keys; blank fields use a configured server key. Results are real provider outputs.</div><div class="detail-stats"><div class="detail-stat"><span>Accepted tasks</span><strong>${escapeHtml(run.task_count)}</strong></div><div class="detail-stat"><span>Saved validation</span><strong>${run.has_validation ? 'Passed' : 'Pending'}</strong></div><div class="detail-stat"><span>Evaluations</span><strong>${(run.evaluations || []).length}</strong></div></div><div class="eval-heading">Evaluation comparison</div><div id="detail-evaluations"></div><div class="task-browser-title"><strong>Generated questions &amp; diagrams</strong><span>Difficulty shown as raw structural factors</span></div><div id="run-tasks" class="task-grid compact"><div class="empty-inline">Loading saved tasks…</div></div>`;
+  if (preferred) $('#model-choice').value = `${preferred.provider}|${preferred.id}`;
   renderEvaluationRows(run);
   document.querySelectorAll('[data-action]').forEach((button) => button.addEventListener('click', () => runAction(button.dataset.action, run.name, button)));
   try {
