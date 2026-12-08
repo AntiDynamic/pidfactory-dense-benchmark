@@ -232,17 +232,17 @@ class _CloudVLMAdapter(LiveProviderAdapter):
 
 
 class OpenAIResponsesAdapter(_CloudVLMAdapter):
-    """OpenAI GPT-5.5 Responses API adapter."""
+    """OpenAI GPT-5.4 Responses API adapter."""
 
     provider_name = "openai"
     label = "OPENAI_PAID_API"
-    default_model = "gpt-5.5"
+    default_model = "gpt-5.4"
     api_name = "responses"
     structured_output_mode = "strict_json_schema"
     endpoint = "https://api.openai.com/v1/responses"
-    input_price_per_million = 5.00
-    output_price_per_million = 30.00
-    supported_models = {"gpt-5.5": (5.00, 30.00)}
+    input_price_per_million = 2.50
+    output_price_per_million = 15.00
+    supported_models = {"gpt-5.4": (2.50, 15.00)}
 
     def __init__(self, *, reasoning_effort: str = "low", **kwargs: Any) -> None:
         if reasoning_effort not in {"none", "low", "medium", "high", "xhigh"}:

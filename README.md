@@ -19,7 +19,7 @@ The factory is designed to test relationships that object recognition alone cann
 | Generation | Python 3.13, uv, typed graph grammars, deterministic seeds and structural diversity |
 | Visual engine | Port-aware geometry, orthogonal routing, SVG, PNG and Cairo rasterization |
 | Verification | Executable oracles, saved-artifact checks, semantic and geometric validation |
-| Cloud AI | OpenAI Responses API (GPT-5.5), Google Gemini Developer API (Gemini 2.5 Flash) |
+| Cloud AI | OpenAI Responses API (GPT-5.4), Google Gemini Developer API (Gemini 2.5 Flash) |
 | Local AI | llama.cpp; Qwen3-VL, InternVL, SmolVLM and Gemma evaluation experiments |
 | Diagnostics | Matched counterfactuals, layout invariance, evidence masking and capability scores |
 | Research tooling | CLI, HTML reports, Research Studio, frozen manifests and answer-free requests |

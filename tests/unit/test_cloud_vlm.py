@@ -74,8 +74,8 @@ def test_openai_sends_only_prompt_schema_and_validated_image() -> None:
     assert "test-secret-value" not in serialized
     assert response.parsed_answer == 2
     assert response.token_usage == {"input": 1200, "output": 8}
-    assert response.estimated_cost_usd == pytest.approx(0.00624)
-    assert payload["model"] == "gpt-5.5"
+    assert response.estimated_cost_usd == pytest.approx(0.00312)
+    assert payload["model"] == "gpt-5.4"
     assert payload["reasoning"] == {"effort": "low"}
     assert "temperature" not in payload
     openai_schema = payload["text"]["format"]["schema"]

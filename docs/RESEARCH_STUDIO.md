@@ -95,7 +95,7 @@ difficulty ratings. The judge sample is generated offline on service startup;
 it does not require an AI provider key. Public cloud evaluation allows at most
 five tasks per request, with one question selected by default.
 
-OpenAI evaluation supports GPT-5.5 at the published paid API rates.
+OpenAI evaluation supports GPT-5.4 at the published paid API rates.
 Gemini supports Gemini 2.5 Flash. Free-tier availability depends on project and
 quota. Cloud requests send images and questions to the
 provider. Live evaluations have an estimated $0.25 per-request cap. Public run views expose questions and generated

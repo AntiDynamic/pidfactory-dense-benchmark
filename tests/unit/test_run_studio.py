@@ -37,6 +37,15 @@ def test_live_evaluations_have_an_estimated_cost_ceiling() -> None:
     assert run_studio.MAX_LIVE_EVALUATION_USD == 0.25
 
 
+def test_provider_status_uses_an_allowlisted_openai_model(monkeypatch) -> None:
+    monkeypatch.setenv("OPENAI_MODEL", "gpt-5.5")
+
+    status = run_studio._provider_status()
+
+    assert status["openai_model"] == "gpt-5.4"
+    assert status["models"][-1]["id"] == "gpt-5.4"
+
+
 def test_run_summary_uses_validation_result_instead_of_report_presence(tmp_path) -> None:
     (tmp_path / "manifest.json").write_text(
         json.dumps(

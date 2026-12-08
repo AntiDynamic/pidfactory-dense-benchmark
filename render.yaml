@@ -10,7 +10,7 @@ services:
       - key: PYTHON_VERSION
         value: 3.13.5
       - key: OPENAI_MODEL
-        value: gpt-4o-mini
+        value: gpt-5.4
       - key: GEMINI_MODEL
         value: gemini-2.5-flash
       - key: OPENAI_API_KEY

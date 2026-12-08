@@ -18,7 +18,7 @@ from typing import Any
 from urllib.parse import unquote, urlparse
 
 OPENAI_MODELS = {
-    "gpt-5.5": (5.00, 30.00),
+    "gpt-5.4": (2.50, 15.00),
 }
 GEMINI_MODELS = {
     "gemini-2.5-flash": (0.30, 2.50),
@@ -144,7 +144,9 @@ def _run_ready(path: Path) -> bool:
 
 
 def _provider_status() -> dict[str, Any]:
-    openai_model = os.environ.get("OPENAI_MODEL", "gpt-5.5").strip()
+    openai_model = os.environ.get("OPENAI_MODEL", "").strip()
+    if openai_model not in OPENAI_MODELS:
+        openai_model = next(iter(OPENAI_MODELS))
     gemini_model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
     return {
         "openai_configured": bool(os.environ.get("OPENAI_API_KEY", "").strip()),
