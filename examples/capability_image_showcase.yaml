@@ -17,3 +17,4 @@ target_capabilities:
 rewrite_steps_min: 0
 rewrite_steps_max: 3
 max_components: 40
+generate_layout_pairs: false

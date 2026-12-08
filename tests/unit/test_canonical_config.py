@@ -51,6 +51,23 @@ def test_load_config_rejects_unknown_keys_and_bad_attempt_budget(tmp_path: Path)
         GeneratorConfig(seed=1, count=5, max_attempts=4)
 
 
+def test_layout_pair_setting_preserves_older_default_snapshots() -> None:
+    default_config = GeneratorConfig()
+    assert "generate_layout_pairs" not in default_config.snapshot()
+
+    disabled = GeneratorConfig(generate_layout_pairs=False)
+    assert disabled.snapshot()["generate_layout_pairs"] is False
+
+
+def test_layout_invariance_cannot_disable_layout_pairs() -> None:
+    with pytest.raises(ValueError, match="layout_invariance requires generate_layout_pairs=true"):
+        GeneratorConfig(
+            grammar_profile="diagnostic_v3",
+            target_capabilities=("layout_invariance",),
+            generate_layout_pairs=False,
+        )
+
+
 def test_diagnostic_config_rejects_capability_without_an_oracle_operation() -> None:
     with pytest.raises(ValueError, match="no executable question operation"):
         GeneratorConfig(

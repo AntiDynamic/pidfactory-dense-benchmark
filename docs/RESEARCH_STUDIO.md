@@ -79,11 +79,12 @@ replaced by the server key after an authentication failure. Judges can reveal
 each task's oracle answer and recorded solution on demand. Those fields are
 served by a separate endpoint and are not included in model-evaluation inputs.
 
-The public generator offers three reviewed presets: the recommended nested
-compositional challenge for long required/avoided-equipment routes; a dense
-industrial v3 profile for multi-constraint route and instrument/control
-tracing; and a reasoning-variety sampler for crossing/junction, route-counting,
-and constrained-reachability questions. The startup sample contains two nested
+The public generator offers three reviewed presets. The first and recommended
+choice is the dense industrial v3 profile, which produces high-resolution
+industrial sheets and multi-route instrument/control tracing. The nested
+compositional profile targets long required/avoided-equipment routes; the
+reasoning-variety sampler covers crossing/junction, route-counting, and
+constrained reachability. The startup sample still contains two nested
 compositional questions and is generated and validated offline. The nested
 profile and three-task variety sampler have explicit per-profile task limits.
 The full-resolution diagram opens from each task card. The seed field starts

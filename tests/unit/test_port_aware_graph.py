@@ -22,7 +22,11 @@ from pidfactory.domain.schema import (
     QuestionFamily,
 )
 from pidfactory.layout.geometry import Point, Rect
-from pidfactory.oracle import generate_question, make_port_aware_path
+from pidfactory.oracle import (
+    generate_question,
+    make_industrial_instrument_question,
+    make_port_aware_path,
+)
 from pidfactory.oracle_registry import evaluate_oracle
 from pidfactory.validate import validate_graph, validate_oracle
 
@@ -320,7 +324,32 @@ def test_industrial_instrument_question_derives_vessel_and_requires_both_evidenc
     assert "vessel_id" not in question.arguments
     assert question.arguments["vessel_after_id"] in question.arguments["required_ids"]
     assert question.difficulty["route_control_valve_candidates"] >= 2
+    assert question.difficulty["logical_constraints"] == 2
+    assert question.difficulty["instrument_steps"] == 3
+    assert question.difficulty["eligible_route_count"] >= 1
     assert validate_oracle(graph, question).ok
+
+
+def test_dense_instrument_questions_are_difficult_and_vary_the_wording() -> None:
+    graph = compose_graph_detailed(
+        PatternId.INDUSTRIAL_DENSE_V3,
+        seed=620,
+        attempt_index=0,
+        rewrite_steps=0,
+        grammar_profile="industrial_dense_v3",
+    ).graph
+    questions = [
+        make_industrial_instrument_question(graph, random.Random(seed))
+        for seed in range(12)
+    ]
+    accepted = [question for question in questions if question is not None]
+
+    assert len(accepted) == len(questions)
+    assert len({question.prompt for question in accepted}) >= 2
+    assert all(question.difficulty["logical_constraints"] == 2 for question in accepted)
+    assert all(question.difficulty["instrument_steps"] == 3 for question in accepted)
+    assert all(question.difficulty["route_control_valve_candidates"] >= 2 for question in accepted)
+    assert all(validate_oracle(graph, question).ok for question in accepted)
 
 
 def test_industrial_signal_reassignment_changes_answer_without_changing_process_routes() -> None:

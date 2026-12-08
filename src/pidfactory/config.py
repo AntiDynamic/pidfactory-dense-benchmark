@@ -71,6 +71,7 @@ class GeneratorConfig(BaseModel):
     patterns_explicit: bool = Field(default=False, exclude=True, repr=False)
     operators_explicit: bool = Field(default=False, exclude=True, repr=False)
     balance_families: bool = False
+    generate_layout_pairs: bool = True
     target_capabilities: tuple[str, ...] = ()
     target_programs: tuple[str, ...] = ()
     target_path_lengths: tuple[int, ...] = ()
@@ -247,6 +248,8 @@ class GeneratorConfig(BaseModel):
             raise ValueError(
                 "diagnostic target_capabilities and balance_families are separate sampling controls; disable balance_families"
             )
+        if not self.generate_layout_pairs and "layout_invariance" in self.target_capabilities:
+            raise ValueError("layout_invariance requires generate_layout_pairs=true")
         return self
 
     @model_validator(mode="after")
@@ -262,6 +265,10 @@ class GeneratorConfig(BaseModel):
         snapshot = self.model_dump(mode="json")
         snapshot.pop("patterns_explicit", None)
         snapshot.pop("operators_explicit", None)
+        # Keep historical default snapshots stable; older runs always included
+        # layout-pair generation and did not store this optional setting.
+        if self.generate_layout_pairs:
+            snapshot.pop("generate_layout_pairs", None)
         return snapshot
 
 

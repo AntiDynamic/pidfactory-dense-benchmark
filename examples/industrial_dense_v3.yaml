@@ -16,3 +16,4 @@ image_width: 2600
 image_height: 1400
 font_size: 14
 image_profile: industrial_cad
+generate_layout_pairs: false

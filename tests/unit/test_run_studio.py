@@ -6,6 +6,8 @@ from scripts import run_studio
 
 
 def test_judge_profiles_are_curated_and_have_explicit_limits() -> None:
+    assert next(iter(run_studio.JUDGE_CONFIGS)) == "industrial_dense_v3"
+    assert "Recommended" in run_studio.JUDGE_CONFIGS["industrial_dense_v3"]["label"]
     assert set(run_studio.JUDGE_CONFIGS) == {
         "capability_image_showcase",
         "nested_composition",

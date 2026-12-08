@@ -26,17 +26,17 @@ GEMINI_MODELS = {
 MAX_LIVE_EVALUATION_USD = 0.25
 
 JUDGE_CONFIGS: dict[str, dict[str, Any]] = {
-    "nested_composition": {
-        "label": "Nested compositional challenge",
-        "description": "Recommended challenge: long route questions that combine required and avoided equipment constraints.",
-        "default_count": 2,
-        "max_count": 2,
-    },
     "industrial_dense_v3": {
-        "label": "Dense industrial instrument tracing",
-        "description": "High-resolution industrial sheets with compositional route and instrument/control reasoning.",
+        "label": "Recommended · dense industrial P&ID challenge",
+        "description": "High-resolution industrial sheets with multi-route filtering and a three-link measurement/controller/valve question.",
         "default_count": 1,
         "max_count": 1,
+    },
+    "nested_composition": {
+        "label": "Nested compositional challenge",
+        "description": "Long route questions that combine required and avoided equipment constraints.",
+        "default_count": 2,
+        "max_count": 2,
     },
     "capability_image_showcase": {
         "label": "Reasoning variety sampler",

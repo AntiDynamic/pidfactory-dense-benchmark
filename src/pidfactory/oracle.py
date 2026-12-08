@@ -410,7 +410,7 @@ def make_port_aware_path(
 def make_industrial_instrument_question(
     graph: DiagramGraph, rng: random.Random
 ) -> QuestionSpec | None:
-    """Build a route-plus-instrument question with two route-valve candidates."""
+    """Build a hard route-plus-instrument question with plausible valve distractors."""
     from pidfactory.domain.port_graph import enumerate_port_process_paths
     from pidfactory.oracle_registry import OracleArgumentError, evaluate_oracle
 
@@ -418,7 +418,7 @@ def make_industrial_instrument_question(
     outlets = [item for item in graph.components if item.type is ComponentType.OUTLET]
     exchangers = [item for item in graph.components if item.type is ComponentType.EXCHANGER]
     pumps = [item for item in graph.components if item.type is ComponentType.PUMP]
-    candidates: list[tuple[QuestionSpec, int]] = []
+    candidates: list[dict[str, Any]] = []
     for source in inlets:
         source_port = next(
             (
@@ -483,56 +483,120 @@ def make_industrial_instrument_question(
                     }
                     if len(route_control_valves) < 2:
                         continue
-                    # Process-only evidence leaves at least two visible control
-                    # valve candidates; the instrument chain must resolve the tag.
-                    prompt = (
-                        f"On a depicted process route from boundary {source.tag} to boundary "
-                        f"{target.tag} that passes through {required.tag} and avoids {excluded.tag}, "
-                        "which control valve is connected to the controller receiving the "
-                        f"measurement from the first vessel downstream of {required.tag} "
-                        "on that route?"
-                    )
-                    spec = _spec(
-                        family=QuestionFamily.INSTRUMENT,
-                        prompt=prompt,
-                        answer=result.answer,
-                        answer_type=AnswerType.TAG,
-                        solution=(
-                            "Filter the depicted directed process routes by the required and "
-                            "excluded equipment, identify the first vessel downstream of the "
-                            "required exchanger on those routes, then follow its measurement "
-                            "and control-signal connections to the displayed control-valve tag."
+                    # Keep only questions with a real visual choice: at least two
+                    # control valves appear on qualifying process routes. Prefer
+                    # questions with more qualifying alternatives and distractors.
+                    route_hops = max(
+                        (
+                            len(path.connection_ids) + len(path.transition_ids)
+                            for path, _ in eligible_paths
                         ),
-                        program="port_aware_route_instrument_control_valve",
-                        arguments=arguments,
-                        component_ids=result.component_ids,
-                        edge_ids=result.edge_ids,
-                        difficulty={
-                            "hops": max(
-                                (
-                                    len(path.connection_ids) + len(path.transition_ids)
-                                    for path, _ in eligible_paths
-                                ),
-                                default=0,
-                            ),
-                            "relevant_branches": len(eligible_paths),
-                            "crossings": 0,
-                            "label_density": len(graph.components) + len(graph.junctions),
-                            "instrument_steps": 3,
-                            "number_of_candidate_answers": len(
-                                [
-                                    item
-                                    for item in graph.components
-                                    if item.type is ComponentType.CONTROL_VALVE
-                                ]
-                            ),
-                            "route_control_valve_candidates": len(route_control_valves),
-                        },
+                        default=0,
                     )
-                    candidates.append((spec, len(eligible_paths)))
+                    route_nodes = {
+                        node
+                        for path, owners in eligible_paths
+                        for node in (*path.nodes, *owners)
+                    }
+                    relevant_branches = sum(
+                        1
+                        for junction_id in graph.junction_map()
+                        if junction_id in route_nodes
+                        and outgoing_process_degree(graph, junction_id) > 1
+                    )
+                    all_control_valves = sum(
+                        item.type is ComponentType.CONTROL_VALVE for item in graph.components
+                    )
+                    candidates.append(
+                        {
+                            "arguments": arguments,
+                            "answer": result.answer,
+                            "component_ids": result.component_ids,
+                            "edge_ids": result.edge_ids,
+                            "eligible_route_count": len(eligible_paths),
+                            "route_control_valve_candidates": len(route_control_valves),
+                            "route_hops": route_hops,
+                            "relevant_branches": relevant_branches,
+                            "all_control_valves": all_control_valves,
+                            "source": source,
+                            "target": target,
+                            "required": required,
+                            "excluded": excluded,
+                        }
+                    )
     if not candidates:
         return None
-    return rng.choice(candidates)[0]
+    best_rank = max(
+        (
+            item["eligible_route_count"],
+            item["route_control_valve_candidates"],
+            item["route_hops"],
+            item["all_control_valves"],
+        )
+        for item in candidates
+    )
+    hardest = [
+        item
+        for item in candidates
+        if (
+            item["eligible_route_count"],
+            item["route_control_valve_candidates"],
+            item["route_hops"],
+            item["all_control_valves"],
+        )
+        == best_rank
+    ]
+    selected = rng.choice(hardest)
+    source = selected["source"]
+    target = selected["target"]
+    required = selected["required"]
+    excluded = selected["excluded"]
+    prompt = rng.choice(
+        (
+            f"Follow the arrowed process piping from boundary {source.tag} to boundary "
+            f"{target.tag}. Consider only routes that pass through {required.tag} and avoid "
+            f"{excluded.tag}. On a qualifying route, find the first vessel downstream of "
+            f"{required.tag}, then trace its measurement to the controller and that "
+            "controller's signal to the control valve. What is the valve tag?",
+            f"Restrict the directed process routes from {source.tag} to {target.tag} to those "
+            f"that include {required.tag} but exclude {excluded.tag}. Which control valve is "
+            f"connected to the controller receiving the measurement from the first vessel "
+            f"downstream of {required.tag} on those routes? Give its tag.",
+            f"Starting at {source.tag}, trace the solid process route to {target.tag}, keeping "
+            f"{required.tag} and avoiding {excluded.tag}. Identify the first downstream vessel "
+            "after the required exchanger. Follow its measurement link to the controller and "
+            "the control signal to the final valve. Which valve tag do you reach?",
+        )
+    )
+    return _spec(
+        family=QuestionFamily.INSTRUMENT,
+        prompt=prompt,
+        answer=selected["answer"],
+        answer_type=AnswerType.TAG,
+        solution=(
+            "Filter the depicted directed process routes by the required and excluded "
+            "equipment, identify the first vessel downstream of the required exchanger "
+            "on those routes, then follow its measurement and control-signal connections "
+            "to the displayed control-valve tag."
+        ),
+        program="port_aware_route_instrument_control_valve",
+        arguments=selected["arguments"],
+        component_ids=selected["component_ids"],
+        edge_ids=selected["edge_ids"],
+        difficulty={
+            "hops": selected["route_hops"],
+            "relevant_branches": selected["relevant_branches"],
+            "eligible_route_count": selected["eligible_route_count"],
+            "crossings": 0,
+            "label_density": len(graph.components) + len(graph.junctions),
+            "instrument_steps": 3,
+            "required_entities": 1,
+            "excluded_entities": 1,
+            "logical_constraints": 2,
+            "number_of_candidate_answers": selected["all_control_valves"],
+            "route_control_valve_candidates": selected["route_control_valve_candidates"],
+        },
+    )
 
 
 def make_shortest_route_length(graph: DiagramGraph, rng: random.Random) -> QuestionSpec | None:

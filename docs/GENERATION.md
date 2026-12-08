@@ -17,6 +17,16 @@ Generation starts from a structured process pattern. A bounded grammar composes 
 
 The profile defines admissible patterns and operations; its presence does not guarantee a particular seed or requested batch will be feasible. The finite attempt budget and validation gates apply to each profile.
 
+The hosted Studio puts `industrial_dense_v3` first. Its judge presets disable
+optional layout-pair generation so a failed auxiliary pair cannot discard a
+valid main image; full saved-artifact validation still applies to every accepted
+task. Research configs keep pair generation enabled by default. Industrial
+instrument questions filter directed routes by required and excluded equipment,
+then trace a vessel measurement through a controller to a control valve.
+Candidates are ranked by qualifying route alternatives, plausible valve
+candidates, and route length before a seeded tie-break. Several equivalent
+prompt phrasings vary by seed while the executable oracle and answer stay fixed.
+
 ## Configuration
 
 The [GeneratorConfig](../src/pidfactory/config.py) schema accepts YAML, JSON and TOML. Important fields include:
@@ -31,6 +41,7 @@ The [GeneratorConfig](../src/pidfactory/config.py) schema accepts YAML, JSON and
 | image_width, image_height, svg_width, svg_height, font_size | Drawing and raster settings |
 | image_profile, debug_overlays | Rendering and inspection modes |
 | balance_families | Schedule a quota across question families |
+| generate_layout_pairs | Add answer-preserving layout variants alongside main tasks |
 
 The renderer offers `benchmark_clean`, `industrial_cad` and `audit_preview` profiles. Audit overlays are for inspection, not model-facing inputs. Choose a benchmark profile and freeze it for comparable evaluation.
 
@@ -41,7 +52,7 @@ The renderer offers `benchmark_clean`, `industrial_cad` and `audit_preview` prof
 - Direction, signal assignment and evidence masking experiments use separately constructed intervention families.
 - Structural diversity is measured using typed graph isomorphism, not tag or pixel differences.
 
-Question-family quotas are not a guarantee of balanced answer classes, difficulty or topology-disjoint splits. Audit those properties separately before freezing a dataset.
+Question-family quotas are not a guarantee of balanced answer classes, difficulty or topology-disjoint splits. Structural difficulty metrics are proxies, not a human-calibrated scale. Audit those properties separately before freezing a dataset.
 
 ## Generate a run
 

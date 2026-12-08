@@ -21,3 +21,4 @@ target_capabilities:
   - compositional_logic
 target_programs:
   - reachable_requiring_avoiding
+generate_layout_pairs: false
