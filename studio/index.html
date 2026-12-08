@@ -17,11 +17,11 @@
       <button class="nav-item" data-view="generate"><span class="nav-icon">＋</span>New generation</button>
       <button class="nav-item" data-view="runs"><span class="nav-icon">◷</span>Runs & comparisons</button>
     </nav>
-    <div class="rail-bottom"><span class="local-dot"></span><div><strong>PIDFactory workspace</strong><small>Provider keys stay server-side</small></div></div>
+    <div class="rail-bottom"><span class="local-dot"></span><div><strong>PIDFactory workspace</strong><small>Optional keys stay in this page</small></div></div>
   </aside>
 
   <main class="main">
-    <header class="topbar"><div class="breadcrumb">PIDFACTORY <span>/</span> <strong id="crumb">OVERVIEW</strong></div><div class="top-actions"><span class="status-pill" id="provider-status"><i></i> Checking providers</span><label class="access-entry" id="access-wrap" hidden>Access code<input id="access-code" type="password" autocomplete="current-password" placeholder="Workspace code"></label><button class="icon-button" id="refresh" aria-label="Refresh data" title="Refresh">↻</button></div></header>
+    <header class="topbar"><div class="breadcrumb">PIDFACTORY <span>/</span> <strong id="crumb">OVERVIEW</strong></div><div class="top-actions"><span class="status-pill" id="provider-status"><i></i> Checking providers</span><details class="key-menu"><summary>Optional API keys</summary><form class="key-popover" onsubmit="return false"><label>OpenAI key<input id="openai-key" type="password" autocomplete="off" spellcheck="false" placeholder="Optional · uses server key if blank"></label><label>Gemini key<input id="gemini-key" type="password" autocomplete="off" spellcheck="false" placeholder="Optional · uses server key if blank"></label><small>Kept in page memory only. Your key is not replaced by the server key if it fails.</small></form></details><button class="icon-button" id="refresh" aria-label="Refresh data" title="Refresh">↻</button></div></header>
     <div class="content">
       <section class="view active" id="view-overview">
         <div class="page-heading"><div><div class="eyebrow">BENCHMARK WORKSPACE</div><h1>Research, with a clear signal.</h1><p>Generate reproducible P&amp;ID tasks, inspect the diagrams, and compare evaluation runs.</p></div><button class="button primary" data-goto="generate"><span>＋</span> New generation</button></div>

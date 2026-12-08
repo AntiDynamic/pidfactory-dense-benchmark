@@ -88,6 +88,7 @@ class _CloudVLMAdapter(LiveProviderAdapter):
     structured_output_mode = ""
     provider_name: str
     default_model: str
+    supported_models: dict[str, tuple[float, float]] = {}
     api_name: str
     billable = True
     input_price_per_million = 0.0
@@ -104,6 +105,8 @@ class _CloudVLMAdapter(LiveProviderAdapter):
         request_timeout: float = 120.0,
         temperature: float = 0.0,
         max_tokens: int | None = None,
+        input_price_per_million: float | None = None,
+        output_price_per_million: float | None = None,
         transport: JsonTransport = _urlopen_transport,
     ) -> None:
         if not api_key.strip():
@@ -118,12 +121,20 @@ class _CloudVLMAdapter(LiveProviderAdapter):
             max_usd=max_usd,
             billable=self.billable,
         )
-        if self.model != self.default_model:
+        if self.model not in self.supported_models:
             raise ProviderError(
                 "provider_model_unsupported",
-                "This smoke adapter is restricted to its documented model and pricing profile.",
-                {"provider": self.provider_name, "supported_model": self.default_model},
+                "The selected model is not supported by this adapter.",
+                {"provider": self.provider_name, "supported_models": sorted(self.supported_models)},
             )
+        self.input_price_per_million, self.output_price_per_million = self.supported_models[
+            self.model
+        ]
+        if (input_price_per_million, output_price_per_million) not in {
+            (None, None),
+            self.supported_models[self.model],
+        }:
+            raise ProviderError("provider_settings_invalid", "Model pricing cannot be overridden.")
         self._api_key = api_key
         self.request_timeout = request_timeout
         self.temperature = temperature
@@ -231,6 +242,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
     endpoint = "https://api.openai.com/v1/responses"
     input_price_per_million = 0.15
     output_price_per_million = 0.60
+    supported_models = {"gpt-4o-mini": (0.15, 0.60), "gpt-5.5": (5.0, 30.0)}
 
     def __init__(self, *, reasoning_effort: str = "low", **kwargs: Any) -> None:
         if reasoning_effort not in {"none", "low", "medium", "high", "xhigh"}:
@@ -302,16 +314,23 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
     default_model = "gemini-2.5-flash"
     api_name = "generateContent"
     structured_output_mode = "json_mime_type_with_local_strict_parser"
-    endpoint = (
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
-    )
+    endpoint = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     billable = True
     input_price_per_million = 0.30
     output_price_per_million = 2.50
-    billing_tier_note = "Gemini 2.5 Flash is free on eligible Google projects and paid on billed projects."
+    billing_tier_note = (
+        "Gemini 2.5 Flash is free on eligible Google projects and paid on billed projects."
+    )
+    supported_models = {
+        "gemini-2.5-flash": (0.30, 2.50),
+        "gemini-3-flash-preview": (0.50, 3.0),
+        "gemini-3.1-flash-lite": (0.25, 1.50),
+        "gemini-3.1-pro-preview": (2.0, 12.0),
+    }
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)
+        self.endpoint = self.endpoint.format(model=self.model)
         self.generation_settings = {"thinking_budget": 128}
         if self.max_tokens is not None:
             self.generation_settings["max_output_tokens"] = self.max_tokens
@@ -331,8 +350,12 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
         ]
         generation_config: dict[str, Any] = {
             "responseMimeType": "application/json",
-            "thinkingConfig": {"thinkingBudget": 128},
+            "responseJsonSchema": request.response_schema,
         }
+        if self.model.startswith("gemini-3"):
+            generation_config["thinkingConfig"] = {"thinkingLevel": "MINIMAL"}
+        else:
+            generation_config["thinkingConfig"] = {"thinkingBudget": 128}
         if self.max_tokens is not None:
             generation_config["maxOutputTokens"] = self.max_tokens
         return {

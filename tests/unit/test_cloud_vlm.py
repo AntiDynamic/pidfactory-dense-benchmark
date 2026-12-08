@@ -132,6 +132,49 @@ def test_gemini_inline_image_and_response_usage() -> None:
     assert preflight["worst_case_usd"] == 0.0
 
 
+def test_gemini_31_flash_lite_uses_model_specific_endpoint_and_thinking_config() -> None:
+    captured: dict[str, object] = {}
+
+    def transport(
+        url: str, headers: dict[str, str], body: bytes, timeout: float
+    ) -> tuple[int, bytes]:
+        captured.update(url=url, body=json.loads(body))
+        return 200, json.dumps(
+            {
+                "candidates": [
+                    {"content": {"parts": [{"text": '{"answer": 2, "confidence": null}'}]}}
+                ],
+                "usageMetadata": {"promptTokenCount": 100, "candidatesTokenCount": 4},
+            }
+        ).encode()
+
+    adapter = GeminiGenerateContentAdapter(
+        model="gemini-3.1-flash-lite",
+        api_key="test-secret-value",
+        allow_network=True,
+        allow_spend=True,
+        max_usd=None,
+        transport=transport,
+    )
+    response = adapter.answer(_request(), index=0)
+
+    assert captured["url"].endswith("/gemini-3.1-flash-lite:generateContent")
+    assert captured["body"]["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "MINIMAL"}
+    assert "responseJsonSchema" in captured["body"]["generationConfig"]
+    assert response.estimated_cost_usd == pytest.approx(0.000031)
+
+
+def test_cloud_adapters_reject_unallowlisted_models() -> None:
+    with pytest.raises(ProviderError, match="not supported"):
+        OpenAIResponsesAdapter(
+            model="gpt-nonexistent",
+            api_key="test-secret-value",
+            allow_network=True,
+            allow_spend=True,
+            max_usd=None,
+        )
+
+
 def test_cloud_response_parser_rejects_extra_text_and_loose_objects() -> None:
     for raw in (
         'prefix {"answer": true, "confidence": null}',

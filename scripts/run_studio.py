@@ -16,6 +16,17 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import unquote, urlparse
 
+OPENAI_MODELS = {
+    "gpt-4o-mini": (0.15, 0.60),
+    "gpt-5.5": (5.0, 30.0),
+}
+GEMINI_MODELS = {
+    "gemini-3.1-flash-lite": (0.25, 1.50),
+    "gemini-3-flash-preview": (0.50, 3.0),
+    "gemini-2.5-flash": (0.30, 2.50),
+    "gemini-3.1-pro-preview": (2.0, 12.0),
+}
+
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = ROOT / "runs"
 STUDIO = ROOT / "studio"
@@ -25,6 +36,7 @@ _executor = ThreadPoolExecutor(max_workers=2, thread_name_prefix="pidfactory-stu
 _jobs: dict[str, dict[str, Any]] = {}
 _jobs_lock = threading.Lock()
 _runs_lock = threading.Lock()
+_request_times: dict[str, list[float]] = {}
 
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -65,9 +77,13 @@ def _run_summary(path: Path) -> dict[str, Any]:
     return {
         "name": path.name,
         "created_at": datetime.fromtimestamp(path.stat().st_mtime).isoformat(timespec="minutes"),
-        "task_count": manifest.get("counts", {}).get("accepted", manifest.get("counts", {}).get("tasks", 0)),
+        "task_count": manifest.get("counts", {}).get(
+            "accepted", manifest.get("counts", {}).get("tasks", 0)
+        ),
         "seed": manifest.get("config", {}).get("seed", manifest.get("seed")),
-        "profile": manifest.get("config", {}).get("grammar_profile", manifest.get("grammar_profile", "legacy_v1")),
+        "profile": manifest.get("config", {}).get(
+            "grammar_profile", manifest.get("grammar_profile", "legacy_v1")
+        ),
         "has_validation": (path / "validation_report.json").is_file(),
         "has_report": (path / "report" / "index.html").is_file(),
         "evaluations": evaluations,
@@ -75,19 +91,51 @@ def _run_summary(path: Path) -> dict[str, Any]:
 
 
 def _provider_status() -> dict[str, Any]:
+    openai_model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip()
+    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite").strip()
     return {
-        "auth_required": bool(os.environ.get("STUDIO_ACCESS_TOKEN")),
         "openai_configured": bool(os.environ.get("OPENAI_API_KEY", "").strip()),
-        "gemini_configured": bool((os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")).strip()),
-        "openai_model": os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),
-        "gemini_model": os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
+        "gemini_configured": bool(
+            (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")).strip()
+        ),
+        "openai_model": openai_model,
+        "gemini_model": gemini_model,
+        "models": [
+            {
+                "provider": "gemini",
+                "id": model,
+                "label": f"{model} · {'paid' if model == 'gemini-3.1-pro-preview' else 'free tier if eligible'}",
+                "available": bool(
+                    (
+                        os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
+                    ).strip()
+                ),
+            }
+            for model in GEMINI_MODELS
+        ]
+        + [
+            {
+                "provider": "openai",
+                "id": model,
+                "label": f"{model} · paid",
+                "available": bool(os.environ.get("OPENAI_API_KEY", "").strip()),
+            }
+            for model in OPENAI_MODELS
+        ],
     }
 
 
 def _job(operation: str, run_name: str, fn: Any) -> str:
     job_id = uuid.uuid4().hex[:12]
     with _jobs_lock:
-        _jobs[job_id] = {"id": job_id, "operation": operation, "run": run_name, "state": "queued", "message": "Queued", "started_at": datetime.now().isoformat(timespec="seconds")}
+        _jobs[job_id] = {
+            "id": job_id,
+            "operation": operation,
+            "run": run_name,
+            "state": "queued",
+            "message": "Queued",
+            "started_at": datetime.now().isoformat(timespec="seconds"),
+        }
 
     def work() -> None:
         with _jobs_lock:
@@ -99,10 +147,38 @@ def _job(operation: str, run_name: str, fn: Any) -> str:
                 _jobs[job_id].update(state="complete", message="Complete", result=result)
         except Exception as exc:  # Surface backend diagnostics in the UI and console.
             with _jobs_lock:
-                _jobs[job_id].update(state="failed", message=str(exc) or type(exc).__name__, error_type=type(exc).__name__)
+                _jobs[job_id].update(
+                    state="failed",
+                    message=str(exc) or type(exc).__name__,
+                    error_type=type(exc).__name__,
+                )
 
     _executor.submit(work)
     return job_id
+
+
+def _seed_judge_demo() -> None:
+    """Create one validated public sample after boot when the ephemeral disk is empty."""
+    try:
+        with _runs_lock:
+            if any(path.is_dir() and (path / "manifest.json").is_file() for path in RUNS.iterdir()):
+                return
+            from pidfactory.cli import validate_impl
+            from pidfactory.config import load_config
+            from pidfactory.report import build_report
+            from pidfactory.tasks import generate_run
+
+            run_path = _run_path("judge_demo")
+            config_path = ROOT / "examples" / "industrial_dense_v3.yaml"
+            cfg = load_config(config_path, seed=620, count=1, output_dir=str(run_path))
+            generated = generate_run(cfg, run_path)
+            validation = validate_impl(run_path)
+            if not validation.get("ok", True):
+                raise RuntimeError("Judge sample failed saved-artifact validation.")
+            build_report(run_path, eval_dirs=[])
+            print(f"[studio] judge sample ready: {generated.manifest['counts']['accepted']} task")
+    except Exception as exc:
+        print(f"[studio] judge sample could not be prepared: {type(exc).__name__}")
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -111,7 +187,9 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, fmt: str, *args: Any) -> None:
         print(f"[studio] {self.address_string()} {fmt % args}")
 
-    def _send(self, status: int, body: bytes, content_type: str = "application/json; charset=utf-8") -> None:
+    def _send(
+        self, status: int, body: bytes, content_type: str = "application/json; charset=utf-8"
+    ) -> None:
         self.send_response(status)
         self.send_header("Content-Type", content_type)
         self.send_header("Content-Length", str(len(body)))
@@ -129,29 +207,32 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError("Expected a JSON object.")
         return value
 
-    def _authorized(self) -> bool:
-        expected = os.environ.get("STUDIO_ACCESS_TOKEN", "")
-        if not expected:
-            return True
-        supplied = self.headers.get("Authorization", "")
-        return supplied == f"Bearer {expected}"
-
     def do_GET(self) -> None:
         parsed = urlparse(self.path)
         path = unquote(parsed.path)
         if path == "/healthz":
             self._send(200, b"ok", "text/plain; charset=utf-8")
             return
+        if path == "/favicon.ico":
+            self._send(204, b"", "image/x-icon")
+            return
         if path == "/api/status":
             self._send(200, _json_bytes(_provider_status()))
             return
         if path == "/api/configs":
             configs = sorted((ROOT / "examples").glob("*.yaml"))
-            self._send(200, _json_bytes([{"id": p.stem, "path": str(p.relative_to(ROOT))} for p in configs]))
+            self._send(
+                200,
+                _json_bytes([{"id": p.stem, "path": str(p.relative_to(ROOT))} for p in configs]),
+            )
             return
         if path == "/api/runs":
             RUNS.mkdir(exist_ok=True)
-            data = [_run_summary(p) for p in sorted(RUNS.iterdir(), key=lambda item: item.stat().st_mtime, reverse=True) if p.is_dir() and (p / "manifest.json").is_file()]
+            data = [
+                _run_summary(p)
+                for p in sorted(RUNS.iterdir(), key=lambda item: item.stat().st_mtime, reverse=True)
+                if p.is_dir() and (p / "manifest.json").is_file()
+            ]
             self._send(200, _json_bytes(data))
             return
         if path.startswith("/api/runs/") and path.endswith("/tasks"):
@@ -166,7 +247,16 @@ class Handler(BaseHTTPRequestHandler):
                     image_path = (run_path / task.image_ref).resolve()
                     if run_path.resolve() not in image_path.parents or not image_path.is_file():
                         continue
-                    rows.append({"task_id": task.task_id, "question": task.question, "family": str(task.question_family), "difficulty": task.difficulty, "image": f"/files/runs/{run_name}/{task.image_ref.replace(chr(92), '/')}", "graph_hash": str(task.provenance.get("graph_hash", ""))[:12]})
+                    rows.append(
+                        {
+                            "task_id": task.task_id,
+                            "question": task.question,
+                            "family": str(task.question_family),
+                            "difficulty": task.difficulty,
+                            "image": f"/files/runs/{run_name}/{task.image_ref.replace(chr(92), '/')}",
+                            "graph_hash": str(task.provenance.get("graph_hash", ""))[:12],
+                        }
+                    )
                 self._send(200, _json_bytes(rows))
             except Exception as exc:
                 self._send(400, _json_bytes({"error": str(exc)}))
@@ -189,7 +279,14 @@ class Handler(BaseHTTPRequestHandler):
             if not safe_asset or ROOT.resolve() not in target.parents or not target.is_file():
                 self._send(404, b"Not found", "text/plain; charset=utf-8")
                 return
-            mime_by_suffix = {".png": "image/png", ".svg": "image/svg+xml", ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8"}
+            mime_by_suffix = {
+                ".png": "image/png",
+                ".svg": "image/svg+xml",
+                ".html": "text/html; charset=utf-8",
+                ".css": "text/css; charset=utf-8",
+                ".js": "text/javascript; charset=utf-8",
+                ".json": "application/json; charset=utf-8",
+            }
             mime = mime_by_suffix.get(target.suffix.lower(), "application/octet-stream")
             self._send(200, target.read_bytes(), mime)
             return
@@ -201,15 +298,31 @@ class Handler(BaseHTTPRequestHandler):
             if STUDIO.resolve() not in target.parents or not target.is_file():
                 self._send(404, b"Not found", "text/plain; charset=utf-8")
                 return
-            mime = "text/css; charset=utf-8" if target.suffix == ".css" else "text/javascript; charset=utf-8"
+            mime = (
+                "text/css; charset=utf-8"
+                if target.suffix == ".css"
+                else "text/javascript; charset=utf-8"
+            )
             self._send(200, target.read_bytes(), mime)
             return
         self._send(404, b"Not found", "text/plain; charset=utf-8")
 
     def do_POST(self) -> None:
-        if not self._authorized():
-            self._send(401, _json_bytes({"error": "Enter the workspace access code to continue."}))
+        forwarded_for = self.headers.get("X-Forwarded-For", "")
+        client_ip = (
+            forwarded_for.split(",")[-1].strip() if forwarded_for else self.client_address[0]
+        )
+        now = datetime.now().timestamp()
+        if len(_request_times) > 2048:
+            _request_times.clear()
+        recent = [stamp for stamp in _request_times.get(client_ip, []) if now - stamp < 60]
+        if len(recent) >= 12:
+            self._send(
+                429, _json_bytes({"error": "Too many requests. Wait a minute and try again."})
+            )
             return
+        recent.append(now)
+        _request_times[client_ip] = recent
         try:
             data = self._body()
             if self.path == "/api/generate":
@@ -221,9 +334,11 @@ class Handler(BaseHTTPRequestHandler):
                     raise ValueError("Choose a listed example config.")
                 seed = int(data.get("seed", 42))
                 count = int(data.get("count", 12))
-                if seed < 0 or count < 1 or count > 50:
-                    raise ValueError("Seed must be non-negative and count must be from 1 to 50.")
-                run_name = str(data.get("run_name") or f"studio_{datetime.now():%Y%m%d_%H%M%S}_s{seed}")
+                if seed < 0 or count < 1 or count > 10:
+                    raise ValueError("Seed must be non-negative and count must be from 1 to 10.")
+                run_name = str(
+                    data.get("run_name") or f"studio_{datetime.now():%Y%m%d_%H%M%S}_s{seed}"
+                )
                 output = _run_path(run_name)
                 if output.exists():
                     raise ValueError(f"runs/{run_name} already exists. Choose another run name.")
@@ -237,11 +352,18 @@ class Handler(BaseHTTPRequestHandler):
                         from pidfactory.report import build_report
                         from pidfactory.tasks import generate_run
 
-                        cfg = load_config(config_path, seed=seed, count=count, output_dir=str(output))
+                        cfg = load_config(
+                            config_path, seed=seed, count=count, output_dir=str(output)
+                        )
                         result = generate_run(cfg, output)
                         validation = validate_impl(output)
                         build_report(output, eval_dirs=[])
-                        return {"accepted": result.manifest["counts"]["accepted"], "attempts": result.manifest["counts"]["attempts"], "validated": validation.get("ok", True), "run": run_name}
+                        return {
+                            "accepted": result.manifest["counts"]["accepted"],
+                            "attempts": result.manifest["counts"]["attempts"],
+                            "validated": validation.get("ok", True),
+                            "run": run_name,
+                        }
                     finally:
                         _runs_lock.release()
 
@@ -253,17 +375,36 @@ class Handler(BaseHTTPRequestHandler):
                 run_path = _run_path(run_name)
                 if not (run_path / "manifest.json").is_file():
                     raise ValueError("Select a run with a manifest first.")
-                operation = "Validate saved artifacts" if self.path == "/api/validate" else "Mock evaluation"
+                operation = (
+                    "Validate saved artifacts"
+                    if self.path == "/api/validate"
+                    else "Mock evaluation"
+                )
                 if self.path == "/api/evaluate-model":
                     provider = str(data.get("provider", ""))
                     if provider not in {"openai", "gemini"}:
                         raise ValueError("Choose OpenAI or Gemini.")
-                    count = int(data.get("count", 5))
-                    if count < 1 or count > 10:
-                        raise ValueError("Cloud evaluations are limited to 10 tasks per run.")
-                    available = _provider_status()[f"{provider}_configured"]
-                    if not available:
-                        raise ValueError(f"{provider.upper()} credentials are not configured on the server.")
+                    count = int(data.get("count", 1))
+                    if count < 1 or count > 5:
+                        raise ValueError("Live evaluations are limited to 5 tasks per request.")
+                    model = str(data.get("model", ""))
+                    allowed_models = OPENAI_MODELS if provider == "openai" else GEMINI_MODELS
+                    if model not in allowed_models:
+                        raise ValueError("Choose a supported model from the list.")
+                    supplied_key = str(data.get("api_key", "")).strip()
+                    if len(supplied_key) > 512 or any(ord(char) < 32 for char in supplied_key):
+                        raise ValueError("The supplied API key is invalid.")
+                    server_key = (
+                        os.environ.get("OPENAI_API_KEY", "")
+                        if provider == "openai"
+                        else (
+                            os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
+                        )
+                    )
+                    if not (supplied_key or server_key.strip()):
+                        raise ValueError(
+                            f"{provider.upper()} is unavailable. Add an optional key in AI settings or ask the owner to configure the server."
+                        )
                     operation = f"{provider.upper()} evaluation"
 
                 def inspect_run() -> dict[str, Any]:
@@ -275,8 +416,15 @@ class Handler(BaseHTTPRequestHandler):
                     if self.path == "/api/validate":
                         result = validate_impl(run_path)
                     elif self.path == "/api/evaluate":
-                        eval_path = run_path / "evaluations" / f"studio_mock_{datetime.now():%Y%m%d_%H%M%S}"
-                        result = evaluate_tasks(load_tasks(run_path), out_dir=eval_path, adapter=MockAdapter(), run_dir=run_path).metrics
+                        eval_path = (
+                            run_path / "evaluations" / f"studio_mock_{datetime.now():%Y%m%d_%H%M%S}"
+                        )
+                        result = evaluate_tasks(
+                            load_tasks(run_path),
+                            out_dir=eval_path,
+                            adapter=MockAdapter(),
+                            run_dir=run_path,
+                        ).metrics
                     else:
                         from pidfactory.cloud_vlm import (
                             GeminiGenerateContentAdapter,
@@ -285,18 +433,68 @@ class Handler(BaseHTTPRequestHandler):
                         from pidfactory.tasks import load_tasks
 
                         tasks = load_tasks(run_path)[:count]
-                        eval_path = run_path / "evaluations" / f"studio_{provider}_{datetime.now():%Y%m%d_%H%M%S}"
+                        eval_path = (
+                            run_path
+                            / "evaluations"
+                            / f"studio_{provider}_{datetime.now():%Y%m%d_%H%M%S}"
+                        )
+                        prices = (OPENAI_MODELS if provider == "openai" else GEMINI_MODELS)[model]
+                        api_key = supplied_key or (
+                            os.environ.get("OPENAI_API_KEY", "")
+                            if provider == "openai"
+                            else (
+                                os.environ.get("GEMINI_API_KEY")
+                                or os.environ.get("GOOGLE_API_KEY", "")
+                            )
+                        )
                         if provider == "openai":
-                            model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
-                            adapter = OpenAIResponsesAdapter(model=model, api_key=os.environ["OPENAI_API_KEY"], allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
-                            result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
+                            adapter = OpenAIResponsesAdapter(
+                                model=model,
+                                api_key=api_key,
+                                allow_network=True,
+                                allow_spend=True,
+                                max_usd=None,
+                                request_timeout=120,
+                                max_tokens=256,
+                                input_price_per_million=prices[0],
+                                output_price_per_million=prices[1],
+                            )
+                            result = evaluate_tasks(
+                                tasks,
+                                out_dir=eval_path,
+                                adapter=adapter,
+                                run_dir=run_path,
+                                max_usd=None,
+                                include_pairs=False,
+                                total_timeout_seconds=600,
+                            ).metrics
                         else:
-                            key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
-                            model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-                            adapter = GeminiGenerateContentAdapter(model=model, api_key=key, allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
-                            result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
+                            adapter = GeminiGenerateContentAdapter(
+                                model=model,
+                                api_key=api_key,
+                                allow_network=True,
+                                allow_spend=True,
+                                max_usd=None,
+                                request_timeout=120,
+                                max_tokens=256,
+                                input_price_per_million=prices[0],
+                                output_price_per_million=prices[1],
+                            )
+                            result = evaluate_tasks(
+                                tasks,
+                                out_dir=eval_path,
+                                adapter=adapter,
+                                run_dir=run_path,
+                                max_usd=None,
+                                include_pairs=False,
+                                total_timeout_seconds=600,
+                            ).metrics
                     eval_root = run_path / "evaluations"
-                    eval_dirs = sorted(path for path in eval_root.iterdir() if path.is_dir()) if eval_root.is_dir() else []
+                    eval_dirs = (
+                        sorted(path for path in eval_root.iterdir() if path.is_dir())
+                        if eval_root.is_dir()
+                        else []
+                    )
                     report_path = build_report(run_path, eval_dirs=eval_dirs)
                     return {"result": result, "report": str(report_path.relative_to(ROOT))}
 
@@ -312,6 +510,7 @@ class Handler(BaseHTTPRequestHandler):
 
 def main() -> None:
     RUNS.mkdir(exist_ok=True)
+    threading.Thread(target=_seed_judge_demo, name="pidfactory-judge-demo", daemon=True).start()
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     print(f"PIDFactory Studio is ready at http://{HOST}:{PORT}")
     print("Cloud inference uses server-side environment credentials and bounded requests.")

@@ -72,16 +72,19 @@ model-facing package.
 
 A Render Blueprint is provided in `render.yaml`. It binds to Render's `PORT`,
 serves on `0.0.0.0`, and exposes `/healthz` for service health checks. The
-Studio defaults to the dense industrial CAD v3 profile. Cloud evaluation uses
-server-side `OPENAI_API_KEY` and `GEMINI_API_KEY` variables; it never accepts
-provider keys from the browser. The Blueprint creates a random
-`STUDIO_ACCESS_TOKEN` for protected generation and evaluation actions. Share
-that access code only with intended users.
+Studio defaults to the dense industrial CAD v3 profile. The Studio is public
+with no login or access code. Judges can optionally enter provider keys in the
+top-bar API key menu; keys remain in page memory and are sent only with an
+evaluation request. A supplied key takes precedence and is never silently
+replaced by the server key after an authentication failure. Public generation
+is limited to 10 tasks per request, and cloud evaluation to five tasks, with
+one question selected by default.
 
-OpenAI evaluation uses GPT-4o mini and a $2 per-run cap, at most five tasks from
-the selected run. Gemini uses Gemini 2.5 Flash with the same $2 cap and
-task limit. Gemini may have free-tier quota on eligible projects. Cloud requests send images and questions to
-the provider. Public run views expose questions and generated
+OpenAI evaluation supports GPT-4o mini and GPT-5.5; OpenAI usage is paid.
+Gemini supports Gemini 3.1 Flash-Lite, Gemini 3 Flash, Gemini 2.5 Flash and
+Gemini 3.1 Pro. Gemini free-tier availability depends on model, project and
+quota; Gemini 3.1 Pro is paid. Cloud requests send images and questions to the
+provider. Public run views expose questions and generated
 diagrams, while answer-bearing reports and private run files are not served.
 
 The free Render plan uses an ephemeral filesystem. Generated runs and metrics

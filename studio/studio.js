@@ -1,13 +1,12 @@
 const $ = (selector) => document.querySelector(selector);
-const state = { runs: [], selectedRun: null, toastTimer: null, providers: {} };
+const state = { runs: [], selectedRun: null, toastTimer: null, providers: {}, apiKeys: { openai: '', gemini: '' } };
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 }
 
 async function api(url, options = {}) {
-  const accessCode = sessionStorage.getItem('pidfactory-access-code') || '';
-  const response = await fetch(url, { ...options, headers: { ...(options.body ? { 'Content-Type': 'application/json' } : {}), ...(accessCode ? { Authorization: `Bearer ${accessCode}` } : {}), ...(options.headers || {}) } });
+  const response = await fetch(url, { ...options, headers: { ...(options.body ? { 'Content-Type': 'application/json' } : {}), ...(options.headers || {}) } });
   const data = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(data.error || `Request failed (${response.status})`);
   return data;
@@ -39,10 +38,10 @@ async function loadConfigs() {
 
 async function loadStatus() {
   state.providers = await api('/api/status');
-  $('#provider-status').innerHTML = `<i></i> ${escapeHtml(state.providers.openai_model)} key ${state.providers.openai_configured ? 'set' : 'missing'} · ${escapeHtml(state.providers.gemini_model)} key ${state.providers.gemini_configured ? 'set' : 'missing'}`;
-  $('#provider-status').classList.toggle('configured', state.providers.openai_configured || state.providers.gemini_configured);
-  $('#access-wrap').hidden = !state.providers.auth_required;
-  if (state.providers.auth_required) $('#access-code').value = sessionStorage.getItem('pidfactory-access-code') || '';
+  const openaiReady = state.providers.openai_configured || Boolean(state.apiKeys.openai);
+  const geminiReady = state.providers.gemini_configured || Boolean(state.apiKeys.gemini);
+  $('#provider-status').innerHTML = `<i></i> Gemini ${geminiReady ? 'ready' : 'key needed'} · OpenAI ${openaiReady ? 'ready' : 'key needed'}`;
+  $('#provider-status').classList.toggle('configured', openaiReady || geminiReady);
 }
 
 async function loadRuns() {
@@ -81,7 +80,7 @@ function renderChart() {
   const run = state.runs.find((item) => item.name === $('#chart-run').value);
   const evaluations = (run?.evaluations || []).filter((item) => item.accuracy_scored != null);
   if (!evaluations.length) {
-    $('#comparison-chart').innerHTML = '<div class="chart-empty"><div><strong>No scored evaluations in this run</strong>Use the mock evaluation to check the scoring and comparison flow, or run a model from the CLI.</div></div>';
+    $('#comparison-chart').innerHTML = '<div class="chart-empty"><div><strong>No scored evaluations in this run</strong>Select a model in the run details and run an evaluation to compare actual saved results.</div></div>';
     return;
   }
   $('#comparison-chart').innerHTML = evaluations.map((item) => `<div class="chart-row"><span class="chart-name" title="${escapeHtml(item.model || item.label || item.name)}">${escapeHtml(item.model || item.label || item.name)}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.max(0, Math.min(100, num(item.accuracy_scored) * 100))}%"></div></div><span class="chart-value">${percent(item.accuracy_scored)}</span></div>`).join('');
@@ -91,7 +90,7 @@ function renderRuns() {
   const runs = state.runs;
   if (!state.selectedRun && runs.length) state.selectedRun = runs[0].name;
   $('#run-count').textContent = runs.length;
-  $('#run-list').innerHTML = runs.length ? runs.map((run) => `<button class="run-option ${run.name === state.selectedRun ? 'selected' : ''}" data-select-run="${escapeHtml(run.name)}"><strong>${escapeHtml(run.name)}</strong><small>${escapeHtml(run.task_count)} tasks · seed ${escapeHtml(run.seed ?? '—')} · ${escapeHtml(run.created_at)}</small><span class="run-tags"><i class="tiny-tag">${escapeHtml(run.profile)}</i>${run.has_validation ? '<i class="tiny-tag ok">validated</i>' : '<i class="tiny-tag">validation pending</i>'}<i class="tiny-tag">${(run.evaluations || []).length} evaluations</i></span></button>`).join('') : '<div class="empty-inline">No runs found in the local runs folder.</div>';
+  $('#run-list').innerHTML = runs.length ? runs.map((run) => `<button class="run-option ${run.name === state.selectedRun ? 'selected' : ''}" data-select-run="${escapeHtml(run.name)}"><strong>${escapeHtml(run.name)}</strong><small>${escapeHtml(run.task_count)} tasks · seed ${escapeHtml(run.seed ?? '—')} · ${escapeHtml(run.created_at)}</small><span class="run-tags"><i class="tiny-tag">${escapeHtml(run.profile)}</i>${run.has_validation ? '<i class="tiny-tag ok">validated</i>' : '<i class="tiny-tag">validation pending</i>'}<i class="tiny-tag">${(run.evaluations || []).length} evaluations</i></span></button>`).join('') : '<div class="empty-inline">Preparing the public sample benchmark. This usually takes a short while after a fresh Render restart.</div>';
   document.querySelectorAll('[data-select-run]').forEach((button) => button.addEventListener('click', () => { state.selectedRun = button.dataset.selectRun; renderRuns(); renderRunDetail(); }));
   renderRunDetail();
 }
@@ -102,7 +101,8 @@ async function renderRunDetail() {
     $('#run-detail').innerHTML = '<div class="empty-state"><div class="empty-mark">↗</div><h2>Select a run to inspect</h2><p>Questions, diagrams, validation status, and saved evaluation scores appear here.</p></div>';
     return;
   }
-  $('#run-detail').innerHTML = `<div class="detail-top"><div><div class="eyebrow">GENERATION RUN · ${escapeHtml(run.profile)}</div><h2>${escapeHtml(run.name)}</h2><p>Created ${escapeHtml(run.created_at)} · configured seed ${escapeHtml(run.seed ?? '—')}</p></div><div class="detail-actions"><button class="small-button" data-action="validate">✓ Validate saved run</button><button class="small-button" data-action="evaluate">↗ Mock evaluation</button><button class="small-button cloud-action" data-action="openai" ${state.providers.openai_configured ? '' : 'disabled'} title="Paid API call · maximum $2 for this evaluation">GPT-4o mini · 5 tasks</button><button class="small-button cloud-action" data-action="gemini" ${state.providers.gemini_configured ? '' : 'disabled'} title="Maximum $2 estimated cost; free tier may apply">Gemini 2.5 Flash · 5 tasks</button></div></div><div class="provider-note">Live calls send diagram images and questions to the selected provider. GPT-4o mini is paid; Gemini 2.5 Flash may be free on eligible Google projects. Each evaluation has a $2 estimated-cost cap.</div><div class="detail-stats"><div class="detail-stat"><span>Accepted tasks</span><strong>${escapeHtml(run.task_count)}</strong></div><div class="detail-stat"><span>Saved validation</span><strong>${run.has_validation ? 'Passed' : 'Pending'}</strong></div><div class="detail-stat"><span>Evaluations</span><strong>${(run.evaluations || []).length}</strong></div></div><div class="eval-heading">Evaluation comparison</div><div id="detail-evaluations"></div><div class="task-browser-title"><strong>Generated questions &amp; diagrams</strong><span>Difficulty shown as raw structural factors</span></div><div id="run-tasks" class="task-grid compact"><div class="empty-inline">Loading saved tasks…</div></div>`;
+  const options = (state.providers.models || []).map((model) => `<option value="${escapeHtml(model.provider)}|${escapeHtml(model.id)}">${escapeHtml(model.label)}${model.available || state.apiKeys[model.provider] ? '' : ' · needs key'}</option>`).join('');
+  $('#run-detail').innerHTML = `<div class="detail-top"><div><div class="eyebrow">GENERATION RUN · ${escapeHtml(run.profile)}</div><h2>${escapeHtml(run.name)}</h2><p>Created ${escapeHtml(run.created_at)} · configured seed ${escapeHtml(run.seed ?? '—')}</p></div><div class="detail-actions"><button class="small-button" data-action="validate">✓ Validate saved run</button><select id="model-choice" aria-label="Select AI model">${options}</select><select id="eval-count" aria-label="Evaluation task count"><option value="1">1 question</option><option value="3">3 questions</option><option value="5">5 questions</option></select><button class="small-button cloud-action" data-action="live">Run AI evaluation</button></div></div><div class="provider-note">Gemini models may have a free tier on eligible projects. OpenAI usage is paid. Leave optional keys blank to use a server key when configured. Live evaluation sends diagram images and questions to the selected provider.</div><div class="detail-stats"><div class="detail-stat"><span>Accepted tasks</span><strong>${escapeHtml(run.task_count)}</strong></div><div class="detail-stat"><span>Saved validation</span><strong>${run.has_validation ? 'Passed' : 'Pending'}</strong></div><div class="detail-stat"><span>Evaluations</span><strong>${(run.evaluations || []).length}</strong></div></div><div class="eval-heading">Evaluation comparison</div><div id="detail-evaluations"></div><div class="task-browser-title"><strong>Generated questions &amp; diagrams</strong><span>Difficulty shown as raw structural factors</span></div><div id="run-tasks" class="task-grid compact"><div class="empty-inline">Loading saved tasks…</div></div>`;
   renderEvaluationRows(run);
   document.querySelectorAll('[data-action]').forEach((button) => button.addEventListener('click', () => runAction(button.dataset.action, run.name, button)));
   try {
@@ -129,12 +129,15 @@ async function watchJob(jobId, onComplete) {
 async function runAction(action, runName, button) {
   const original = button.textContent;
   button.disabled = true;
-  button.textContent = action === 'validate' ? 'Validating…' : 'Scoring…';
+  button.textContent = action === 'validate' ? 'Validating…' : 'Evaluating…';
   try {
-    const live = action === 'openai' || action === 'gemini';
+    const live = action === 'live';
     const endpoint = action === 'validate' ? '/api/validate' : action === 'evaluate' ? '/api/evaluate' : '/api/evaluate-model';
-    const { job_id } = await api(endpoint, { method: 'POST', body: JSON.stringify({ run: runName, ...(live ? { provider: action, count: 5 } : {}) }) });
-    await watchJob(job_id, async (job) => { await loadRuns(); const metrics = job.result?.result; const failures = num(metrics?.state_counts?.request_error); const scored = num(metrics?.denominators?.scored); if (action === 'validate') toast('Saved artifact validation completed.'); else if (failures && !scored) toast(`${action.toUpperCase()} request failed. See saved evaluation status and check the provider/model settings.`); else toast(`${live ? action.toUpperCase() : 'Mock'} evaluation finished · ${scored} scored · ${failures} request errors.`); });
+    const [provider, model] = live ? $('#model-choice').value.split('|') : [];
+    if (live && !state.apiKeys[provider] && !state.providers[`${provider}_configured`]) throw new Error(`No ${provider.toUpperCase()} key is configured. Add your optional key above or ask the owner to configure the server.`);
+    if (live && location.protocol !== 'https:') throw new Error('AI evaluation requires HTTPS.');
+    const { job_id } = await api(endpoint, { method: 'POST', body: JSON.stringify({ run: runName, ...(live ? { provider, model, count: Number($('#eval-count').value), api_key: state.apiKeys[provider] } : {}) }) });
+    await watchJob(job_id, async (job) => { await loadRuns(); const metrics = job.result?.result; const failures = num(metrics?.state_counts?.request_error); const scored = num(metrics?.denominators?.scored); if (action === 'validate') toast('Saved artifact validation completed.'); else if (failures && !scored) toast(`${provider.toUpperCase()} evaluation failed. Check key, model access, or quota.`); else toast(`${model} evaluation finished · ${scored} scored · ${failures} request errors.`); });
   } catch (error) { toast(error.message); }
   finally { button.disabled = false; button.textContent = original; }
 }
@@ -146,7 +149,7 @@ async function generate(event) {
   button.textContent = 'Starting generation…';
   $('#generation-result').hidden = true;
   try {
-    const payload = { config: $('#config').value, seed: Number($('#seed').value), count: Number($('#count').value), run_name: $('#run-name').value.trim() };
+    const payload = { config: $('#config').value, seed: Number($('#seed').value), count: Math.min(10, Number($('#count').value)), run_name: $('#run-name').value.trim() };
     const { job_id, run } = await api('/api/generate', { method: 'POST', body: JSON.stringify(payload) });
     $('#generation-result').hidden = false;
     $('#generation-result').innerHTML = `<div class="result-head"><span class="result-check">↻</span><div><h2>Generating ${escapeHtml(run)}</h2><p>Building diagrams, graph-grounded questions, answers, and running saved-artifact validation…</p></div></div>`;
@@ -168,7 +171,8 @@ async function generate(event) {
 
 document.querySelectorAll('[data-view]').forEach((button) => button.addEventListener('click', () => showView(button.dataset.view)));
 document.querySelectorAll('[data-goto]').forEach((button) => button.addEventListener('click', () => showView(button.dataset.goto)));
-$('#access-code').addEventListener('input', (event) => { sessionStorage.setItem('pidfactory-access-code', event.target.value); });
+$('#openai-key').addEventListener('input', (event) => { state.apiKeys.openai = event.target.value; loadStatus(); });
+$('#gemini-key').addEventListener('input', (event) => { state.apiKeys.gemini = event.target.value; loadStatus(); });
 $('#chart-run').addEventListener('change', renderChart);
 $('#generate-form').addEventListener('submit', generate);
 $('#refresh').addEventListener('click', loadRuns);
@@ -176,3 +180,4 @@ $('#run-refresh').addEventListener('click', loadRuns);
 loadStatus().catch((error) => toast(error.message));
 loadConfigs().catch((error) => { $('#config').innerHTML = '<option value="">Could not load profiles</option>'; toast(error.message); });
 loadRuns();
+setInterval(() => { if (!state.runs.length) loadRuns(); }, 12000);
