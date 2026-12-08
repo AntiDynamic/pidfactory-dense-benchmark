@@ -21,6 +21,7 @@ from pidfactory.domain.schema import (
     PortRole,
 )
 from pidfactory.domain.symbol_legend import DRAWING_PROFILE, SYMBOL_LEGEND_VERSION
+from pidfactory.layout.industrial_floorplan import compact_region_floorplan
 
 IndustrialArchitecture = Literal[
     "separation_recovery",
@@ -280,6 +281,7 @@ def build_industrial_region_network_v4(
     *,
     target_components: int,
     architecture: IndustrialArchitecture,
+    layout_profile: Literal["legacy", "compact_v1"] = "legacy",
 ) -> DiagramGraph:
     """Compose branching process regions, bypasses and instrumented branches.
 
@@ -289,6 +291,8 @@ def build_industrial_region_network_v4(
     topology is a sequence of branch/merge subnetworks rather than parallel
     full-sheet trains.
     """
+    if layout_profile not in {"legacy", "compact_v1"}:
+        raise ValueError("layout_profile must be legacy or compact_v1")
     if not 25 <= target_components <= 160:
         raise ValueError("target_components must be between 25 and 160")
 
@@ -343,6 +347,22 @@ def build_industrial_region_network_v4(
     process_first_x_offset = 310.0
     merge_x_offset = 310.0 + max_path_length * 160.0
     branch_spacing = 240.0
+    region_lengths = tuple(
+        max(plan.equipment_count for plan in branch_plans if plan.region == region)
+        for region in range(regions)
+    )
+    floorplan = (
+        compact_region_floorplan(
+            region_lengths,
+            branch_counts,
+            tuple(
+                max(plan.instrument_count for plan in branch_plans if plan.region == region)
+                for region in range(regions)
+            ),
+        )
+        if layout_profile == "compact_v1"
+        else None
+    )
 
     components: list[Component] = []
     junctions: list[Junction] = []
@@ -415,8 +435,17 @@ def build_industrial_region_network_v4(
         within_row = region % columns
         direction = 1 if row % 2 == 0 else -1
         column = within_row if direction == 1 else columns - 1 - within_row
-        cell_left = cell_left_margin + column * cell_width
-        center_y = first_center_y + row * row_height
+        if floorplan is not None:
+            cell_width = floorplan.column_widths[column]
+            merge_x_offset = 310.0 + region_lengths[region] * 160.0
+        cell_left = cell_left_margin + (
+            sum(floorplan.column_widths[:column]) if floorplan is not None else column * cell_width
+        )
+        center_y = (
+            floorplan.row_centers[row]
+            if floorplan is not None
+            else first_center_y + row * row_height
+        )
         input_id = f"R{region:02d}_IN"
         output_id = f"R{region:02d}_OUT"
         input_x = cell_left + (100.0 if direction == 1 else cell_width - 100.0)
@@ -1077,7 +1106,11 @@ def build_industrial_region_network_v4(
         # Place side draws below the complete regional equipment band. The
         # vertical takeoff stays outside the merge header and avoids crossing
         # neighboring branch headers or instruments.
-        outlet_y = output_y + 550.0
+        outlet_y = output_y + (
+            (branch_counts[region] - 1) * branch_spacing / 2 + 160.0
+            if floorplan is not None
+            else 550.0
+        )
         hints[outlet_id] = [outlet_x, outlet_y]
         edge_id = f"SIDE_DRAW_{region:02d}_{side_index:02d}"
         add_process_edge(
@@ -1126,6 +1159,9 @@ def build_industrial_region_network_v4(
 
     canvas_width = int(cell_left_margin + columns * cell_width + 500)
     canvas_height = int(500 + row_count * row_height + 300)
+    if floorplan is not None:
+        canvas_width = floorplan.canvas_width
+        canvas_height = floorplan.canvas_height
     metadata: dict[str, object] = {
         "grammar_profile": "industrial_region_network_v4",
         "layout_engine": "industrial_region_network_v4",
@@ -1168,6 +1204,13 @@ def build_industrial_region_network_v4(
             "canvas_height_hint": canvas_height,
         },
     }
+    if floorplan is not None:
+        grid = cast(dict[str, object], metadata["grid"])
+        grid["column_widths"] = list(floorplan.column_widths)
+        grid["row_centers"] = list(floorplan.row_centers)
+        grid["cell_width"] = max(floorplan.column_widths)
+        grid["row_height"] = max((b - a for a, b in pairwise(floorplan.row_centers)), default=0.0)
+        metadata["layout_profile"] = layout_profile
     return DiagramGraph(
         id=f"industrial-regions-{seed:05d}-{target_components}-{architecture}",
         pattern_id=PatternId.INDUSTRIAL_REGION_NETWORK_V4,

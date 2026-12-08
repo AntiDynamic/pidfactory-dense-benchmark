@@ -15,6 +15,7 @@ The technical handbook for generation, verification, cloud and local AI evaluati
 | [Vision](VISION.md) | The problem and product design |
 | [Architecture](../ARCHITECTURE.md) | System boundaries and implementation |
 | [Generation](GENERATION.md) | Graph grammars, profiles and variation |
+| [Compact layout](COMPACT_LAYOUT.md) | Offline matched gallery for the opt-in industrial floorplan |
 | [Usage](USAGE.md) | Installation, commands, artifacts and inference |
 | [Cloud VLM evaluation](CLOUD_VLM_SMOKE.md) | OpenAI/Gemini evaluation, matched pairs, results UI and key handling |
 | [Tasks and data](../TASKS_AND_DATA.md) | Data model and question semantics |
