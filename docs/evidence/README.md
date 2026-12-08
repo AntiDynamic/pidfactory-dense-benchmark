@@ -8,6 +8,10 @@ Keep frozen artifacts and hashes intact. Many reports contain reference answers 
 
 ## Archive catalogue
 
+### Compact industrial layout v1
+
+- [Selected matched baseline/compact image previews](compact_layout_v1/README.md)
+
 ### Cross-run model diagnostic summary
 
 - [Aggregate report and per-model paired analysis](model_diagnostic_cross_run_v1/README.md)
