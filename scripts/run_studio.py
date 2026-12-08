@@ -18,7 +18,7 @@ from typing import Any
 from urllib.parse import unquote, urlparse
 
 OPENAI_MODELS = {
-    "gpt-4o-mini": (0.15, 0.60),
+    "gpt-5.5": (5.00, 30.00),
 }
 GEMINI_MODELS = {
     "gemini-2.5-flash": (0.30, 2.50),
@@ -144,7 +144,7 @@ def _run_ready(path: Path) -> bool:
 
 
 def _provider_status() -> dict[str, Any]:
-    openai_model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip()
+    openai_model = os.environ.get("OPENAI_MODEL", "gpt-5.5").strip()
     gemini_model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
     return {
         "openai_configured": bool(os.environ.get("OPENAI_API_KEY", "").strip()),
@@ -587,7 +587,7 @@ class Handler(BaseHTTPRequestHandler):
                             )
                         )
                         if provider == "openai":
-                            max_tokens = 256
+                            max_tokens = 1024
                             adapter = OpenAIResponsesAdapter(
                                 model=model,
                                 api_key=api_key,

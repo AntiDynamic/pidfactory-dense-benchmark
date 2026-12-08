@@ -74,17 +74,17 @@ def test_openai_sends_only_prompt_schema_and_validated_image() -> None:
     assert "test-secret-value" not in serialized
     assert response.parsed_answer == 2
     assert response.token_usage == {"input": 1200, "output": 8}
-    assert response.estimated_cost_usd == pytest.approx(0.0001848)
-    assert payload["model"] == "gpt-4o-mini"
-    assert "reasoning" not in payload
-    assert payload["temperature"] == 0.0
+    assert response.estimated_cost_usd == pytest.approx(0.00624)
+    assert payload["model"] == "gpt-5.5"
+    assert payload["reasoning"] == {"effort": "low"}
+    assert "temperature" not in payload
     openai_schema = payload["text"]["format"]["schema"]
     assert openai_schema["properties"]["answer"]["anyOf"][1] == {
         "type": "string",
         "enum": ["ABSTAIN"],
     }
     assert '"const"' not in json.dumps(openai_schema)
-    assert adapter.generation_settings == {"temperature": 0.0}
+    assert adapter.generation_settings == {"reasoning_effort": "low"}
     assert "max_output_tokens" not in payload
     assert response.performance["image_preprocessing"].startswith("original validated PNG")
     assert "test-secret-value" not in json.dumps(adapter.metadata)
@@ -137,7 +137,7 @@ def test_gemini_inline_image_and_response_usage() -> None:
 
 def test_cloud_adapters_reject_unallowlisted_models() -> None:
     for adapter_type, model in (
-        (OpenAIResponsesAdapter, "gpt-5.5"),
+        (OpenAIResponsesAdapter, "gpt-4o-mini"),
         (OpenAIResponsesAdapter, "gpt-nonexistent"),
         (GeminiGenerateContentAdapter, "gemini-3.1-flash-lite"),
         (GeminiGenerateContentAdapter, "gemini-3.1-pro-preview"),

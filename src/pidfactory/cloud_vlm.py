@@ -232,17 +232,17 @@ class _CloudVLMAdapter(LiveProviderAdapter):
 
 
 class OpenAIResponsesAdapter(_CloudVLMAdapter):
-    """OpenAI GPT-4o mini Responses API adapter."""
+    """OpenAI GPT-5.5 Responses API adapter."""
 
     provider_name = "openai"
     label = "OPENAI_PAID_API"
-    default_model = "gpt-4o-mini"
+    default_model = "gpt-5.5"
     api_name = "responses"
     structured_output_mode = "strict_json_schema"
     endpoint = "https://api.openai.com/v1/responses"
-    input_price_per_million = 0.15
-    output_price_per_million = 0.60
-    supported_models = {"gpt-4o-mini": (0.15, 0.60)}
+    input_price_per_million = 5.00
+    output_price_per_million = 30.00
+    supported_models = {"gpt-5.5": (5.00, 30.00)}
 
     def __init__(self, *, reasoning_effort: str = "low", **kwargs: Any) -> None:
         if reasoning_effort not in {"none", "low", "medium", "high", "xhigh"}:
@@ -252,7 +252,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
             )
         self.reasoning_effort = reasoning_effort
         super().__init__(**kwargs)
-        self.generation_settings = {"temperature": self.temperature}
+        self.generation_settings = {"reasoning_effort": self.reasoning_effort}
         if self.max_tokens is not None:
             self.generation_settings["max_output_tokens"] = self.max_tokens
 
@@ -285,7 +285,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
                 }
             },
             "store": False,
-            "temperature": self.temperature,
+            "reasoning": {"effort": self.reasoning_effort},
         }
         if self.max_tokens is not None:
             body["max_output_tokens"] = self.max_tokens
