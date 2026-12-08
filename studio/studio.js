@@ -43,6 +43,30 @@ async function loadStatus() {
   $('#provider-status').classList.toggle('configured', state.providers.openai_configured || state.providers.gemini_configured);
   $('#access-wrap').hidden = !state.providers.auth_required;
   if (state.providers.auth_required) $('#access-code').value = sessionStorage.getItem('pidfactory-access-code') || '';
+  const keyPanelAvailable = state.providers.auth_required;
+  document.querySelectorAll('[data-save-provider], [data-remove-provider], #openai-key, #gemini-key').forEach((control) => { control.disabled = !keyPanelAvailable; });
+  const accessNote = $('#provider-dialog-access');
+  accessNote.hidden = false;
+  accessNote.textContent = keyPanelAvailable
+    ? 'Enter the Render STUDIO_ACCESS_TOKEN in the workspace access code field above before saving keys.'
+    : 'Key entry is locked because this service has no STUDIO_ACCESS_TOKEN. Set one in Render Dashboard → service → Environment, then redeploy and reload this page.';
+  for (const provider of ['openai', 'gemini']) {
+    const configured = state.providers[`${provider}_configured`];
+    const source = state.providers[`${provider}_key_source`];
+    $(`#${provider}-key-state`).textContent = configured ? `Configured ${source === 'session' ? 'temporarily in server memory' : 'on the server'}.` : 'Not configured.';
+  }
+}
+
+async function updateProviderKey(provider, remove = false) {
+  const input = $(`#${provider}-key`);
+  const key = input.value;
+  if (location.protocol !== 'https:' && !['localhost', '127.0.0.1'].includes(location.hostname)) { toast('Provider keys can only be sent over HTTPS.'); return; }
+  try {
+    const result = await api('/api/provider-key', { method: 'POST', body: JSON.stringify({ provider, ...(remove ? { remove: true } : { key }) }) });
+    input.value = '';
+    toast(result.message);
+    await loadStatus();
+  } catch (error) { toast(error.message); }
 }
 
 async function loadRuns() {
@@ -169,6 +193,11 @@ async function generate(event) {
 document.querySelectorAll('[data-view]').forEach((button) => button.addEventListener('click', () => showView(button.dataset.view)));
 document.querySelectorAll('[data-goto]').forEach((button) => button.addEventListener('click', () => showView(button.dataset.goto)));
 $('#access-code').addEventListener('input', (event) => { sessionStorage.setItem('pidfactory-access-code', event.target.value); });
+$('#provider-settings-open').addEventListener('click', () => $('#provider-dialog').showModal());
+$('#provider-settings-close').addEventListener('click', () => $('#provider-dialog').close());
+$('#provider-settings-done').addEventListener('click', () => $('#provider-dialog').close());
+document.querySelectorAll('[data-save-provider]').forEach((button) => button.addEventListener('click', () => updateProviderKey(button.dataset.saveProvider)));
+document.querySelectorAll('[data-remove-provider]').forEach((button) => button.addEventListener('click', () => updateProviderKey(button.dataset.removeProvider, true)));
 $('#chart-run').addEventListener('change', renderChart);
 $('#generate-form').addEventListener('submit', generate);
 $('#refresh').addEventListener('click', loadRuns);

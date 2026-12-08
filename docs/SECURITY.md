@@ -7,6 +7,7 @@ PIDFactory separates owner-side artifacts from model-facing requests. Treat mode
 ## Data boundaries
 
 - Keep API credentials, model weights, private owner mappings and generated local runs outside tracked source. Never put secrets in logs, screenshots, prompts or URLs.
+- Studio provider keys entered through the protected panel are transient server-memory values; they are never included in status responses or persisted to disk, and process restarts clear them. Durable provider credentials belong in the deployment secret store.
 - Send only the permitted image/question payload to real models. The answer key, semantic graph and diagnostic overlays are owner-side evidence; structured graph diagnostics are separate, declared conditions.
 - Use validated schemas, safe parsers, constrained paths, bounded attempts and timeouts. Reject path traversal and malformed artifacts. Avoid untrusted shell interpolation and unsafe archive extraction.
 - Verify third-party model and dependency provenance, revisions, licenses and hashes before use. Preserve the lockfile and review dependency changes.

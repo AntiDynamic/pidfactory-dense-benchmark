@@ -25,6 +25,8 @@ _executor = ThreadPoolExecutor(max_workers=2, thread_name_prefix="pidfactory-stu
 _jobs: dict[str, dict[str, Any]] = {}
 _jobs_lock = threading.Lock()
 _runs_lock = threading.Lock()
+_provider_keys: dict[str, str] = {}
+_provider_keys_lock = threading.Lock()
 
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -75,13 +77,29 @@ def _run_summary(path: Path) -> dict[str, Any]:
 
 
 def _provider_status() -> dict[str, Any]:
+    with _provider_keys_lock:
+        session_keys = dict(_provider_keys)
+    openai_env = os.environ.get("OPENAI_API_KEY", "").strip()
+    gemini_env = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")).strip()
     return {
         "auth_required": bool(os.environ.get("STUDIO_ACCESS_TOKEN")),
-        "openai_configured": bool(os.environ.get("OPENAI_API_KEY", "").strip()),
-        "gemini_configured": bool((os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")).strip()),
+        "openai_configured": bool(session_keys.get("openai") or openai_env),
+        "gemini_configured": bool(session_keys.get("gemini") or gemini_env),
+        "openai_key_source": "session" if session_keys.get("openai") else "server" if openai_env else "",
+        "gemini_key_source": "session" if session_keys.get("gemini") else "server" if gemini_env else "",
         "openai_model": os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),
         "gemini_model": os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
     }
+
+
+def _provider_key(provider: str) -> str:
+    with _provider_keys_lock:
+        session_key = _provider_keys.get(provider, "")
+    if session_key:
+        return session_key
+    if provider == "openai":
+        return os.environ.get("OPENAI_API_KEY", "")
+    return os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
 
 
 def _job(operation: str, run_name: str, fn: Any) -> str:
@@ -248,6 +266,25 @@ class Handler(BaseHTTPRequestHandler):
                 job_id = _job("Generate diagrams + questions", run_name, generate)
                 self._send(202, _json_bytes({"job_id": job_id, "run": run_name}))
                 return
+            if self.path == "/api/provider-key":
+                if not os.environ.get("STUDIO_ACCESS_TOKEN"):
+                    self._send(403, _json_bytes({"error": "Provider key entry requires a configured workspace access code."}))
+                    return
+                provider = str(data.get("provider", ""))
+                if provider not in {"openai", "gemini"}:
+                    raise ValueError("Choose OpenAI or Gemini.")
+                with _provider_keys_lock:
+                    if data.get("remove") is True:
+                        _provider_keys.pop(provider, None)
+                        message = "Temporary key removed."
+                    else:
+                        key = data.get("key")
+                        if not isinstance(key, str) or not key.strip() or len(key) > 8192:
+                            raise ValueError("Enter a valid provider key (maximum 8192 characters).")
+                        _provider_keys[provider] = key.strip()
+                        message = "Temporary key saved in server memory."
+                self._send(200, _json_bytes({"message": message, "status": _provider_status()}))
+                return
             if self.path in {"/api/validate", "/api/evaluate", "/api/evaluate-model"}:
                 run_name = str(data.get("run", ""))
                 run_path = _run_path(run_name)
@@ -288,10 +325,10 @@ class Handler(BaseHTTPRequestHandler):
                         eval_path = run_path / "evaluations" / f"studio_{provider}_{datetime.now():%Y%m%d_%H%M%S}"
                         if provider == "openai":
                             model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
-                            adapter = OpenAIResponsesAdapter(model=model, api_key=os.environ["OPENAI_API_KEY"], allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
+                            adapter = OpenAIResponsesAdapter(model=model, api_key=_provider_key(provider), allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
                             result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
                         else:
-                            key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
+                            key = _provider_key(provider)
                             model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
                             adapter = GeminiGenerateContentAdapter(model=model, api_key=key, allow_network=True, allow_spend=True, max_usd=2.0, request_timeout=120, max_tokens=256)
                             result = evaluate_tasks(tasks, out_dir=eval_path, adapter=adapter, run_dir=run_path, max_usd=2.0, include_pairs=False, total_timeout_seconds=600).metrics
