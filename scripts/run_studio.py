@@ -99,8 +99,8 @@ def _provider_status() -> dict[str, Any]:
         else "server"
         if gemini_env
         else "",
-        "openai_model": os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),
-        "gemini_model": os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
+        "openai_model": os.environ.get("OPENAI_MODEL", "gpt-5.5"),
+        "gemini_model": os.environ.get("GEMINI_MODEL", "gemini-3.1-pro-preview"),
     }
 
 
@@ -411,7 +411,7 @@ class Handler(BaseHTTPRequestHandler):
                             / f"studio_{provider}_{datetime.now():%Y%m%d_%H%M%S}"
                         )
                         if provider == "openai":
-                            model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
+                            model = os.environ.get("OPENAI_MODEL", "gpt-5.5")
                             adapter = OpenAIResponsesAdapter(
                                 model=model,
                                 api_key=_provider_key(provider),
@@ -419,7 +419,7 @@ class Handler(BaseHTTPRequestHandler):
                                 allow_spend=True,
                                 max_usd=2.0,
                                 request_timeout=120,
-                                max_tokens=256,
+                                max_tokens=128,
                             )
                             result = evaluate_tasks(
                                 tasks,
@@ -432,7 +432,7 @@ class Handler(BaseHTTPRequestHandler):
                             ).metrics
                         else:
                             key = _provider_key(provider)
-                            model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+                            model = os.environ.get("GEMINI_MODEL", "gemini-3.1-pro-preview")
                             adapter = GeminiGenerateContentAdapter(
                                 model=model,
                                 api_key=key,
@@ -440,7 +440,7 @@ class Handler(BaseHTTPRequestHandler):
                                 allow_spend=True,
                                 max_usd=2.0,
                                 request_timeout=120,
-                                max_tokens=256,
+                                max_tokens=128,
                             )
                             result = evaluate_tasks(
                                 tasks,

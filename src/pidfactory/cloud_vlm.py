@@ -221,26 +221,26 @@ class _CloudVLMAdapter(LiveProviderAdapter):
 
 
 class OpenAIResponsesAdapter(_CloudVLMAdapter):
-    """OpenAI GPT-4o mini Responses API adapter."""
+    """OpenAI GPT-5.5 Responses API adapter."""
 
     provider_name = "openai"
     label = "OPENAI_PAID_API"
-    default_model = "gpt-4o-mini"
+    default_model = "gpt-5.5"
     api_name = "responses"
     structured_output_mode = "strict_json_schema"
     endpoint = "https://api.openai.com/v1/responses"
-    input_price_per_million = 0.15
-    output_price_per_million = 0.60
+    input_price_per_million = 5.0
+    output_price_per_million = 30.0
 
     def __init__(self, *, reasoning_effort: str = "low", **kwargs: Any) -> None:
         if reasoning_effort not in {"none", "low", "medium", "high", "xhigh"}:
             raise ProviderError(
                 "provider_settings_invalid",
-                "Reasoning effort must be none, low, medium, high, or xhigh.",
+                "GPT-5.5 reasoning effort must be none, low, medium, high, or xhigh.",
             )
         self.reasoning_effort = reasoning_effort
         super().__init__(**kwargs)
-        self.generation_settings = {}
+        self.generation_settings = {"reasoning_effort": reasoning_effort}
         if self.max_tokens is not None:
             self.generation_settings["max_output_tokens"] = self.max_tokens
 
@@ -251,6 +251,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
         image = base64.b64encode(request.image_bytes or b"").decode("ascii")
         body = {
             "model": self.model,
+            "reasoning": {"effort": self.reasoning_effort},
             "input": [
                 {
                     "role": "user",
@@ -295,26 +296,24 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
 
 
 class GeminiGenerateContentAdapter(_CloudVLMAdapter):
-    """Google Gemini 2.5 Flash adapter with explicit network and spend opt-ins."""
+    """Google Gemini 3.1 Pro Preview adapter with explicit spend opt-in."""
 
     provider_name = "gemini"
     label = "GEMINI_PAID_API"
-    default_model = "gemini-2.5-flash"
+    default_model = "gemini-3.1-pro-preview"
     api_name = "generateContent"
     structured_output_mode = "json_mime_type_with_local_strict_parser"
     endpoint = (
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-pro-preview:generateContent"
     )
     billable = True
-    input_price_per_million = 0.30
-    output_price_per_million = 2.50
-    billing_tier_note = (
-        "Gemini 2.5 Flash is free on eligible Google projects and paid on billed projects."
-    )
+    input_price_per_million = 2.0
+    output_price_per_million = 12.0
+    billing_tier_note = "Paid model; estimated token cost is recorded from provider usage."
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)
-        self.generation_settings = {"thinking_budget": 128}
+        self.generation_settings = {"thinking_level": "low"}
         if self.max_tokens is not None:
             self.generation_settings["max_output_tokens"] = self.max_tokens
 
@@ -333,7 +332,7 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
         ]
         generation_config: dict[str, Any] = {
             "responseMimeType": "application/json",
-            "thinkingConfig": {"thinkingBudget": 128},
+            "thinkingConfig": {"thinkingLevel": "LOW"},
         }
         if self.max_tokens is not None:
             generation_config["maxOutputTokens"] = self.max_tokens
