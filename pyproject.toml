@@ -35,7 +35,7 @@ analysis = [
 [dependency-groups]
 dev = [
   "hypothesis>=6,<8",
-  "mypy>=1.17,<2",
+  "mypy>=1.17,<3",
   "pytest>=8,<10",
   "pytest-cov>=6,<8",
   "ruff>=0.15,<0.18",
