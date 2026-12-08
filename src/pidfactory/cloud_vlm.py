@@ -303,9 +303,7 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
     default_model = "gemini-3.1-pro-preview"
     api_name = "generateContent"
     structured_output_mode = "json_mime_type_with_local_strict_parser"
-    endpoint = (
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-pro-preview:generateContent"
-    )
+    endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-pro-preview:generateContent"
     billable = True
     input_price_per_million = 2.0
     output_price_per_million = 12.0
