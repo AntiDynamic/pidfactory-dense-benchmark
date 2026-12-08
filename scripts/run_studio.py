@@ -24,25 +24,29 @@ GEMINI_MODELS = {
     "gemini-2.5-flash": (0.30, 2.50),
 }
 MAX_LIVE_EVALUATION_USD = 0.25
+MAX_PUBLIC_TASKS = 20
 
 JUDGE_CONFIGS: dict[str, dict[str, Any]] = {
     "industrial_dense_v3": {
         "label": "Recommended · dense industrial P&ID challenge",
         "description": "High-resolution industrial sheets with multi-route filtering and a three-link measurement/controller/valve question.",
         "default_count": 1,
-        "max_count": 1,
+        "max_count": MAX_PUBLIC_TASKS,
+        "base_max_attempts": 24,
     },
     "nested_composition": {
         "label": "Nested compositional challenge",
         "description": "Long route questions that combine required and avoided equipment constraints.",
         "default_count": 2,
-        "max_count": 2,
+        "max_count": MAX_PUBLIC_TASKS,
+        "base_max_attempts": 80,
     },
     "capability_image_showcase": {
         "label": "Reasoning variety sampler",
         "description": "Crossing and junction decisions, route counting, and constrained reachability.",
         "default_count": 3,
-        "max_count": 3,
+        "max_count": MAX_PUBLIC_TASKS,
+        "base_max_attempts": 240,
     },
 }
 
@@ -141,6 +145,11 @@ def _run_ready(path: Path) -> bool:
             path / "report" / "index.html",
         )
     )
+
+
+def _generation_attempt_budget(config_metadata: dict[str, Any], count: int) -> int:
+    """Scale the retry budget with batch size while preserving each profile's floor."""
+    return max(config_metadata["base_max_attempts"], count * 4)
 
 
 def _provider_status() -> dict[str, Any]:
@@ -493,7 +502,11 @@ class Handler(BaseHTTPRequestHandler):
                         from pidfactory.tasks import generate_run
 
                         cfg = load_config(
-                            config_path, seed=seed, count=count, output_dir=str(output)
+                            config_path,
+                            seed=seed,
+                            count=count,
+                            max_attempts=_generation_attempt_budget(config_metadata, count),
+                            output_dir=str(output),
                         )
                         result = generate_run(cfg, output)
                         validation = validate_impl(output)

@@ -14,9 +14,17 @@ def test_judge_profiles_are_curated_and_have_explicit_limits() -> None:
         "industrial_dense_v3",
     }
     for profile in run_studio.JUDGE_CONFIGS.values():
-        assert 1 <= profile["default_count"] <= profile["max_count"] <= 10
+        assert 1 <= profile["default_count"] <= profile["max_count"] == 20
         assert profile["label"]
         assert profile["description"]
+        assert profile["base_max_attempts"] >= profile["max_count"]
+
+
+def test_batch_retry_budget_scales_for_twenty_task_runs() -> None:
+    dense = run_studio.JUDGE_CONFIGS["industrial_dense_v3"]
+
+    assert run_studio._generation_attempt_budget(dense, 1) == 24
+    assert run_studio._generation_attempt_budget(dense, 20) == 80
 
 
 def test_public_runs_are_hidden_until_all_artifacts_are_ready(tmp_path) -> None:

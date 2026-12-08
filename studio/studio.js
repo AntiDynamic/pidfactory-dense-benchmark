@@ -57,7 +57,7 @@ function updateConfigControls() {
   count.max = String(config.max_count);
   count.value = String(config.default_count);
   $('#config-description').textContent = config.description;
-  $('#count-description').textContent = `Choose 1–${config.max_count} tasks for this profile.`;
+  $('#count-description').textContent = `Choose 1–${config.max_count} tasks. Each accepted task creates one diagram and one question; larger runs take longer.`;
 }
 
 async function loadStatus() {
@@ -214,8 +214,8 @@ function attachTaskCardBehaviors(runName) {
   }));
 }
 
-async function watchJob(jobId, onComplete) {
-  const deadline = Date.now() + 15 * 60 * 1000;
+async function watchJob(jobId, onComplete, timeoutMs = 15 * 60 * 1000) {
+  const deadline = Date.now() + timeoutMs;
   while (Date.now() < deadline) {
     const job = await api(`/api/jobs/${jobId}`);
     if (job.state === 'complete') { onComplete(job); return; }
@@ -260,11 +260,11 @@ async function generate(event) {
       $('#generation-result').innerHTML = `<div class="result-head"><span class="result-check">${result.validated === true ? '✓' : '!'}</span><div><h2>${result.validated === true ? 'Run generated and validated' : 'Run generated · validation needs review'} · ${escapeHtml(result.accepted ?? payload.count)} tasks</h2><p>${escapeHtml(result.attempts ?? '—')} generation attempts · seed ${escapeHtml(payload.seed)}${families ? ` · question families: ${escapeHtml(families)}` : ''}</p></div></div><div class="result-links"><button class="small-button" id="inspect-new-run">Inspect questions, diagrams &amp; comparisons</button></div><div id="new-task-gallery" class="task-grid"></div>`;
       $('#inspect-new-run').addEventListener('click', () => { state.selectedRun = result.run; showView('runs'); });
       const tasks = await api(`/api/runs/${encodeURIComponent(result.run)}/tasks`);
-      $('#new-task-gallery').innerHTML = tasks.slice(0, 8).map(renderTaskCard).join('');
+      $('#new-task-gallery').innerHTML = tasks.map(renderTaskCard).join('');
       attachTaskCardBehaviors(result.run);
       toast(`Generation complete: ${result.accepted ?? payload.count} tasks saved and validated.`);
       $('#seed').value = String(freshSeed());
-    });
+    }, 2 * 60 * 60 * 1000);
   } catch (error) {
     $('#generation-result').hidden = false;
     $('#generation-result').innerHTML = `<div class="result-head"><span class="result-check" style="background:#f9ece8;color:#b56350">!</span><div><h2>Generation needs attention</h2><p>${escapeHtml(error.message)}</p></div></div>`;

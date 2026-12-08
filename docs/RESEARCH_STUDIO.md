@@ -85,11 +85,12 @@ industrial sheets and multi-route instrument/control tracing. The nested
 compositional profile targets long required/avoided-equipment routes; the
 reasoning-variety sampler covers crossing/junction, route-counting, and
 constrained reachability. The startup sample still contains two nested
-compositional questions and is generated and validated offline. The nested
-profile and three-task variety sampler have explicit per-profile task limits.
-The full-resolution diagram opens from each task card. The seed field starts
-with a fresh random value and advances after a successful run; enter a saved
-seed to reproduce that run.
+compositional questions and is generated and validated offline. Each preset
+allows 1–20 tasks per run, with one generated diagram per accepted task. The
+retry budget scales with batch size, and large batches can take considerably
+longer on the free Render instance. The full-resolution diagram opens from each
+task card. The seed field starts with a fresh random value and advances after a
+successful run; enter a saved seed to reproduce that run.
 Structural metrics describe graph features and are not human-calibrated
 difficulty ratings. The judge sample is generated offline on service startup;
 it does not require an AI provider key. Public cloud evaluation allows at most
