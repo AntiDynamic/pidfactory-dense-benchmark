@@ -81,9 +81,9 @@ is limited to 10 tasks per request, and cloud evaluation to five tasks, with
 one question selected by default.
 
 OpenAI evaluation supports GPT-4o mini and GPT-5.5; OpenAI usage is paid.
-Gemini supports Gemini 3.1 Flash-Lite, Gemini 3 Flash, Gemini 2.5 Flash and
-Gemini 3.1 Pro. Gemini free-tier availability depends on model, project and
-quota; Gemini 3.1 Pro is paid. Cloud requests send images and questions to the
+Gemini supports Gemini 3.1 Flash-Lite, Gemini 3 Flash Preview and Gemini 3.1
+Pro Preview. Gemini free-tier availability depends on model, project and
+quota; Gemini 3.1 Pro Preview is paid. Cloud requests send images and questions to the
 provider. Public run views expose questions and generated
 diagrams, while answer-bearing reports and private run files are not served.
 

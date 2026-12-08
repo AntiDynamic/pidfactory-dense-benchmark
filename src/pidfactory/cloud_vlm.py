@@ -271,7 +271,7 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
                         {
                             "type": "input_image",
                             "image_url": f"data:image/png;base64,{image}",
-                            "detail": "high",
+                            "detail": "original" if self.model == "gpt-5.5" else "high",
                         },
                     ],
                 }
@@ -353,7 +353,8 @@ class GeminiGenerateContentAdapter(_CloudVLMAdapter):
             "responseJsonSchema": request.response_schema,
         }
         if self.model.startswith("gemini-3"):
-            generation_config["thinkingConfig"] = {"thinkingLevel": "MINIMAL"}
+            thinking_level = "LOW" if self.model == "gemini-3.1-pro-preview" else "MINIMAL"
+            generation_config["thinkingConfig"] = {"thinkingLevel": thinking_level}
         else:
             generation_config["thinkingConfig"] = {"thinkingBudget": 128}
         if self.max_tokens is not None:

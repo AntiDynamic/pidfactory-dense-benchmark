@@ -13,7 +13,10 @@ The Render Studio also supports GPT-5.5, Gemini 3 Flash Preview, Gemini 3.1
 Flash-Lite and Gemini 3.1 Pro Preview. It prioritizes Gemini 3.1 Flash-Lite;
 free-tier availability depends on Google project eligibility and quota. GPT-5.5
 and Gemini 3.1 Pro Preview are paid models. Studio model IDs are allowlisted,
-and the adapter assigns model-specific input/output rates for reporting.
+and the adapter assigns model-specific input/output rates for reporting. The
+Studio omits Gemini 2.5 Flash because Google has deprecated it and routes
+requests to a different replacement model; it remains available only as a
+legacy CLI adapter for reproducibility.
 
 Both adapters send the original validated PNG, question and strict answer format only. They do not send task IDs, reference answers, graph data or oracle programs. The default older models are GPT-4o mini and Gemini 2.5 Flash; Gemini uses a 128-token thinking budget. No client output-token ceiling is set unless `--max-tokens` is supplied. Requests use separate contexts. `--task-id` and `--pair-id` are optional selectors; omit them to process all main tasks and all declared pairs in the source run. `--total-timeout-seconds` is unset by default. API/provider rate limits and request timeouts still apply.
 

@@ -23,7 +23,6 @@ OPENAI_MODELS = {
 GEMINI_MODELS = {
     "gemini-3.1-flash-lite": (0.25, 1.50),
     "gemini-3-flash-preview": (0.50, 3.0),
-    "gemini-2.5-flash": (0.30, 2.50),
     "gemini-3.1-pro-preview": (2.0, 12.0),
 }
 
@@ -448,6 +447,7 @@ class Handler(BaseHTTPRequestHandler):
                             )
                         )
                         if provider == "openai":
+                            max_tokens = 25_000 if model == "gpt-5.5" else 256
                             adapter = OpenAIResponsesAdapter(
                                 model=model,
                                 api_key=api_key,
@@ -455,7 +455,7 @@ class Handler(BaseHTTPRequestHandler):
                                 allow_spend=True,
                                 max_usd=None,
                                 request_timeout=120,
-                                max_tokens=256,
+                                max_tokens=max_tokens,
                                 input_price_per_million=prices[0],
                                 output_price_per_million=prices[1],
                             )
@@ -469,6 +469,7 @@ class Handler(BaseHTTPRequestHandler):
                                 total_timeout_seconds=600,
                             ).metrics
                         else:
+                            max_tokens = 1024 if model.startswith("gemini-3") else 256
                             adapter = GeminiGenerateContentAdapter(
                                 model=model,
                                 api_key=api_key,
@@ -476,7 +477,7 @@ class Handler(BaseHTTPRequestHandler):
                                 allow_spend=True,
                                 max_usd=None,
                                 request_timeout=120,
-                                max_tokens=256,
+                                max_tokens=max_tokens,
                                 input_price_per_million=prices[0],
                                 output_price_per_million=prices[1],
                             )
