@@ -296,23 +296,20 @@ class OpenAIResponsesAdapter(_CloudVLMAdapter):
 
 
 class GeminiGenerateContentAdapter(_CloudVLMAdapter):
-    """Google Gemini 3.8 Flash, Google Developer API Free Tier profile."""
+    """Google Gemini 3.1 Pro Preview with an explicit paid-spend opt-in."""
 
     provider_name = "gemini"
-    label = "GEMINI_FREE_TIER_ASSUMED"
-    default_model = "gemini-3.8-flash"
+    label = "GEMINI_PAID_API"
+    default_model = "gemini-3.1-pro-preview"
     api_name = "generateContent"
     structured_output_mode = "json_mime_type_with_local_strict_parser"
     endpoint = (
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-pro-preview:generateContent"
     )
-    billable = False
-    input_price_per_million = 0.0
-    output_price_per_million = 0.0
-    billing_tier_note = (
-        "Assumes Google Gemini Developer API Free Tier; account/project tier is not verifiable here. "
-        "Free-tier content may be used to improve Google products."
-    )
+    billable = True
+    input_price_per_million = 2.0
+    output_price_per_million = 12.0
+    billing_tier_note = "Paid model; estimated token cost is recorded from provider usage."
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)

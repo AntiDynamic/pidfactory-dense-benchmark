@@ -39,7 +39,7 @@ from pidfactory.oracle import (
 )
 from pidfactory.task_schema import BenchmarkTask
 
-REAL_MODEL_LABELS = frozenset({"LOCAL", "LIVE", "OPENAI_PAID_API", "GEMINI_FREE_TIER_ASSUMED"})
+REAL_MODEL_LABELS = frozenset({"LOCAL", "LIVE", "OPENAI_PAID_API", "GEMINI_PAID_API"})
 
 
 class ScoreState(StrEnum):

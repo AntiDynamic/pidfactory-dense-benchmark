@@ -19,7 +19,7 @@ The factory is designed to test relationships that object recognition alone cann
 | Generation | Python 3.13, uv, typed graph grammars, deterministic seeds and structural diversity |
 | Visual engine | Port-aware geometry, orthogonal routing, SVG, PNG and Cairo rasterization |
 | Verification | Executable oracles, saved-artifact checks, semantic and geometric validation |
-| Cloud AI | OpenAI Responses API (GPT-5.5), Google Gemini Developer API (Gemini 3.8 Flash) |
+| Cloud AI | OpenAI Responses API (GPT-5.5), Google Gemini Developer API (Gemini 3.1 Pro Preview) |
 | Local AI | llama.cpp; Qwen3-VL, InternVL, SmolVLM and Gemma evaluation experiments |
 | Diagnostics | Matched counterfactuals, layout invariance, evidence masking and capability scores |
 | Research tooling | CLI, HTML reports, Research Studio, frozen manifests and answer-free requests |
@@ -79,6 +79,14 @@ uv run pidfactory validate --run runs/demo
 
 The demo produces PNG and SVG diagrams, graph-backed questions, reference answers, validation reports and an HTML report. Its mock adapter exercises scoring without running a real model.
 
+Launch the local Research Studio to configure generations, inspect saved questions and diagrams, validate runs, and compare evaluation metrics:
+
+```sh
+uv run python scripts/run_studio.py
+```
+
+Open `http://127.0.0.1:8765`. The Studio binds to localhost and uses the same offline generation and validation pipeline as the CLI. See the [Studio guide](docs/RESEARCH_STUDIO.md).
+
 Generate a collection using a supplied configuration:
 
 ```sh
@@ -89,7 +97,7 @@ uv run pidfactory report --run runs/industrial
 
 Use fresh output directories for new experiments. See the [user guide](docs/USAGE.md) for profiles, local inference and exported artifacts.
 
-For image evaluation, see the [OpenAI and Gemini guide](docs/CLOUD_VLM_SMOKE.md). Cloud evaluation is opt-in, processes all source tasks and declared pairs unless selectors are supplied, saves each response as it completes, and keeps keys and run outputs out of Git. GPT-5.5 calls are paid; Gemini 3.8 Flash has a Google Free Tier profile whose billing status must be verified in AI Studio. Evaluation creates a local HTML view with real diagrams and model answers.
+For image evaluation, see the [OpenAI and Gemini guide](docs/CLOUD_VLM_SMOKE.md). Cloud evaluation is opt-in, processes all source tasks and declared pairs unless selectors are supplied, saves each response as it completes, and keeps keys and run outputs out of Git. GPT-5.5 and Gemini 3.1 Pro Preview calls are paid; set an explicit spend cap for each run. Evaluation creates a local HTML view with real diagrams and model answers.
 
 ## Research evidence at a glance
 

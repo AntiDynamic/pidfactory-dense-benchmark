@@ -410,15 +410,15 @@ def evaluate(
                     "live_provider_not_permitted",
                     "OpenAI calls require --allow-network and --allow-spend; --max-usd is optional.",
                 )
-            if provider == "gemini" and (not allow_network or allow_spend or max_usd is not None):
+            if provider == "gemini" and (not allow_network or not allow_spend):
                 raise ProviderError(
-                    "free_tier_settings_invalid",
-                    "Gemini 3 smoke mode is Free-Tier-only: use --allow-network without --allow-spend or --max-usd.",
+                    "live_provider_not_permitted",
+                    "Gemini 3.1 Pro Preview requires --allow-network and --allow-spend; use --max-usd to cap cost.",
                 )
             if provider == "gemini" and reasoning_effort != "low":
                 raise ProviderError(
                     "provider_settings_invalid",
-                    "--reasoning-effort applies only to OpenAI; Gemini uses its documented provider default.",
+                    "--reasoning-effort applies only to OpenAI; Gemini uses its configured thinking level.",
                 )
             _load_project_env()
             if provider == "openai":

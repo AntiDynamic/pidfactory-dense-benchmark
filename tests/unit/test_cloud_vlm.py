@@ -27,13 +27,12 @@ def _request() -> ModelFacingRequest:
 def _adapter(
     cls: type[OpenAIResponsesAdapter] | type[GeminiGenerateContentAdapter], transport: object
 ) -> OpenAIResponsesAdapter | GeminiGenerateContentAdapter:
-    is_free = cls is GeminiGenerateContentAdapter
     return cls(
         model="",
         api_key="test-secret-value",
         allow_network=True,
-        allow_spend=not is_free,
-        max_usd=None if is_free else 0.25,
+        allow_spend=True,
+        max_usd=0.25,
         transport=transport,  # type: ignore[arg-type]
     )
 
@@ -117,19 +116,19 @@ def test_gemini_inline_image_and_response_usage() -> None:
     assert payload["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "LOW"}
     assert "maxOutputTokens" not in payload["generationConfig"]
     assert "temperature" not in payload["generationConfig"]
-    assert captured["url"].endswith("/gemini-3.8-flash:generateContent")
+    assert captured["url"].endswith("/gemini-3.1-pro-preview:generateContent")
     assert captured["headers"]["x-goog-api-key"] == "test-secret-value"
     assert response.status == "abstain"
     assert response.parsed_answer is None
     assert response.token_usage == {"input": 900, "output": 6}
-    assert response.estimated_cost_usd == 0.0
-    assert adapter.model == "gemini-3.8-flash"
+    assert response.estimated_cost_usd == pytest.approx(0.001872)
+    assert adapter.model == "gemini-3.1-pro-preview"
     assert adapter.generation_settings == {"thinking_level": "low"}
-    assert adapter.metadata["billable"] is False
-    assert "not verifiable" in adapter.metadata["billing_tier_note"]
-    preflight = preflight_evaluation([], adapter=adapter, max_usd=None)
+    assert adapter.metadata["billable"] is True
+    assert "Paid model" in adapter.metadata["billing_tier_note"]
+    preflight = preflight_evaluation([], adapter=adapter, max_usd=2.0)
     assert preflight["network_allowed"] is True
-    assert preflight["spend_allowed"] is False
+    assert preflight["spend_allowed"] is True
     assert preflight["worst_case_usd"] == 0.0
 
 

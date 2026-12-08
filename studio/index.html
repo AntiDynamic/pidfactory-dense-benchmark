@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>PIDFactory · Studio</title>
+  <link rel="stylesheet" href="/studio/studio.css">
+  <script src="/studio/studio.js" defer></script>
+</head>
+<body>
+  <aside class="rail">
+    <a class="brand" href="#overview" aria-label="PIDFactory Studio home"><span class="brand-mark">P</span><span>PID<span class="brand-light">Factory</span><small>RESEARCH STUDIO</small></span></a>
+    <div class="rail-label">WORKSPACE</div>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="nav-item active" data-view="overview"><span class="nav-icon">▦</span>Overview</button>
+      <button class="nav-item" data-view="generate"><span class="nav-icon">＋</span>New generation</button>
+      <button class="nav-item" data-view="runs"><span class="nav-icon">◷</span>Runs & comparisons</button>
+    </nav>
+    <div class="rail-bottom"><span class="local-dot"></span><div><strong>PIDFactory workspace</strong><small>Provider keys stay server-side</small></div></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div class="breadcrumb">PIDFACTORY <span>/</span> <strong id="crumb">OVERVIEW</strong></div><div class="top-actions"><span class="status-pill" id="provider-status"><i></i> Checking providers</span><label class="access-entry" id="access-wrap" hidden>Access code<input id="access-code" type="password" autocomplete="current-password" placeholder="Workspace code"></label><button class="icon-button" id="refresh" aria-label="Refresh data" title="Refresh">↻</button></div></header>
+    <div class="content">
+      <section class="view active" id="view-overview">
+        <div class="page-heading"><div><div class="eyebrow">BENCHMARK WORKSPACE</div><h1>Research, with a clear signal.</h1><p>Generate reproducible P&amp;ID tasks, inspect the diagrams, and compare evaluation runs.</p></div><button class="button primary" data-goto="generate"><span>＋</span> New generation</button></div>
+        <div class="metrics-grid" id="workspace-stats" aria-live="polite"></div>
+        <div class="dashboard-grid">
+          <section class="card comparison-card"><div class="card-heading"><div><div class="eyebrow">MODEL PERFORMANCE</div><h2>Accuracy comparison</h2></div><select id="chart-run" aria-label="Run for comparison"></select></div><p class="card-subtitle">Scored accuracy across evaluation outputs in the selected run.</p><div id="comparison-chart" class="chart-area"></div><div class="chart-foot"><span><i class="legend-swatch blue"></i>Scored accuracy</span><span>Higher is better</span></div></section>
+          <section class="card recent-card"><div class="card-heading"><div><div class="eyebrow">LATEST ACTIVITY</div><h2>Recent runs</h2></div><button class="text-button" data-goto="runs">View all <span>→</span></button></div><div id="recent-runs" class="recent-list"></div></section>
+        </div>
+        <section class="card how-card"><div><div class="eyebrow">REPRODUCIBLE BY DESIGN</div><h2>One seed. One traceable run.</h2><p>Every generation records its seed, configuration, diagrams, questions, oracle answers, and saved-artifact checks together.</p><button class="button secondary" data-goto="generate">Configure a run <span>→</span></button></div><div class="workflow" aria-label="Generation workflow"><div class="workflow-step"><b>01</b><span>Configure</span><small>Profile · seed · size</small></div><i></i><div class="workflow-step"><b>02</b><span>Generate</span><small>Diagram + question</small></div><i></i><div class="workflow-step"><b>03</b><span>Inspect</span><small>Validate · compare</small></div></div></section>
+      </section>
+
+      <section class="view" id="view-generate">
+        <div class="page-heading"><div><div class="eyebrow">NEW DATASET</div><h1>Build a generation run.</h1><p>Choose a reviewed profile and a seed. PIDFactory creates diagrams, graph-grounded questions, answers, and validation artifacts together.</p></div><span class="local-badge"><i></i> Local generation</span></div>
+        <div class="generation-layout">
+          <section class="card form-card"><div class="section-title"><span class="step-number">01</span><div><h2>Generation settings</h2><p>Each run saves the complete configuration for replay.</p></div></div>
+            <form id="generate-form">
+              <label class="field">Benchmark profile<select id="config" required><option value="">Loading reviewed profiles…</option></select><small>Profiles define graph patterns, question families, and structural variation.</small></label>
+              <div class="form-row"><label class="field">Random seed<input id="seed" type="number" min="0" step="1" value="42" required><small>Reuse a seed to reproduce the same run.</small></label><label class="field">Task count<input id="count" type="number" min="1" max="50" step="1" value="12" required><small>Generate 1–50 varied diagrams.</small></label></div>
+              <label class="field">Run name <span class="optional">optional</span><input id="run-name" type="text" maxlength="80" placeholder="Auto-named from date and seed"><small>Use letters, numbers, dashes, dots, or underscores.</small></label>
+              <div class="form-note"><span class="note-icon">i</span><p><strong>Industrial CAD v3 is the current dense image profile.</strong> Questions are derived from each generated graph; saved seeds make runs reproducible. Difficulty fields are structural proxies, not human-calibrated levels.</p></div>
+              <button class="button primary submit-button" id="generate-button" type="submit">Generate diagrams &amp; questions <span>→</span></button>
+            </form>
+          </section>
+          <aside class="card profile-card"><div class="eyebrow">WHAT YOU GET</div><h2>A complete benchmark package</h2><div class="deliverable"><span>01</span><div><strong>Industrial CAD diagrams</strong><small>Dense v3 process sheets</small></div><b>✓</b></div><div class="deliverable"><span>02</span><div><strong>Graph-grounded questions</strong><small>Seeded structural variation</small></div><b>✓</b></div><div class="deliverable"><span>03</span><div><strong>Reference answers</strong><small>Derived by the task oracle</small></div><b>✓</b></div><div class="deliverable"><span>04</span><div><strong>Model comparisons</strong><small>Saved evaluation metrics</small></div><b>✓</b></div><div class="profile-tip"><span>↳</span><p>Choose <strong>industrial_dense_v3</strong> for the current realistic diagram renderer. Change the seed for new reproducible drawings and questions.</p></div></aside>
+        </div>
+        <div id="generation-result" class="card result-card" hidden></div>
+      </section>
+
+      <section class="view" id="view-runs">
+        <div class="page-heading"><div><div class="eyebrow">EXPERIMENT HISTORY</div><h1>Runs &amp; comparisons.</h1><p>Inspect generated questions and diagrams, validate saved artifacts, and compare model metrics.</p></div><button class="button secondary" id="run-refresh">↻ Refresh runs</button></div>
+        <div class="runs-layout"><section class="card run-list-card"><div class="card-heading"><div><div class="eyebrow">LOCAL RUNS</div><h2>Generation history</h2></div><span id="run-count" class="count-pill">0</span></div><div id="run-list" class="run-list"></div></section>
+          <section class="card run-detail" id="run-detail"><div class="empty-state"><div class="empty-mark">↗</div><h2>Select a run to inspect</h2><p>Questions, diagrams, validation status, and saved evaluation scores appear here.</p></div></section></div>
+      </section>
+      <footer class="footer"><span>PIDFACTORY <b>·</b> RESEARCH STUDIO</span><span>Synthetic benchmark artifacts · Not for operational design</span></footer>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

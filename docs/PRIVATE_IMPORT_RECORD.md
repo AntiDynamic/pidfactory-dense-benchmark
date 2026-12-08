@@ -1,8 +1,8 @@
 # Private source import
 
-Imported on 2026-12-08 from the user-supplied extracted directory `/home/anti/Downloads/pidfactory-visual-benchmark-main` into a separate directory and private GitHub repository, `AntiDynamic/pidfactory-dense-benchmark`. The input directory had no Git metadata; this is a new source import, not a reconstruction of upstream history. Existing source provenance and artifact attribution remain in their original files.
+Imported on 2026-12-08 from a user-supplied extracted directory into `AntiDynamic/pidfactory-dense-benchmark`. The input directory had no Git metadata; this is a new source import, not a reconstruction of upstream history. Existing source provenance and artifact attribution remain in their original files.
 
-The user explicitly authorized creation of this private repository and commits and merges within it. The original extracted directory is preserved.
+The repository was initially private and was made public at the user's request. The original extracted directory is preserved.
 
 ## Import verification
 
