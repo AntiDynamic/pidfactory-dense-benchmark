@@ -66,6 +66,13 @@ button { cursor: pointer; }
 .secondary:hover { border-color: #aab9eb; color: var(--blue); }
 
 .metrics-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; margin-bottom: 16px; }
+.api-keys-card { display: grid; grid-template-columns: minmax(230px, .9fr) minmax(320px, 1.1fr); align-items: center; gap: 24px; margin-bottom: 16px; padding: 17px 20px; }
+.api-keys-copy h2 { margin: 5px 0; font-size: 16px; }
+.api-keys-copy p { max-width: 600px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+.api-key-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.api-key-fields label { display: grid; gap: 5px; color: #3b4a51; font-size: 11px; font-weight: 700; }
+.api-key-fields input { width: 100%; min-width: 0; height: 38px; padding: 0 10px; border: 1px solid #dce2df; border-radius: 7px; outline: none; color: #2e3d44; background: #fff; font-size: 11px; }
+.api-key-fields input:focus { border-color: #6e88dd; box-shadow: 0 0 0 3px #3159c81a; }
 .metric, .card { border: 1px solid var(--line); border-radius: 11px; background: var(--paper); box-shadow: var(--shadow); }
 .metric { padding: 17px 18px; }
 .metric-top { display: flex; align-items: center; justify-content: space-between; color: #59676d; font-size: 11px; font-weight: 600; }
@@ -203,6 +210,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .content { padding: 29px 25px; }
   .topbar { padding: 0 25px; }
   .dashboard-grid { grid-template-columns: 1fr; }
+  .api-keys-card { grid-template-columns: 1fr; gap: 13px; }
   .recent-card { min-height: 0; }
   .workflow { min-width: 360px; gap: 9px; }
   .workflow > i { width: 18px; }
@@ -223,6 +231,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .page-heading h1 { font-size: 26px; }
   .page-heading p { font-size: 12px; }
   .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .api-keys-card { padding: 15px; }
+  .api-key-fields { grid-template-columns: 1fr; gap: 9px; }
   .metric { padding: 13px; }
   .metric-value { font-size: 23px; }
   .dashboard-grid, .generation-layout, .runs-layout { grid-template-columns: 1fr; }
@@ -249,12 +259,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .access-entry input { width: 140px; min-height: 30px; border: 1px solid #d9dde4; border-radius: 7px; padding: 4px 8px; color: #252c35; background: #fff; }
 .status-pill.configured { color: #34745e; }
 .status-pill.configured i { background: #4b9b7b; }
-  .key-menu { position: relative; color: #53635b; font-size: 11px; }
-  .key-menu summary { cursor: pointer; padding: 8px 10px; border: 1px solid #e4e9e3; border-radius: 8px; background: #fff; white-space: nowrap; }
-  .key-popover { position: absolute; z-index: 8; top: 38px; right: 0; width: min(340px, 85vw); padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: white; box-shadow: 0 12px 32px #17263024; }
-  .key-popover label { display: grid; gap: 5px; margin-bottom: 10px; font-weight: 600; }
-  .key-popover input { min-height: 34px; border: 1px solid #d9dde4; border-radius: 7px; padding: 6px 9px; color: #252c35; background: #fff; }
-  .key-popover small { display: block; color: #6d7780; line-height: 1.45; }
 .small-button:disabled { cursor: not-allowed; opacity: .48; }
 .provider-note { margin: 4px 0 17px; padding: 10px 12px; border-left: 2px solid #c28a4c; background: #faf7f0; color: #6d604e; font-size: 11px; line-height: 1.55; }
 .difficulty-factors { display: block; margin-top: 8px; color: #737d89; font-size: 10px; line-height: 1.5; text-transform: capitalize; }
