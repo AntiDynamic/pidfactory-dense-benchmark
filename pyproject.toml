@@ -16,7 +16,7 @@ dependencies = [
     "pillow>=13,<14",
     "pydantic>=2.12,<3",
     "pyyaml>=6,<7",
-    "rich>=14,<15",
+    "rich>=14,<16",
     "svgwrite>=1.4.3,<2",
     "typer>=0.20,<1",
 ]
